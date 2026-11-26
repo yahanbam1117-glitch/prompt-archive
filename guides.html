@@ -157,14 +157,19 @@
   .snippet pre.long{max-height:52vh}
 
   /* ── 타임라인 ───────────────────────────────────── */
-  .timeline{margin:14px 0 0; padding:0; list-style:none; border-top:1px solid var(--line)}
+  .tl-head{
+    display:grid; grid-template-columns:96px minmax(0,1fr) 74px; gap:12px;
+    margin-top:14px; padding:0 0 6px; border-bottom:1px solid var(--line-strong);
+    font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-faint);
+  }
+  .tl-head span:last-child{text-align:right}
+  .timeline{margin:0; padding:0; list-style:none; max-width:860px}
   .timeline li{
-    display:grid; grid-template-columns:96px minmax(0,1fr) 74px; gap:12px; align-items:start;
+    display:grid; grid-template-columns:96px minmax(0,1fr) 74px; gap:12px; align-items:baseline;
     padding:9px 0; border-bottom:1px solid var(--line); font-size:13px; color:var(--ink-soft);
   }
   .timeline .t{font-variant-numeric:tabular-nums; font-weight:700; color:var(--ink); font-size:12px; letter-spacing:.02em}
-  .timeline .i{font-size:11.5px; color:var(--accent); font-weight:700; text-align:right; font-variant-numeric:tabular-nums}
-  .timeline .i span{color:var(--ink-faint); font-weight:400; font-size:10.5px; display:block; letter-spacing:.1em; text-transform:uppercase}
+  .timeline .i{font-size:13px; color:var(--accent); font-weight:700; text-align:right; font-variant-numeric:tabular-nums}
 
   /* ── 체크리스트 ─────────────────────────────────── */
   .checks{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px 24px; margin:6px 0 0; padding:0; list-style:none; font-size:13.5px; color:var(--ink-soft)}
@@ -192,6 +197,7 @@
     .chapter-no{padding-top:0; margin-bottom:6px}
     .timeline li{grid-template-columns:1fr 64px; gap:4px 10px}
     .timeline .t{grid-column:1 / -1}
+    .tl-head{display:none}
     .masthead{gap:10px}
     .mast-links{width:100%; justify-content:space-between}
   }
@@ -532,12 +538,13 @@ VOICE IDENTITY, SAME IN EVERY SHOT: Use audio 1 for the researcher's voice and a
         <h3>표정은 시간을 계단으로 쪼갠다</h3>
         <p><code>"smiling"</code> 한 단어를 쓰면 처음부터 끝까지 같은 미소가 박제됩니다. 진짜 사람의 웃음은 미소가 풀리고, 눈을 깜빡이고, 숨이 새고, 터집니다. <strong>감정 강도를 숫자로 계단처럼</strong> 올립니다.</p>
         <ul class="timeline">
-          <li><span class="t">0 – 2.6s</span><span>고정된 예의 미소, 렌즈 응시, 눈깜빡임 없음</span><span class="i">2<span>intensity</span></span></li>
-          <li><span class="t">2.6 – 3.6s</span><span>미소가 천천히 풀리고 턱 힘이 빠지며 코로 짧은 숨</span><span class="i">4<span>intensity</span></span></li>
-          <li><span class="t">3.6 – 4.5s</span><span>자연스럽게 한 번 눈을 깜빡이고 시선을 옮김</span><span class="i">5<span>intensity</span></span></li>
-          <li><span class="t">4.5 – 5.5s</span><span>입술이 벌어지며 짧은 웃음이 새어 나옴</span><span class="i">6<span>intensity</span></span></li>
-          <li><span class="t">5.5 – 6.8s</span><span>진짜 웃음: 볼이 올라가고 눈가 주름, 고개가 살짝 숙음</span><span class="i">8<span>intensity</span></span></li>
-          <li><span class="t">6.8 – 8s</span><span>어깨가 들썩이고 손등으로 입을 가리며 다시 봄</span><span class="i">9<span>intensity</span></span></li>
+          <li class="tl-head"><span>구간</span><span>표정</span><span>강도</span></li>
+          <li><span class="t">0 – 2.6s</span><span>고정된 예의 미소, 렌즈 응시, 눈깜빡임 없음</span><span class="i">2</span></li>
+          <li><span class="t">2.6 – 3.6s</span><span>미소가 천천히 풀리고 턱 힘이 빠지며 코로 짧은 숨</span><span class="i">4</span></li>
+          <li><span class="t">3.6 – 4.5s</span><span>자연스럽게 한 번 눈을 깜빡이고 시선을 옮김</span><span class="i">5</span></li>
+          <li><span class="t">4.5 – 5.5s</span><span>입술이 벌어지며 짧은 웃음이 새어 나옴</span><span class="i">6</span></li>
+          <li><span class="t">5.5 – 6.8s</span><span>진짜 웃음: 볼이 올라가고 눈가 주름, 고개가 살짝 숙음</span><span class="i">8</span></li>
+          <li><span class="t">6.8 – 8s</span><span>어깨가 들썩이고 손등으로 입을 가리며 다시 봄</span><span class="i">9</span></li>
         </ul>
         <div class="snippet">
           <div class="snippet-head">
