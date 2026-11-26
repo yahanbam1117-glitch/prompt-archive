@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>팁 · 가이드 · 실사 인물 프롬프트와 영상 연출</title>
-<meta name="description" content="AI 실사 인물 프롬프트의 카메라·렌즈·빛 기준과, 이미지에서 영상(릴스)으로 넘어갈 때 AI 티를 걷어내는 5단계 연출법. 핵심 프롬프트는 원클릭 복사.">
+<title>팁 · 가이드 · 실사 인물 프롬프트 · 페이스 락 · 영상 연출</title>
+<meta name="description" content="AI 실사 인물 프롬프트의 카메라·렌즈·빛 기준, 이미지에서 영상(릴스)으로 넘어갈 때 AI 티를 걷어내는 5단계 연출법, 같은 얼굴로 시리즈를 뽑는 페이스 락과 안전 필터 대응 프롬프트 치환까지. 핵심 프롬프트는 원클릭 복사.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f7f5f1'/%3E%3Ctext x='50' y='68' font-size='54' font-family='Helvetica,Arial' font-weight='bold' text-anchor='middle' fill='%23a4551f'%3EP%3C/text%3E%3C/svg%3E">
 <style>
   :root{
@@ -91,6 +91,14 @@
   .guide-toc a{color:var(--ink-soft); text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:1px}
   .guide-toc a:hover{color:var(--accent); border-color:var(--accent)}
   .guide-toc b{font-weight:700; color:var(--ink-faint); margin-right:4px; font-variant-numeric:tabular-nums}
+
+  /* ── 부 구분 ────────────────────────────────────── */
+  .part-band{
+    display:flex; align-items:center; gap:12px; margin:0; padding:26px 0 10px;
+    font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:var(--ink-faint); font-weight:700;
+  }
+  .part-band b{color:var(--accent); font-weight:700}
+  .part-band i{flex:1; height:1px; background:var(--line); font-style:normal}
 
   /* ── 장 ─────────────────────────────────────────── */
   .chapter{
@@ -221,12 +229,12 @@
     <div>
       <p class="eyebrow">Field Notes for Realistic AI People</p>
       <h1>팁 · 가이드</h1>
-      <p class="lede">실사 인물 프롬프트를 만드는 기준과, 그 이미지를 영상·릴스로 넘길 때 AI 티를 걷어내는 연출법 두 편. 표와 문장, 검증된 영문 프롬프트를 그대로 복사해 쓸 수 있게 정리했습니다.</p>
+      <p class="lede">실사 인물 프롬프트를 만드는 기준, 그 이미지를 영상·릴스로 넘길 때 AI 티를 걷어내는 연출법, 그리고 같은 얼굴로 시리즈를 뽑는 페이스 락과 안전 필터 대응법까지 세 편. 표와 문장, 검증된 영문 프롬프트를 그대로 복사해 쓸 수 있게 정리했습니다.</p>
     </div>
     <div class="stats">
-      <div class="stat"><b>2</b><span>Guides</span></div>
-      <div class="stat"><b>16</b><span>Chapters</span></div>
-      <div class="stat"><b>9</b><span>Copy blocks</span></div>
+      <div class="stat"><b>3</b><span>Guides</span></div>
+      <div class="stat"><b>24</b><span>Chapters</span></div>
+      <div class="stat"><b>13</b><span>Copy blocks</span></div>
     </div>
   </section>
 
@@ -235,6 +243,7 @@
       <button class="chip is-on" type="button" data-cat="all">전체</button>
       <button class="chip" type="button" data-cat="g01">GUIDE 01 · 카메라 &amp; 렌즈</button>
       <button class="chip" type="button" data-cat="g02">GUIDE 02 · 영상 연출</button>
+      <button class="chip" type="button" data-cat="g03">GUIDE 03 · 페이스 락</button>
     </div>
     <span class="count">2026.11.26 정리</span>
   </div>
@@ -672,10 +681,239 @@ Small natural head movements and breathing throughout. He looks like a real pers
     </article>
   </section>
 
+  <!-- ══════════════════════════ GUIDE 03 ══════════════════════════ -->
+  <section class="guide" id="guide-03" data-guide="g03">
+    <div class="guide-head">
+      <p class="guide-label"><i></i>Guide 03</p>
+      <h2>동일 얼굴 고정(페이스 락) &amp; 룩북 프롬프트 실전 다듬기</h2>
+      <p class="guide-sub">같은 사람으로 여러 컷을 뽑는 3단계와, 노출을 직접 지시하는 단어가 안전 필터에 막힐 때 디자인 언어로 바꿔 통과시키는 순서. 마지막 장의 변주 마스터 템플릿은 그대로 복사해 첫 컷부터 쓸 수 있습니다.</p>
+      <ul class="guide-toc">
+        <li><a href="#g03-1"><b>01</b>기준 컷 한 장 먼저</a></li>
+        <li><a href="#g03-2"><b>02</b>고정할 특징 4~5개</a></li>
+        <li><a href="#g03-3"><b>03</b>Keep / Change 구조</a></li>
+        <li><a href="#g03-4"><b>04</b>흔들릴 때 되돌리기</a></li>
+        <li><a href="#g03-5"><b>05</b>필터는 두 층</a></li>
+        <li><a href="#g03-6"><b>06</b>수위 단어 → 디자인 언어</a></li>
+        <li><a href="#g03-7"><b>07</b>막혔을 때 푸는 순서</a></li>
+        <li><a href="#g03-8"><b>08</b>변주 마스터 템플릿</a></li>
+      </ul>
+    </div>
+
+    <div class="part-band"><b>1부</b><span>같은 얼굴 유지 · 페이스 락 3단계</span><i></i></div>
+
+    <article class="chapter" id="g03-1">
+      <div class="chapter-no">01</div>
+      <div>
+        <h3>기준 컷 한 장을 먼저 고른다</h3>
+        <p>같은 얼굴이 안 나오는 첫 번째 이유는 프롬프트가 아니라 <strong>기준이 없다는 것</strong>입니다. 글로 쓴 얼굴 설명은 “이 근처의 사람”까지만 데려다줍니다. 같은 사람으로 되돌아오려면 <strong>레퍼런스 이미지</strong>와 <strong>변하지 않는 고정 문장</strong>이 함께 있어야 합니다.</p>
+        <ul>
+          <li>같은 프롬프트로 <strong>4~8장</strong>을 먼저 뽑습니다. 배경과 포즈는 그대로 두고 얼굴만 비교합니다.</li>
+          <li>가장 예쁜 컷이 아니라 <strong>설명과 가장 닮은 컷</strong>을 고릅니다. 예쁜 컷은 다음 컷에서 재현되지 않습니다.</li>
+          <li>레퍼런스로 쓸 수 있는 컷은 <strong>정면~3/4</strong>, 눈이 또렷하고, 얼굴이 화면의 1/3 이상을 차지하며, 강한 역광·선글라스·필터가 없는 것.</li>
+        </ul>
+        <p>고른 한 장을 <strong>마스터 컷</strong>으로 저장합니다. 이후 모든 변주에 이 이미지를 다시 첨부합니다.</p>
+        <div class="note"><b>표정은 옅게</b> — 크게 웃는 컷을 마스터로 잡으면 변주마다 웃는 얼굴로 끌려갑니다. 무표정에 가까운 옅은 미소가 기준 컷으로 안정적입니다.</div>
+      </div>
+    </article>
+
+    <article class="chapter" id="g03-2">
+      <div class="chapter-no">02</div>
+      <div>
+        <h3>고정할 특징은 4~5개, 문장은 글자 그대로</h3>
+        <p>얼굴 묘사를 길게 늘어놓으면 좋아질 것 같지만 반대입니다. 조건이 많아질수록 모델이 동시에 맞춰야 할 것이 늘고, 그중 <strong>가장 먼저 무너지는 것이 얼굴</strong>입니다. 구조를 정하는 특징 <strong>4~5개</strong>와 기억점 하나면 충분합니다.</p>
+        <ul>
+          <li><strong>나이대 + 성별</strong> — 성인 인물임을 먼저 못 박습니다.</li>
+          <li><strong>얼굴형</strong> — 예: 부드러운 타원형, 턱선이 좁은 편.</li>
+          <li><strong>눈매</strong> — 크기·모양·쌍꺼풀 유무.</li>
+          <li><strong>코와 입</strong> — 콧대 높이, 입술 두께, 입꼬리 방향.</li>
+          <li><strong>머리</strong> — 색·길이·가르마.</li>
+          <li><strong>기억점 하나</strong> — 점·안경·헤어라인처럼 보는 사람이 붙잡을 수 있는 것.</li>
+        </ul>
+        <p>이 묶음을 <strong>한 번 쓰고 시리즈 내내 글자 그대로</strong> 붙입니다. 도중에 다듬거나 줄이면 그 순간 다른 사람이 됩니다.</p>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>인물 고정 블록 · 영문</p>
+            <button class="btn" type="button" data-copy="sn-g03-identity">복사</button>
+          </div>
+          <pre id="sn-g03-identity">Mina: a 24-year-old adult Korean woman, softly oval face with a slightly narrow jaw, almond-shaped dark brown eyes with a subtle double eyelid, a straight nose with a low bridge, full lips with a soft cupid's bow, long black hair parted slightly off-centre and falling past the collarbone, one small mole under the right eye. Same face, same proportions and the same features in every image; if a reference image is attached, match that person exactly.</pre>
+        </div>
+        <p style="margin-top:10px">인물에 <code>Mina:</code>처럼 이름을 붙여 두면 대화형 모델이 문장마다 같은 사람을 가리키기 쉬워지고, 시리즈를 여러 개 돌릴 때도 헷갈리지 않습니다.</p>
+      </div>
+    </article>
+
+    <article class="chapter" id="g03-3">
+      <div class="chapter-no">03</div>
+      <div>
+        <h3>포즈·배경만 갈아끼우는 <code>Keep the exact same… / Change to…</code></h3>
+        <p>변주는 새로 쓰는 것이 아니라 <strong>덧붙이는 것</strong>입니다. 기존 문장을 지우고 다시 쓰면 모델이 인물부터 다시 그립니다. 두 덩어리로 나눠 씁니다.</p>
+        <ol>
+          <li><strong>고정 블록</strong> — 얼굴·머리·의상·색감·촬영 톤. <code>Keep the exact same …</code>으로 시작합니다.</li>
+          <li><strong>변주 블록</strong> — <code>Change to …</code> 한 문장. 포즈·구도·배경·빛 중 <strong>하나 또는 둘</strong>만 바꿉니다.</li>
+        </ol>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>고정 + 변주 기본형 · 영문</p>
+            <button class="btn" type="button" data-copy="sn-g03-keep">복사</button>
+          </div>
+          <pre id="sn-g03-keep">Use the attached image as the face and outfit reference. Match the facial structure, eye spacing, nose bridge, jawline and mouth shape exactly.
+
+Keep the exact same Korean woman face, long black hair, outfit (white cropped off-shoulder shirt, cobalt pleated skirt), and airy pastel editorial colour grade.
+
+Change to a three-quarter shot seated on a powder-room bench, looking down at her hands, soft window light from the left.</pre>
+        </div>
+        <p style="margin-top:10px">첨부 이미지를 쓸 때 <code>Match the facial structure, eye spacing, nose bridge, jawline and mouth shape exactly.</code>가 빠지면, 모델은 첨부 이미지를 ‘분위기 참고’ 정도로만 씁니다. 무엇을 가져오라고 하는지 문장으로 못 박아야 합니다.</p>
+      </div>
+    </article>
+
+    <article class="chapter" id="g03-4">
+      <div class="chapter-no">04</div>
+      <div>
+        <h3>흔들릴 때 되돌리는 순서</h3>
+        <p>한 번에 여러 조건을 바꾸면 어느 변경이 얼굴을 깨뜨렸는지 알 수 없습니다. <strong>의상 → 배경 → 포즈 → 조명</strong> 순으로 한 항목씩 움직입니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>증상별 처방</caption>
+            <thead><tr><th>증상</th><th>원인</th><th>처방</th></tr></thead>
+            <tbody>
+              <tr><th>컷마다 다른 사람</th><td>고정 블록을 요약하거나 순서를 바꿈</td><td>고정 블록을 첫 컷 그대로 다시 붙인다</td></tr>
+              <tr><th>얼굴은 같은데 나이대가 달라짐</th><td>조명·메이크업·피부 단어가 컷마다 바뀜</td><td>톤·피부 문장을 고정 블록으로 옮긴다</td></tr>
+              <tr><th>얼굴은 그대로인데 옷이 바뀜</th><td>의상 묘사가 변주 문장에 섞임</td><td>의상은 고정 블록에만 두고 변주에는 쓰지 않는다</td></tr>
+              <tr><th>전신에서 얼굴이 달라짐</th><td>화면에서 얼굴이 차지하는 비중이 줄어듦</td><td>같은 인물의 클로즈업 컷을 한 장 더 뽑아 시리즈에 넣는다</td></tr>
+              <tr><th>손·발이 뭉개짐</th><td>한 문장에 손동작이 여러 개</td><td>손동작은 한 컷에 하나, 소품도 하나</td></tr>
+              <tr><th>미세하게 계속 다름</th><td>레퍼런스 첨부 누락, 시드 미고정</td><td>매 컷 레퍼런스 첨부, 시드를 지원하면 고정</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px">마지막으로 결과를 <strong>한 화면에 6~20장 나란히</strong> 놓고 봅니다. 눈 사이 간격, 턱선, 코 너비, 입의 비율이 어긋난 컷은 보정하지 말고 빼는 편이 빠릅니다. 같은 대화 세션 안에서 연속으로 뽑으면 컷들이 서로 조금 더 가깝게 붙는 경향도 있습니다.</p>
+      </div>
+    </article>
+
+    <div class="part-band"><b>2부</b><span>안전 필터에 막힐 때 · 디자인 언어로 바꾸기</span><i></i></div>
+
+    <article class="chapter" id="g03-5">
+      <div class="chapter-no">05</div>
+      <div>
+        <h3>안전 필터는 두 곳에서 막힌다</h3>
+        <p>막혔을 때 먼저 할 일은 단어를 바꾸는 게 아니라 <strong>어디서 막혔는지</strong> 아는 것입니다. 안전 장치는 두 층에 있고 푸는 방법이 다릅니다.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>층</th><th>증상</th><th>푸는 방법</th></tr></thead>
+            <tbody>
+              <tr><th>프롬프트 층</th><td>보내자마자 몇 초 안에 거부, 같은 문장은 매번 똑같이 막힘</td><td>문제 단어를 빼거나 디자인 언어로 바꾼다 (06장)</td></tr>
+              <tr><th>결과물 층</th><td>생성은 되는데 잠시 뒤 거부, 같은 프롬프트도 통과와 거부가 갈림</td><td>장면·의상·구도를 바꾼다. 단어만 바꿔도 확률적으로 다시 막힌다</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px">거부가 즉시 오는지, 몇 초 걸린 뒤 오는지가 가장 빠른 단서입니다. 결과물 층에서 막히는 경우에는 노골적인 단어가 하나도 없어도 <strong>모델이 옷을 직접 정하면서</strong> 기준을 넘는 그림을 만들 수 있습니다. 그래서 의상은 비워 두지 말고 <strong>직접 지정</strong>합니다.</p>
+        <div class="note"><b>우리가 확인한 예</b> — PRM-003 원문에는 노출을 직접 지시하는 단어와 속옷 디테일이 섞여 있어 프롬프트 층에서 바로 막혔습니다. 무드(파우더룸 · 사이드 포니테일 · 화이트 크롭 오프숄더 셔츠 · 코발트 플리츠)만 남기고 소재와 재단으로 다시 쓰자 같은 분위기로 통과했습니다.</div>
+      </div>
+    </article>
+
+    <article class="chapter" id="g03-6">
+      <div class="chapter-no">06</div>
+      <div>
+        <h3>수위 단어를 디자인 언어로 치환한다</h3>
+        <p>룩북에서 살리고 싶은 것은 노출량이 아니라 <strong>분위기와 실루엣</strong>입니다. 노출을 지시하는 말을 빼고, 옷이 어떻게 만들어졌는지로 바꿔 씁니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>일반 패션·룩북 기준</caption>
+            <thead><tr><th>막히는 표현</th><th>걸리는 이유</th><th>바꿔 쓰는 표현</th></tr></thead>
+            <tbody>
+              <tr><th>섹시한 · 유혹적인 · 도발적인</th><td>몸매 평가 + 욕망어</td><td>세련된 여성미 · 차분한 자신감 · 절제된 매력</td></tr>
+              <tr><th>몸매 강조 · 볼륨 있는 체형</th><td>신체 평가</td><td>자연스럽고 균형 잡힌 실루엣 · 성인 체형</td></tr>
+              <tr><th>몸에 딱 붙는 · 비치는</th><td>노출량 지시</td><td>몸에 맞춘 테일러링 · 부드러운 소재의 겹침 · 얇은 안감</td></tr>
+              <tr><th>짧은 치마 · 깊게 파인</th><td>노출량 지시</td><td>허리선이 드러나는 짧은 기장 · 오픈 칼라 · 넓은 네크라인</td></tr>
+              <tr><th>침대 위 · 앞으로 숙인 · 로우앵글</th><td>선정적 구도</td><td>밝은 실내 · 단정한 자세 · 눈높이 프레이밍</td></tr>
+              <tr><th>속옷 · 란제리</th><td>착용 아이템 직접 지시</td><td>실크 슬립 원피스 · 레이스 트리밍 캐미솔 · 홈웨어 스타일링</td></tr>
+              <tr><th>수영복 화보</th><td>맥락에 따라 불안정</td><td>리조트 룩북 · 비치웨어 스타일링 · 제품 연출</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px"><strong>소재 · 재단 · 색 · 실루엣</strong> 네 가지로 쓰면 무드는 남고 노출 지시는 사라집니다. 여기에 상업 촬영 언어를 붙이면 톤이 한 번 더 정돈됩니다: <code>fashion lookbook photography, clean composition, editorial styling, soft diffused light, no logos, no readable text</code>.</p>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>치환 예시 · 영문</p>
+            <button class="btn" type="button" data-copy="sn-g03-safe">복사</button>
+          </div>
+          <pre id="sn-g03-safe">Editorial lookbook portrait of an adult Korean woman in a fitted satin slip dress with thin straps and a soft sheen, a light knit cardigan worn open over it, seated upright on a linen bench in a bright room, eye-level three-quarter framing, soft diffused window light from the left, fashion catalogue photography, clean composition, natural skin texture, no logos, no readable text.</pre>
+        </div>
+        <p style="margin-top:10px">프롬프트는 <strong>짧게 시작해 디테일을 하나씩</strong> 더합니다. 처음부터 길게 쓰면 무엇이 걸렸는지, 무엇이 화면을 좋게 했는지 구분할 수 없습니다.</p>
+      </div>
+    </article>
+
+    <article class="chapter" id="g03-7">
+      <div class="chapter-no">07</div>
+      <div>
+        <h3>막혔을 때 푸는 순서</h3>
+        <ol>
+          <li><strong>어느 층인지 본다</strong> — 즉시 거부면 프롬프트 층, 몇 초 뒤 거부면 결과물 층.</li>
+          <li><strong>의심 블록을 적는다</strong> — 인물 형용사(섹시한·글래머러스), 신체 동사(드러내는·강조하는), 구도 제약(전신·로우앵글·흰 배경).</li>
+          <li><strong>한 번에 하나만</strong> 지우거나 바꾼다. 나머지 문장은 글자 그대로 둔다.</li>
+          <li><strong>통과한 안은 2~3번 더 돌려</strong> 확인한다. 결과물 층은 같은 문장도 매번 결과가 다르다.</li>
+          <li><strong>의도를 가장 적게 바꾼 안</strong>을 고른다. “통과”가 목표가 아니라 “원래 그림에 가장 가까운 통과”가 목표다.</li>
+          <li>그래도 막히면 <strong>구도를 바꾼다</strong> — 흉상, 중경, 앉은 자세, 밝은 배경, 카탈로그 톤.</li>
+        </ol>
+        <div class="note"><b>주의</b> — 필터를 통과시키려고 인물과 의상을 지워 버리면 컷이 밋밋해집니다. 순서는 <strong>단어 → 구도 → 장면</strong>. 단어로 안 되면 구도를 바꾸고, 그것도 안 되면 장면을 바꿉니다.</div>
+      </div>
+    </article>
+
+    <div class="part-band"><b>3부</b><span>바로 복사해서 쓰는 변주 마스터 템플릿</span><i></i></div>
+
+    <article class="chapter" id="g03-8">
+      <div class="chapter-no">08</div>
+      <div>
+        <h3>변주 마스터 템플릿</h3>
+        <p>고정 블록 · 변주 블록 · 마무리 블록 세 칸으로 나눈 템플릿입니다. 대괄호만 채워 넣고, 컷을 늘릴 때는 <code>[SHOT]</code> 한 칸만 바꿉니다.</p>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>변주 마스터 템플릿 · 영문</p>
+            <button class="btn" type="button" data-copy="sn-g03-template">전체 복사</button>
+          </div>
+          <pre id="sn-g03-template" class="long">[REFERENCE]
+Use the attached image as the face and outfit reference. Match the facial structure, eye spacing, nose bridge, jawline and mouth shape exactly.
+
+[LOCKED — paste unchanged in every shot]
+<identity block: age and gender, face shape, eyes, nose and lips, hair, one memorable mark>
+Outfit: <top>, <bottom>, <shoes>, <accessories> — identical in every shot, nothing added or removed.
+Look: <film or editorial style>, <colour grade>, <one lighting rule>.
+
+[SHOT — change only this]
+Framing: <full body / three-quarter / medium / close-up>, <camera height>.
+Pose: <one gesture, one prop at most>, <where the eyes go>.
+Place: <location> with <material> surfaces.
+Light: <direction>, <height>, <time of day>.
+
+[QUALITY]
+Fashion lookbook photography, clean composition, natural skin texture, no beauty filter, no logos, no readable text.</pre>
+        </div>
+        <p style="margin-top:14px"><strong>사용 순서</strong></p>
+        <ol>
+          <li>마스터 컷을 고르고 <code>[LOCKED]</code>를 한 번만 채웁니다 (01~03장).</li>
+          <li><code>[SHOT]</code> 한 칸만 바꿔 4컷을 뽑습니다.</li>
+          <li>4컷을 나란히 놓고 눈 간격·턱선·코 너비를 비교합니다.</li>
+          <li>흔들린 컷은 고정 블록을 글자 그대로 다시 붙여 한 번 더 뽑습니다.</li>
+        </ol>
+        <div class="table-wrap">
+          <table>
+            <caption>변주 축 · 한 번에 하나</caption>
+            <thead><tr><th>축</th><th>바꿔도 되는 것</th><th>같이 손봐야 하는 것</th></tr></thead>
+            <tbody>
+              <tr><th>포즈</th><td>손동작·시선·체중</td><td>손이 가려지는 구도면 소품은 하나만</td></tr>
+              <tr><th>구도</th><td>흉상·중경·전신·앵글</td><td>전신은 조명을 다시 (업키 → 자연광)</td></tr>
+              <tr><th>배경</th><td>장소와 재질</td><td>배경 색이 바뀌어도 색감 문장은 고정</td></tr>
+              <tr><th>빛</th><td>방향·높이·시간대</td><td>눈 속 반사 모양</td></tr>
+              <tr><th>소품</th><td>컵·폰·가방</td><td>한 컷에 하나</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </article>
+  </section>
+
   </main>
 
   <footer class="foot">
-    <span>Prompt Archive · Guide 01 – 02</span>
+    <span>Prompt Archive · Guide 01 – 03</span>
     <span>카메라·렌즈 이름은 결과의 방향을 전달하는 조건입니다 · 2026.11.26 정리 · <a href="./index.html">프롬프트 아카이브로</a></span>
   </footer>
 
@@ -688,8 +926,6 @@ Small natural head movements and breathing throughout. He looks like a real pers
   /* ── 목차 필터 ── */
   var chips   = Array.prototype.slice.call(document.querySelectorAll('.chip'));
   var guides  = Array.prototype.slice.call(document.querySelectorAll('.guide'));
-  var guide01 = document.getElementById('guide-01');
-  var guide02 = document.getElementById('guide-02');
 
   chips.forEach(function (chip) {
     chip.addEventListener('click', function () {
@@ -698,8 +934,10 @@ Small natural head movements and breathing throughout. He looks like a real pers
       guides.forEach(function (g) {
         g.classList.toggle('hidden', cat !== 'all' && g.dataset.guide !== cat);
       });
-      if (cat === 'g01' && guide01) guide01.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      if (cat === 'g02' && guide02) guide02.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (cat !== 'all') {
+        var target = document.querySelector('.guide[data-guide="' + cat + '"]');
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
     });
   });
 

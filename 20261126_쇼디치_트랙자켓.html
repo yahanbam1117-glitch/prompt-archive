@@ -12,7 +12,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PRM-004 · 쇼디치 트랙자켓 · 카와우치 린코 하이키 화보</title>
-<meta name="description" content="런던 쇼디치 붉은 벽돌 벽 앞, 화이트 트랙자켓과 블랙 오버니삭스. 카와우치 린코식 하이키 파스텔 톤의 9:16 에디토리얼 화보 프롬프트와 응용 포즈 4종.">
+<meta name="description" content="런던 쇼디치 붉은 벽돌 벽 앞, 화이트 트랙자켓과 블랙 오버니삭스. 카와우치 린코식 하이키 파스텔 톤의 9:16 에디토리얼 화보 프롬프트와, 같은 얼굴·같은 옷으로 포즈만 바꾼 동일 얼굴 4포즈 시리즈.">
 <style>
   :root{
     --paper:#f7f5f1;
@@ -199,6 +199,37 @@
     background:#f1ece3; padding:1px 5px; border-radius:2px;
   }
 
+  /* ── 시리즈 배지 · 요약 밴드 ────────────────────── */
+  .chip.line{background:transparent; color:var(--ink); border:1px solid var(--ink); letter-spacing:.08em}
+  .series-strip{
+    display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1px;
+    background:var(--line); border:1px solid var(--line); border-radius:var(--radius);
+    margin:0 0 26px; overflow:hidden;
+  }
+  .series-strip div{background:var(--card); padding:12px 14px}
+  .series-strip span{
+    display:block; font-size:10.5px; letter-spacing:.18em; text-transform:uppercase;
+    color:var(--accent); font-weight:700; margin-bottom:4px;
+  }
+  .series-strip p{margin:0; font-size:12.5px; line-height:1.55; color:var(--ink-soft)}
+  .series-strip code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:11.8px;
+    background:#f1ece3; padding:1px 4px; border-radius:2px;
+  }
+
+  /* ── 비교 표 ─────────────────────────────────────── */
+  .table-wrap{margin:0 0 22px; overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
+  table{width:100%; border-collapse:collapse; font-size:12.3px; min-width:580px}
+  caption{caption-side:top; text-align:left; padding:10px 12px 8px; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint)}
+  th,td{padding:8px 12px; text-align:left; vertical-align:top; border-bottom:1px solid var(--line); line-height:1.55}
+  thead th{font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint); font-weight:700; background:#faf7f2}
+  tbody tr:last-child td{border-bottom:none}
+  tbody th{font-weight:700; color:var(--ink); white-space:nowrap}
+  td em{font-style:normal; color:var(--ink)}
+  .block-link{margin:16px 0 0; font-size:12.5px; color:var(--ink-faint)}
+  .block-link a{color:var(--ink-soft); text-decoration:none; border-bottom:1px solid var(--line-strong)}
+  .block-link a:hover{color:var(--accent); border-color:var(--accent)}
+
   footer{
     margin-top:52px; padding-top:18px; border-top:1px solid var(--line-strong);
     display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
@@ -227,6 +258,9 @@
     .thumb-no{font-size:9.5px; padding:1px 4px; left:4px; top:4px}
     .thumb-name{font-size:10px; padding:12px 5px 4px}
     h1{font-size:26px}
+  }
+  @media (max-width:720px){
+    .series-strip{grid-template-columns:1fr}
   }
   @media (max-width:520px){
     body{font-size:14.5px}
@@ -280,8 +314,8 @@
       </figure>
 
       <div class="gallery-head">
-        <p class="label">Application Poses</p>
-        <span class="count">4 Cuts</span>
+        <p class="label">Same Face · Four Poses</p>
+        <span class="count">대표 1 + 변주 4</span>
       </div>
 
       <ul class="thumbs" id="thumbs">
@@ -343,12 +377,13 @@
     <section class="detail">
       <p class="eyebrow">
         <span class="chip">PRM-004</span>
+        <span class="chip line">Series · 동일 얼굴 4포즈</span>
         <span>2026.11.26</span>
         <span>·</span>
         <span>스트릿 / 화보</span>
       </p>
       <h1>쇼디치 트랙자켓 · 카와우치 린코 하이키 화보</h1>
-      <p class="lede">런던 쇼디치의 붉은 벽돌 벽 앞, 화이트 트랙자켓과 블랙 오버니삭스. 위로 드는 하드 키와 옅게 날아간 파스텔 톤으로 잡은 9:16 화보 한 컷과, 같은 인물로 뽑은 응용 포즈 네 컷.</p>
+      <p class="lede">런던 쇼디치의 붉은 벽돌 벽 앞, 화이트 트랙자켓과 블랙 오버니삭스. 대표 컷 한 장에서 얼굴·헤어·착장·색감을 그대로 고정하고, 포즈와 구도·배경만 바꿔 뽑은 <strong>동일 얼굴 4포즈 시리즈</strong>입니다. 네 컷을 나란히 놓으면 같은 사람의 하루처럼 읽힙니다.</p>
 
       <ul class="tags">
         <li>#스트릿</li>
@@ -358,12 +393,19 @@
         <li>#하이키</li>
         <li>#파스텔</li>
         <li>#에디토리얼</li>
+        <li>#동일얼굴</li>
       </ul>
+
+      <div class="series-strip" aria-label="시리즈 구성">
+        <div><span>고정</span><p>얼굴 · 헤어 · 트랙자켓 착장 · 파스텔 하이키 색감</p></div>
+        <div><span>변경</span><p>포즈 · 구도 · 배경 · 빛</p></div>
+        <div><span>규칙</span><p>한 컷에 <code>Change to …</code> 한 문장</p></div>
+      </div>
 
       <div class="specs">
         <dl>
           <dt>비율</dt><dd>9:16 세로 · 941 × 1672 px</dd>
-          <dt>구성</dt><dd>대표 1컷 + 응용 포즈 4컷</dd>
+          <dt>구성</dt><dd>대표 1컷 + 동일 얼굴 변주 4컷</dd>
           <dt>문법</dt><dd>자연어 서술형 · 영문 단일 문단 (인물 → 의상 → 포즈 → 배경 → 구도 → 조명 → 색감)</dd>
           <dt>태그</dt><dd>스트릿 · 트랙자켓 · 돌핀쇼츠 · 오버니삭스 · 하이키 · 파스텔 · 에디토리얼</dd>
         </dl>
@@ -384,14 +426,28 @@
         </div>
       </section>
 
-      <!-- 응용 포즈 변주 가이드 -->
+      <!-- 동일 얼굴 4포즈 변주 가이드 -->
       <section class="block">
         <div class="block-head">
           <div>
-            <p class="label">Variations</p>
-            <h2>응용 포즈 변주 가이드</h2>
+            <p class="label">Same Face Variations</p>
+            <h2>동일 얼굴 4포즈 · 변주 가이드</h2>
             <p class="sub">공통 고정 문구는 그대로 두고, 마지막 한 문장만 바꿔 같은 인물로 다른 컷을 만든다</p>
           </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <caption>한눈 비교 · 같은 얼굴, 다른 네 컷</caption>
+            <thead><tr><th>컷</th><th>포즈 · 손</th><th>구도 · 앵글</th><th>배경 · 빛</th><th>할용 포인트</th></tr></thead>
+            <tbody>
+              <tr><th>대표</th><td>벽에 어깨 기대기 · 손가락 하트</td><td>머리 중심 근접 흉상 · 눈높이</td><td>쇼디치 붉은 벽돌 · 위로 드는 하드 키</td><td>커버·썸네일. 얼굴과 색감의 기준점</td></tr>
+              <tr><th>01 횡단보도</th><td>걷다가 뒤돌아보기 · 손은 비움</td><td>전신 · 눈높이</td><td>도심 횡단보도 · 정오 자연광</td><td>핏과 신발까지 보여주는 착장 컷</td></tr>
+              <tr><th>02 카페 테라스</th><td>앉아 턱 괴기 · 아이스 아메리카노</td><td>중경(가슴 위) · 눈높이</td><td>목재 테이블 · 초록 잎 보케</td><td>데일리 무드, 저장이 많이 붙는 컷</td></tr>
+              <tr><th>03 옥상 노을</th><td>난간에 기대기 · 볼 옆 브이</td><td>3/4 로우앵글</td><td>옥상 난간 · 옅은 골든아워</td><td>분위기 전환, 시리즈 마무리 컷</td></tr>
+              <tr><th>04 기차 승강장</th><td>스마트폰 들고 머리 넘기기</td><td>3/4 캔디드</td><td>빈티지 승강장 · 기둥과 홈 표지</td><td>일상 서사, 캔디드 톤</td></tr>
+            </tbody>
+          </table>
         </div>
 
         <div class="fixed-clause">
@@ -455,13 +511,15 @@
           <li><b>배경은 색이 아니라 장소와 재질로</b> — <code>red-brick graffiti wall</code>, <code>wooden terrace table</code>, <code>metal railing</code>, <code>platform pillars</code>처럼 재질만 지정하면 조명이 바뀌어도 톤이 유지된다.</li>
           <li><b>손동작·소품은 한 컷에 하나씩</b> — 손가락 하트 → 브이 → 턱 괴기 → 머리 넘기기 순으로 바꿔 보면 손이 뭉개지는 지점이 보인다. 04는 소품(스마트폰)과 손동작을 함께 쓴 예외 케이스다.</li>
           <li><b>9:16 · 941×1672</b> — 릴스·숏폼·인스타 세로 규격에 그대로 들어간다. 썸네일로 크롭할 때는 상단 10~15%를 비워 두면 얼굴이 잘리지 않는다.</li>
+          <li><b>4포즈는 시리즈의 최소 단위</b> — 대표 컷을 기준으로 축을 하나씩만 바꾸면, 캐러셀·릴스의 6초 컷·룩북 표지까지 한 번에 굴린다. 5컷을 나란히 놓고 눈 간격·턱선이 어긋난 컷은 보정하지 말고 빼는 편이 빠르다.</li>
         </ol>
+        <p class="block-link">같은 얼굴을 유지하는 3단계와 변주 문장 구조는 <a href="./guides.html#g03-3">GUIDE 03 · 동일 얼굴 고정(페이스 락)</a>에 정리해 두었습니다.</p>
       </section>
     </section>
   </main>
 
   <footer>
-    <span>Prompt Archive · PRM-004</span>
+    <span>Prompt Archive · PRM-004 · 동일 얼굴 시리즈</span>
     <span>2026.11.26 등록</span>
   </footer>
 </div>
