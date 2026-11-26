@@ -5,7 +5,7 @@ GitHub Pages로 바로 열리는 웹 카탈로그이며, 상세 페이지에서 
 
 - 메인(갤러리): `index.html`
 - 상세 페이지: `PRM-001` ~ `PRM-004`
-- 이미지: `images/` (9:16 원본 PNG)
+- 이미지: `images/` (9:16 원본 PNG) · `images/thumbs/` (목록·썸네일용 720px·480px 경량본)
 
 ## 수록 목록
 
