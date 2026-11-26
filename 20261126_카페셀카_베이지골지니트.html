@@ -246,6 +246,13 @@
   .mast-links{display:flex; align-items:center; gap:14px; flex-wrap:wrap}
   .back-link{font-size:12px; letter-spacing:.06em; color:var(--ink-soft); text-decoration:none; border-bottom:1px solid var(--line-strong); padding-bottom:1px}
   .back-link:hover{color:var(--accent); border-color:var(--accent)}
+  .mast-nav{display:flex; align-items:center; gap:4px}
+  .mast-nav a{
+    font-size:12px; letter-spacing:.06em; text-decoration:none; color:var(--ink-soft);
+    padding:5px 11px; border-radius:2px; transition:.16s ease;
+  }
+  .mast-nav a:hover{color:var(--accent); background:var(--accent-soft)}
+  .mast-nav a.is-active{background:var(--ink); color:#fff}
 </style>
 </head>
 <body>
@@ -253,7 +260,7 @@
 
   <header class="masthead">
     <div class="brand"><a href="./index.html">Prompt <span>Archive</span></a></div>
-    <div class="mast-links"><a class="back-link" href="./index.html">&larr; 전체 목록</a><div class="mast-note">야외셀카 / 데일리 Collection</div></div>
+    <div class="mast-links"><nav class="mast-nav" aria-label="주요 메뉴"><a class="is-active" href="./index.html">프롬프트</a><a href="./guides.html">팁 · 가이드</a></nav><div class="mast-note">야외셀카 / 데일리 Collection</div></div>
   </header>
 
   <main class="layout">

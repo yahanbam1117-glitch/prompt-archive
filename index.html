@@ -38,8 +38,17 @@
     margin-bottom:clamp(24px,4vw,44px); flex-wrap:wrap;
   }
   .brand{font-size:12px; letter-spacing:.28em; text-transform:uppercase; font-weight:700; color:var(--ink)}
+  .brand a{text-decoration:none; color:inherit}
   .brand span{color:var(--accent)}
   .mast-note{font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint)}
+  .mast-links{display:flex; align-items:center; gap:18px; flex-wrap:wrap}
+  .mast-nav{display:flex; align-items:center; gap:4px}
+  .mast-nav a{
+    font-size:12px; letter-spacing:.06em; text-decoration:none; color:var(--ink-soft);
+    padding:5px 11px; border-radius:2px; transition:.16s ease;
+  }
+  .mast-nav a:hover{color:var(--accent); background:var(--accent-soft)}
+  .mast-nav a.is-active{background:var(--ink); color:#fff}
 
   /* ── 인트로 ─────────────────────────────────────── */
   .intro{display:grid; grid-template-columns:minmax(0,1fr) auto; gap:clamp(16px,3vw,40px); align-items:end; margin-bottom:clamp(22px,3.5vw,38px)}
@@ -129,7 +138,13 @@
 
   <header class="masthead">
     <div class="brand">Prompt <span>Archive</span></div>
-    <div class="mast-note">AI Lookbook · Prompt Catalog</div>
+    <div class="mast-links">
+      <nav class="mast-nav" aria-label="주요 메뉴">
+        <a class="is-active" href="./index.html" aria-current="page">프롬프트</a>
+        <a href="./guides.html">팁 · 가이드</a>
+      </nav>
+      <div class="mast-note">AI Lookbook · Prompt Catalog</div>
+    </div>
   </header>
 
   <section class="intro">
