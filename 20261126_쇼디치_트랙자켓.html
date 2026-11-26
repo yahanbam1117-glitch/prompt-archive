@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<!--
+=====================================================================
+ PROMPT ARCHIVE · PRM-004 최종 페이지
+ 마스터 템플릿: 00_HTML_최종페이지_템플릿.html (v1.0) 기준
+ 이미지: 기본은 Google Drive 썸네일. 정적 배포 시 images/ 폴더에 원본을 두고
+         <html data-img-local="true"> 로 바꾸면 data-local 경로로 불러온다.
+=====================================================================
+-->
+<html lang="ko" data-img-local="true">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRM-004 · 쇼디치 트랙자켓 · 카와우치 린코 하이키 화보</title>
+<meta name="description" content="런던 쇼디치 붉은 벽돌 벽 앞, 화이트 트랙자켓과 블랙 오버니삭스. 카와우치 린코식 하이키 파스텔 톤의 9:16 에디토리얼 화보 프롬프트와 응용 포즈 4종.">
+<style>
+  :root{
+    --paper:#f7f5f1;
+    --card:#fffefb;
+    --ink:#191a1c;
+    --ink-soft:#5c5f66;
+    --ink-faint:#8d8f95;
+    --line:#e2ddd4;
+    --line-strong:#cec7bb;
+    --accent:#a4551f;
+    --accent-soft:#f6ece4;
+    --code-bg:#fbf8f3;
+    --radius:4px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Helvetica Neue",Arial,sans-serif;
+    font-size:15px; line-height:1.7; letter-spacing:-.005em;
+    word-break:keep-all; overflow-wrap:anywhere;
+  }
+  img{display:block; max-width:100%}
+  button{font-family:inherit}
+  a{color:inherit}
+
+  .page{max-width:1240px; margin:0 auto; padding:0 clamp(16px,4vw,40px) 72px}
+
+  /* ── 마스트헤드 ─────────────────────────────────── */
+  .masthead{
+    display:flex; align-items:baseline; justify-content:space-between; gap:16px;
+    padding:22px 0 16px; border-bottom:1px solid var(--line-strong);
+    margin-bottom:clamp(24px,4vw,44px); flex-wrap:wrap;
+  }
+  .brand{font-size:12px; letter-spacing:.28em; text-transform:uppercase; font-weight:700; color:var(--ink)}
+  .brand span{color:var(--accent)}
+  .mast-note{font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint)}
+
+  /* ── 2단 레이아웃 ───────────────────────────────── */
+  .layout{display:grid; grid-template-columns:minmax(0,390px) minmax(0,1fr); gap:clamp(26px,4.5vw,60px); align-items:start}
+
+  /* ── 좌: 비주얼 ─────────────────────────────────── */
+  .visual{min-width:0}
+  .hero{margin:0}
+  .hero-frame{
+    position:relative; display:block; width:100%; padding:0; border:1px solid var(--line-strong);
+    background:#ece9e2; border-radius:var(--radius); overflow:hidden; cursor:zoom-in;
+    aspect-ratio:9/16;
+  }
+  .hero-frame img{width:100%; height:100%; object-fit:cover; transition:transform .5s ease}
+  .hero-frame:hover img{transform:scale(1.015)}
+  .hero-frame::after{
+    content:"크게 보기"; position:absolute; right:10px; bottom:10px;
+    background:rgba(25,26,28,.72); color:#fff; font-size:11px; letter-spacing:.04em;
+    padding:4px 9px; border-radius:999px; opacity:0; transition:opacity .25s;
+  }
+  .hero-frame:hover::after{opacity:1}
+  .hero-cap{
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    padding:10px 2px 0; font-size:12.5px; color:var(--ink-soft);
+  }
+  .hero-cap b{font-weight:600; color:var(--ink)}
+
+  .gallery-head{
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    margin:26px 0 12px; padding-bottom:8px; border-bottom:1px solid var(--line);
+  }
+  .label{
+    margin:0; font-size:11px; letter-spacing:.22em; text-transform:uppercase;
+    font-weight:700; color:var(--accent);
+  }
+  .gallery-head .count{font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--ink-faint)}
+
+  .thumbs{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:0; padding:0; list-style:none}
+  .thumb{
+    position:relative; display:block; width:100%; padding:0; border:1px solid var(--line);
+    background:#ece9e2; border-radius:var(--radius); overflow:hidden; cursor:pointer;
+    aspect-ratio:9/16; transition:border-color .2s, box-shadow .2s;
+  }
+  .thumb img{width:100%; height:100%; object-fit:cover}
+  .thumb:hover{border-color:var(--line-strong)}
+  .thumb.is-active{border-color:var(--ink); box-shadow:0 0 0 1px var(--ink)}
+  .thumb-no{
+    position:absolute; left:7px; top:7px; background:rgba(255,254,251,.92); color:var(--ink);
+    font-size:10.5px; font-weight:700; letter-spacing:.06em; padding:2px 6px; border-radius:2px;
+  }
+  .thumb-name{
+    position:absolute; left:0; right:0; bottom:0; padding:16px 8px 6px;
+    background:linear-gradient(to top, rgba(20,20,22,.72), rgba(20,20,22,0));
+    color:#fff; font-size:11.5px; text-align:left; line-height:1.3;
+  }
+  .visual-note{margin:12px 0 0; font-size:11.5px; color:var(--ink-faint); line-height:1.5}
+
+  /* ── 우: 본문 ───────────────────────────────────── */
+  .detail{min-width:0}
+  .eyebrow{
+    display:flex; flex-wrap:wrap; align-items:center; gap:9px;
+    margin:0 0 14px; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);
+  }
+  .chip{
+    background:var(--ink); color:#fff; font-size:11px; letter-spacing:.12em;
+    padding:4px 9px; border-radius:2px; font-weight:700;
+  }
+  h1{
+    font-size:clamp(25px,2.6vw,36px); line-height:1.28; letter-spacing:-.03em;
+    margin:0 0 16px; font-weight:700;
+  }
+  .lede{margin:0 0 20px; font-size:15.5px; line-height:1.75; color:var(--ink-soft); font-weight:400}
+
+  .tags{display:flex; flex-wrap:wrap; gap:7px; margin:0 0 22px; padding:0; list-style:none}
+  .tags li{
+    font-size:12px; color:var(--ink-soft); border:1px solid var(--line-strong);
+    padding:3px 10px; border-radius:999px; background:transparent;
+  }
+
+  .specs{margin:0 0 30px; padding:16px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+  .specs dl{margin:0; display:grid; grid-template-columns:88px 1fr; gap:7px 14px; font-size:13.5px}
+  .specs dt{color:var(--ink-faint); font-size:12px; letter-spacing:.06em; text-transform:uppercase; padding-top:3px}
+  .specs dd{margin:0; color:var(--ink)}
+
+  .block{margin-bottom:34px}
+  .block-head{
+    display:flex; align-items:flex-start; justify-content:space-between; gap:14px;
+    flex-wrap:wrap; margin-bottom:12px;
+  }
+  .block-head h2{margin:4px 0 0; font-size:17.5px; letter-spacing:-.02em}
+  .block-head .sub{margin:5px 0 0; font-size:12.5px; color:var(--ink-faint); line-height:1.55}
+
+  .btn{
+    appearance:none; border:1px solid var(--ink); background:var(--ink); color:#fff;
+    font-size:12px; font-weight:600; letter-spacing:.02em; padding:7px 13px; border-radius:2px;
+    cursor:pointer; transition:background .18s, color .18s, border-color .18s; white-space:nowrap;
+  }
+  .btn:hover{background:#000}
+  .btn.is-done{background:var(--accent); border-color:var(--accent)}
+  .btn.ghost{background:transparent; color:var(--ink); border-color:var(--line-strong)}
+  .btn.ghost:hover{background:#fff; border-color:var(--ink)}
+  .btn.small{padding:5px 10px; font-size:11.5px}
+
+  .prompt-box{
+    border:1px solid var(--line); border-left:2px solid var(--accent);
+    background:var(--code-bg); border-radius:var(--radius);
+  }
+  .prompt-box pre{
+    margin:0; padding:16px 18px; background:transparent;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
+    font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
+  }
+  .prompt-box pre.tall{max-height:360px; overflow:auto}
+
+  .fixed-clause{
+    margin:0 0 18px; padding:14px 16px; border:1px dashed var(--line-strong);
+    background:#fbf9f4; border-radius:var(--radius);
+  }
+  .fixed-clause .fc-head{display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:8px}
+  .fixed-clause .fc-title{font-size:11.5px; letter-spacing:.16em; text-transform:uppercase; font-weight:700; color:var(--ink-soft)}
+  .fixed-clause p{margin:0; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12.2px; line-height:1.8; color:#2a2b2e}
+
+  .variations{margin:0; padding:0; list-style:none}
+  .variation{border-top:1px solid var(--line); padding:18px 0 20px}
+  .variation:first-child{border-top:none; padding-top:2px}
+  .variation-head{display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:4px}
+  .variation-title{display:flex; align-items:center; gap:10px; min-width:0}
+  .variation-no{
+    flex:none; width:26px; height:26px; border:1px solid var(--ink); border-radius:50%;
+    display:inline-flex; align-items:center; justify-content:center;
+    font-size:11.5px; font-weight:700;
+  }
+  .variation h3{margin:0; font-size:15px; letter-spacing:-.01em}
+  .variation-meta{margin:2px 0 12px 36px; font-size:12.5px; color:var(--ink-faint); line-height:1.6}
+
+  .points{margin:0; padding:0; list-style:none; counter-reset:p}
+  .points li{
+    position:relative; padding:0 0 16px 34px; font-size:14px; line-height:1.75; color:#2c2e33;
+  }
+  .points li::before{
+    counter-increment:p; content:counter(p,decimal-leading-zero);
+    position:absolute; left:0; top:2px; font-size:11px; font-weight:700;
+    letter-spacing:.06em; color:var(--accent);
+  }
+  .points li b{font-weight:700; color:var(--ink)}
+  .points code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12.2px;
+    background:#f1ece3; padding:1px 5px; border-radius:2px;
+  }
+
+  footer{
+    margin-top:52px; padding-top:18px; border-top:1px solid var(--line-strong);
+    display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+    font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint);
+  }
+
+  /* ── 라이트박스 ─────────────────────────────────── */
+  .lightbox{position:fixed; inset:0; z-index:50; background:rgba(14,14,16,.94); display:flex; flex-direction:column; padding:18px}
+  .lightbox[hidden]{display:none}
+  .lb-imgwrap{flex:1; display:flex; align-items:center; justify-content:center; min-height:0}
+  .lightbox img{max-width:100%; max-height:100%; object-fit:contain; border-radius:2px}
+  .lb-bar{display:flex; align-items:center; justify-content:space-between; gap:14px; padding-top:12px; color:#e9e6e0; font-size:12.5px}
+  .lb-bar a{color:#fff; text-decoration:underline; text-underline-offset:3px}
+  .lb-nav{display:flex; align-items:center; gap:8px}
+  .lb-btn{
+    appearance:none; background:transparent; border:1px solid rgba(255,255,255,.4); color:#fff;
+    width:32px; height:32px; border-radius:50%; cursor:pointer; font-size:14px; line-height:1;
+  }
+  .lb-btn:hover{background:rgba(255,255,255,.12)}
+  .lb-close{position:absolute; right:14px; top:12px; z-index:2}
+  .lb-cap{color:#cfcac2}
+
+  @media (max-width:900px){
+    .layout{grid-template-columns:1fr; gap:30px}
+    .thumbs{grid-template-columns:repeat(4,minmax(0,1fr)); gap:7px}
+    .thumb-no{font-size:9.5px; padding:1px 4px; left:4px; top:4px}
+    .thumb-name{font-size:10px; padding:12px 5px 4px}
+    h1{font-size:26px}
+  }
+  @media (max-width:520px){
+    body{font-size:14.5px}
+    .thumbs{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .specs dl{grid-template-columns:74px 1fr}
+    .variation-meta{margin-left:0}
+    .prompt-box pre{font-size:12px; padding:14px}
+  }
+  @media print{
+    body{background:#fff}
+    .lightbox,.btn{display:none !important}
+    .layout{grid-template-columns:1fr}
+  }
+
+  /* ── 정적 배포용: 상단 목록 복귀 링크 ─────────────── */
+  .brand a{text-decoration:none; color:inherit}
+  .mast-links{display:flex; align-items:center; gap:14px; flex-wrap:wrap}
+  .back-link{font-size:12px; letter-spacing:.06em; color:var(--ink-soft); text-decoration:none; border-bottom:1px solid var(--line-strong); padding-bottom:1px}
+  .back-link:hover{color:var(--accent); border-color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="brand"><a href="./index.html">Prompt <span>Archive</span></a></div>
+    <div class="mast-links"><a class="back-link" href="./index.html">&larr; 전체 목록</a><div class="mast-note">스트릿 / 화보 Collection</div></div>
+  </header>
+
+  <main class="layout">
+
+    <!-- ─────────── 좌: 대표 이미지 + 응용 포즈 갤러리 ─────────── -->
+    <section class="visual" aria-label="이미지">
+      <figure class="hero">
+        <a class="hero-frame" id="heroLink" href="https://drive.google.com/file/d/1jdzwdFwpd1rRgWdKcgFn3snnF8f0oP62/view?usp=drivesdk" target="_blank" rel="noopener" data-drive-id="1jdzwdFwpd1rRgWdKcgFn3snnF8f0oP62" data-local="./images/20261126_쇼디치_트랙자켓.png">
+          <img id="heroImage" src="./images/20261126_쇼디치_트랙자켓.png"
+               data-drive-id="1jdzwdFwpd1rRgWdKcgFn3snnF8f0oP62" data-local="./images/20261126_쇼디치_트랙자켓.png"
+               alt="쇼디치 트랙자켓 화보 대표 컷">
+        </a>
+        <figcaption class="hero-cap">
+          <span id="heroCaption"><b>대표 컷 · 쇼디치 트랙자켓</b></span>
+          <span>9:16</span>
+        </figcaption>
+      </figure>
+
+      <div class="gallery-head">
+        <p class="label">Application Poses</p>
+        <span class="count">4 Cuts</span>
+      </div>
+
+      <ul class="thumbs" id="thumbs">
+        <li>
+          <button class="thumb is-active" type="button"
+                  data-drive-id="1jdzwdFwpd1rRgWdKcgFn3snnF8f0oP62" data-local="./images/20261126_쇼디치_트랙자켓.png"
+                  data-view="https://drive.google.com/file/d/1jdzwdFwpd1rRgWdKcgFn3snnF8f0oP62/view?usp=drivesdk"
+                  data-label="대표 컷 · 쇼디치 벽 앞 근접 흉상" data-alt="쇼디치 트랙자켓 화보 대표 컷">
+            <img src="./images/20261126_쇼디치_트랙자켓.png" alt="" loading="lazy">
+            <span class="thumb-no">대표</span>
+            <span class="thumb-name">벽 앞 근접 흉상</span>
+          </button>
+        </li>
+        <li>
+          <button class="thumb" type="button"
+                  data-drive-id="1f7Un3cekjTgM6eCFtUtLniGFEswOY7uI" data-local="./images/20261126_쇼디치_트랙자켓_응용포즈_01_횡단보도.png"
+                  data-view="https://drive.google.com/file/d/1f7Un3cekjTgM6eCFtUtLniGFEswOY7uI/view?usp=drivesdk"
+                  data-label="01 횡단보도 전신" data-alt="횡단보도를 걷다 뒤돌아보는 전신 컷">
+            <img src="./images/20261126_쇼디치_트랙자켓_응용포즈_01_횡단보도.png" alt="" loading="lazy">
+            <span class="thumb-no">01</span>
+            <span class="thumb-name">횡단보도</span>
+          </button>
+        </li>
+        <li>
+          <button class="thumb" type="button"
+                  data-drive-id="1g35uY9KWM1pAb1KOB9JZE69kBtPZA9KZ" data-local="./images/20261126_쇼디치_트랙자켓_응용포즈_02_카페테라스.png"
+                  data-view="https://drive.google.com/file/d/1g35uY9KWM1pAb1KOB9JZE69kBtPZA9KZ/view?usp=drivesdk"
+                  data-label="02 카페 테라스" data-alt="카페 테라스 테이블에 앉아 턱을 괸 컷">
+            <img src="./images/20261126_쇼디치_트랙자켓_응용포즈_02_카페테라스.png" alt="" loading="lazy">
+            <span class="thumb-no">02</span>
+            <span class="thumb-name">카페 테라스</span>
+          </button>
+        </li>
+        <li>
+          <button class="thumb" type="button"
+                  data-drive-id="15GuaUa5LkBKb9VS5AkU703YAucPyorpg" data-local="./images/20261126_쇼디치_트랙자켓_응용포즈_03_옥상노을.png"
+                  data-view="https://drive.google.com/file/d/15GuaUa5LkBKb9VS5AkU703YAucPyorpg/view?usp=drivesdk"
+                  data-label="03 옥상 노을" data-alt="옥상 난간에 기대 브이 사인을 하는 컷">
+            <img src="./images/20261126_쇼디치_트랙자켓_응용포즈_03_옥상노을.png" alt="" loading="lazy">
+            <span class="thumb-no">03</span>
+            <span class="thumb-name">옥상 노을</span>
+          </button>
+        </li>
+        <li>
+          <button class="thumb" type="button"
+                  data-drive-id="1px2Bsxnb49NO2iXLd4KgYDA9XncUuVte" data-local="./images/20261126_쇼디치_트랙자켓_응용포즈_04_기차승강장.png"
+                  data-view="https://drive.google.com/file/d/1px2Bsxnb49NO2iXLd4KgYDA9XncUuVte/view?usp=drivesdk"
+                  data-label="04 기차 승강장" data-alt="승강장에서 스마트폰을 들고 머리를 넘기는 컷">
+            <img src="./images/20261126_쇼디치_트랙자켓_응용포즈_04_기차승강장.png" alt="" loading="lazy">
+            <span class="thumb-no">04</span>
+            <span class="thumb-name">기차 승강장</span>
+          </button>
+        </li>
+      </ul>
+      <p class="visual-note">썸네일을 누르면 위 이미지가 바뀝니다. 큰 이미지를 누르면 원본 크기로 볼 수 있습니다.</p>
+    </section>
+
+    <!-- ─────────── 우: 정보 + 프롬프트 + 커리큘럼 ─────────── -->
+    <section class="detail">
+      <p class="eyebrow">
+        <span class="chip">PRM-004</span>
+        <span>2026.11.26</span>
+        <span>·</span>
+        <span>스트릿 / 화보</span>
+      </p>
+      <h1>쇼디치 트랙자켓 · 카와우치 린코 하이키 화보</h1>
+      <p class="lede">런던 쇼디치의 붉은 벽돌 벽 앞, 화이트 트랙자켓과 블랙 오버니삭스. 위로 드는 하드 키와 옅게 날아간 파스텔 톤으로 잡은 9:16 화보 한 컷과, 같은 인물로 뽑은 응용 포즈 네 컷.</p>
+
+      <ul class="tags">
+        <li>#스트릿</li>
+        <li>#트랙자켓</li>
+        <li>#돌핀쇼츠</li>
+        <li>#오버니삭스</li>
+        <li>#하이키</li>
+        <li>#파스텔</li>
+        <li>#에디토리얼</li>
+      </ul>
+
+      <div class="specs">
+        <dl>
+          <dt>비율</dt><dd>9:16 세로 · 941 × 1672 px</dd>
+          <dt>구성</dt><dd>대표 1컷 + 응용 포즈 4컷</dd>
+          <dt>문법</dt><dd>자연어 서술형 · 영문 단일 문단 (인물 → 의상 → 포즈 → 배경 → 구도 → 조명 → 색감)</dd>
+          <dt>태그</dt><dd>스트릿 · 트랙자켓 · 돌핀쇼츠 · 오버니삭스 · 하이키 · 파스텔 · 에디토리얼</dd>
+        </dl>
+      </div>
+
+      <!-- 최종 프롬프트(베이스) -->
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Final Prompt</p>
+            <h2>최종 영문 프롬프트 (베이스)</h2>
+            <p class="sub">인물 · 의상 · 조명 · 색감까지 한 덩어리로 고정한 기준 프롬프트</p>
+          </div>
+          <button class="btn" type="button" data-copy="prompt-base">프롬프트 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-base">Vertical 9:16 photorealistic editorial portrait of a 20-year-old adult Korean woman with a refined small idol face, long lightly wind-swept wavy natural black hair, smile-squinted eyes, lifted cheeks, and a natural smile showing upper teeth. She has a curvy hourglass silhouette and stands with one shoulder resting against a Shoreditch red-brick graffiti wall with layered posters, making a finger heart with one hand, chin slightly lowered facing the camera. She wears a white oversized zip-front athletic track jacket with a stand-up collar and three parallel contrast stripes on both sleeves, fully zipped closed, paired with low-rise dolphin shorts and black over-knee stockings. Head-dominant close portrait with shoulders and upper torso visible, hard upward key light, inspired by Rinko Kawauchi airy high-key photography, pale softly overexposed daylight glow, cool pastel tones, f/2.0 shallow depth of field, soft Japanese portrait color grade.</pre>
+        </div>
+      </section>
+
+      <!-- 응용 포즈 변주 가이드 -->
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Variations</p>
+            <h2>응용 포즈 변주 가이드</h2>
+            <p class="sub">공통 고정 문구는 그대로 두고, 마지막 한 문장만 바꿔 같은 인물로 다른 컷을 만든다</p>
+          </div>
+        </div>
+
+        <div class="fixed-clause">
+          <div class="fc-head">
+            <span class="fc-title">공통 고정 문구</span>
+            <button class="btn ghost small" type="button" data-copy="prompt-fixed">복사</button>
+          </div>
+          <p id="prompt-fixed">Keep the exact same Korean woman face, long wavy black hair, outfit (white striped zip-up track jacket, black dolphin shorts, black over-knee stockings), and airy pastel Rinko Kawauchi high-key film photography style.</p>
+        </div>
+
+        <ol class="variations">
+          <li class="variation">
+            <div class="variation-head">
+              <div class="variation-title"><span class="variation-no">01</span><h3>횡단보도 전신</h3></div>
+              <button class="btn ghost small" type="button" data-copy="var-1">문구 복사</button>
+            </div>
+            <p class="variation-meta">전신 · 걷다가 뒤돌아보기 · 도심 횡단보도 · 정오 자연광 · 원본에서 크롭됐던 블랙 힐 샌들까지 살아난 컷</p>
+            <div class="prompt-box"><pre id="var-1">Change to a full-body shot walking across a sunlit city crosswalk, looking back over her shoulder at the camera with the same bright eye-squint smile, wearing black lace-up heeled sandals, hair gently blowing in the wind.</pre></div>
+          </li>
+          <li class="variation">
+            <div class="variation-head">
+              <div class="variation-title"><span class="variation-no">02</span><h3>카페 테라스</h3></div>
+              <button class="btn ghost small" type="button" data-copy="var-2">문구 복사</button>
+            </div>
+            <p class="variation-meta">중경(가슴 위) · 테라스 의자에 앉아 턱 괴기 · 아이스 아메리카노 · 초록 잎 보케</p>
+            <div class="prompt-box"><pre id="var-2">Change to a medium portrait seated casually at a sunlit outdoor wooden cafe terrace table, leaning slightly forward with her chin resting lightly on one hand and an iced americano on the table, giving the same bright eye-squint smile at the camera, soft green foliage bokeh in background.</pre></div>
+          </li>
+          <li class="variation">
+            <div class="variation-head">
+              <div class="variation-title"><span class="variation-no">03</span><h3>옥상 노을</h3></div>
+              <button class="btn ghost small" type="button" data-copy="var-3">문구 복사</button>
+            </div>
+            <p class="variation-meta">3/4 로우앵글 · 옥상 난간에 기대기 · 볼 옆 브이 사인 · 옅은 골든아워</p>
+            <div class="prompt-box"><pre id="var-3">Change to a three-quarter low-angle shot on an urban rooftop during pale pastel golden hour, leaning lightly against a metal railing with wind-swept hair, making a playful V-sign near her cheek with a bright smile.</pre></div>
+          </li>
+          <li class="variation">
+            <div class="variation-head">
+              <div class="variation-title"><span class="variation-no">04</span><h3>기차 승강장</h3></div>
+              <button class="btn ghost small" type="button" data-copy="var-4">문구 복사</button>
+            </div>
+            <p class="variation-meta">3/4 캔디드 · 빈티지 야외 승강장 · 스마트폰 + 머리 넘기기 · 기둥과 홈 표지가 배경</p>
+            <div class="prompt-box"><pre id="var-4">Change to a candid three-quarter shot standing on a sunlit vintage outdoor train platform, holding a smartphone loosely in one hand and tucking hair behind her ear with the other, looking at the camera with a soft natural smile.</pre></div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 강의 · 활용 포인트 -->
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Teaching Points</p>
+            <h2>강의 · 활용 포인트</h2>
+            <p class="sub">이 컷을 교재로 쓸 때 짚는 지점</p>
+          </div>
+        </div>
+        <ol class="points">
+          <li><b>순서가 곧 설계도</b> — 베이스 프롬프트는 <code>인물 → 의상 → 포즈 → 배경 → 구도 → 조명 → 색감</code> 순서로 쌓여 있다. 변주할 때 앞부분(인물·의상)과 끝부분(색감)은 그대로 두고 가운데만 갈아끼우면 얼굴이 흔들리지 않는다.</li>
+          <li><b>고치지 말고 덧붙인다</b> — 기존 문장을 지우고 새로 쓰면 모델이 인물을 다시 그린다. <code>Change to …</code> 한 문장을 뒤에 붙이는 방식이 4컷 모두에서 얼굴을 유지한 이유다.</li>
+          <li><b>구도가 바뀌면 조명도 다시</b> — 대표 컷의 <code>hard upward key light</code>는 머리 중심 근접 흉상용이다. 전신(01)에서는 정오 자연광이 주광이 되어야 다리가 어둡게 죽지 않는다.</li>
+          <li><b>색감 3종 세트는 고정</b> — <code>Rinko Kawauchi airy high-key</code> + <code>pale softly overexposed daylight glow</code> + <code>cool pastel tones</code>를 5컷 전부에 유지했다. 배경이 초록 보케(02)나 골든아워(03)로 바뀌어도 한 시리즈로 묶이는 이유다.</li>
+          <li><b>배경은 색이 아니라 장소와 재질로</b> — <code>red-brick graffiti wall</code>, <code>wooden terrace table</code>, <code>metal railing</code>, <code>platform pillars</code>처럼 재질만 지정하면 조명이 바뀌어도 톤이 유지된다.</li>
+          <li><b>손동작·소품은 한 컷에 하나씩</b> — 손가락 하트 → 브이 → 턱 괴기 → 머리 넘기기 순으로 바꿔 보면 손이 뭉개지는 지점이 보인다. 04는 소품(스마트폰)과 손동작을 함께 쓴 예외 케이스다.</li>
+          <li><b>9:16 · 941×1672</b> — 릴스·숏폼·인스타 세로 규격에 그대로 들어간다. 썸네일로 크롭할 때는 상단 10~15%를 비워 두면 얼굴이 잘리지 않는다.</li>
+        </ol>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <span>Prompt Archive · PRM-004</span>
+    <span>2026.11.26 등록</span>
+  </footer>
+</div>
+
+<!-- 라이트박스 -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="이미지 크게 보기">
+  <button class="lb-btn lb-close" type="button" id="lbClose" aria-label="닫기">✕</button>
+  <div class="lb-imgwrap"><img id="lbImage" src="" alt=""></div>
+  <div class="lb-bar">
+    <span class="lb-cap" id="lbCap"></span>
+    <div class="lb-nav">
+      <button class="lb-btn" type="button" id="lbPrev" aria-label="이전">‹</button>
+      <button class="lb-btn" type="button" id="lbNext" aria-label="다음">›</button>
+      <a id="lbOpen" href="#" target="_blank" rel="noopener">원본 열기</a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* 정적 배포 전환 스위치: <html data-img-local="true"> 이면 data-local 경로 사용 */
+  var useLocal = document.documentElement.getAttribute('data-img-local') === 'true';
+
+  function thumbUrl(id, w) {
+    return 'https://drive.google.com/thumbnail?id=' + encodeURIComponent(id) + '&sz=w' + (w || 1200);
+  }
+  function srcFor(id, local, w) {
+    if (useLocal && local) return local;
+    return thumbUrl(id, w);
+  }
+
+  var heroImage  = document.getElementById('heroImage');
+  var heroLink   = document.getElementById('heroLink');
+  var heroCap    = document.getElementById('heroCaption');
+  var thumbs     = Array.prototype.slice.call(document.querySelectorAll('.thumb'));
+  var activeIdx  = 0;
+
+  function setHero(btn, idx) {
+    activeIdx = idx;
+    thumbs.forEach(function (t, i) { t.classList.toggle('is-active', i === idx); });
+    heroImage.src = srcFor(btn.dataset.driveId, btn.dataset.local, 1200);
+    heroImage.alt = btn.dataset.alt || '';
+    heroLink.href = btn.dataset.view || '#';
+    heroLink.dataset.driveId = btn.dataset.driveId || '';
+    heroLink.dataset.local = btn.dataset.local || '';
+    heroCap.innerHTML = '<b>' + (btn.dataset.label || '') + '</b>';
+  }
+
+  thumbs.forEach(function (btn, i) {
+    btn.addEventListener('click', function () { setHero(btn, i); });
+  });
+
+  /* ── 라이트박스 ── */
+  var lb       = document.getElementById('lightbox');
+  var lbImage  = document.getElementById('lbImage');
+  var lbCap    = document.getElementById('lbCap');
+  var lbOpen   = document.getElementById('lbOpen');
+  var lbPrev   = document.getElementById('lbPrev');
+  var lbNext   = document.getElementById('lbNext');
+  var lbClose  = document.getElementById('lbClose');
+
+  function openLb(idx) {
+    var btn = thumbs[idx];
+    if (!btn) return;
+    lbImage.src = srcFor(btn.dataset.driveId, btn.dataset.local, 2000);
+    lbImage.alt = btn.dataset.alt || '';
+    lbCap.textContent = btn.dataset.label || '';
+    lbOpen.href = btn.dataset.view || '#';
+    lb.hidden = false;
+    document.body.style.overflow = 'hidden';
+    lbClose.focus();
+  }
+  function closeLb() {
+    lb.hidden = true;
+    lbImage.src = '';
+    document.body.style.overflow = '';
+  }
+  function step(d) {
+    var n = (activeIdx + d + thumbs.length) % thumbs.length;
+    setHero(thumbs[n], n);
+    openLb(n);
+  }
+
+  heroLink.addEventListener('click', function (e) { e.preventDefault(); openLb(activeIdx); });
+  lbClose.addEventListener('click', closeLb);
+  lbPrev.addEventListener('click', function () { step(-1); });
+  lbNext.addEventListener('click', function () { step(1); });
+  lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function (e) {
+    if (lb.hidden) return;
+    if (e.key === 'Escape') closeLb();
+    if (e.key === 'ArrowLeft') step(-1);
+    if (e.key === 'ArrowRight') step(1);
+  });
+
+  /* ── 복사 버튼 ── */
+  document.querySelectorAll('[data-copy]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var el = document.getElementById(btn.getAttribute('data-copy'));
+      if (!el) return;
+      var text = (el.innerText || el.textContent || '').trim();
+      var label = btn.textContent;
+      var done = function () {
+        btn.textContent = '복사됨 ✓';
+        btn.classList.add('is-done');
+        setTimeout(function () { btn.textContent = label; btn.classList.remove('is-done'); }, 1500);
+      };
+      var fallback = function () {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch (err) { alert('복사가 막혔습니다. 프롬프트를 직접 선택해 복사해 주세요.'); }
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(done).catch(fallback);
+      } else {
+        fallback();
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>

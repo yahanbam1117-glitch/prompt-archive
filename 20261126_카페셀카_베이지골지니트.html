@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<!--
+=====================================================================
+ PROMPT ARCHIVE · PRM-002 최종 페이지
+ 마스터 템플릿: 00_HTML_최종페이지_템플릿.html (v1.0) 기준
+ 이미지: 기본은 Google Drive 썸네일. 정적 배포 시 images/ 폴더에 원본을 두고
+         <html data-img-local="true"> 로 바꾸면 data-local 경로로 불러온다.
+=====================================================================
+-->
+<html lang="ko" data-img-local="true">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRM-002 · 카페거리 베이지 골지 니트 야외 셀카</title>
+<meta name="description" content="햇살 비치는 서울 카페거리, 베이지 U넥 골지 니트와 사이드 포니테일의 9:16 스마트폰 야외 셀카. 한글 수정용 템플릿과 영문 압축 프롬프트.">
+<style>
+  :root{
+    --paper:#f7f5f1;
+    --card:#fffefb;
+    --ink:#191a1c;
+    --ink-soft:#5c5f66;
+    --ink-faint:#8d8f95;
+    --line:#e2ddd4;
+    --line-strong:#cec7bb;
+    --accent:#a4551f;
+    --accent-soft:#f6ece4;
+    --code-bg:#fbf8f3;
+    --radius:4px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Helvetica Neue",Arial,sans-serif;
+    font-size:15px; line-height:1.7; letter-spacing:-.005em;
+    word-break:keep-all; overflow-wrap:anywhere;
+  }
+  img{display:block; max-width:100%}
+  button{font-family:inherit}
+  a{color:inherit}
+
+  .page{max-width:1240px; margin:0 auto; padding:0 clamp(16px,4vw,40px) 72px}
+
+  /* ── 마스트헤드 ─────────────────────────────────── */
+  .masthead{
+    display:flex; align-items:baseline; justify-content:space-between; gap:16px;
+    padding:22px 0 16px; border-bottom:1px solid var(--line-strong);
+    margin-bottom:clamp(24px,4vw,44px); flex-wrap:wrap;
+  }
+  .brand{font-size:12px; letter-spacing:.28em; text-transform:uppercase; font-weight:700; color:var(--ink)}
+  .brand span{color:var(--accent)}
+  .mast-note{font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint)}
+
+  /* ── 2단 레이아웃 ───────────────────────────────── */
+  .layout{display:grid; grid-template-columns:minmax(0,390px) minmax(0,1fr); gap:clamp(26px,4.5vw,60px); align-items:start}
+
+  /* ── 좌: 비주얼 ─────────────────────────────────── */
+  .visual{min-width:0}
+  .hero{margin:0}
+  .hero-frame{
+    position:relative; display:block; width:100%; padding:0; border:1px solid var(--line-strong);
+    background:#ece9e2; border-radius:var(--radius); overflow:hidden; cursor:zoom-in;
+    aspect-ratio:9/16;
+  }
+  .hero-frame img{width:100%; height:100%; object-fit:cover; transition:transform .5s ease}
+  .hero-frame:hover img{transform:scale(1.015)}
+  .hero-frame::after{
+    content:"크게 보기"; position:absolute; right:10px; bottom:10px;
+    background:rgba(25,26,28,.72); color:#fff; font-size:11px; letter-spacing:.04em;
+    padding:4px 9px; border-radius:999px; opacity:0; transition:opacity .25s;
+  }
+  .hero-frame:hover::after{opacity:1}
+  .hero-cap{
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    padding:10px 2px 0; font-size:12.5px; color:var(--ink-soft);
+  }
+  .hero-cap b{font-weight:600; color:var(--ink)}
+
+  .gallery-head{
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    margin:26px 0 12px; padding-bottom:8px; border-bottom:1px solid var(--line);
+  }
+  .label{
+    margin:0; font-size:11px; letter-spacing:.22em; text-transform:uppercase;
+    font-weight:700; color:var(--accent);
+  }
+  .gallery-head .count{font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--ink-faint)}
+
+  .thumbs{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:0; padding:0; list-style:none}
+  .thumb{
+    position:relative; display:block; width:100%; padding:0; border:1px solid var(--line);
+    background:#ece9e2; border-radius:var(--radius); overflow:hidden; cursor:pointer;
+    aspect-ratio:9/16; transition:border-color .2s, box-shadow .2s;
+  }
+  .thumb img{width:100%; height:100%; object-fit:cover}
+  .thumb:hover{border-color:var(--line-strong)}
+  .thumb.is-active{border-color:var(--ink); box-shadow:0 0 0 1px var(--ink)}
+  .thumb-no{
+    position:absolute; left:7px; top:7px; background:rgba(255,254,251,.92); color:var(--ink);
+    font-size:10.5px; font-weight:700; letter-spacing:.06em; padding:2px 6px; border-radius:2px;
+  }
+  .thumb-name{
+    position:absolute; left:0; right:0; bottom:0; padding:16px 8px 6px;
+    background:linear-gradient(to top, rgba(20,20,22,.72), rgba(20,20,22,0));
+    color:#fff; font-size:11.5px; text-align:left; line-height:1.3;
+  }
+  .visual-note{margin:12px 0 0; font-size:11.5px; color:var(--ink-faint); line-height:1.5}
+
+  /* ── 우: 본문 ───────────────────────────────────── */
+  .detail{min-width:0}
+  .eyebrow{
+    display:flex; flex-wrap:wrap; align-items:center; gap:9px;
+    margin:0 0 14px; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);
+  }
+  .chip{
+    background:var(--ink); color:#fff; font-size:11px; letter-spacing:.12em;
+    padding:4px 9px; border-radius:2px; font-weight:700;
+  }
+  h1{
+    font-size:clamp(25px,2.6vw,36px); line-height:1.28; letter-spacing:-.03em;
+    margin:0 0 16px; font-weight:700;
+  }
+  .lede{margin:0 0 20px; font-size:15.5px; line-height:1.75; color:var(--ink-soft); font-weight:400}
+
+  .tags{display:flex; flex-wrap:wrap; gap:7px; margin:0 0 22px; padding:0; list-style:none}
+  .tags li{
+    font-size:12px; color:var(--ink-soft); border:1px solid var(--line-strong);
+    padding:3px 10px; border-radius:999px; background:transparent;
+  }
+
+  .specs{margin:0 0 30px; padding:16px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+  .specs dl{margin:0; display:grid; grid-template-columns:88px 1fr; gap:7px 14px; font-size:13.5px}
+  .specs dt{color:var(--ink-faint); font-size:12px; letter-spacing:.06em; text-transform:uppercase; padding-top:3px}
+  .specs dd{margin:0; color:var(--ink)}
+
+  .block{margin-bottom:34px}
+  .block-head{
+    display:flex; align-items:flex-start; justify-content:space-between; gap:14px;
+    flex-wrap:wrap; margin-bottom:12px;
+  }
+  .block-head h2{margin:4px 0 0; font-size:17.5px; letter-spacing:-.02em}
+  .block-head .sub{margin:5px 0 0; font-size:12.5px; color:var(--ink-faint); line-height:1.55}
+
+  .btn{
+    appearance:none; border:1px solid var(--ink); background:var(--ink); color:#fff;
+    font-size:12px; font-weight:600; letter-spacing:.02em; padding:7px 13px; border-radius:2px;
+    cursor:pointer; transition:background .18s, color .18s, border-color .18s; white-space:nowrap;
+  }
+  .btn:hover{background:#000}
+  .btn.is-done{background:var(--accent); border-color:var(--accent)}
+  .btn.ghost{background:transparent; color:var(--ink); border-color:var(--line-strong)}
+  .btn.ghost:hover{background:#fff; border-color:var(--ink)}
+  .btn.small{padding:5px 10px; font-size:11.5px}
+
+  .prompt-box{
+    border:1px solid var(--line); border-left:2px solid var(--accent);
+    background:var(--code-bg); border-radius:var(--radius);
+  }
+  .prompt-box pre{
+    margin:0; padding:16px 18px; background:transparent;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
+    font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
+  }
+  .prompt-box pre.tall{max-height:360px; overflow:auto}
+
+  .fixed-clause{
+    margin:0 0 18px; padding:14px 16px; border:1px dashed var(--line-strong);
+    background:#fbf9f4; border-radius:var(--radius);
+  }
+  .fixed-clause .fc-head{display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:8px}
+  .fixed-clause .fc-title{font-size:11.5px; letter-spacing:.16em; text-transform:uppercase; font-weight:700; color:var(--ink-soft)}
+  .fixed-clause p{margin:0; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12.2px; line-height:1.8; color:#2a2b2e}
+
+  .variations{margin:0; padding:0; list-style:none}
+  .variation{border-top:1px solid var(--line); padding:18px 0 20px}
+  .variation:first-child{border-top:none; padding-top:2px}
+  .variation-head{display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:4px}
+  .variation-title{display:flex; align-items:center; gap:10px; min-width:0}
+  .variation-no{
+    flex:none; width:26px; height:26px; border:1px solid var(--ink); border-radius:50%;
+    display:inline-flex; align-items:center; justify-content:center;
+    font-size:11.5px; font-weight:700;
+  }
+  .variation h3{margin:0; font-size:15px; letter-spacing:-.01em}
+  .variation-meta{margin:2px 0 12px 36px; font-size:12.5px; color:var(--ink-faint); line-height:1.6}
+
+  .points{margin:0; padding:0; list-style:none; counter-reset:p}
+  .points li{
+    position:relative; padding:0 0 16px 34px; font-size:14px; line-height:1.75; color:#2c2e33;
+  }
+  .points li::before{
+    counter-increment:p; content:counter(p,decimal-leading-zero);
+    position:absolute; left:0; top:2px; font-size:11px; font-weight:700;
+    letter-spacing:.06em; color:var(--accent);
+  }
+  .points li b{font-weight:700; color:var(--ink)}
+  .points code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12.2px;
+    background:#f1ece3; padding:1px 5px; border-radius:2px;
+  }
+
+  footer{
+    margin-top:52px; padding-top:18px; border-top:1px solid var(--line-strong);
+    display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+    font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint);
+  }
+
+  /* ── 라이트박스 ─────────────────────────────────── */
+  .lightbox{position:fixed; inset:0; z-index:50; background:rgba(14,14,16,.94); display:flex; flex-direction:column; padding:18px}
+  .lightbox[hidden]{display:none}
+  .lb-imgwrap{flex:1; display:flex; align-items:center; justify-content:center; min-height:0}
+  .lightbox img{max-width:100%; max-height:100%; object-fit:contain; border-radius:2px}
+  .lb-bar{display:flex; align-items:center; justify-content:space-between; gap:14px; padding-top:12px; color:#e9e6e0; font-size:12.5px}
+  .lb-bar a{color:#fff; text-decoration:underline; text-underline-offset:3px}
+  .lb-nav{display:flex; align-items:center; gap:8px}
+  .lb-btn{
+    appearance:none; background:transparent; border:1px solid rgba(255,255,255,.4); color:#fff;
+    width:32px; height:32px; border-radius:50%; cursor:pointer; font-size:14px; line-height:1;
+  }
+  .lb-btn:hover{background:rgba(255,255,255,.12)}
+  .lb-close{position:absolute; right:14px; top:12px; z-index:2}
+  .lb-cap{color:#cfcac2}
+
+  @media (max-width:900px){
+    .layout{grid-template-columns:1fr; gap:30px}
+    .thumbs{grid-template-columns:repeat(4,minmax(0,1fr)); gap:7px}
+    .thumb-no{font-size:9.5px; padding:1px 4px; left:4px; top:4px}
+    .thumb-name{font-size:10px; padding:12px 5px 4px}
+    h1{font-size:26px}
+  }
+  @media (max-width:520px){
+    body{font-size:14.5px}
+    .thumbs{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .specs dl{grid-template-columns:74px 1fr}
+    .variation-meta{margin-left:0}
+    .prompt-box pre{font-size:12px; padding:14px}
+  }
+  @media print{
+    body{background:#fff}
+    .lightbox,.btn{display:none !important}
+    .layout{grid-template-columns:1fr}
+  }
+
+  /* ── 정적 배포용: 상단 목록 복귀 링크 ─────────────── */
+  .brand a{text-decoration:none; color:inherit}
+  .mast-links{display:flex; align-items:center; gap:14px; flex-wrap:wrap}
+  .back-link{font-size:12px; letter-spacing:.06em; color:var(--ink-soft); text-decoration:none; border-bottom:1px solid var(--line-strong); padding-bottom:1px}
+  .back-link:hover{color:var(--accent); border-color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="brand"><a href="./index.html">Prompt <span>Archive</span></a></div>
+    <div class="mast-links"><a class="back-link" href="./index.html">&larr; 전체 목록</a><div class="mast-note">야외셀카 / 데일리 Collection</div></div>
+  </header>
+
+  <main class="layout">
+
+    <!-- ─────────── 좌: 대표 이미지 ─────────── -->
+    <section class="visual" aria-label="이미지">
+      <figure class="hero">
+        <a class="hero-frame" id="heroLink" href="https://drive.google.com/file/d/1WtbOeVUdTgdi15cQ_pBVTpU85HuObMeM/view?usp=drivesdk" target="_blank" rel="noopener" data-drive-id="1WtbOeVUdTgdi15cQ_pBVTpU85HuObMeM" data-local="./images/20261126_카페셀카_베이지골지니트.png">
+          <img id="heroImage" src="./images/20261126_카페셀카_베이지골지니트.png"
+               data-drive-id="1WtbOeVUdTgdi15cQ_pBVTpU85HuObMeM" data-local="./images/20261126_카페셀카_베이지골지니트.png"
+               alt="카페거리 베이지 골지 니트 야외 셀카 대표 컷">
+        </a>
+        <figcaption class="hero-cap">
+          <span id="heroCaption"><b>대표 컷 · 카페거리 베이지 골지 니트</b></span>
+          <span>9:16</span>
+        </figcaption>
+      </figure>
+      <p class="visual-note">이미지를 누르면 원본 크기로 볼 수 있습니다.</p>
+    </section>
+
+    <!-- ─────────── 우: 정보 + 프롬프트 + 커리큘럼 ─────────── -->
+    <section class="detail">
+      <p class="eyebrow">
+        <span class="chip">PRM-002</span>
+        <span>2026.11.26</span>
+        <span>·</span>
+        <span>야외셀카 / 데일리</span>
+      </p>
+      <h1>카페거리 베이지 골지 니트 야외 셀카</h1>
+      <p class="lede">햇살 내리쬐는 서울 가로수 카페거리, 허리 위에서 찍은 9:16 스마트폰 야외 셀카. 몸에 붙는 베이지 U넥 반팔 골지 니트에 은색 꽃 펜던트·블랙 체인 숄더백, 한쪽 어깨로 내린 밤색 사이드 포니테일.</p>
+
+      <ul class="tags">
+        <li>#야외셀카</li>
+        <li>#카페거리</li>
+        <li>#베이지니트</li>
+        <li>#사이드포니테일</li>
+        <li>#실사</li>
+      </ul>
+
+      <div class="specs">
+        <dl>
+          <dt>비율</dt><dd>9:16 세로 · 941 × 1672 px</dd>
+          <dt>구성</dt><dd>대표 1컷 (허리 위 셀카)</dd>
+          <dt>문법</dt><dd>자연어 서술형 · 한글 수정용 템플릿 + 영문 압축 단일 문단</dd>
+          <dt>태그</dt><dd>야외셀카 · 카페거리 · 베이지니트 · 사이드포니테일 · 실사</dd>
+        </dl>
+      </div>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Final Prompt</p>
+            <h2>영문 압축 프롬프트 (베이스)</h2>
+            <p class="sub">인물 → 헤어 → 의상·소품 → 배경·촬영 네 요소만 남긴 단일 문단</p>
+          </div>
+          <button class="btn" type="button" data-copy="prompt-base">프롬프트 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-base">Vertical 9:16 casual outdoor smartphone selfie portrait from waist up of a young adult Korean woman standing on a sunlit Seoul tree-lined cafe street. She has a small oval face, expressive dark brown eyes, rose-pink glossy lips slightly pursed in a playful calm expression, warm natural ivory skin with subtle pink cheeks and realistic fine pores, and long chestnut brown hair with curtain bangs tied in a low side ponytail draped over one shoulder. She has a curvy feminine upper body with a narrow waist, wearing a fitted warm beige ribbed-knit short-sleeve top with a wide deep U-scoop neckline, a delicate silver chain necklace with a small floral pendant, a black shoulder bag with a thin metal chain strap, and a red beaded bracelet. Bright natural sunlight filtering through green tree leaves, cafe facade with red awning and dark metal fence softly blurred in background, authentic high-resolution smartphone photography, natural perspective and lighting.</pre>
+        </div>
+      </section>
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Editable Template</p>
+            <h2>한글 수정용 템플릿</h2>
+            <p class="sub">대괄호 세 곳만 갈아끼우면 같은 인물로 다른 컷 · 나머지 문장은 그대로 둔다</p>
+          </div>
+          <button class="btn" type="button" data-copy="prompt-kr">템플릿 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-kr">[인물 · 헤어]
+20대 초반 한국인 여성, 작은 타원형 얼굴, 짙은 갈색 눈, 살짝 오므린 장난기 있는 핑크 입술, 미세 모공이 살아있는 따뜻한 아이보리 피부, 커튼 앞머리에 한쪽 어깨로 내린 긴 밤색 사이드 포니테일.
+
+[체형 · 의상]
+글래머한 상체·잘록한 허리, [몸에 붙는 따뜻한 베이지색 U넥 반팔 골지 니트], [은색 꽃 펜던트 목걸이 · 블랙 체인 숄더백 · 빨간 구슬 팔찌].
+
+[배경 · 촬영]
+[햇살 비치는 서울 가로수 카페거리(빨간 천 차양·검은 철제 울타리)], 허리 위 9:16 스마트폰 야외 셀카, 자연광.</pre>
+        </div>
+      </section>
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Teaching Points</p>
+            <h2>강의 · 활용 포인트</h2>
+            <p class="sub">이 컷을 교재로 쓸 때 짚는 지점</p>
+          </div>
+        </div>
+        <ol class="points">
+          <li><b>갈아끼우는 곳은 세 군데</b> — 니트 색, 소품 세트, 배경. 인물·헤어 블록은 고정해 두면 같은 얼굴로 다른 데일리 컷이 나온다.</li>
+          <li><b><code>from waist up</code>이 핵심</b> — 전신으로 넓히면 카페거리 배경이 과하게 들어오고 얼굴 디테일이 떨어진다.</li>
+          <li><b>압축이 곧 수정 속도</b> — 인물·의상·배경·촬영 네 요소만 남기면 문장 길이가 확 줄고, 결과가 흔들릴 때 고칠 문장이 바로 보인다.</li>
+          <li><b>자연광 문장은 빼지 않는다</b> — <code>natural sunlight filtering through green tree leaves</code>를 빼면 실내 조명처럼 평평한 톤이 된다. 역광·그늘 컷을 원하면 이 문장만 바꾼다.</li>
+          <li><b>손과 소품</b> — 체인 스트랩은 어깨에 얹히고 목걸이는 U넥 라인 안쪽에 떨어진다. 소품이 늘수록 손가락이 뭉개지니 한 컷에 두 개까지가 안정적이다.</li>
+          <li><b>스마트폰 톤 유지</b> — <code>authentic high-resolution smartphone photography, natural perspective and lighting</code>이 셀카다운 원근과 하이라이트를 만든다.</li>
+          <li><b>9:16 · 941×1672</b> — 릴스·숏폼·인스타 세로 규격에 그대로 맞는다.</li>
+        </ol>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <span>Prompt Archive · PRM-002</span>
+    <span>2026.11.26 등록</span>
+  </footer>
+</div>
+
+<!-- 라이트박스 -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="이미지 크게 보기">
+  <button class="lb-btn lb-close" type="button" id="lbClose" aria-label="닫기">✕</button>
+  <div class="lb-imgwrap"><img id="lbImage" src="" alt=""></div>
+  <div class="lb-bar">
+    <span class="lb-cap" id="lbCap"></span>
+    <div class="lb-nav">
+      <button class="lb-btn" type="button" id="lbPrev" aria-label="이전">‹</button>
+      <button class="lb-btn" type="button" id="lbNext" aria-label="다음">›</button>
+      <a id="lbOpen" href="#" target="_blank" rel="noopener">원본 열기</a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* 정적 배포 전환 스위치: <html data-img-local="true"> 이면 data-local 경로 사용 */
+  var useLocal = document.documentElement.getAttribute('data-img-local') === 'true';
+
+  function thumbUrl(id, w) {
+    return 'https://drive.google.com/thumbnail?id=' + encodeURIComponent(id) + '&sz=w' + (w || 1200);
+  }
+  function srcFor(id, local, w) {
+    if (useLocal && local) return local;
+    return thumbUrl(id, w);
+  }
+
+  var heroImage  = document.getElementById('heroImage');
+  var heroLink   = document.getElementById('heroLink');
+  var heroCap    = document.getElementById('heroCaption');
+  var thumbs     = Array.prototype.slice.call(document.querySelectorAll('.thumb'));
+  var activeIdx  = 0;
+
+  function setHero(btn, idx) {
+    activeIdx = idx;
+    thumbs.forEach(function (t, i) { t.classList.toggle('is-active', i === idx); });
+    heroImage.src = srcFor(btn.dataset.driveId, btn.dataset.local, 1200);
+    heroImage.alt = btn.dataset.alt || '';
+    heroLink.href = btn.dataset.view || '#';
+    heroLink.dataset.driveId = btn.dataset.driveId || '';
+    heroLink.dataset.local = btn.dataset.local || '';
+    heroCap.innerHTML = '<b>' + (btn.dataset.label || '') + '</b>';
+  }
+
+  thumbs.forEach(function (btn, i) {
+    btn.addEventListener('click', function () { setHero(btn, i); });
+  });
+
+  /* ── 라이트박스 ── */
+  var lb       = document.getElementById('lightbox');
+  var lbImage  = document.getElementById('lbImage');
+  var lbCap    = document.getElementById('lbCap');
+  var lbOpen   = document.getElementById('lbOpen');
+  var lbPrev   = document.getElementById('lbPrev');
+  var lbNext   = document.getElementById('lbNext');
+  var lbClose  = document.getElementById('lbClose');
+
+  function openLb(idx) {
+    /* 썸네일이 없는 페이지(대표 컷 1장)는 히어로를 그대로 크게 본다 */
+    var btn   = thumbs[idx] || heroLink;
+    if (!btn) return;
+    var label = btn.dataset.label || (heroCap ? heroCap.textContent : '');
+    var view  = btn.dataset.view || btn.getAttribute('href') || '#';
+    lbImage.src = srcFor(btn.dataset.driveId, btn.dataset.local, 2000);
+    lbImage.alt = btn.dataset.alt || heroImage.alt || '';
+    lbCap.textContent = label;
+    lbOpen.href = view;
+    lb.hidden = false;
+    document.body.style.overflow = 'hidden';
+    lbClose.focus();
+  }
+  function closeLb() {
+    lb.hidden = true;
+    lbImage.src = '';
+    document.body.style.overflow = '';
+  }
+  function step(d) {
+    if (!thumbs.length) return;
+    var n = (activeIdx + d + thumbs.length) % thumbs.length;
+    setHero(thumbs[n], n);
+    openLb(n);
+  }
+
+  if (!thumbs.length) { lbPrev.hidden = true; lbNext.hidden = true; }
+  heroLink.addEventListener('click', function (e) { e.preventDefault(); openLb(activeIdx); });
+  lbClose.addEventListener('click', closeLb);
+  lbPrev.addEventListener('click', function () { step(-1); });
+  lbNext.addEventListener('click', function () { step(1); });
+  lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function (e) {
+    if (lb.hidden) return;
+    if (e.key === 'Escape') closeLb();
+    if (e.key === 'ArrowLeft') step(-1);
+    if (e.key === 'ArrowRight') step(1);
+  });
+
+  /* ── 복사 버튼 ── */
+  document.querySelectorAll('[data-copy]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var el = document.getElementById(btn.getAttribute('data-copy'));
+      if (!el) return;
+      var text = (el.innerText || el.textContent || '').trim();
+      var label = btn.textContent;
+      var done = function () {
+        btn.textContent = '복사됨 ✓';
+        btn.classList.add('is-done');
+        setTimeout(function () { btn.textContent = label; btn.classList.remove('is-done'); }, 1500);
+      };
+      var fallback = function () {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch (err) { alert('복사가 막혔습니다. 프롬프트를 직접 선택해 복사해 주세요.'); }
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(done).catch(fallback);
+      } else {
+        fallback();
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
