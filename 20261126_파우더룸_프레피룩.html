@@ -261,7 +261,7 @@
     <!-- ─────────── 좌: 대표 이미지 ─────────── -->
     <section class="visual" aria-label="이미지">
       <figure class="hero">
-        <a class="hero-frame" id="heroLink" href="https://drive.google.com/file/d/10PgY4kBc2lkmq6pB2IXbjfZ1OkAmQbxj/view?usp=drivesdk" target="_blank" rel="noopener" data-drive-id="10PgY4kBc2lkmq6pB2IXbjfZ1OkAmQbxj" data-local="./images/20261126_파우더룸_프레피룩.png">
+        <a class="hero-frame" id="heroLink" href="./images/20261126_파우더룸_프레피룩.png" target="_blank" rel="noopener" data-drive-id="10PgY4kBc2lkmq6pB2IXbjfZ1OkAmQbxj" data-local="./images/20261126_파우더룸_프레피룩.png">
           <img id="heroImage" src="./images/20261126_파우더룸_프레피룩.png"
                data-drive-id="10PgY4kBc2lkmq6pB2IXbjfZ1OkAmQbxj" data-local="./images/20261126_파우더룸_프레피룩.png"
                alt="파우더룸 오프숄더 크롭 화이트셔츠 코발트 플리츠 대표 컷">
@@ -383,7 +383,7 @@
     thumbs.forEach(function (t, i) { t.classList.toggle('is-active', i === idx); });
     heroImage.src = srcFor(btn.dataset.driveId, btn.dataset.local, 1200);
     heroImage.alt = btn.dataset.alt || '';
-    heroLink.href = btn.dataset.view || '#';
+    heroLink.href = (useLocal && btn.dataset.local) ? btn.dataset.local : (btn.dataset.view || '#');
     heroLink.dataset.driveId = btn.dataset.driveId || '';
     heroLink.dataset.local = btn.dataset.local || '';
     heroCap.innerHTML = '<b>' + (btn.dataset.label || '') + '</b>';
@@ -407,7 +407,7 @@
     var btn   = thumbs[idx] || heroLink;
     if (!btn) return;
     var label = btn.dataset.label || (heroCap ? heroCap.textContent : '');
-    var view  = btn.dataset.view || btn.getAttribute('href') || '#';
+    var view  = (useLocal && btn.dataset.local) ? btn.dataset.local : (btn.dataset.view || btn.getAttribute('href') || '#');
     lbImage.src = srcFor(btn.dataset.driveId, btn.dataset.local, 2000);
     lbImage.alt = btn.dataset.alt || heroImage.alt || '';
     lbCap.textContent = label;
