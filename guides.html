@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>팁 · 가이드 · 실사 인물 프롬프트 · 조명과 역광 · 페이스 락 · 영상 연출</title>
-<meta name="description" content="AI 실사 인물 프롬프트의 카메라·렌즈 기준, 시간대별 자연광과 골든아워 역광 세팅, 이미지에서 영상(릴스)으로 넘어갈 때 AI 티를 걷어내는 5단계 연출법, 같은 얼굴로 시리즈를 뽑는 페이스 락과 안전 필터 대응 프롬프트 치환까지. 핵심 프롬프트는 원클릭 복사.">
+<title>팁 · 가이드 · 실사 인물 프롬프트 · 헤어·표정·시선 키워드 · 조명과 역광 · 페이스 락 · 영상 연출</title>
+<meta name="description" content="AI 실사 인물 프롬프트의 카메라·렌즈 기준, 시간대별 자연광과 골든아워 역광 세팅, 이미지에서 영상(릴스)으로 넘어갈 때 AI 티를 걷어내는 5단계 연출법, 같은 얼굴로 시리즈를 뽑는 페이스 락, 헤어·표정·시선 키워드 사전과 안전 필터 대응 프롬프트 치환까지. 핵심 프롬프트는 원클릭 복사.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f7f5f1'/%3E%3Ctext x='50' y='68' font-size='54' font-family='Helvetica,Arial' font-weight='bold' text-anchor='middle' fill='%23a4551f'%3EP%3C/text%3E%3C/svg%3E">
 <style>
   :root{
@@ -229,12 +229,12 @@
     <div>
       <p class="eyebrow">Field Notes for Realistic AI People</p>
       <h1>팁 · 가이드</h1>
-      <p class="lede">실사 인물 프롬프트를 만드는 기준, 그 이미지를 영상·릴스로 넘길 때 AI 티를 걷어내는 연출법, 그리고 시간대별 자연광·골든아워 역광 세팅, 같은 얼굴로 시리즈를 뽑는 페이스 락과 안전 필터 대응법까지 네 편. 표와 문장, 검증된 영문 프롬프트를 그대로 복사해 쓸 수 있게 정리했습니다.</p>
+      <p class="lede">실사 인물 프롬프트를 만드는 기준, 그 이미지를 영상·릴스로 넘길 때 AI 티를 걷어내는 연출법, 시간대별 자연광·골든아워 역광 세팅, 같은 얼굴로 시리즈를 뽑는 페이스 락과 안전 필터 대응법, 그리고 헤어·표정·시선을 키워드로 정리하는 법까지 다섯 편. 표와 문장, 검증된 영문 프롬프트를 그대로 복사해 쓸 수 있게 정리했습니다.</p>
     </div>
     <div class="stats">
-      <div class="stat"><b>4</b><span>Guides</span></div>
-      <div class="stat"><b>32</b><span>Chapters</span></div>
-      <div class="stat"><b>21</b><span>Copy blocks</span></div>
+      <div class="stat"><b>5</b><span>Guides</span></div>
+      <div class="stat"><b>40</b><span>Chapters</span></div>
+      <div class="stat"><b>29</b><span>Copy blocks</span></div>
     </div>
   </section>
 
@@ -245,8 +245,9 @@
       <button class="chip" type="button" data-cat="g02">GUIDE 02 · 영상 연출</button>
       <button class="chip" type="button" data-cat="g03">GUIDE 03 · 페이스 락</button>
       <button class="chip" type="button" data-cat="g04">GUIDE 04 · 조명·역광</button>
+      <button class="chip" type="button" data-cat="g05">GUIDE 05 · 헤어·표정·시선</button>
     </div>
-    <span class="count">2026.11.27 정리</span>
+    <span class="count">2026.11.28 정리</span>
   </div>
 
   <main>
@@ -1155,11 +1156,317 @@ No flash, no HDR, no daylight white balance.</pre>
     </article>
   </section>
 
+  <!-- ══════════════════════════ GUIDE 05 ══════════════════════════ -->
+  <section class="guide" id="guide-05" data-guide="g05">
+    <div class="guide-head">
+      <p class="guide-label"><i></i>Guide 05</p>
+      <h2>헤어 · 표정 · 시선 키워드 사전 실전 가이드</h2>
+      <p class="guide-sub">같은 얼굴, 같은 옷, 같은 빛인데 컷마다 다른 사람처럼 보이는 이유는 대부분 이 세 칸이 비어 있기 때문입니다. 헤어의 형태·질감·잔머리, 표정의 입·눈·턱, 시선이 향하는 곳을 키워드로 정리하고, 초보자가 가장 자주 망치는 함정 네 가지와 바로 붙여 쓰는 한·영 키워드 블록을 담았습니다.</p>
+      <ul class="guide-toc">
+        <li><a href="#g05-1"><b>01</b>얼굴은 세 칸으로</a></li>
+        <li><a href="#g05-2"><b>02</b>헤어 키워드</a></li>
+        <li><a href="#g05-3"><b>03</b>표정 키워드</a></li>
+        <li><a href="#g05-4"><b>04</b>시선 처리 4</a></li>
+        <li><a href="#g05-5"><b>05</b>망치는 함정 4</a></li>
+        <li><a href="#g05-6"><b>06</b>8컷 조합 매트릭스</a></li>
+        <li><a href="#g05-7"><b>07</b>붙이는 순서</a></li>
+        <li><a href="#g05-8"><b>08</b>체크리스트</a></li>
+      </ul>
+    </div>
+
+    <article class="chapter" id="g05-1">
+      <div class="chapter-no">01</div>
+      <div>
+        <h3>‘누구’는 인물 블록이, ‘어떤 상태’는 이 세 칸이 정한다</h3>
+        <p>GUIDE 03의 인물 고정 블록은 <strong>“이 사람이 누구인지”</strong>를 정합니다. 그 위에 이 세 칸이 얹혀 <strong>“이 컷에서 이 사람이 어떤 상태인지”</strong>를 정합니다. 시리즈를 뽑을 때 얼굴이 흔들리는 진짜 원인은 인물 블록이 아니라, 이 세 칸을 매번 새로 쓰거나 반대로 아예 비워 두는 쪽입니다.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>칸</th><th>정하는 것</th><th>비워 두면 생기는 일</th></tr></thead>
+            <tbody>
+              <tr><th>헤어</th><td>묶음 여부 · 가르마 · 길이 · 질감 · 잔머리</td><td>컷마다 머리가 묶였다 풀렸다 하고, 앞머리가 생겼다 사라진다</td></tr>
+              <tr><th>표정</th><td>입 · 눈 · 턱의 힘과 그 세기</td><td>전 컷이 같은 미소로 박제되거나, 컷마다 표정이 튄다</td></tr>
+              <tr><th>시선</th><td>눈이 향하는 곳 · 고개 각도 · 어깨 방향</td><td>눈이 렌즈에 붙어 증명사진이 되거나, 초점이 풀려 멍해진다</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px">세 칸은 각각 <strong>한 줄, 길어야 두 줄</strong>입니다. 형용사를 쌓지 말고 눈에 보이는 상태만 적습니다. “우아한”, “청순한”, “몽환적인” 같은 감상어는 모델이 해석할 여지가 커서 컷마다 다른 그림이 나옵니다.</p>
+        <div class="note"><b>순서는 헤어 → 표정 → 시선</b> — 머리가 먼저 정해져야 그 머리카락이 얼굴을 가리는지, 눈이 어디로 갈 수 있는지가 정해집니다. 순서를 뒤집으면 모델이 이마를 드러내려고 머리를 마음대로 바꿉니다.</div>
+      </div>
+    </article>
+
+    <article class="chapter" id="g05-2">
+      <div class="chapter-no">02</div>
+      <div>
+        <h3>헤어는 ‘형태 → 질감 → 잔머리’ 세 줄로</h3>
+        <p>헤어를 한 덩어리로 쓰면 “긴 생머리 여성”처럼 뭉개집니다. <strong>형태</strong>(묶었는지 풀었는지), <strong>질감</strong>(결이 살아 있는지 눌려 있는지), <strong>잔머리</strong>(완벽하지 않은 정도)를 나눠야 같은 컷이 다시 나옵니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>형태 키워드</caption>
+            <thead><tr><th>한글</th><th>영문 키워드</th><th>화면에서</th></tr></thead>
+            <tbody>
+              <tr><th>생머리</th><td><code>straight hair, blunt ends</code></td><td>결이 곧게 떨어지고 끝이 가지런. 가장 안정적인 기본값</td></tr>
+              <tr><th>소프트 웨이브</th><td><code>soft loose waves</code></td><td>S자가 크게 한두 번, 어깨로 흐르는 결. 룩북 기본</td></tr>
+              <tr><th>사이드 포니테일</th><td><code>low side ponytail, slightly loose</code></td><td>한쪽으로 낮게 묶어 목선을 드러냄. 셀카·데일리</td></tr>
+              <tr><th>반묶음</th><td><code>half-up, half-down</code></td><td>윗머리만 묶고 나머지는 어깨로. 얼굴형이 또렷해짐</td></tr>
+              <tr><th>시스루뱅</th><td><code>sheer see-through bangs</code></td><td>이마가 비치는 얇은 앞머리, 눈썹 위에서 끊김</td></tr>
+              <tr><th>낮은 번</th><td><code>low bun, a few strands loose</code></td><td>목선 강조, 단정한 화보·프로필</td></tr>
+              <tr><th>단발</th><td><code>chin-length bob, ends slightly flipped</code></td><td>턱선 강조, 도시적인 인상</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption>질감 · 잔머리 키워드</caption>
+            <thead><tr><th>영문 키워드</th><th>뜻</th><th>쓰는 곳</th></tr></thead>
+            <tbody>
+              <tr><td><code>natural flyaways</code> · <code>a few flyaway strands catching the light</code></td><td>빛을 받는 잔머리 몇 가닥</td><td>역광·골든아워 (GUIDE 04)</td></tr>
+              <tr><td><code>baby hairs along the hairline</code></td><td>헤어라인의 짧은 잔머리</td><td>클로즈업·정면</td></tr>
+              <tr><td><code>slightly frizzy at the crown</code></td><td>정수리가 살짝 부스스</td><td>일상·스냅</td></tr>
+              <tr><td><code>natural volume, not stiff or sprayed</code></td><td>뻣뻣하지 않은 자연스러운 볼륨</td><td>모든 컷의 기본</td></tr>
+              <tr><td><code>one strand stuck to the cheek</code></td><td>볼에 붙은 머리카락 한 가닥</td><td>바람·야외</td></tr>
+              <tr><td><code>wind-blown, strands across the face</code></td><td>바람에 날려 얼굴을 스치는 머리</td><td>야외 역광·뒤돌아보기</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px">질감 형용사는 <strong>두 개 이상 겹치지 않습니다</strong>. “부스스 + 볼에 붙은 머리 + 바람에 날림”을 한꺼번에 쓰면 머리가 한 덩어리로 뭉치고, 그게 바로 05장의 세 번째 함정입니다.</p>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>헤어 블록 · 국문</p>
+            <button class="btn" type="button" data-copy="sn-g05-hair-kr">복사</button>
+          </div>
+          <pre id="sn-g05-hair-kr">[헤어]
+긴 밤색 머리, 소프트 웨이브로 어깨 아래까지 흐르고, 이마는 얇은 시스루뱅이 눈썹 위에서 끊긴다.
+정수리는 살짝 부스스하지만 뻣뻣하지 않고 자연스러운 볼륨이 있다. 빛을 받는 잔머리 몇 가닥과 헤어라인의 짧은 잔머리가 남아 있다.
+가르마는 오른쪽으로 조금 치우쳐 있고, 머리카락 끝은 가지런히 정돈되지 않았다.</pre>
+        </div>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>헤어 블록 · 영문</p>
+            <button class="btn" type="button" data-copy="sn-g05-hair-en">복사</button>
+          </div>
+          <pre id="sn-g05-hair-en">[HAIR]
+Long dark brown hair with soft loose waves falling past the collarbone, a sheer see-through fringe ending just above the brows.
+The crown is slightly tousled with natural volume, not stiff or sprayed. A few flyaway strands catch the light and short baby hairs sit along the hairline.
+The part is slightly off-centre to her right, and the ends are not perfectly even.</pre>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="g05-3">
+      <div class="chapter-no">03</div>
+      <div>
+        <h3>표정은 ‘입 → 눈 → 턱’ 세 곳만 본다</h3>
+        <p>표정을 감정으로 적으면(“기쁜”, “수줍은”) 모델이 과장하거나, 반대로 아무 표정도 짓지 않습니다. 사람이 표정을 읽는 지점은 결국 <strong>입·눈·턱</strong> 세 곳이라, 그 세 곳의 상태를 적으면 감정은 따라옵니다.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>표정</th><th>입</th><th>눈</th><th>어울리는 컷</th></tr></thead>
+            <tbody>
+              <tr><th>옅은 미소</th><td>입술 닫힌 채 입꼬리만 살짝</td><td>눈가가 미세하게 올라감</td><td>프로필·카탈로그 기본값</td></tr>
+              <tr><th>무표정 화보</th><td>입술 닫힘, 힘 뺀 상태</td><td>눈꺼풀 힘 뺀 정면</td><td>브랜드·에디토리얼</td></tr>
+              <tr><th>살짝 벌린 입술</th><td>윗니가 보이지 않게 3~5mm</td><td>시선은 살짝 아래로</td><td>클로즈업·향수·뷰티</td></tr>
+              <tr><th>눈웃음</th><td>입꼬리는 거의 그대로</td><td>눈 밑이 볼록해지고 눈가에 주름</td><td>셀카·친근한 데일리</td></tr>
+              <tr><th>턱 힘 뺀 무심함</th><td>입꼬리 올리지 않음</td><td>초점은 살아 있되 시선은 흐림</td><td>스트릿·필름 톤</td></tr>
+              <tr><th>한쪽 입꼬리</th><td>비대칭으로 한쪽만 올라감</td><td>한쪽 눈썹이 아주 살짝 올라감</td><td>개성·에디토리얼</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px"><strong>세기</strong>는 GUIDE 02의 05장 표정 계단(1~9)을 그대로 씁니다. 다만 스틸 컷은 <strong>한 세기로 고정</strong>합니다. 한 장 안에서 세기를 올리고 내리는 건 영상에서만 의미가 있고, 스틸에서 쓰면 표정이 어중간하게 섞입니다.</p>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>표정 블록 · 국문</p>
+            <button class="btn" type="button" data-copy="sn-g05-exp-kr">복사</button>
+          </div>
+          <pre id="sn-g05-exp-kr">[표정]
+입술은 닫힌 채 입꼬리만 아주 살짝 올라간 옅은 미소. 윗니는 보이지 않고, 입술 사이로 벌어진 공간도 없다.
+턱과 미간의 힘은 빼고, 눈꺼풀은 과하게 뜨지 않게. 눈가가 미세하게 올라가 눈웃음이 조금 섞인다.
+얼굴 근육은 완전한 좌우 대칭이 아니고, 한쪽 입꼬리가 반대쪽보다 아주 조금 더 올라가 있다.</pre>
+        </div>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>표정 블록 · 영문</p>
+            <button class="btn" type="button" data-copy="sn-g05-exp-en">복사</button>
+          </div>
+          <pre id="sn-g05-exp-en">[EXPRESSION]
+Mouth closed in a faint smile, only the corners lifted a few millimetres; no upper teeth showing and no gap between the lips.
+Jaw and brow relaxed, eyelids not widened; the outer eye corners lift slightly so a hint of the smile reaches the eyes.
+The face stays slightly asymmetrical, one corner of the mouth a touch higher than the other.</pre>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="g05-4">
+      <div class="chapter-no">04</div>
+      <div>
+        <h3>시선은 ‘눈 → 고개 → 어깨’가 같이 돈다</h3>
+        <p>시선만 바꾸고 고개를 그대로 두면 목이 꺾인 사진이 됩니다. 실제 사람은 <strong>눈이 먼저 가고, 고개가 그 방향으로 5~15도</strong>, 어깨가 그 절반만큼 따라갑니다. 프롬프트에는 이 세 개를 한 줄에 묶어 적어야 목이 살아 있습니다.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>시선</th><th>영문 키워드</th><th>만드는 인상</th><th>어울리는 곳</th></tr></thead>
+            <tbody>
+              <tr><th>카메라 정면 응시</th><td><code>direct gaze into the camera lens</code></td><td>얼굴이 또렷하고 시선이 강함</td><td>셀카·프로필·카탈로그</td></tr>
+              <tr><th>측면 응시</th><td><code>looking off to the side, out of frame</code></td><td>이야기가 생기고 여백이 남음</td><td>에디토리얼·일상 스냅</td></tr>
+              <tr><th>45도 턱선</th><td><code>chin turned about 45 degrees, eyes back to the lens</code></td><td>턱선·목선이 살고 이목구비가 정리됨</td><td>화보·프로필</td></tr>
+              <tr><th>뒤돌아보기</th><td><code>looking back over the shoulder</code></td><td>등과 어깨 라인이 살고 림라이트가 예쁨</td><td>룩북·산책·역광</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px">정면 응시는 가장 쉽지만 표정이 세면 압박감을 줍니다. 측면 응시는 분위기가 좋아지는 대신 초점이 풀리면 멍해 보이므로 <code>eyes focused on something just out of frame</code>를 함께 적습니다. 뒤돌아보기는 목이 길어 보이게 하려면 턱을 살짝 들고(<code>chin slightly up</code>), 어깨를 내립니다.</p>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>시선 블록 · 국문 (한 줄만 고르기)</p>
+            <button class="btn" type="button" data-copy="sn-g05-gaze-kr">복사</button>
+          </div>
+          <pre id="sn-g05-gaze-kr">[시선 — 아래에서 한 줄만 고른다]
+(1) 카메라 정면 응시: 렌즈를 똑바로 바라본다. 눈동자와 렌즈가 정확히 마주친다.
+(2) 측면 응시: 렌즈에서 왼쪽으로 20도 벗어난, 프레임 밖의 한 점을 응시한다. 초점은 살아 있다.
+(3) 45도 턱선: 턱은 왼쪽으로 45도 돌리고, 눈만 렌즈로 되돌린다.
+(4) 뒤돌아보기: 몸은 반대쪽을 향한 채 고개만 돌려 어깨 너머로 렌즈를 본다. 턱은 아주 살짝 든다.
+어느 쪽이든 고개는 눈을 따라 5도 안에서 같이 돌고, 목은 꺾이지 않는다.</pre>
+        </div>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>시선 블록 · 영문 (paste one line only)</p>
+            <button class="btn" type="button" data-copy="sn-g05-gaze-en">복사</button>
+          </div>
+          <pre id="sn-g05-gaze-en">[GAZE — paste one line only]
+(1) Direct gaze: looking straight into the camera lens, pupils meeting the lens exactly.
+(2) Side gaze: looking off to her left, about 20 degrees away from the lens, at something just out of frame, eyes focused.
+(3) 45-degree chin: chin turned about 45 degrees to her left, eyes back to the lens.
+(4) Over the shoulder: body turned away, head turned back over her shoulder to the lens, chin slightly up.
+In every case the head turns with the eyes within five degrees and the neck stays relaxed, not twisted.</pre>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="g05-5">
+      <div class="chapter-no">05</div>
+      <div>
+        <h3>초보자가 가장 자주 망치는 함정 네 가지</h3>
+        <p>이 네 가지는 프롬프트에 한 줄만 남아 있어도 컷 전체를 망칩니다. 그리고 네 가지 중 셋은 <strong>아무것도 안 적어서</strong> 생깁니다. 모델은 빈칸을 가장 평균적인 값(정면·대칭·활짝 웃는 미소)으로 채우기 때문입니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>증상 → 원인 → 처방</caption>
+            <thead><tr><th>함정</th><th>화면에 나타나는 증상</th><th>프롬프트 처방</th></tr></thead>
+            <tbody>
+              <tr><th>과한 치아 노출 웃음</th><td>치아가 일렬로 늘어서고 잇몸이 붙으며, 입 주변 근육이 굳어 인형처럼 된다</td><td><code>smiling</code>·<code>laughing</code>을 지우고 <code>closed-mouth smile</code>·<code>faint smile</code> + <code>no teeth showing</code></td></tr>
+              <tr><th>인조 인형 같은 눈빛</th><td>눈에 반사가 없거나, 반사 방향이 광원과 다르고, 좌우 눈이 완전히 대칭이다</td><td>광원과 맞는 <code>catchlights</code> 한 줄 + <code>one eye a touch smaller</code> · <code>slight facial asymmetry</code>, 눈꺼풀 힘 빼기</td></tr>
+              <tr><th>뭉친 머리카락</th><td>머리카락이 옷·어깨·볼과 한 덩어리로 붙고 가닥 경계가 사라진다</td><td>형태·가르마·길이를 한 줄 더 + <code>strands separated, edges lit</code> · <code>hair resting on the shoulder, not merged into it</code></td></tr>
+              <tr><th>뻣뻣한 정면 증명사진</th><td>어깨가 정면, 턱이 수평, 두 눈이 정확히 렌즈, 인물이 프레임 정중앙</td><td><code>three-quarter to the camera</code> · <code>weight on one leg</code> · <code>head tilted five degrees</code> · <code>off-centre framing</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px">가장 많이 나오는 것은 <strong>과한 치아 노출 웃음</strong>입니다. “웃는 얼굴”을 요청했을 뿐인데 모델은 광고 모델의 활짝 웃는 입을 고릅니다. 웃음이 꼭 필요한 컷이 아니라면 <strong>입술을 닫고 입꼬리만</strong>, 정말 필요하면 세기를 6 이하로 낮추고 <code>no teeth showing</code>을 붙입니다.</p>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>함정 교정 세트 · 영문</p>
+            <button class="btn" type="button" data-copy="sn-g05-fix-en">복사</button>
+          </div>
+          <pre id="sn-g05-fix-en">[FIX — paste right under the face and expression block]
+Closed-mouth faint smile, no teeth showing, no grin.
+Natural catchlights in both eyes matching the light on her left; one eye a touch smaller than the other, slight facial asymmetry, eyelids relaxed.
+Head tilted about five degrees, shoulders three-quarters to the camera, weight on one leg, framed slightly off-centre.
+Hair strands separated and lit at the edges, resting on the shoulder without merging into it.
+Not a passport photo, not a stiff pose, not a doll face, no beauty filter, no digital gloss.</pre>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="g05-6">
+      <div class="chapter-no">06</div>
+      <div>
+        <h3>같은 얼굴로 여덟 컷 — 조합 매트릭스</h3>
+        <p>같은 인물 블록에 아래 여덟 줄을 <strong>하나씩만</strong> 붙이면 한 사람으로 여덟 컷이 나옵니다. 한 줄 안에서 헤어·표정·시선이 함께 바뀌므로 “다른 날 같은 사람”처럼 읽히고, 컷 사이에 얼굴이 흩어지지 않습니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>컷별 조합</caption>
+            <thead><tr><th>컷</th><th>헤어</th><th>표정</th><th>시선</th><th>어울리는 곳</th></tr></thead>
+            <tbody>
+              <tr><th>01</th><td>생머리 + 시스루뱅</td><td>옅은 미소</td><td>정면 응시</td><td>프로필·카탈로그</td></tr>
+              <tr><th>02</th><td>소프트 웨이브</td><td>옅은 미소</td><td>측면 응시</td><td>에디토리얼·일상</td></tr>
+              <tr><th>03</th><td>반묶음</td><td>무표정 화보</td><td>45도 턱선</td><td>브랜드·프로필</td></tr>
+              <tr><th>04</th><td>낮은 번 + 잔머리</td><td>무표정 화보</td><td>뒤돌아보기</td><td>룩북·역광</td></tr>
+              <tr><th>05</th><td>사이드 포니테일</td><td>눈웃음</td><td>정면 응시</td><td>셀카·데일리</td></tr>
+              <tr><th>06</th><td>소프트 웨이브 + 바람</td><td>살짝 벌린 입술</td><td>측면 응시</td><td>야외·산책</td></tr>
+              <tr><th>07</th><td>단발</td><td>한쪽 입꼬리</td><td>45도 턱선</td><td>스트릿·개성</td></tr>
+              <tr><th>08</th><td>낮은 번</td><td>턱 힘 뺀 무심함</td><td>뒤돌아보기 (어깨 너머)</td><td>필름 톤·시네마</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>8컷 조합 블록 · 영문</p>
+            <button class="btn" type="button" data-copy="sn-g05-combo-en">복사</button>
+          </div>
+          <pre id="sn-g05-combo-en">[CUT 01] straight hair with a sheer fringe | faint closed-mouth smile | direct gaze into the lens
+[CUT 02] soft loose waves | faint closed-mouth smile | looking off to her left, out of frame
+[CUT 03] half-up, half-down | editorial blank stare | chin turned 45 degrees, eyes to the lens
+[CUT 04] low bun with a few loose strands | editorial blank stare | looking back over her shoulder
+[CUT 05] low side ponytail, slightly loose | eyes smiling, mouth neutral | direct gaze into the lens
+[CUT 06] soft waves with wind-blown strands across the cheek | lips slightly parted | side gaze, out of frame
+[CUT 07] chin-length bob | one corner of the mouth up | chin turned 45 degrees, eyes to the lens
+[CUT 08] low bun | relaxed jaw, blank stare | looking back over her shoulder, chin slightly up</pre>
+        </div>
+        <div class="note"><b>여덟 컷을 한 세션에서</b> — 같은 대화 안에서 연속으로 뽑으면 컷들이 서로 조금 더 가깝게 붙습니다(GUIDE 03). 나중에 한 화면에 8장을 나란히 놓고 눈 사이 간격·턱선·코 너비를 보고, 어긋난 컷만 고정 블록을 그대로 다시 붙여 한 번 더 뽑습니다.</div>
+      </div>
+    </article>
+
+    <article class="chapter" id="g05-7">
+      <div class="chapter-no">07</div>
+      <div>
+        <h3>붙이는 순서 — 여섯 줄이면 한 컷이 끝난다</h3>
+        <p>순서가 곧 결과입니다. 아래 순서를 고정해 두면 어떤 장면으로 바꿔도 같은 사람이 유지됩니다.</p>
+        <ol>
+          <li><strong>인물 고정 블록</strong>(GUIDE 03) — 나이·성별·얼굴형·눈·코·입·머리 색과 길이, 기억점 하나.</li>
+          <li><strong>헤어</strong>(02장) — 형태 → 질감 → 잔머리.</li>
+          <li><strong>표정</strong>(03장) — 입 → 눈 → 턱, 세기는 한 값으로.</li>
+          <li><strong>시선</strong>(04장) — 눈 → 고개 → 어깨.</li>
+          <li><strong>빛</strong>(GUIDE 04) — 방향·높이·시간대.</li>
+          <li><strong>촬영</strong> — 렌즈·조리개·구도·비율.</li>
+        </ol>
+        <div class="note"><b>2~4번은 붙어 다닌다</b> — 헤어가 얼굴을 가리는 컷(시스루뱅·바람)에서는 그 머리카락 사이로 눈이 보여야 하므로 시선 문장에 <code>eyes visible between the strands</code>를 덧붙입니다. 표정을 크게 웃으면 볼이 올라가 광원의 위치가 달라지므로, 웃는 컷은 빛 문장도 함께 확인합니다.</div>
+        <div class="table-wrap">
+          <table>
+            <caption>한 컷에서 바꿀 수 있는 칸은 하나</caption>
+            <thead><tr><th>바꾸는 칸</th><th>같이 손봐야 하는 문장</th></tr></thead>
+            <tbody>
+              <tr><th>헤어</th><td>머리카락이 눈을 가리면 시선 방향, 림라이트가 닿는 부위(머리끝·어깨)</td></tr>
+              <tr><th>표정</th><td>입 주변 그림자, 볼이 올라가면 눈 밑 그림자도 함께</td></tr>
+              <tr><th>시선</th><td>고개 각도, 목선 그림자, 어깨 방향</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px">시리즈를 뽑을 때는 2~4번 문장을 <strong>글자 그대로 복사해 붙입니다</strong>. 도중에 다듬거나 줄이면 그 컷만 다른 사람이 됩니다. 같은 이유로 표정·시선 문장은 빛 문장보다 <strong>앞</strong>에 둡니다. 빛을 먼저 크게 쓰면 모델이 빛에 맞춰 얼굴을 다시 배치합니다.</p>
+      </div>
+    </article>
+
+    <article class="chapter" id="g05-8">
+      <div class="chapter-no">08</div>
+      <div>
+        <h3>체크리스트</h3>
+        <ul class="checks">
+          <li>헤어를 형태·질감·잔머리로 나눠 적었다</li>
+          <li>질감 형용사를 두 개 이상 겹치지 않았다</li>
+          <li>가르마 방향과 머리 끝을 적었다</li>
+          <li>표정은 입·눈·턱 세 곳으로 적었다</li>
+          <li>표정 세기를 한 값으로 고정했다</li>
+          <li>웃는 컷에 <code>no teeth showing</code>을 넣었다</li>
+          <li>시선과 고개 각도를 한 줄에 묶었다</li>
+          <li>목이 꺾이지 않는 방향인지 확인했다</li>
+          <li>눈 반사 방향을 광원과 맞췄다</li>
+          <li>좌우 비대칭 문장을 하나 넣었다</li>
+          <li>정면 증명사진 구도를 피했다 (3/4·체중 이동)</li>
+          <li>시리즈에서 2~4번 문장을 글자 그대로 유지했다</li>
+        </ul>
+        <div class="note"><b>적용 예</b> — 이 세 칸을 실제 컷에 넣은 예가 <a href="./20261128_성수테라스_슬림가디건.html" style="color:var(--accent);border-bottom:1px solid var(--line-strong);text-decoration:none">PRM-006 · 성수 햇살 테라스 차콜 슬림 골지 가디건 &amp; 데님 스커트</a>입니다. 헤어는 시스루뱅 + 소프트 웨이브, 표정은 치아가 보이지 않는 옅은 미소, 시선은 어깨 너머 측면 응시로 잡았습니다. 프롬프트 원문과 변수 교체 가이드가 상세 페이지에 있습니다.</div>
+      </div>
+    </article>
+  </section>
+
   </main>
 
   <footer class="foot">
-    <span>Prompt Archive · Guide 01 – 04</span>
-    <span>카메라·렌즈 이름은 결과의 방향을 전달하는 조건입니다 · 2026.11.27 정리 · <a href="./index.html">프롬프트 아카이브로</a></span>
+    <span>Prompt Archive · Guide 01 – 05</span>
+    <span>카메라·렌즈 이름은 결과의 방향을 전달하는 조건입니다 · 2026.11.28 정리 · <a href="./index.html">프롬프트 아카이브로</a></span>
   </footer>
 
 </div>

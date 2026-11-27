@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="ko" data-img-local="true">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRM-006 · 성수 햇살 테라스 · 차콜 슬림 골지 가디건 &amp; 데님 스커트</title>
+<meta name="description" content="서울 성수동 옥상 테라스, 봄 오후 햇살 아래 차콜 슬림 골지 가디건과 다크 인디고 데님 미니스커트의 9:16 룩북. 시스루뱅과 소프트 웨이브, 치아가 보이지 않는 옅은 미소, 어깨 너머 시선까지 GUIDE 05 키워드로 잡은 프롬프트 원문과 변수 교체 가이드.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f7f5f1'/%3E%3Ctext x='50' y='68' font-size='54' font-family='Helvetica,Arial' font-weight='bold' text-anchor='middle' fill='%23a4551f'%3EP%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --paper:#f7f5f1;
+    --card:#fffefb;
+    --ink:#191a1c;
+    --ink-soft:#5c5f66;
+    --ink-faint:#8d8f95;
+    --line:#e2ddd4;
+    --line-strong:#cec7bb;
+    --accent:#a4551f;
+    --accent-soft:#f6ece4;
+    --code-bg:#fbf8f3;
+    --radius:4px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Helvetica Neue",Arial,sans-serif;
+    font-size:15px; line-height:1.7; letter-spacing:-.005em;
+    word-break:keep-all; overflow-wrap:anywhere;
+  }
+  img{display:block; max-width:100%}
+  button{font-family:inherit}
+  a{color:inherit}
+
+  .page{max-width:1240px; margin:0 auto; padding:0 clamp(16px,4vw,40px) 72px}
+
+  /* ── 마스트헤드 ─────────────────────────────────── */
+  .masthead{
+    display:flex; align-items:baseline; justify-content:space-between; gap:16px;
+    padding:22px 0 16px; border-bottom:1px solid var(--line-strong);
+    margin-bottom:clamp(24px,4vw,44px); flex-wrap:wrap;
+  }
+  .brand{font-size:12px; letter-spacing:.28em; text-transform:uppercase; font-weight:700; color:var(--ink)}
+  .brand span{color:var(--accent)}
+  .mast-note{font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint)}
+
+  /* ── 2단 레이아웃 ───────────────────────────────── */
+  .layout{display:grid; grid-template-columns:minmax(0,390px) minmax(0,1fr); gap:clamp(26px,4.5vw,60px); align-items:start}
+
+  /* ── 좌: 비주얼 ─────────────────────────────────── */
+  .visual{min-width:0}
+  .hero{margin:0}
+  .hero-frame{
+    position:relative; display:block; width:100%; padding:0; border:1px solid var(--line-strong);
+    background:#ece9e2; border-radius:var(--radius); overflow:hidden; cursor:zoom-in;
+    aspect-ratio:9/16;
+  }
+  .hero-frame img{width:100%; height:100%; object-fit:cover; transition:transform .5s ease}
+  .hero-frame:hover img{transform:scale(1.015)}
+  .hero-frame::after{
+    content:"크게 보기"; position:absolute; right:10px; bottom:10px;
+    background:rgba(25,26,28,.72); color:#fff; font-size:11px; letter-spacing:.04em;
+    padding:4px 9px; border-radius:999px; opacity:0; transition:opacity .25s;
+  }
+  .hero-frame:hover::after{opacity:1}
+  .hero-cap{
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    padding:10px 2px 0; font-size:12.5px; color:var(--ink-soft);
+  }
+  .hero-cap b{font-weight:600; color:var(--ink)}
+
+  .label{
+    margin:0; font-size:11px; letter-spacing:.22em; text-transform:uppercase;
+    font-weight:700; color:var(--accent);
+  }
+  .light-card{
+    margin:24px 0 0; padding:14px 16px; border:1px solid var(--line);
+    background:var(--card); border-radius:var(--radius);
+  }
+  .light-card p{margin:0 0 8px; font-size:12.5px; color:var(--ink-soft); line-height:1.65}
+  .light-card p:last-child{margin:0}
+  .light-card b{color:var(--ink)}
+  .visual-note{margin:12px 0 0; font-size:11.5px; color:var(--ink-faint); line-height:1.5}
+
+  /* ── 우: 본문 ───────────────────────────────────── */
+  .detail{min-width:0}
+  .eyebrow{
+    display:flex; flex-wrap:wrap; align-items:center; gap:9px;
+    margin:0 0 14px; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);
+  }
+  .chip{
+    background:var(--ink); color:#fff; font-size:11px; letter-spacing:.12em;
+    padding:4px 9px; border-radius:2px; font-weight:700;
+  }
+  h1{
+    font-size:clamp(25px,2.6vw,36px); line-height:1.28; letter-spacing:-.03em;
+    margin:0 0 16px; font-weight:700;
+  }
+  .lede{margin:0 0 20px; font-size:15.5px; line-height:1.75; color:var(--ink-soft); font-weight:400}
+
+  .tags{display:flex; flex-wrap:wrap; gap:7px; margin:0 0 22px; padding:0; list-style:none}
+  .tags li{
+    font-size:12px; color:var(--ink-soft); border:1px solid var(--line-strong);
+    padding:3px 10px; border-radius:999px; background:transparent;
+  }
+
+  .specs{margin:0 0 26px; padding:16px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+  .specs dl{margin:0; display:grid; grid-template-columns:88px 1fr; gap:7px 14px; font-size:13.5px}
+  .specs dt{color:var(--ink-faint); font-size:12px; letter-spacing:.06em; text-transform:uppercase; padding-top:3px}
+  .specs dd{margin:0; color:var(--ink)}
+
+  .linkbox{
+    display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;
+    margin:0 0 30px; padding:14px 16px; border:1px solid var(--line-strong);
+    border-left:2px solid var(--accent); background:var(--card); border-radius:var(--radius);
+  }
+  .linkbox p{margin:0; font-size:12.8px; color:var(--ink-soft); line-height:1.6}
+  .linkbox b{display:block; color:var(--ink); font-size:13.5px; margin-bottom:3px; letter-spacing:-.01em}
+  .linkbox a.go-link{
+    font-size:12.5px; color:var(--accent); text-decoration:none; white-space:nowrap;
+    border-bottom:1px solid var(--line-strong); padding-bottom:1px;
+  }
+  .linkbox a.go-link:hover{border-color:var(--accent)}
+
+  .block{margin-bottom:34px}
+  .block-head{
+    display:flex; align-items:flex-start; justify-content:space-between; gap:14px;
+    flex-wrap:wrap; margin-bottom:12px;
+  }
+  .block-head h2{margin:4px 0 0; font-size:17.5px; letter-spacing:-.02em}
+  .block-head .sub{margin:5px 0 0; font-size:12.5px; color:var(--ink-faint); line-height:1.55}
+
+  .btn{
+    appearance:none; border:1px solid var(--ink); background:var(--ink); color:#fff;
+    font-size:12px; font-weight:600; letter-spacing:.02em; padding:7px 13px; border-radius:2px;
+    cursor:pointer; transition:background .18s, color .18s, border-color .18s; white-space:nowrap;
+  }
+  .btn:hover{background:#000}
+  .btn.is-done{background:var(--accent); border-color:var(--accent)}
+  .btn.ghost{background:transparent; color:var(--ink); border-color:var(--line-strong)}
+  .btn.ghost:hover{background:#fff; border-color:var(--ink)}
+
+  .prompt-box{
+    border:1px solid var(--line); border-left:2px solid var(--accent);
+    background:var(--code-bg); border-radius:var(--radius);
+  }
+  .prompt-box pre{
+    margin:0; padding:16px 18px; background:transparent;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
+    font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
+  }
+  .prompt-box pre.tall{max-height:360px; overflow:auto}
+
+  .table-wrap{margin:0; overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
+  .vtable{width:100%; border-collapse:collapse; font-size:12.8px; min-width:560px}
+  .vtable caption{caption-side:top; text-align:left; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint); padding:10px 12px 8px}
+  .vtable th,.vtable td{padding:8px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; line-height:1.6}
+  .vtable thead th{font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint); background:#faf7f2; font-weight:700}
+  .vtable tbody tr:last-child td, .vtable tbody tr:last-child th{border-bottom:none}
+  .vtable tbody th{font-weight:700; color:var(--ink); white-space:nowrap}
+  .vtable code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:11.8px;
+    background:#f1ece3; padding:1px 4px; border-radius:2px;
+  }
+
+  .points{margin:0; padding:0; list-style:none; counter-reset:p}
+  .points li{
+    position:relative; padding:0 0 16px 34px; font-size:14px; line-height:1.75; color:#2c2e33;
+  }
+  .points li::before{
+    counter-increment:p; content:counter(p,decimal-leading-zero);
+    position:absolute; left:0; top:2px; font-size:11px; font-weight:700;
+    letter-spacing:.06em; color:var(--accent);
+  }
+  .points li b{font-weight:700; color:var(--ink)}
+  .points code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12.2px;
+    background:#f1ece3; padding:1px 5px; border-radius:2px;
+  }
+
+  footer{
+    margin-top:52px; padding-top:18px; border-top:1px solid var(--line-strong);
+    display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+    font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint);
+  }
+  footer a{text-decoration:none; border-bottom:1px solid var(--line-strong)}
+  footer a:hover{color:var(--accent); border-color:var(--accent)}
+
+  /* ── 라이트박스 ─────────────────────────────────── */
+  .lightbox{position:fixed; inset:0; z-index:50; background:rgba(14,14,16,.94); display:flex; flex-direction:column; padding:18px}
+  .lightbox[hidden]{display:none}
+  .lb-imgwrap{flex:1; display:flex; align-items:center; justify-content:center; min-height:0}
+  .lightbox img{max-width:100%; max-height:100%; object-fit:contain; border-radius:2px}
+  .lb-bar{display:flex; align-items:center; justify-content:space-between; gap:14px; padding-top:12px; color:#e9e6e0; font-size:12.5px}
+  .lb-bar a{color:#fff; text-decoration:underline; text-underline-offset:3px}
+  .lb-nav{display:flex; align-items:center; gap:8px}
+  .lb-btn{
+    appearance:none; background:transparent; border:1px solid rgba(255,255,255,.4); color:#fff;
+    width:32px; height:32px; border-radius:50%; cursor:pointer; font-size:14px; line-height:1;
+  }
+  .lb-btn:hover{background:rgba(255,255,255,.12)}
+  .lb-close{position:absolute; right:14px; top:12px; z-index:2}
+  .lb-cap{color:#cfcac2}
+
+  @media (max-width:900px){
+    .layout{grid-template-columns:1fr; gap:30px}
+    h1{font-size:26px}
+  }
+  @media (max-width:520px){
+    body{font-size:14.5px}
+    .specs dl{grid-template-columns:74px 1fr}
+    .prompt-box pre{font-size:12px; padding:14px}
+  }
+  @media print{
+    body{background:#fff}
+    .lightbox,.btn{display:none !important}
+    .layout{grid-template-columns:1fr}
+  }
+
+  /* ── 정적 배포용: 상단 목록 복귀 링크 ─────────────── */
+  .brand a{text-decoration:none; color:inherit}
+  .mast-links{display:flex; align-items:center; gap:14px; flex-wrap:wrap}
+  .back-link{font-size:12px; letter-spacing:.06em; color:var(--ink-soft); text-decoration:none; border-bottom:1px solid var(--line-strong); padding-bottom:1px}
+  .back-link:hover{color:var(--accent); border-color:var(--accent)}
+  .mast-nav{display:flex; align-items:center; gap:4px}
+  .mast-nav a{
+    font-size:12px; letter-spacing:.06em; text-decoration:none; color:var(--ink-soft);
+    padding:5px 11px; border-radius:2px; transition:.16s ease;
+  }
+  .mast-nav a:hover{color:var(--accent); background:var(--accent-soft)}
+  .mast-nav a.is-active{background:var(--ink); color:#fff}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="brand"><a href="./index.html">Prompt <span>Archive</span></a></div>
+    <div class="mast-links">
+      <nav class="mast-nav" aria-label="주요 메뉴"><a class="is-active" href="./index.html">프롬프트</a><a href="./guides.html">팁 · 가이드</a></nav>
+      <div class="mast-note">테라스 / 룩북 Collection</div>
+    </div>
+  </header>
+
+  <main class="layout">
+
+    <!-- ─────────── 좌: 대표 이미지 ─────────── -->
+    <section class="visual" aria-label="이미지">
+      <figure class="hero">
+        <a class="hero-frame" id="heroLink" href="./images/20261128_성수테라스_슬림가디건.png" target="_blank" rel="noopener"
+           data-local="./images/20261128_성수테라스_슬림가디건.png">
+          <img id="heroImage" src="./images/20261128_성수테라스_슬림가디건.png"
+               data-local="./images/20261128_성수테라스_슬림가디건.png"
+               alt="성수동 옥상 테라스, 차콜 슬림 골지 가디건과 데님 미니스커트 룩북 대표 컷">
+        </a>
+        <figcaption class="hero-cap">
+          <span id="heroCaption"><b>대표 컷 · 성수 햇살 테라스</b></span>
+          <span>9:16</span>
+        </figcaption>
+      </figure>
+
+      <div class="light-card">
+        <p class="label" style="margin-bottom:8px">Light Note</p>
+        <p><b>햇살</b> 봄 오후 3~5시 · 프레임 왼쪽에서 얼굴 높이로</p>
+        <p><b>얼굴</b> 오른쪽은 붉은 벽돌 반사광으로만 채움 (플래시 없음)</p>
+        <p><b>결과</b> 화분 잎의 얼룩 그림자가 벽에 지고, 벽돌 난반사가 턱선에 살짝 붙는다</p>
+      </div>
+
+      <p class="visual-note">이미지를 누르면 원본 크기로 볼 수 있습니다.</p>
+    </section>
+
+    <!-- ─────────── 우: 정보 + 프롬프트 + 가이드 ─────────── -->
+    <section class="detail">
+      <p class="eyebrow">
+        <span class="chip">PRM-006</span>
+        <span>2026.11.28</span>
+        <span>·</span>
+        <span>테라스 / 룩북</span>
+      </p>
+      <h1>성수 햇살 테라스 · 차콜 슬림 골지 가디건 &amp; 데님 스커트</h1>
+      <p class="lede">봄 오후, 서울 성수동 옥상 테라스. 차콜 골지 가디건을 풀어 입고 아이보리 탱크에 다크 인디고 데님 미니스커트를 받쳐, 골지 결이 허리선과 힙 라인을 그대로 따라갑니다. 한 손은 난간에 얹고 몸은 3/4로 돌린 채, 고개만 돌려 어깨 너머로 렌즈를 봅니다. 햇살은 왼쪽에서 얼굴 높이로 들어와 벽돌 벽에 잎 그림자를 만들고, 오른쪽 얼굴은 벽돌 반사광만으로 채워집니다. 시스루뱅과 소프트 웨이브, 치아가 보이지 않는 옅은 미소까지 — 이 컷의 헤어·표정·시선은 GUIDE 05 키워드로 고정한 값입니다.</p>
+
+      <ul class="tags">
+        <li>#테라스</li>
+        <li>#성수동</li>
+        <li>#햇살</li>
+        <li>#골지가디건</li>
+        <li>#데님스커트</li>
+        <li>#룩북</li>
+        <li>#실사</li>
+      </ul>
+
+      <div class="specs">
+        <dl>
+          <dt>비율</dt><dd>9:16 세로 · 941 × 1672 px</dd>
+          <dt>구성</dt><dd>대표 1컷 (허벅지 위 3/4, 난간에 손을 얹은 스탠딩)</dd>
+          <dt>촬영</dt><dd>50mm · f/2.0 · ISO 200 · 봄 오후 3~5시 자연광</dd>
+          <dt>문법</dt><dd>자연어 서술형 · 영문 단일 문단 + 한글 수정용 템플릿</dd>
+        </dl>
+      </div>
+
+      <div class="linkbox">
+        <p><b>이 컷의 헤어·표정·시선은 GUIDE 05 키워드입니다</b>
+          시스루뱅 + 소프트 웨이브, 치아가 보이지 않는 옅은 미소, 어깨 너머 시선. 키워드 사전과 8컷 조합 매트릭스를 함께 볼 수 있습니다.</p>
+        <a class="go-link" href="./guides.html#guide-05">GUIDE 05 · 헤어·표정·시선 →</a>
+      </div>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Final Prompt</p>
+            <h2>영문 압축 프롬프트 (베이스)</h2>
+            <p class="sub">인물 → 헤어 → 표정·시선 → 의상·소품 → 빛 → 배경·촬영 순서의 단일 문단</p>
+          </div>
+          <button class="btn" type="button" data-copy="prompt-base">프롬프트 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-base">Vertical 9:16 editorial fashion photograph, 50mm lens at f/2.0, of a strikingly beautiful 21-year-old Korean woman with the clean, clear, photogenic features of a K-pop girl group idol, standing on a sunlit rooftop terrace cafe in Seongsu-dong, Seoul, framed from mid-thigh up. She is angled three-quarter to the camera, weight on one leg, one hand resting lightly on the wooden railing, her shoulders relaxed and the slim knit following the line of her body, looking back over her shoulder into the lens with a faint closed-mouth smile. She has a refined oval face, clean luminous skin with fine natural texture and an even tone, bright dark brown eyes with small natural catchlights, softly defined straight brows, a slender nose and full natural lips. Long dark brown hair in soft loose waves falling past her collarbone, a sheer see-through fringe ending just above the brows, a few flyaway strands catching the sun, natural volume not stiff or sprayed. She wears a charcoal slim-fit ribbed knit cardigan worn open over a fitted ivory ribbed tank top, the fine ribbed knit defining a narrow waist and a naturally curving feminine silhouette, tucked into a high-waist dark indigo denim mini skirt with a straight hem, a thin silver necklace and small silver hoop earrings. Warm spring afternoon sunlight comes in from the left of the frame at face height as one soft key light, with an open-shade fill bounced off the red brick wall on the right, dappled leaf shadows from potted plants falling on the brick wall behind her, a low industrial Seoul skyline softly blurred beyond the railing, warm haze, subtle film grain, ISO 200, natural colour, photorealistic, natural skin texture, realistic anatomy, no beauty filter, no digital gloss, no 3D render, no teeth showing, no text, no logos.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Editable Template</p>
+            <h2>한글 수정용 템플릿</h2>
+            <p class="sub">대괄호만 갈아끼우면 같은 인물로 다른 테라스 컷 · 나머지 문장은 그대로 둔다</p>
+          </div>
+          <button class="btn" type="button" data-copy="prompt-kr">템플릿 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-kr">[인물 · 헤어]
+21세 한국인 여성, 또렷한 계란형 얼굴, 맑고 균일한 피부, 짙은 갈색 눈.
+긴 밤색 머리는 소프트 웨이브로 어깨 아래까지 흐르고, 이마는 얇은 시스루뱅이 눈썹 위에서 끊긴다. 빛을 받는 잔머리 몇 가닥, 뻣뻣하지 않은 자연스러운 볼륨.
+
+[표정 · 시선]
+입술은 닫힌 채 입꼬리만 살짝 올라간 옅은 미소, 윗니는 보이지 않는다. 턱과 미간의 힘은 뺀다.
+몸은 카메라 쪽으로 3/4, 고개만 돌려 어깨 너머로 렌즈를 본다. 턱은 아주 살짝 들고, 목은 꺾이지 않는다.
+
+[의상 · 소품]
+[차콜 슬림핏 골지 가디건(오픈, 소매는 살짝 걷어 올림)], 안에 [아이보리 골지 탱크톱], [하이웨이스트 다크 인디고 데님 미니스커트]. 가는 실버 목걸이 · 작은 실버 링 귀걸이.
+
+[포즈]
+한 손은 난간에 가볍게 얹고, 체중은 한쪽 다리에 — 허리선과 힙 라인이 살아나게.
+
+[빛 · 시간대]
+[봄 오후 3~5시], 따뜻한 햇살이 프레임 왼쪽에서 얼굴 높이로 — 하나의 부드러운 주광.
+오른쪽 얼굴은 붉은 벽돌 반사광으로만 채운다. 화분 잎의 얼룩 그림자가 벽에 진다. 플래시 없음.
+
+[배경 · 촬영]
+[성수동 옥상 테라스 카페 — 붉은 벽돌 벽 · 화분 · 철제 테이블 · 난간 너머로 흐릿한 서울 스카이라인], 필름 그레인, 9:16 세로.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Variable Guide</p>
+            <h2>변수 교체 가이드</h2>
+            <p class="sub">한 칸을 바꾸면 반드시 같이 바뀌는 문장이 있다 · 그것만 같이 손보면 컷이 무너지지 않는다</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="vtable">
+            <caption>바꿀 때 같이 볼 것</caption>
+            <thead><tr><th>바꾸는 곳</th><th>예시</th><th>같이 바꿔야 하는 문장</th></tr></thead>
+            <tbody>
+              <tr><th>헤어</th><td><code>sheer fringe + soft waves</code> → 낮은 번 · 사이드 포니테일</td><td>머리카락이 눈을 가리지 않으면 <code>eyes visible between the strands</code> 삭제, 림라이트 부위를 머리끝·목선으로, 목선이 드러나면 <code>nape</code> 그림자 추가</td></tr>
+              <tr><th>표정</th><td>옅은 미소 → 무표정 화보 · 눈웃음</td><td>볼이 올라가면 입 주변·눈 밑 그림자가 달라지므로 빛 문장의 그림자 한 줄을 함께 확인. <code>no teeth showing</code>은 유지</td></tr>
+              <tr><th>시선</th><td>어깨 너머 → 정면 응시 · 45도 턱선</td><td><code>looking back over her shoulder</code>를 지우면 몸 방향 문장(<code>three-quarter to the camera</code>)과 어깨 각도도 같이 바꾼다. 고개만 돌리면 목이 꺾인다</td></tr>
+              <tr><th>장소</th><td>옥상 테라스 → 골목 · 실내 카페 · 공원</td><td>반사광 문장(<code>bounced off the red brick wall</code>)과 잎 그림자, <code>skyline</code>을 그 장소의 바닥·재질로. 실내면 GUIDE 04 프리셋 A로 교체</td></tr>
+              <tr><th>시간대</th><td>봄 오후 햇살 → 흐린 날 · 골든아워</td><td>색온도·그림자 길이·<code>warm haze</code> 세 문장을 한 묶음으로. 골든아워면 역광 프리셋 B</td></tr>
+              <tr><th>의상</th><td>골지 가디건 + 데님 스커트 → 셔츠 · 원피스 · 크롭 자켓</td><td><code>slim-fitting</code>·<code>narrow waist</code>·<code>curving feminine silhouette</code>를 그 옷의 재단으로, <code>ribbed knit</code>의 결 → 코튼 주름·린넨 결. 가디건이 없어지면 열린 앞자락 그림자 문장도 삭제</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Look Block</p>
+            <h2>GUIDE 05 · 헤어 · 표정 · 시선 블록</h2>
+            <p class="sub">다른 장면에 재사용할 때 이 세 줄만 유지하면 같은 사람의 같은 표정이 따라온다</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-look">룩 블록 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-look">[HAIR · EXPRESSION · GAZE — GUIDE 05]
+Long dark brown hair with soft loose waves falling past the collarbone, a sheer see-through fringe ending just above the brows, a few flyaway strands catching the light, natural volume not stiff.
+Mouth closed in a faint smile, no teeth showing; jaw and brow relaxed, a hint of the smile in the outer eye corners, slight facial asymmetry.
+Body three-quarters to the camera, head turned back over her shoulder to the lens, chin slightly up, neck relaxed and not twisted.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Light Block</p>
+            <h2>GUIDE 04 · 그대로 붙이는 햇살 블록</h2>
+            <p class="sub">장소를 바꿔도 이 블록만 유지하면 같은 오후의 빛이 따라온다</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-light">빛 블록 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-light">[LIGHT — warm afternoon sun, open terrace]
+Warm spring sun from the left of the frame at face height, one soft key light, 3 to 5 pm.
+Open shade on the right filled only by bounce off the red brick wall and the pale floor; no second lamp, no flash.
+Dappled shadows from potted plant leaves fall across the brick wall behind her.
+Warm daylight white balance; skin keeps its texture and fine down, wall highlights kept, no clinical white balance.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Teaching Points</p>
+            <h2>강의 · 활용 포인트</h2>
+            <p class="sub">이 컷을 교재로 쓸 때 짚는 지점</p>
+          </div>
+        </div>
+        <ol class="points">
+          <li><b>세 칸을 먼저 채운다</b> — 헤어·표정·시선을 인물 블록 바로 뒤에 붙이면 얼굴이 흔들리지 않는다. 이 컷은 시스루뱅 + 소프트 웨이브 / 옅은 미소 / 어깨 너머 시선의 조합이다.</li>
+          <li><b>치아를 감춘다</b> — <code>closed-mouth smile</code>에 <code>no teeth showing</code>을 붙인다. 이 한 줄이 광고 모델의 활짝 웃는 입을 막고, 20대 초반의 담백한 인상을 남긴다.</li>
+          <li><b>시선은 고개와 함께</b> — 뒤돌아보기는 몸 3/4 + 고개 회전 + <code>chin slightly up</code>이 한 세트다. 셋 중 하나만 빠지면 목이 꺾이거나 어깨가 굳는다.</li>
+          <li><b>핏은 실루엣으로</b> — <code>slim-fit ribbed</code> 가디건을 <code>worn open</code>으로 두면 결이 세로로 흐르며 허리선이 살고, <code>high-waist</code> 데님 스커트가 힙 라인을 잡는다. <code>narrow waist</code>·<code>curving feminine silhouette</code> 두 문장을 빼면 체형이 평평해진다.</li>
+          <li><b>얼굴은 맑게</b> — 주근깨·모공을 강조하는 대신 <code>clean luminous skin</code> + <code>fine natural texture</code>. 다만 <code>no beauty filter</code>·<code>no digital gloss</code>는 반드시 남긴다. 이 두 문장이 빠지면 햇살 하이라이트가 플라스틱 광택이 된다.</li>
+          <li><b>그림자는 벽돌 반사광으로</b> — 오른쪽 얼굴을 플래시로 채우면 오후가 사라진다. 벽돌 벽의 난반사와 바닥 반사만으로 턱선을 살린다.</li>
+          <li><b>소품은 하나</b> — 손은 난간에 얹은 한 손만 보인다. 손이 두 개 겹치거나 가방 스트랩까지 들어오면 손가락이 뭉개지니 보정하지 말고 다시 뽑는다.</li>
+          <li><b>9:16 · 941×1672</b> — 릴스·숏폼·인스타 세로 규격에 그대로 맞는다.</li>
+        </ol>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <span>Prompt Archive · PRM-006</span>
+    <span><a href="./guides.html#guide-05">GUIDE 05 헤어·표정·시선으로</a> · 2026.11.28 등록</span>
+  </footer>
+</div>
+
+<!-- 라이트박스 -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="이미지 크게 보기">
+  <button class="lb-btn lb-close" type="button" id="lbClose" aria-label="닫기">✕</button>
+  <div class="lb-imgwrap"><img id="lbImage" src="" alt=""></div>
+  <div class="lb-bar">
+    <span class="lb-cap" id="lbCap"></span>
+    <div class="lb-nav">
+      <a id="lbOpen" href="#" target="_blank" rel="noopener">원본 열기</a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var useLocal = document.documentElement.getAttribute('data-img-local') === 'true';
+
+  var heroImage = document.getElementById('heroImage');
+  var heroLink  = document.getElementById('heroLink');
+  var heroCap   = document.getElementById('heroCaption');
+
+  /* ── 라이트박스 ── */
+  var lb      = document.getElementById('lightbox');
+  var lbImage = document.getElementById('lbImage');
+  var lbCap   = document.getElementById('lbCap');
+  var lbOpen  = document.getElementById('lbOpen');
+  var lbClose = document.getElementById('lbClose');
+
+  function openLb() {
+    lbImage.src = (useLocal && heroLink.dataset.local) ? heroLink.dataset.local : heroImage.src;
+    lbImage.alt = heroImage.alt || '';
+    lbCap.textContent = heroCap ? heroCap.textContent : '';
+    lbOpen.href = lbImage.src;
+    lb.hidden = false;
+    document.body.style.overflow = 'hidden';
+    lbClose.focus();
+  }
+  function closeLb() {
+    lb.hidden = true;
+    lbImage.src = '';
+    document.body.style.overflow = '';
+  }
+
+  heroLink.addEventListener('click', function (e) { e.preventDefault(); openLb(); });
+  lbClose.addEventListener('click', closeLb);
+  lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function (e) { if (!lb.hidden && e.key === 'Escape') closeLb(); });
+
+  /* ── 복사 버튼 ── */
+  document.querySelectorAll('[data-copy]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var el = document.getElementById(btn.getAttribute('data-copy'));
+      if (!el) return;
+      var text = (el.innerText || el.textContent || '').trim();
+      var label = btn.textContent;
+      var done = function () {
+        btn.textContent = '복사됨 ✓';
+        btn.classList.add('is-done');
+        setTimeout(function () { btn.textContent = label; btn.classList.remove('is-done'); }, 1500);
+      };
+      var fallback = function () {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch (err) { alert('복사가 막혔습니다. 프롬프트를 직접 선택해 복사해 주세요.'); }
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(done).catch(fallback);
+      } else {
+        fallback();
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
