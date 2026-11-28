@@ -69,6 +69,31 @@
   }
   .hero-cap b{font-weight:600; color:var(--ink)}
 
+  /* ── 컷 전환 갤러리 (원본 + 비교 컷) ─────────────── */
+  .gallery-head{
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    margin:24px 0 11px; padding-bottom:8px; border-bottom:1px solid var(--line);
+  }
+  .gallery-head .count{font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-faint)}
+  .thumbs{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; margin:0; padding:0; list-style:none}
+  .thumbs .thumb{
+    position:relative; display:block; width:100%; padding:0; border:1px solid var(--line);
+    background:#ece9e2; border-radius:var(--radius); overflow:hidden; cursor:pointer;
+    aspect-ratio:9/16; transition:border-color .2s, box-shadow .2s;
+  }
+  .thumbs .thumb img{width:100%; height:100%; object-fit:cover}
+  .thumbs .thumb:hover{border-color:var(--line-strong)}
+  .thumbs .thumb.is-active{border-color:var(--ink); box-shadow:0 0 0 1px var(--ink)}
+  .thumb-no{
+    position:absolute; left:7px; top:7px; background:rgba(255,254,251,.92); color:var(--ink);
+    font-size:10.5px; font-weight:700; letter-spacing:.06em; padding:2px 6px; border-radius:2px;
+  }
+  .thumb-name{
+    position:absolute; left:0; right:0; bottom:0; padding:16px 8px 6px;
+    background:linear-gradient(to top, rgba(20,20,22,.72), rgba(20,20,22,0));
+    color:#fff; font-size:11.5px; text-align:left; line-height:1.3;
+  }
+
   .label{
     margin:0; font-size:11px; letter-spacing:.22em; text-transform:uppercase;
     font-weight:700; color:var(--accent);
@@ -204,6 +229,7 @@
 
   @media (max-width:900px){
     .layout{grid-template-columns:1fr; gap:30px}
+    .thumbs{grid-template-columns:repeat(2,minmax(0,1fr)); max-width:520px}
     h1{font-size:26px}
   }
   @media (max-width:520px){
@@ -259,6 +285,34 @@
         </figcaption>
       </figure>
 
+      <div class="gallery-head">
+        <p class="label">비교 컷 · ChatGPT</p>
+        <span class="count">원본 1 + 비교 1</span>
+      </div>
+
+      <ul class="thumbs" id="thumbs">
+        <li>
+          <button class="thumb is-active" type="button"
+                  data-local="./images/20261129_아침_오피스_크림골드버튼투피스.png"
+                  data-label="대표 컷 · 아라 생성 · 출근길 도심 보도"
+                  data-alt="서울 업무지구 아침 보도, 크림 베이지 노카라 골드버튼 자켓과 H라인 미디스커트 출근룩 대표 컷">
+            <img src="./images/thumbs/20261129_아침_오피스_크림골드버튼투피스_480.jpg" alt="" loading="lazy">
+            <span class="thumb-no">원본</span>
+            <span class="thumb-name">아라 생성</span>
+          </button>
+        </li>
+        <li>
+          <button class="thumb" type="button"
+                  data-local="./images/20261129_아침_오피스_크림골드버튼투피스_chatgpt.jpg"
+                  data-label="비교 컷 · ChatGPT · 시스루뱅"
+                  data-alt="같은 프롬프트를 ChatGPT로 뽑은 비교 컷 — 20대 초반 동안, 시스루뱅, 상체 볼륨 실루엣이 더 강조된 결과">
+            <img src="./images/thumbs/20261129_아침_오피스_크림골드버튼투피스_chatgpt_480.jpg" alt="" loading="lazy">
+            <span class="thumb-no">비교</span>
+            <span class="thumb-name">ChatGPT</span>
+          </button>
+        </li>
+      </ul>
+
       <div class="light-card">
         <p class="label" style="margin-bottom:8px">Light Note</p>
         <p><b>해</b> 해 뜬 직후 낮은 겨울 해 · 건물 뒤 왼쪽 · 헤어에 얇은 림</p>
@@ -266,7 +320,7 @@
         <p><b>캐미솔</b> 검정 실크의 은은한 광이 목선 아래 한 줄</p>
       </div>
 
-      <p class="visual-note">이미지를 누르면 원본 크기로 볼 수 있습니다.</p>
+      <p class="visual-note">썸네일을 누르면 위 이미지가 바뀌고, 큰 이미지를 누르면 원본 크기로 볼 수 있습니다.</p>
     </section>
 
     <!-- ─────────── 우: 정보 + 프롬프트 + 가이드 ─────────── -->
@@ -293,7 +347,7 @@
       <div class="specs">
         <dl>
           <dt>비율</dt><dd>9:16 세로 · 941 × 1672 px</dd>
-          <dt>구성</dt><dd>대표 1컷 (무릎 위 3/4, 걸어오는 스탠딩)</dd>
+          <dt>구성</dt><dd>대표 1컷 + 비교 컷 1 (ChatGPT) · 무릎 위 3/4, 걸어오는 스탠딩</dd>
           <dt>촬영</dt><dd>iPhone 26mm 상당 · f/1.8 · ISO 200 · 해 뜬 직후 낮은 겨울 해</dd>
           <dt>문법</dt><dd>자연어 서술형 · 영문 단일 문단 + 한글 수정용 템플릿</dd>
           <dt>연령대</dt><dd>20대 후반~30대 인상 · 프롬프트 22세</dd>
@@ -305,6 +359,29 @@
           정장지는 <code>matte</code>로 고정하고 광은 안감 실크에만, 자켓은 열어서 허리 대비를 남깁니다. 소재 사전과 3D 탈출 체크리스트를 함께 볼 수 있습니다.</p>
         <a class="go-link" href="./guides.html#guide-06">GUIDE 06 · 소재·슬림 핏 →</a>
       </div>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Comparison Cut · ChatGPT</p>
+            <h2>같은 프롬프트, 다른 도구 — 비교 컷</h2>
+            <p class="sub">위 프롬프트 원문을 ChatGPT에 그대로 넣어 뽑은 결과입니다 · 왼쪽 갤러리의 두 번째 썸네일</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="vtable">
+            <caption>원본 컷 ↔ 비교 컷 · 무엇이 같고 무엇이 달라졌나</caption>
+            <thead><tr><th>보는 지점</th><th>원본 · 아라 생성</th><th>비교 컷 · ChatGPT</th></tr></thead>
+            <tbody>
+              <tr><th>인상 · 헤어</th><td>사이드 파트 긴 웨이브, 20대 후반~30대의 차분한 인상</td><td>시스루뱅 앞머리에 20대 초반 동안 인상, 몸쪽으로 흐르는 웨이브가 더 굵게</td></tr>
+              <tr><th>실루엣</th><td>노카라 자켓을 열어 얇은 라펠 선으로 허리를 남기고, 검정 캐미솔 V 목선은 단정하게</td><td>캐미솔 V 목선이 더 깊어 상체 볼륨이 크게 읽히고, 스커트가 골반에 붙어 허리↔골반 대비가 더 강조</td></tr>
+              <tr><th>소재 표면</th><td>무광 정장지의 마른 결만 살리고, 광은 검정 실크 캐미솔과 골드 버튼에만</td><td>정장지에도 은은한 광택이 돌고, 검정 캐미솔이 더 매끈하게 번들 — 무광 고정이 약해진 결과</td></tr>
+              <tr><th>빛 · 질감</th><td>해 뜬 직후 낮은 해를 왼쪽 뒤에서, 보도에 길게 누운 그림자와 센서 노이즈</td><td>같은 방향의 낮은 해지만 화보 보정 톤 — 피부가 매끈하고 건물·배경이 더 또렷하게 남음</td></tr>
+              <tr><th>읽는 법</th><td>GUIDE 06의 무광·슬림 핏 기준값이 그대로 나온 기준 컷</td><td>같은 프롬프트에서 나이 인상·V 목선·광택이 어디까지 흔들리는지 보여 주는 대조 컷</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
 
       <section class="block">
         <div class="block-head">
@@ -458,6 +535,8 @@ No CGI, no 3D render, no digital painting, no plastic skin, no beauty filter, no
   <div class="lb-bar">
     <span class="lb-cap" id="lbCap"></span>
     <div class="lb-nav">
+      <button class="lb-btn" type="button" id="lbPrev" aria-label="이전">‹</button>
+      <button class="lb-btn" type="button" id="lbNext" aria-label="다음">›</button>
       <a id="lbOpen" href="#" target="_blank" rel="noopener">원본 열기</a>
     </div>
   </div>
@@ -472,19 +551,39 @@ No CGI, no 3D render, no digital painting, no plastic skin, no beauty filter, no
   var heroImage = document.getElementById('heroImage');
   var heroLink  = document.getElementById('heroLink');
   var heroCap   = document.getElementById('heroCaption');
+  var thumbs    = Array.prototype.slice.call(document.querySelectorAll('.thumb'));
+  var activeIdx = 0;
+
+  function setHero(btn, idx) {
+    if (!btn) return;
+    activeIdx = idx;
+    thumbs.forEach(function (t, i) { t.classList.toggle('is-active', i === idx); });
+    heroImage.src = btn.dataset.local;
+    heroImage.alt = btn.dataset.alt || '';
+    heroLink.href = btn.dataset.local;
+    heroCap.innerHTML = '<b>' + (btn.dataset.label || '') + '</b>';
+  }
+
+  thumbs.forEach(function (btn, i) {
+    btn.addEventListener('click', function () { setHero(btn, i); });
+  });
 
   /* ── 라이트박스 ── */
   var lb      = document.getElementById('lightbox');
   var lbImage = document.getElementById('lbImage');
   var lbCap   = document.getElementById('lbCap');
   var lbOpen  = document.getElementById('lbOpen');
+  var lbPrev  = document.getElementById('lbPrev');
+  var lbNext  = document.getElementById('lbNext');
   var lbClose = document.getElementById('lbClose');
 
-  function openLb() {
-    lbImage.src = (useLocal && heroLink.dataset.local) ? heroLink.dataset.local : heroImage.src;
-    lbImage.alt = heroImage.alt || '';
-    lbCap.textContent = heroCap ? heroCap.textContent : '';
-    lbOpen.href = lbImage.src;
+  function openLb(idx) {
+    var btn = thumbs[idx];
+    if (!btn) return;
+    lbImage.src = btn.dataset.local;
+    lbImage.alt = btn.dataset.alt || '';
+    lbCap.textContent = btn.dataset.label || '';
+    lbOpen.href = btn.dataset.local;
     lb.hidden = false;
     document.body.style.overflow = 'hidden';
     lbClose.focus();
@@ -494,11 +593,23 @@ No CGI, no 3D render, no digital painting, no plastic skin, no beauty filter, no
     lbImage.src = '';
     document.body.style.overflow = '';
   }
+  function step(d) {
+    var n = (activeIdx + d + thumbs.length) % thumbs.length;
+    setHero(thumbs[n], n);
+    openLb(n);
+  }
 
-  heroLink.addEventListener('click', function (e) { e.preventDefault(); openLb(); });
+  heroLink.addEventListener('click', function (e) { e.preventDefault(); openLb(activeIdx); });
   lbClose.addEventListener('click', closeLb);
+  lbPrev.addEventListener('click', function () { step(-1); });
+  lbNext.addEventListener('click', function () { step(1); });
   lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
-  document.addEventListener('keydown', function (e) { if (!lb.hidden && e.key === 'Escape') closeLb(); });
+  document.addEventListener('keydown', function (e) {
+    if (lb.hidden) return;
+    if (e.key === 'Escape') closeLb();
+    if (e.key === 'ArrowLeft') step(-1);
+    if (e.key === 'ArrowRight') step(1);
+  });
 
   /* ── 복사 버튼 ── */
   document.querySelectorAll('[data-copy]').forEach(function (btn) {
