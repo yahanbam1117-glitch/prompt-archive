@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>팁 · 가이드 · 실사 인물 프롬프트 · 헤어·표정·시선 키워드 · 조명과 역광 · 페이스 락 · 영상 연출</title>
-<meta name="description" content="AI 실사 인물 프롬프트의 카메라·렌즈 기준, 시간대별 자연광과 골든아워 역광 세팅, 이미지에서 영상(릴스)으로 넘어갈 때 AI 티를 걷어내는 5단계 연출법, 같은 얼굴로 시리즈를 뽑는 페이스 락, 헤어·표정·시선 키워드 사전과 안전 필터 대응 프롬프트 치환까지. 핵심 프롬프트는 원클릭 복사.">
+<title>팁 · 가이드 · 실사 인물 프롬프트 · 의상 소재·슬림 핏 · 헤어·표정·시선 · 조명과 역광 · 페이스 락 · 영상 연출</title>
+<meta name="description" content="AI 실사 인물 프롬프트의 카메라·렌즈 기준, 시간대별 자연광과 골든아워 역광 세팅, 이미지에서 영상(릴스)으로 넘어갈 때 AI 티를 걷어내는 5단계 연출법, 같은 얼굴로 시리즈를 뽑는 페이스 락, 헤어·표정·시선 키워드 사전, 골지·실크 새틴·데님·가죽 소재 키워드와 슬림 핏 실루엣, 3D AI 렌더링 느낌을 지우는 아이폰 폰카 생활 스냅 문장까지. 핵심 프롬프트는 원클릭 복사.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f7f5f1'/%3E%3Ctext x='50' y='68' font-size='54' font-family='Helvetica,Arial' font-weight='bold' text-anchor='middle' fill='%23a4551f'%3EP%3C/text%3E%3C/svg%3E">
 <style>
   :root{
@@ -229,12 +229,12 @@
     <div>
       <p class="eyebrow">Field Notes for Realistic AI People</p>
       <h1>팁 · 가이드</h1>
-      <p class="lede">실사 인물 프롬프트를 만드는 기준, 그 이미지를 영상·릴스로 넘길 때 AI 티를 걷어내는 연출법, 시간대별 자연광·골든아워 역광 세팅, 같은 얼굴로 시리즈를 뽑는 페이스 락과 안전 필터 대응법, 그리고 헤어·표정·시선을 키워드로 정리하는 법까지 다섯 편. 표와 문장, 검증된 영문 프롬프트를 그대로 복사해 쓸 수 있게 정리했습니다.</p>
+      <p class="lede">실사 인물 프롬프트를 만드는 기준, 그 이미지를 영상·릴스로 넘길 때 AI 티를 걷어내는 연출법, 시간대별 자연광·골든아워 역광 세팅, 같은 얼굴로 시리즈를 뽑는 페이스 락과 안전 필터 대응법, 헤어·표정·시선을 키워드로 정리하는 법, 그리고 옷의 소재와 슬림 핏을 살리면서 3D AI 렌더링 느낌을 걷어내는 법까지 여섯 편. 표와 문장, 검증된 영문 프롬프트를 그대로 복사해 쓸 수 있게 정리했습니다.</p>
     </div>
     <div class="stats">
-      <div class="stat"><b>5</b><span>Guides</span></div>
-      <div class="stat"><b>40</b><span>Chapters</span></div>
-      <div class="stat"><b>29</b><span>Copy blocks</span></div>
+      <div class="stat"><b>6</b><span>Guides</span></div>
+      <div class="stat"><b>48</b><span>Chapters</span></div>
+      <div class="stat"><b>37</b><span>Copy blocks</span></div>
     </div>
   </section>
 
@@ -246,8 +246,9 @@
       <button class="chip" type="button" data-cat="g03">GUIDE 03 · 페이스 락</button>
       <button class="chip" type="button" data-cat="g04">GUIDE 04 · 조명·역광</button>
       <button class="chip" type="button" data-cat="g05">GUIDE 05 · 헤어·표정·시선</button>
+      <button class="chip" type="button" data-cat="g06">GUIDE 06 · 소재·슬림 핏</button>
     </div>
-    <span class="count">2026.11.28 정리</span>
+    <span class="count">2026.11.29 정리</span>
   </div>
 
   <main>
@@ -1462,11 +1463,344 @@ Not a passport photo, not a stiff pose, not a doll face, no beauty filter, no di
     </article>
   </section>
 
+  <!-- ══════════════════════════ GUIDE 06 ══════════════════════════ -->
+  <section class="guide" id="guide-06" data-guide="g06">
+    <div class="guide-head">
+      <p class="guide-label"><i></i>Guide 06</p>
+      <h2>의상 소재 · 실루엣 핏 &amp; 3D AI 필체 탈출 실전 가이드</h2>
+      <p class="guide-sub">얼굴과 빛을 잡아도 옷이 비닐처럼 번들거리거나 몸이 판자처럼 나오는 이유는, 소재와 핏을 “니트”, “오버핏” 한 단어로 뭉개서입니다. 골지·실크 새틴·데님·가죽의 결을 키워드로 갈라 적고, 허리와 상체 대비를 살리는 슬림 핏 문장을 세운 뒤, 마지막에 아이폰 폰카 생활 스냅 문장으로 인조 광택과 3D 렌더링 느낌을 걷어냅니다.</p>
+      <ul class="guide-toc">
+        <li><a href="#g06-1"><b>01</b>소재 → 재단 → 핏</a></li>
+        <li><a href="#g06-2"><b>02</b>소재 키워드</a></li>
+        <li><a href="#g06-3"><b>03</b>슬림 핏·실루엣</a></li>
+        <li><a href="#g06-4"><b>04</b>3D AI 필체 탈출</a></li>
+        <li><a href="#g06-5"><b>05</b>아이폰 폰카 블록</a></li>
+        <li><a href="#g06-6"><b>06</b>소재별 빛 반응</a></li>
+        <li><a href="#g06-7"><b>07</b>붙이는 순서</a></li>
+        <li><a href="#g06-8"><b>08</b>체크리스트</a></li>
+      </ul>
+    </div>
+
+    <article class="chapter" id="g06-1">
+      <div class="chapter-no">01</div>
+      <div>
+        <h3>옷은 ‘종류’가 아니라 ‘소재 → 재단 → 핏’ 세 줄로 적는다</h3>
+        <p>“흰 셔츠”, “검은 니트”는 옷의 이름일 뿐 프롬프트가 아닙니다. 이름만 주면 모델은 가장 평균적인 값 — 매끈한 합성섬유, 몸에 딱 붙는 정핏, 은은한 플라스틱 광택 — 으로 빈칸을 채웁니다. 그래서 같은 니트를 입혀도 컷마다 두께가 달라지고, 옷이 몸 위에서 살아 움직이지 않습니다.</p>
+        <p>옷은 <strong>소재(결·두께·광택) → 재단(라인·이음새·길이) → 핏(어디에 붙고 어디가 뜨는지)</strong> 세 줄로 나눠 적습니다. 세 줄이면 옷이 한 덩어리로 뭉개지지 않고, 빛이 어디에 앉을지까지 정해집니다.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>칸</th><th>정하는 것</th><th>비워 두면 생기는 일</th></tr></thead>
+            <tbody>
+              <tr><th>소재</th><td>결의 방향과 굵기 · 두께 · 광택의 종류</td><td>옷 표면이 매끈한 합성섬유가 되고, 하이라이트가 유리처럼 번진다</td></tr>
+              <tr><th>재단</th><td>어깨선 · 허리선 · 밑단 길이 · 이음새와 단추</td><td>컷마다 소매와 밑단이 오르내리고, 옷이 몸에 얹혀 있지 않는다</td></tr>
+              <tr><th>핏</th><td>어디에 붙고 어디가 뜨는지, 주름이 어디에 모이는지</td><td>몸이 판자처럼 평평해지거나, 반대로 옷이 몸을 다 덮어 체형이 사라진다</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px">세 칸은 각각 한 줄이면 충분합니다. <strong>재질 형용사를 세 개 이상 쌓지 않습니다.</strong> “부드럽고 도톰하고 은은하게 광택나는”처럼 겹치면 모델이 셋 중 하나만 고르거나, 셋을 섞어 어중간한 표면을 만듭니다.</p>
+        <div class="note"><b>순서가 중요한 이유</b> — 소재가 정해져야 빛이 어디에 붙는지(06장), 핏이 정해져야 체형이 어떻게 읽히는지(03장)가 정해집니다. 소재를 나중에 바꾸면 하이라이트와 그림자 문장을 처음부터 다시 손봐야 합니다.</div>
+      </div>
+    </article>
+
+    <article class="chapter" id="g06-2">
+      <div class="chapter-no">02</div>
+      <div>
+        <h3>소재는 ‘결 → 두께 → 광택’ 세 단어로 쪼갠다</h3>
+        <p>같은 검은색이라도 골지 니트와 실크 새틴과 가죽은 빛을 전혀 다르게 받습니다. 소재 이름만 쓰면 그 차이가 사라지므로, <strong>결(표면의 방향) · 두께(빛이 스미는 정도) · 광택(하이라이트의 모양)</strong>을 한 줄에 붙입니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>소재별 키워드</caption>
+            <thead><tr><th>소재</th><th>영문 키워드</th><th>화면에서</th></tr></thead>
+            <tbody>
+              <tr><th>골지 니트</th><td><code>fine-gauge ribbed knit, vertical ribs</code></td><td>세로 골이 몸을 따라 늘어나고 골 사이에 가는 그림자가 진다. 가장 안정적인 슬림 핏</td></tr>
+              <tr><th>꽈배기 니트</th><td><code>cable knit, raised braided cables</code></td><td>도톰한 땋은 결이 볼륨을 만들고 골 사이 그림자가 깊다</td></tr>
+              <tr><th>실크 새틴</th><td><code>silk charmeuse, fluid bias drape</code></td><td>접힌 마루에 길고 부드러운 하이라이트 띠가 흐르고, 골 사이는 어둡다</td></tr>
+              <tr><th>데님</th><td><code>matte cotton denim, faint diagonal twill</code></td><td>광택 없이 사선 결이 보이고, 이음새와 힙에 뻣뻣한 주름이 선다</td></tr>
+              <tr><th>가죽</th><td><code>soft lambskin leather, fine pebbled grain</code></td><td>좁은 띠 모양의 부드러운 광, 팔꿈치에 자연스러운 잔주름</td></tr>
+              <tr><th>린넨</th><td><code>slubby linen weave, soft irregular wrinkles</code></td><td>굵고 불규칙한 실, 각이 살짝 진 자연스러운 구김</td></tr>
+              <tr><th>코튼 셔츠</th><td><code>crisp cotton poplin, small sharp folds</code></td><td>단단하고 얇은 주름, 소매와 옆선이 각지게 선다</td></tr>
+              <tr><th>시폰</th><td><code>sheer chiffon, doubled layers</code></td><td>비치는 두 겹, 겹친 부분만 진해지고 가장자리가 떠 보인다</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption>광택 등급 — 이 한 단어가 3D 느낌을 만든다</caption>
+            <thead><tr><th>쓰면 안 되는 단어</th><th>대신 쓰는 단어</th><th>결과</th></tr></thead>
+            <tbody>
+              <tr><td><code>shiny</code> · <code>glossy</code> · <code>reflective</code> · <code>shimmering</code></td><td><code>soft sheen</code> · <code>low-lustre</code> · <code>matte</code> · <code>subtle highlight</code></td><td>하이라이트가 넓게 번지지 않고 천의 결을 따라 가늘게 앉는다</td></tr>
+              <tr><td><code>metallic</code> · <code>chrome</code> · <code>patent</code></td><td><code>worn-in</code> · <code>soft lambskin</code> · <code>fine grain</code></td><td>가죽이 비닐이나 금속이 아니라 오래 입은 옷처럼 보인다</td></tr>
+              <tr><td><code>vibrant colors</code> · <code>color graded</code></td><td><code>natural colour</code> · <code>muted film tones</code></td><td>형광처럼 쨍한 색이 빠지고 피부·천의 색이 붙는다</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px">가장 많이 나오는 실패는 <strong><code>shiny</code> 한 단어</strong>입니다. 가죽 재킷에 “광택 나는”을 붙이면 유광 패션 소재가 되고, 실크 스커트에 붙이면 비닐이 됩니다. 광택은 감이 아니라 <strong>“빛을 받는 방식”</strong>으로 적습니다 — <code>catches the window light in a thin soft line</code>.</p>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>소재 블록 · 국문</p>
+            <button class="btn" type="button" data-copy="sn-g06-fabric-kr">복사</button>
+          </div>
+          <pre id="sn-g06-fabric-kr">[소재]
+검정 소프트 램스킨 레더 크롭 재킷 — 표면에 잔알갱이 같은 가죽 결이 살아 있고, 팔꿈치에 자연스러운 잔주름이 잡혀 있다. 창빛이 닿는 곳에만 가는 띠 모양의 부드러운 광이 앉고, 나머지는 무광이다.
+아이보리 실크 샤르뫼즈 바이어스 미디 스커트 — 접힌 마루를 따라 길고 부드러운 하이라이트가 흐르고, 골 사이는 어둡게 떨어진다. 천이 뻣뻣하지 않고 중력에 따라 아래로 흐른다.
+안에 받쳐 입은 검정 잔골지 터틀넥 — 세로 골이 촘촘하고 골 사이에 가는 그림자가 진다. 두껍지 않고 몸의 선을 따라간다.
+광택 나는 가죽 아님, 비닐 같은 새틴 아님, 매끈한 합성섬유 아님.</pre>
+        </div>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>소재 블록 · 영문</p>
+            <button class="btn" type="button" data-copy="sn-g06-fabric-en">복사</button>
+          </div>
+          <pre id="sn-g06-fabric-en">[FABRIC]
+Black soft lambskin leather cropped biker jacket with fine pebbled grain and natural creases at the elbows, a soft low-lustre sheen in a thin line where the window light touches the sleeve and matte everywhere else.
+Ivory silk charmeuse midi skirt cut on the bias, a long soft highlight running down each fold and deep shadow between them, the fabric falling under gravity rather than standing away from the body.
+Underneath, a fitted black fine-gauge ribbed turtleneck, dense vertical ribs with faint shadow between them, thin and following the line of the torso.
+No glossy leather, no patent shine, no plastic satin, no synthetic sheen.</pre>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="g06-3">
+      <div class="chapter-no">03</div>
+      <div>
+        <h3>오버핏 대신 ‘허리와 상체 대비’를 문장으로 세운다</h3>
+        <p><code>oversized</code>는 생각보다 위험한 단어입니다. 모델은 오버핏을 <strong>어깨를 넓히고 허리를 지우는 옷</strong>으로 해석합니다. 브랜드 룩북의 오버핏도 실제로는 어깨선이 살아 있고 허리가 어딘가에 표시되어 있는데, 그 표시를 프롬프트에 적지 않으면 체형이 판자처럼 나옵니다.</p>
+        <p>그래서 오버핏이 필요한 컷에서도 <strong>몸의 기준선 세 개(어깨·허리·힙)</strong>를 먼저 적고, 옷이 그 선에 어떻게 붙는지를 뒤에 붙입니다. 옷은 그다음입니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>핏 키워드 — 위에서 아래로 붙이면 실루엣이 남는다</caption>
+            <thead><tr><th>영문 키워드</th><th>뜻</th><th>화면에서</th></tr></thead>
+            <tbody>
+              <tr><td><code>body-skimming</code> · <code>fitted</code></td><td>몸에 붙되 조이지 않음</td><td>옆선이 몸의 곡선을 따라가고 겨드랑이에 천이 남지 않는다</td></tr>
+              <tr><td><code>slim-fit, following the line of her body</code></td><td>슬림 핏이 몸의 선을 따라감</td><td>허리에서 천이 살짝 들어가고 힙에서 다시 나온다</td></tr>
+              <tr><td><code>narrow waist</code> · <code>the small of her waist</code></td><td>잘록한 허리, 허리 안쪽 곡선</td><td>허리와 골반의 대비가 생긴다 — 이 문장이 없으면 체형이 평평해진다</td></tr>
+              <tr><td><code>high-waist</code> · <code>tucked into the waistband</code></td><td>허리선을 올리고 안에 넣기</td><td>다리 길이가 길어 보이고 상·하체 비율이 정리된다</td></tr>
+              <tr><td><code>cropped at the waist</code> · <code>hem at the waist</code></td><td>밑단이 허리에 오는 크롭</td><td>재킷이 허리를 가리지 않아 상체 볼륨과 허리선이 같이 산다</td></tr>
+              <tr><td><code>worn open</code> · <code>open front</code></td><td>앞여밈을 열어 입음</td><td>안쪽 옷의 세로선이 보여 몸이 두 겹으로 읽힌다</td></tr>
+              <tr><td><code>naturally curving feminine silhouette</code></td><td>자연스럽게 굽는 여성스러운 실루엣</td><td>어깨 → 허리 → 힙의 곡선이 한 번에 잡힌다</td></tr>
+              <tr><td><code>weight on one leg</code> · <code>one hip lifted</code></td><td>한쪽 다리에 체중, 골반이 올라감</td><td>정면으로 서 있어도 허리선이 기울어 살아난다</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px">문장은 <strong>① 기준선(어깨·허리·힙) ② 옷이 붙는 곳 ③ 뜨는 곳 ④ 소재가 그 선을 따라가는 방식</strong> 순서로 씁니다. “키가 크고 마른” 같은 신체 사이즈는 거의 반영되지 않고, <code>long legs</code> · <code>narrow waist</code> · <code>natural upper-body volume</code>처럼 <strong>비율</strong>로 적어야 합니다.</p>
+        <div class="note"><b>크롭은 허리를 살리는 도구</b> — 크롭 재킷을 닫아 입으면 허리가 다시 사라집니다. <code>cropped at the waist</code>와 <code>worn open</code>은 한 세트로, 그 사이에 보이는 골지 니트의 세로선이 허리 대비를 만듭니다.</div>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>핏 · 실루엣 블록 · 국문</p>
+            <button class="btn" type="button" data-copy="sn-g06-fit-kr">복사</button>
+          </div>
+          <pre id="sn-g06-fit-kr">[핏 · 실루엣]
+몸은 카메라 쪽으로 3/4, 왼쪽 다리에 체중을 실어 한쪽 골반이 살짝 올라간다.
+어깨선은 자연스럽게 떨어지고, 검정 잔골지 터틀넥은 몸에 붙어 허리 안쪽 곡선이 드러난다. 밑단은 허리선 안으로 넣어 다리 길이가 길어 보인다.
+레더 재킷은 밑단이 허리에 오는 크롭, 앞여밈을 열어 안쪽의 세로선을 보여 준다. 어깨를 넓히지 않고 허리를 가리지 않는다.
+실크 스커트는 힙에서 자연스럽게 떨어져 허리와 골반의 대비를 남긴다.
+어깨 → 잘록한 허리 → 골반으로 이어지는 곡선이 한 번에 읽히고, 상체 볼륨과 허리 대비가 살아 있다.
+오버핏 아님, 통 넓은 옷 아님, 판자 같은 몸 아님.</pre>
+        </div>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>핏 · 실루엣 블록 · 영문</p>
+            <button class="btn" type="button" data-copy="sn-g06-fit-en">복사</button>
+          </div>
+          <pre id="sn-g06-fit-en">[FIT · SILHOUETTE]
+Body three-quarters to the camera, weight on her left leg so one hip lifts.
+Shoulders falling naturally; the fitted black ribbed turtleneck hugs the torso so the small of her waist reads, tucked into the waistband to lengthen the leg line.
+The leather jacket is cropped at the waist and worn open, showing the vertical line of the knit underneath; it does not widen the shoulders and does not cover the waist.
+The silk skirt falls from the hip and keeps the contrast between waist and hip.
+A clear line from shoulder to narrow waist to hip, natural upper-body volume against a slim waist.
+Not oversized, not boxy, not a flat silhouette.</pre>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="g06-4">
+      <div class="chapter-no">04</div>
+      <div>
+        <h3>3D AI 필체는 ‘광택 · 대칭 · 주름 · 초점’ 네 곳에서 새어 나온다</h3>
+        <p>AI 티는 얼굴보다 <strong>표면</strong>에서 먼저 드러납니다. 피부가 유리처럼 번들거리고, 옷 주름이 종이접기처럼 서고, 배경까지 똑같이 선명하고, 좌우가 정확히 대칭이면 사람은 그 사진을 렌더링으로 읽습니다. 네 곳을 하나씩 눌러 주면 같은 프롬프트가 사진처럼 바뀝니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>증상 → 원인 → 처방</caption>
+            <thead><tr><th>증상</th><th>원인</th><th>프롬프트 처방</th></tr></thead>
+            <tbody>
+              <tr><th>피부·옷이 유리처럼 번들</th><td><code>glossy</code> · <code>HDR</code> · 스튜디오 조명이 기본값</td><td><code>matte skin</code> · <code>soft sheen</code> · <code>no digital gloss</code> · <code>no HDR glow</code></td></tr>
+              <tr><th>얼굴·어깨가 정확히 좌우 대칭</th><td>대칭을 깨는 문장이 없음</td><td><code>slight facial asymmetry</code> · <code>one shoulder a little lower</code></td></tr>
+              <tr><th>옷 주름이 조각처럼 서 있음</th><td><code>crisp folds</code> · <code>sharp creases</code> · 과한 디테일 강조</td><td><code>soft natural folds</code> · <code>fabric settling under gravity</code> · <code>creases only at the elbows</code></td></tr>
+              <tr><th>배경까지 전부 선명</th><td>심도 문장이 없어 전체 초점이 됨</td><td><code>shallow depth of field</code> · <code>background falling off softly</code> · <code>mild lens vignette</code></td></tr>
+              <tr><th>손가락·단추·지퍼가 뭉개짐</th><td>손 동작과 장식이 한 화면에 너무 많음</td><td>손은 하나만 쓰고 <code>five correct fingers</code>, 장식은 <code>a thin silver ring</code> 정도로 줄인다</td></tr>
+              <tr><th>색이 형광처럼 쨍함</th><td><code>vibrant colors</code> · <code>color graded</code></td><td><code>natural colour</code> · <code>muted film tones</code> · <code>gently lifted blacks</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px">부정문은 <strong>맨 끝에 몰아 씁니다</strong>. <code>no digital gloss</code>를 문장 중간에 넣으면 그 단어가 오히려 강조되어 광택이 살아납니다. 긍정문으로 표면을 먼저 정하고, 부정문은 마지막 한 줄에 모읍니다.</p>
+        <div class="note"><b>실제 센서 노이즈를 넣는다</b> — <code>real sensor grain in the shadows</code>는 “필름 감성”보다 효과가 큽니다. 균일한 노이즈가 들어가면 매끈한 렌더링 표면이 깨지고, 어두운 부분에 미세한 색 얼룩이 생겨 폰카 사진처럼 읽힙니다.</div>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>3D 탈출 교정 세트 · 영문</p>
+            <button class="btn" type="button" data-copy="sn-g06-anti3d-en">복사</button>
+          </div>
+          <pre id="sn-g06-anti3d-en">[ANTI-3D FIX — paste at the very end of the prompt]
+Matte realistic skin with fine natural texture, no gloss, no wet look.
+Slight facial asymmetry, one shoulder a little lower than the other, clothes sitting unevenly.
+Soft natural folds in every fabric, settling under gravity, creases only where the body bends.
+Shallow depth of field, the background falling off softly beyond two metres, mild lens vignette.
+Real iPhone image quality, subtle sensor grain in the shadows, gently lifted blacks, natural white balance.
+No CGI, no 3D render, no digital painting, no plastic skin, no beauty filter, no digital gloss, no HDR glow, no studio strobe, no perfect symmetry, no text, no logos.</pre>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="g06-5">
+      <div class="chapter-no">05</div>
+      <div>
+        <h3>아이폰 폰카 블록 — 다섯 줄이면 생활 스냅이 된다</h3>
+        <p>최신 모델의 기본값은 <strong>스튜디오 화보</strong>입니다. 조명이 정면에서 오고, 색이 정리되어 있고, 배경이 깨끗합니다. 생활 스냅은 그 반대라서, 카메라·감도·손맛·색·금지를 한 묶음으로 적어 기본값을 밀어내야 합니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>다섯 줄</caption>
+            <thead><tr><th>줄</th><th>문장</th><th>바꾸는 것</th></tr></thead>
+            <tbody>
+              <tr><th>① 기기</th><td><code>Raw candid smartphone photo taken on iPhone, 26mm equivalent, f/1.8</code></td><td>화각이 넓어지고 원근이 생겨 50mm 화보와 다른 생활감이 난다</td></tr>
+              <tr><th>② 감도</th><td><code>ISO 400, real sensor grain in the shadows</code></td><td>어두운 부분에 노이즈가 앉아 매끈한 렌더링이 깨진다</td></tr>
+              <tr><th>③ 손맛</th><td><code>handheld, very slightly off-level, off-centre framing</code></td><td>수평이 1~2도 틀어지고 인물이 중앙에서 벗어난다</td></tr>
+              <tr><th>④ 색</th><td><code>natural white balance, gently lifted blacks, mild vignette</code></td><td>검정이 완전히 죽지 않고 모서리가 살짝 어두워진다</td></tr>
+              <tr><th>⑤ 금지</th><td><code>no flash, no ring light, no studio strobe, no HDR</code></td><td>정면 광과 인위적인 명암 정리가 빠진다</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px">주의할 점은 <strong>폰카라 쓰고 조명은 스튜디오로 두는 모순</strong>입니다. <code>iPhone</code>과 <code>softbox</code>가 한 프롬프트에 있으면 모델은 둘 중 하나만 따르고, 보통은 스튜디오 쪽을 따릅니다. 폰카 문장을 넣었으면 빛은 반드시 창·램프·흐린 날 같은 <strong>생활광</strong>으로 적습니다(GUIDE 04).</p>
+        <div class="table-wrap">
+          <table>
+            <caption>같은 장면, 두 문장</caption>
+            <thead><tr><th>칸</th><th>화보 문장</th><th>폰카 문장</th></tr></thead>
+            <tbody>
+              <tr><th>조명</th><td><code>studio softbox at 45 degrees, fill light on the right</code></td><td><code>one large window on the left, soft falloff on the right cheek</code></td></tr>
+              <tr><th>색</th><td><code>clean white balance, vibrant colour</code></td><td><code>natural white balance, muted tones, gently lifted blacks</code></td></tr>
+              <tr><th>구도</th><td><code>centred, symmetrical, eye level</code></td><td><code>slightly off-centre, handheld, a touch of tilt</code></td></tr>
+              <tr><th>피부</th><td><code>flawless skin, even tone</code></td><td><code>natural skin texture, no retouch, faint shine only on the nose</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>아이폰 폰카 블록 · 영문</p>
+            <button class="btn" type="button" data-copy="sn-g06-phone-en">복사</button>
+          </div>
+          <pre id="sn-g06-phone-en">[PHONE SNAP — paste right after the camera line]
+Raw candid smartphone photo taken on iPhone, 26mm equivalent lens at f/1.8, ISO 400, handheld.
+Framed from mid-thigh up, slightly off-centre, the horizon a degree or two off level.
+One large window as the only light; no flash, no ring light, no studio strobe, no second lamp.
+Natural white balance without a colour cast, muted tones, gently lifted blacks, mild lens vignette, real sensor grain in the shadows.
+Unretouched realistic skin and fabric texture, natural shine only on the nose and the cheekbones.
+Not a studio photograph, not a beauty shot, not a retouched editorial.</pre>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="g06-6">
+      <div class="chapter-no">06</div>
+      <div>
+        <h3>소재마다 빛을 받는 자리가 다르다</h3>
+        <p>같은 창빛에서도 골지는 골 사이에 그림자를 만들고, 실크는 접힌 마루에 빛을 모으고, 가죽은 좁은 띠로만 반사합니다. 소재를 바꾸면 <strong>하이라이트가 앉는 자리와 그림자 문장도 같이 바뀝니다.</strong> 이 한 줄을 빠뜨리면 옷은 있는데 빛이 옷을 무시합니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>소재 · 빛 · 한 줄</caption>
+            <thead><tr><th>소재</th><th>빛이 닿으면</th><th>붙이는 문장</th><th>주의</th></tr></thead>
+            <tbody>
+              <tr><th>골지 니트</th><td>골마다 밝고 어두운 세로 줄이 생긴다</td><td><code>vertical ribs casting faint shadows along the torso</code></td><td>그림자를 너무 세게 하면 사선 줄무늬 셔츠처럼 보인다</td></tr>
+              <tr><th>실크 새틴</th><td>접힌 마루에 길고 부드러운 하이라이트 띠</td><td><code>a long soft highlight running down the folds</code></td><td><code>glossy</code>를 붙이면 비닐이 된다</td></tr>
+              <tr><th>데님</th><td>거의 반사하지 않고 이음새만 살짝 밝다</td><td><code>matte twill with faint fading at the seams</code></td><td>역광에서는 결이 사라져 검은 덩어리가 된다</td></tr>
+              <tr><th>가죽</th><td>좁은 띠 모양의 부드러운 광</td><td><code>a thin soft sheen along the sleeve</code></td><td>정면 플래시를 맞으면 플라스틱이 된다</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px">GUIDE 04의 조명 프리셋과 짝지으면 이렇게 됩니다.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>GUIDE 04 프리셋</th><th>잘 맞는 소재</th><th>이유</th></tr></thead>
+            <tbody>
+              <tr><th>A · 아침 창가 확산광</th><td>골지 니트 · 코튼 셔츠 · 린넨</td><td>부드러운 방향광이 결을 살리고 주름이 과해지지 않는다</td></tr>
+              <tr><th>B · 골든아워 역광</th><td>실크 새틴 · 시폰 · 얇은 니트</td><td>뒤에서 오는 빛이 천을 통과해 마루의 하이라이트를 만든다</td></tr>
+              <tr><th>C · 밤 실내 텅스텐</th><td>가죽 · 데님 · 꽈배기 니트</td><td>점광원이 좁은 반사를 만들고 도톰한 결이 그림자로 남는다</td></tr>
+              <tr><th>흐린 날 소프트라이트</th><td>가죽 · 데님 · 실크</td><td>반사가 고르게 퍼져 질감만 남고 광택이 튀지 않는다</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>소재 4종 빛 한 줄 · 영문 (하나만 고르기)</p>
+            <button class="btn" type="button" data-copy="sn-g06-fabriclight-en">복사</button>
+          </div>
+          <pre id="sn-g06-fabriclight-en">[FABRIC LIGHT — paste one line, matching the fabric you chose]
+Ribbed knit: soft window light raking across the torso, vertical ribs casting faint shadows, no specular hotspot.
+Silk charmeuse: a long soft highlight running down the folds, deep shadow between them, no plastic shine.
+Denim: matte twill absorbing the light, only the seams and the faded edges slightly brighter.
+Leather: a thin low-lustre sheen along the sleeve and the shoulder, the rest of the surface matte, creases at the elbow catching a little light.</pre>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="g06-7">
+      <div class="chapter-no">07</div>
+      <div>
+        <h3>붙이는 순서 — 인물 → 소재 → 핏 → 빛 → 폰카</h3>
+        <p>같은 재료라도 순서가 바뀌면 모델이 뒤 문장에 맞춰 앞을 다시 그립니다. 아래 순서를 고정하면 옷과 몸과 빛이 서로를 지우지 않습니다.</p>
+        <ol>
+          <li><strong>인물 고정 블록</strong>(GUIDE 03) — 나이·얼굴형·눈·코·입·피부.</li>
+          <li><strong>헤어 · 표정 · 시선</strong>(GUIDE 05) — 세 칸을 한 줄씩.</li>
+          <li><strong>소재</strong>(02장) — 결 → 두께 → 광택.</li>
+          <li><strong>핏</strong>(03장) — 기준선 → 붙는 곳 → 뜨는 곳.</li>
+          <li><strong>빛</strong>(GUIDE 04 + 06장) — 방향·높이·시간대 + 소재가 빛을 받는 자리.</li>
+          <li><strong>폰카 질감</strong>(05장) — 기기·감도·손맛·색·금지.</li>
+        </ol>
+        <p>3번과 4번 사이에서 가장 많이 틀립니다. 소재를 먼저 적으면 “이 천이 몸을 어떻게 따라가는지”가 뒤 문장에 자연스럽게 얹히지만, 핏을 먼저 적으면 모델이 체형을 먼저 만들고 그 위에 아무 천이나 입힙니다.</p>
+        <div class="note"><b>옷을 바꿀 때 같이 바꿀 세 문장</b> — ① 하이라이트가 앉는 자리 ② 주름이 모이는 곳(팔꿈치·허리·무릎) ③ 천이 몸에서 뜨는 곳. 이 셋을 그대로 두고 옷만 바꾸면 새 옷이 예전 옷의 빛을 받습니다.</div>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>완성 조립 예 · 영문</p>
+            <button class="btn" type="button" data-copy="sn-g06-assemble-en">복사</button>
+          </div>
+          <pre id="sn-g06-assemble-en">[ASSEMBLY — one block each, keep this order]
+1 PERSON  21–23 year old Korean woman, clear photogenic features, clean luminous skin with fine natural texture, no freckles, slight facial asymmetry.
+2 FACE    (one line each from GUIDE 05 — hair, expression, gaze)
+3 FABRIC  (the fabric block — weave, thickness, lustre)
+4 FIT     (the fit block — shoulders, narrow waist, hip contrast)
+5 LIGHT   (GUIDE 04 preset + the fabric's own highlight line)
+6 PHONE   Raw candid smartphone photo taken on iPhone, 26mm at f/1.8, ISO 400, handheld, natural white balance, sensor grain, no flash, no HDR.
+7 TAIL    no CGI, no 3D render, no plastic skin, no digital gloss, no beauty filter, no perfect symmetry, no text, no logos.</pre>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="g06-8">
+      <div class="chapter-no">08</div>
+      <div>
+        <h3>체크리스트</h3>
+        <ul class="checks">
+          <li>소재를 결·두께·광택으로 나눠 적었다</li>
+          <li><code>shiny</code>·<code>glossy</code> 대신 <code>soft sheen</code>·<code>matte</code>를 썼다</li>
+          <li>옷 이름만 쓰고 끝내지 않았다</li>
+          <li>어깨·허리·힙 기준선을 먼저 적었다</li>
+          <li><code>narrow waist</code> 또는 <code>the small of her waist</code>를 넣었다</li>
+          <li>크롭·하이웨이스트·열어 입기 중 하나로 허리를 드러냈다</li>
+          <li><code>oversized</code>를 쓸 때 어깨선과 허리선을 따로 적었다</li>
+          <li>주름은 <code>soft natural folds</code>로 적었다 (<code>crisp</code> 아님)</li>
+          <li>배경 심도 문장을 넣었다</li>
+          <li>부정문은 맨 끝 한 줄에 모았다</li>
+          <li>폰카 문장과 생활광 문장이 서로 모순되지 않는다</li>
+          <li>손은 한 동작만, 장식은 두 개 이하</li>
+          <li>9:16 세로 규격을 지켰다</li>
+        </ul>
+        <div class="note"><b>적용 예</b> — 이 여섯 장을 실제 컷에 넣은 예가 <a href="./20261129_한남동북카페_레더재킷실크스커트.html" style="color:var(--accent);border-bottom:1px solid var(--line-strong);text-decoration:none">PRM-009 · 한남동 북카페 블랙 레더 크롭 재킷 &amp; 아이보리 실크 슬립 스커트</a>입니다. 가죽의 좁은 광과 실크의 긴 하이라이트를 나눠 적고, 크롭 재킷을 열어 허리 대비를 남긴 뒤 아이폰 폰카 문장으로 마감했습니다. 프롬프트 원문과 변수 교체 가이드가 상세 페이지에 있습니다.</div>
+      </div>
+    </article>
+  </section>
+
   </main>
 
   <footer class="foot">
-    <span>Prompt Archive · Guide 01 – 05</span>
-    <span>카메라·렌즈 이름은 결과의 방향을 전달하는 조건입니다 · 2026.11.28 정리 · <a href="./index.html">프롬프트 아카이브로</a></span>
+    <span>Prompt Archive · Guide 01 – 06</span>
+    <span>카메라·렌즈 이름은 결과의 방향을 전달하는 조건입니다 · 2026.11.29 정리 · <a href="./index.html">프롬프트 아카이브로</a></span>
   </footer>
 
 </div>
