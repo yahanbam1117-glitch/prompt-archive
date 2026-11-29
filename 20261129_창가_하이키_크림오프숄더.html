@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="ko" data-img-local="true">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRM-012 · 창가 하이키 · 크림 리브 오프숄더 니트</title>
+<meta name="description" content="흰 시어 커튼 사이로 들어온 큰 확산 창빛, +1~+1.5스톱 하이키. 크림 리브 오프숄더 니트의 50~85mm 근접 크롭 인물 컷. 유백색 하이라이트와 따뜻한 살색 ↔ 차가운 청회색 배경의 색온도 대비를 프롬프트 원문·앞줄 교체 범용 템플릿·핵심 포인트 4가지로 정리했습니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f7f5f1'/%3E%3Ctext x='50' y='68' font-size='54' font-family='Helvetica,Arial' font-weight='bold' text-anchor='middle' fill='%23a4551f'%3EP%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --paper:#f7f5f1;
+    --card:#fffefb;
+    --ink:#191a1c;
+    --ink-soft:#5c5f66;
+    --ink-faint:#8d8f95;
+    --line:#e2ddd4;
+    --line-strong:#cec7bb;
+    --accent:#a4551f;
+    --accent-soft:#f6ece4;
+    --code-bg:#fbf8f3;
+    --radius:4px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Helvetica Neue",Arial,sans-serif;
+    font-size:15px; line-height:1.7; letter-spacing:-.005em;
+    word-break:keep-all; overflow-wrap:anywhere;
+  }
+  img{display:block; max-width:100%}
+  button{font-family:inherit}
+  a{color:inherit}
+
+  .page{max-width:1240px; margin:0 auto; padding:0 clamp(16px,4vw,40px) 72px}
+
+  /* ── 마스트헤드 ─────────────────────────────────── */
+  .masthead{
+    display:flex; align-items:baseline; justify-content:space-between; gap:16px;
+    padding:22px 0 16px; border-bottom:1px solid var(--line-strong);
+    margin-bottom:clamp(24px,4vw,44px); flex-wrap:wrap;
+  }
+  .brand{font-size:12px; letter-spacing:.28em; text-transform:uppercase; font-weight:700; color:var(--ink)}
+  .brand span{color:var(--accent)}
+  .mast-note{font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint)}
+
+  /* ── 2단 레이아웃 ───────────────────────────────── */
+  .layout{display:grid; grid-template-columns:minmax(0,390px) minmax(0,1fr); gap:clamp(26px,4.5vw,60px); align-items:start}
+
+  /* ── 좌: 비주얼 ─────────────────────────────────── */
+  .visual{min-width:0}
+  .hero{margin:0}
+  .hero-frame{
+    position:relative; display:block; width:100%; padding:0; border:1px solid var(--line-strong);
+    background:#ece9e2; border-radius:var(--radius); overflow:hidden; cursor:zoom-in;
+    aspect-ratio:2/3;
+  }
+  .hero-frame img{width:100%; height:100%; object-fit:cover; transition:transform .5s ease}
+  .hero-frame:hover img{transform:scale(1.015)}
+  .hero-frame::after{
+    content:"크게 보기"; position:absolute; right:10px; bottom:10px;
+    background:rgba(25,26,28,.72); color:#fff; font-size:11px; letter-spacing:.04em;
+    padding:4px 9px; border-radius:999px; opacity:0; transition:opacity .25s;
+  }
+  .hero-frame:hover::after{opacity:1}
+  .hero-cap{
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    padding:10px 2px 0; font-size:12.5px; color:var(--ink-soft);
+  }
+  .hero-cap b{font-weight:600; color:var(--ink)}
+
+  .label{
+    margin:0; font-size:11px; letter-spacing:.22em; text-transform:uppercase;
+    font-weight:700; color:var(--accent);
+  }
+  .light-card{
+    margin:24px 0 0; padding:14px 16px; border:1px solid var(--line);
+    background:var(--card); border-radius:var(--radius);
+  }
+  .light-card p{margin:0 0 8px; font-size:12.5px; color:var(--ink-soft); line-height:1.65}
+  .light-card p:last-child{margin:0}
+  .light-card b{color:var(--ink)}
+  .visual-note{margin:12px 0 0; font-size:11.5px; color:var(--ink-faint); line-height:1.5}
+
+  /* ── 우: 본문 ───────────────────────────────────── */
+  .detail{min-width:0}
+  .eyebrow{
+    display:flex; flex-wrap:wrap; align-items:center; gap:9px;
+    margin:0 0 14px; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);
+  }
+  .chip{
+    background:var(--ink); color:#fff; font-size:11px; letter-spacing:.12em;
+    padding:4px 9px; border-radius:2px; font-weight:700;
+  }
+  h1{
+    font-size:clamp(25px,2.6vw,36px); line-height:1.28; letter-spacing:-.03em;
+    margin:0 0 16px; font-weight:700;
+  }
+  .lede{margin:0 0 20px; font-size:15.5px; line-height:1.75; color:var(--ink-soft); font-weight:400}
+
+  .tags{display:flex; flex-wrap:wrap; gap:7px; margin:0 0 22px; padding:0; list-style:none}
+  .tags li{
+    font-size:12px; color:var(--ink-soft); border:1px solid var(--line-strong);
+    padding:3px 10px; border-radius:999px; background:transparent;
+  }
+
+  .specs{margin:0 0 26px; padding:16px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+  .specs dl{margin:0; display:grid; grid-template-columns:88px 1fr; gap:7px 14px; font-size:13.5px}
+  .specs dt{color:var(--ink-faint); font-size:12px; letter-spacing:.06em; text-transform:uppercase; padding-top:3px}
+  .specs dd{margin:0; color:var(--ink)}
+
+  .linkbox{
+    display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;
+    margin:0 0 30px; padding:14px 16px; border:1px solid var(--line-strong);
+    border-left:2px solid var(--accent); background:var(--card); border-radius:var(--radius);
+  }
+  .linkbox p{margin:0; font-size:12.8px; color:var(--ink-soft); line-height:1.6}
+  .linkbox b{display:block; color:var(--ink); font-size:13.5px; margin-bottom:3px; letter-spacing:-.01em}
+  .linkbox a.go-link{
+    font-size:12.5px; color:var(--accent); text-decoration:none; white-space:nowrap;
+    border-bottom:1px solid var(--line-strong); padding-bottom:1px;
+  }
+  .linkbox a.go-link:hover{border-color:var(--accent)}
+
+  .block{margin-bottom:34px}
+  .block-head{
+    display:flex; align-items:flex-start; justify-content:space-between; gap:14px;
+    flex-wrap:wrap; margin-bottom:12px;
+  }
+  .block-head h2{margin:4px 0 0; font-size:17.5px; letter-spacing:-.02em}
+  .block-head .sub{margin:5px 0 0; font-size:12.5px; color:var(--ink-faint); line-height:1.55}
+
+  .btn{
+    appearance:none; border:1px solid var(--ink); background:var(--ink); color:#fff;
+    font-size:12px; font-weight:600; letter-spacing:.02em; padding:7px 13px; border-radius:2px;
+    cursor:pointer; transition:background .18s, color .18s, border-color .18s; white-space:nowrap;
+  }
+  .btn:hover{background:#000}
+  .btn.is-done{background:var(--accent); border-color:var(--accent)}
+  .btn.ghost{background:transparent; color:var(--ink); border-color:var(--line-strong)}
+  .btn.ghost:hover{background:#fff; border-color:var(--ink)}
+
+  .prompt-box{
+    border:1px solid var(--line); border-left:2px solid var(--accent);
+    background:var(--code-bg); border-radius:var(--radius);
+  }
+  .prompt-box pre{
+    margin:0; padding:16px 18px; background:transparent;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
+    font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
+  }
+  .prompt-box pre.tall{max-height:360px; overflow:auto}
+
+  .table-wrap{margin:0; overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
+  .vtable{width:100%; border-collapse:collapse; font-size:12.8px; min-width:560px}
+  .vtable caption{caption-side:top; text-align:left; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint); padding:10px 12px 8px}
+  .vtable th,.vtable td{padding:8px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; line-height:1.6}
+  .vtable thead th{font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint); background:#faf7f2; font-weight:700}
+  .vtable tbody tr:last-child td, .vtable tbody tr:last-child th{border-bottom:none}
+  .vtable tbody th{font-weight:700; color:var(--ink); white-space:nowrap}
+  .vtable code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:11.8px;
+    background:#f1ece3; padding:1px 4px; border-radius:2px;
+  }
+
+  .points{margin:0; padding:0; list-style:none; counter-reset:p}
+  .points li{
+    position:relative; padding:0 0 16px 34px; font-size:14px; line-height:1.75; color:#2c2e33;
+  }
+  .points li::before{
+    counter-increment:p; content:counter(p,decimal-leading-zero);
+    position:absolute; left:0; top:2px; font-size:11px; font-weight:700;
+    letter-spacing:.06em; color:var(--accent);
+  }
+  .points li b{font-weight:700; color:var(--ink)}
+  .points code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12.2px;
+    background:#f1ece3; padding:1px 5px; border-radius:2px;
+  }
+
+  footer{
+    margin-top:52px; padding-top:18px; border-top:1px solid var(--line-strong);
+    display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+    font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint);
+  }
+  footer a{text-decoration:none; border-bottom:1px solid var(--line-strong)}
+  footer a:hover{color:var(--accent); border-color:var(--accent)}
+
+  /* ── 라이트박스 ─────────────────────────────────── */
+  .lightbox{position:fixed; inset:0; z-index:50; background:rgba(14,14,16,.94); display:flex; flex-direction:column; padding:18px}
+  .lightbox[hidden]{display:none}
+  .lb-imgwrap{flex:1; display:flex; align-items:center; justify-content:center; min-height:0}
+  .lightbox img{max-width:100%; max-height:100%; object-fit:contain; border-radius:2px}
+  .lb-bar{display:flex; align-items:center; justify-content:space-between; gap:14px; padding-top:12px; color:#e9e6e0; font-size:12.5px}
+  .lb-bar a{color:#fff; text-decoration:underline; text-underline-offset:3px}
+  .lb-nav{display:flex; align-items:center; gap:8px}
+  .lb-btn{
+    appearance:none; background:transparent; border:1px solid rgba(255,255,255,.4); color:#fff;
+    width:32px; height:32px; border-radius:50%; cursor:pointer; font-size:14px; line-height:1;
+  }
+  .lb-btn:hover{background:rgba(255,255,255,.12)}
+  .lb-close{position:absolute; right:14px; top:12px; z-index:2}
+  .lb-cap{color:#cfcac2}
+
+  @media (max-width:900px){
+    .layout{grid-template-columns:1fr; gap:30px}
+    h1{font-size:26px}
+  }
+  @media (max-width:520px){
+    body{font-size:14.5px}
+    .specs dl{grid-template-columns:74px 1fr}
+    .prompt-box pre{font-size:12px; padding:14px}
+  }
+  @media print{
+    body{background:#fff}
+    .lightbox,.btn{display:none !important}
+    .layout{grid-template-columns:1fr}
+  }
+
+  /* ── 정적 배포용: 상단 목록 복귀 링크 ─────────────── */
+  .brand a{text-decoration:none; color:inherit}
+  .mast-links{display:flex; align-items:center; gap:14px; flex-wrap:wrap}
+  .back-link{font-size:12px; letter-spacing:.06em; color:var(--ink-soft); text-decoration:none; border-bottom:1px solid var(--line-strong); padding-bottom:1px}
+  .back-link:hover{color:var(--accent); border-color:var(--accent)}
+  .mast-nav{display:flex; align-items:center; gap:4px}
+  .mast-nav a{
+    font-size:12px; letter-spacing:.06em; text-decoration:none; color:var(--ink-soft);
+    padding:5px 11px; border-radius:2px; transition:.16s ease;
+  }
+  .mast-nav a:hover{color:var(--accent); background:var(--accent-soft)}
+  .mast-nav a.is-active{background:var(--ink); color:#fff}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="brand"><a href="./index.html">Prompt <span>Archive</span></a></div>
+    <div class="mast-links">
+      <nav class="mast-nav" aria-label="주요 메뉴"><a class="is-active" href="./index.html">프롬프트</a><a href="./guides.html">팁 · 가이드</a></nav>
+      <div class="mast-note">하이키 창가 / 근접 크롭 Collection</div>
+    </div>
+  </header>
+
+  <main class="layout">
+
+    <!-- ─────────── 좌: 대표 이미지 ─────────── -->
+    <section class="visual" aria-label="이미지">
+      <figure class="hero">
+        <a class="hero-frame" id="heroLink" href="./images/20261129_창가_하이키_크림오프숄더.png" target="_blank" rel="noopener"
+           data-local="./images/20261129_창가_하이키_크림오프숄더.png">
+          <img id="heroImage" src="./images/20261129_창가_하이키_크림오프숄더.png"
+               data-local="./images/20261129_창가_하이키_크림오프숄더.png"
+               alt="흰 시어 커튼 사이로 들어온 창빛을 받은 크림 리브 오프숄더 니트 근접 인물 컷">
+        </a>
+        <figcaption class="hero-cap">
+          <span id="heroCaption"><b>대표 컷 · 창가 하이키</b></span>
+          <span>2:3</span>
+        </figcaption>
+      </figure>
+
+      <div class="light-card">
+        <p class="label" style="margin-bottom:8px">Light Note</p>
+        <p><b>주광</b> 앞-오른쪽 흰 시어 커튼을 통과한 큰 확산 자연광 하나 · 눈높이보다 살짝 위</p>
+        <p><b>노출</b> +1~+1.5스톱 하이키 · 창가 쪽 피부는 유백색, 클리핑 직전에서 멈춘다</p>
+        <p><b>대비</b> 피부는 따뜻한 복숭아-아이보리, 배경은 저채도 청회색~틸 — 온도 차이로 얼굴을 띄운다</p>
+      </div>
+
+      <p class="visual-note">이미지를 누르면 원본 크기로 볼 수 있습니다.</p>
+    </section>
+
+    <!-- ─────────── 우: 정보 + 프롬프트 + 가이드 ─────────── -->
+    <section class="detail">
+      <p class="eyebrow">
+        <span class="chip">PRM-012</span>
+        <span>2026.11.29</span>
+        <span>·</span>
+        <span>홈웨어 / 창가 근접</span>
+      </p>
+      <h1>창가 하이키 · 크림 리브 오프숄더 니트</h1>
+      <p class="lede">흰 시어 커튼 사이로 큰 확산광이 쏟아지는 오후. 얼굴 오른쪽 위에서 내려온 빛이 창가 쪽 피부를 유백색으로 밝히고, 반대쪽 볼은 날카로운 그림자 없이 부드럽게 떨어집니다. 크림 리브 오프숄더 니트의 세로 골이 어깨와 쇄골을 따라 읽히고, 한 손은 턱에 살며시 얹혀 있고 다른 팔뚝이 화면 아래 3분의 1을 비스듬히 가로지릅니다. 50~85mm 압축으로 가까이 붙은 근접 크롭, 노출은 +1~+1.5스톱 — 화면이 하얗게 뜨기 직전에서 멈춥니다. 배경은 저채도 청회색, 피부는 따뜻한 복숭아빛. 이 온도 차이가 컷 전체를 만듭니다.</p>
+
+      <ul class="tags">
+        <li>#하이키</li>
+        <li>#창가빛</li>
+        <li>#오프숄더</li>
+        <li>#리브니트</li>
+        <li>#근접크롭</li>
+        <li>#색온도대비</li>
+        <li>#홈웨어</li>
+      </ul>
+
+      <div class="specs">
+        <dl>
+          <dt>비율</dt><dd>2:3 세로 · 1024 × 1536 px</dd>
+          <dt>구성</dt><dd>대표 1컷 · 얼굴~무릎 위 근접 크롭 (정수리·팔·다리 일부 과감히 잘라냄)</dd>
+          <dt>촬영</dt><dd>50–85mm 상당 · 눈높이보다 살짝 위 · 얕은 심도, 눈과 얼굴에 초점</dd>
+          <dt>노출</dt><dd>+1~+1.5 스톱 하이키 · 유백색 하이라이트, 클리핑 직전</dd>
+          <dt>조명</dt><dd>앞-오른쪽 큰 확산 자연광 하나 · 흰 시어 커튼 통과 · 보조광 없음</dd>
+          <dt>문법</dt><dd>자연어 서술형 · 영문 단일 문단 + 앞줄만 교체하는 범용 템플릿</dd>
+          <dt>연령대</dt><dd>20대 초반 인상 · 프롬프트 22세</dd>
+        </dl>
+      </div>
+
+      <div class="linkbox">
+        <p><b>하이키 창가광은 GUIDE 04의 창가 확산광 프리셋에서 출발합니다</b>
+          같은 창 하나로 아침·흐린 날·골든아워를 오가며 노출만 올리고 내리는 법, 그리고 하이키에서 얼굴 윤곽을 잃지 않는 법을 함께 볼 수 있습니다.</p>
+        <a class="go-link" href="./guides.html#guide-04">GUIDE 04 · 시간대별 자연광 →</a>
+      </div>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Final Prompt</p>
+            <h2>사용된 프롬프트 원문</h2>
+            <p class="sub">이 컷을 만든 영문 원문 그대로 · 한 문단, 앞에서부터 인물 → 프레임 → 빛 → 배경 → 질감 순서</p>
+          </div>
+          <button class="btn" type="button" data-copy="prompt-base">프롬프트 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-base">A 22-year-old Korean woman with a clear youthful K-pop idol-like face, sleek long jet-black hair with soft wispy strands, delicate eyelashes, and soft dusty-rose lips, wearing a fitted cream ribbed off-shoulder knit top showing subtle collarbones and natural feminine silhouette. Photorealistic 2:3 vertical close-up portrait, shot from slightly above eye level at an intimate distance with 50-85mm natural compression. Diagonal three-quarter profile facing right, head occupying upper-left to upper-center, one hand gently resting near chin, the other forearm crossing diagonally across the bottom third, knees tucked compactly toward the right with part of crown, arms, and legs boldly cropped out. Shallow depth of field focused sharply on eyes and face, smoothly blurring foreground arm and background. Very bright, large diffused natural window light from front-right through sheer white curtains, +1 to +1.5 stop high-key exposure. Milky-white luminous highlights on window-side skin just short of clipping, gentle light falloff with warm translucent peach-ivory midtones, no harsh shadows. Low-saturation muted blue-gray to teal background creating clean color-temperature contrast against warm luminous skin. Lifted blacks, low contrast, soft highlight roll-off, natural skin pores and fine eyelash details preserved without plastic smoothing. Anatomically accurate 5-finger hand. No text, no watermark. Vertical 2:3 portrait.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Universal Template</p>
+            <h2>범용 템플릿 · 앞줄만 갈아끼우기</h2>
+            <p class="sub">첫 문장(인물·헤어·의상)만 바꾸면 같은 빛·같은 크롭·같은 질감이 그대로 따라온다 · 두 번째 문장부터는 손대지 않는다</p>
+          </div>
+          <button class="btn" type="button" data-copy="prompt-template">템플릿 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-template">[LINE 1 — SWAP THIS LINE ONLY]
+A 22-year-old Korean woman with a clear youthful K-pop idol-like face, sleek long jet-black hair with soft wispy strands, delicate eyelashes, and soft dusty-rose lips, wearing a fitted cream ribbed off-shoulder knit top showing subtle collarbones and natural feminine silhouette.
+
+[LINE 2 — KEEP AS IS]
+Photorealistic 2:3 vertical close-up portrait, shot from slightly above eye level at an intimate distance with 50-85mm natural compression. Diagonal three-quarter profile facing right, head occupying upper-left to upper-center, one hand gently resting near chin, the other forearm crossing diagonally across the bottom third, knees tucked compactly toward the right with part of crown, arms, and legs boldly cropped out. Shallow depth of field focused sharply on eyes and face, smoothly blurring foreground arm and background. Very bright, large diffused natural window light from front-right through sheer white curtains, +1 to +1.5 stop high-key exposure. Milky-white luminous highlights on window-side skin just short of clipping, gentle light falloff with warm translucent peach-ivory midtones, no harsh shadows. Low-saturation muted blue-gray to teal background creating clean color-temperature contrast against warm luminous skin. Lifted blacks, low contrast, soft highlight roll-off, natural skin pores and fine eyelash details preserved without plastic smoothing. Anatomically accurate 5-finger hand. No text, no watermark. Vertical 2:3 portrait.</pre>
+        </div>
+        <div class="table-wrap" style="margin-top:12px">
+          <table class="vtable">
+            <caption>첫 줄 교체 예시 — 이 세 가지만 바꿔도 다른 컷이 된다</caption>
+            <thead><tr><th>바꾸는 곳</th><th>첫 줄에 쓰는 문장</th><th>같이 손볼 것</th></tr></thead>
+            <tbody>
+              <tr><th>의상</th><td><code>wearing an oversized ivory cable-knit sweater with dropped shoulders</code></td><td>목선을 가리면 <code>showing subtle collarbones</code> 삭제 · 소매가 길면 <code>forearm</code>을 <code>sleeve</code>로</td></tr>
+              <tr><th>헤어</th><td><code>soft ash-brown waves tucked behind one ear, a few strands across the cheek</code></td><td><code>sleek long jet-black hair</code>만 교체 · 나머지 문장은 그대로</td></tr>
+              <tr><th>인물</th><td><code>A 27-year-old Korean woman with a calm oval face and a faint natural smile</code></td><td>나이·인상만 교체 · <code>clear youthful K-pop idol-like face</code>는 지운다(두 인상이 충돌)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="block-head" style="margin-top:22px">
+          <div>
+            <p class="label">Editable Template · KR</p>
+            <h2>한글 수정용 템플릿</h2>
+            <p class="sub">영어가 낯설면 여기서 첫 칸만 고쳐 쓴다</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-template-kr">한글 템플릿 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-template-kr">[1줄 — 여기만 교체]
+22세 한국인 여성, 맑고 또렷한 K-pop 아이돌 같은 동안 얼굴, 잔머리가 흐르는 매끈한 긴 흑발, 결이 살아 있는 속눈썹, 부드러운 더스티 로즈 립. 몸에 붙는 크림 리브 오프숄더 니트 — 쇄골이 살짝 드러나고 여성스러운 실루엣이 읽힌다.
+
+[2줄 — 그대로 고정]
+실사 2:3 세로 근접 인물 사진. 눈높이보다 살짝 위에서, 50~85mm 압축을 쓴 친밀한 거리. 대각선 3/4 옆얼굴로 오른쪽을 향하고 머리는 왼쪽 위~중앙 위쪽에 놓인다. 한 손은 턱 근처에 살며시 얹고, 다른 쪽 팔뚝이 화면 아래 3분의 1을 비스듬히 가로지른다. 무릎은 오른쪽으로 작게 접혀 있고 정수리·팔·다리 일부는 과감히 잘려 나간다. 얕은 심도로 눈과 얼굴에 선명하게 초점, 앞쪽 팔과 배경은 부드럽게 흐려진다. 앞-오른쪽 흰 시어 커튼을 통과한 아주 밝고 큰 확산 자연광, +1~+1.5스톱 하이키 노출. 창가 쪽 피부에 클리핑 직전의 유백색 하이라이트, 따뜻하고 반투명한 복숭아-아이보리 중간톤, 날카로운 그림자 없이 부드럽게 떨어지는 빛. 저채도 청회색~틸 배경이 따뜻한 피부와 깨끗한 색온도 대비를 만든다. 들린 블랙, 낮은 대비, 부드러운 하이라이트 롤오프. 플라스틱처럼 매끈하게 보정하지 않고 자연스러운 모공과 속눈썹 결을 유지. 손가락 5개 정확. 텍스트 없음, 워터마크 없음. 2:3 세로.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Key 4 Points</p>
+            <h2>이 컷을 만든 네 가지 — 숫자와 온도</h2>
+            <p class="sub">원문에서 실제로 결과를 가른 네 문장 · 초보자는 이 네 줄만 정확히 쓰면 컷이 달라진다</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-key4">4줄 복사</button>
+        </div>
+        <ol class="points">
+          <li><b>50~85mm, 친밀한 거리</b> — <code>shot from slightly above eye level at an intimate distance with 50-85mm natural compression</code>. 초점거리를 빼면 모델이 24mm 광각으로 잡아 코가 커지고 얼굴이 붓는다. 85mm 쪽으로 올리면 압축이 세져 턱선이 더 얇아지고, 50mm 쪽으로 내리면 방 안 공기가 함께 들어온다.</li>
+          <li><b>+1~+1.5스톱 하이키</b> — <code>+1 to +1.5 stop high-key exposure</code>. "bright"·"very bright"만 적으면 배경까지 태워 얼굴 윤곽이 사라진다. 스톱 수치로 노출을 올리고, <code>gentle light falloff</code>(부드러운 광 감쇠)를 붙여 반대쪽 볼의 형태를 남긴다.</li>
+          <li><b>유백색 하이라이트, 클리핑 직전</b> — <code>Milky-white luminous highlights on window-side skin just short of clipping</code>. 하얗게 타 버리면 피부가 아니라 종이가 된다. <code>just short of clipping</code>(클리핑 직전)이라야 하이라이트 안에 결이 남고, <code>warm translucent peach-ivory midtones</code>가 중간톤을 복숭아빛으로 살린다.</li>
+          <li><b>따뜻한 살색 ↔ 차가운 배경</b> — <code>Low-saturation muted blue-gray to teal background creating clean color-temperature contrast against warm luminous skin</code>. 피부는 따뜻하게, 배경은 저채도 청회색~틸로. 이 온도 차이가 하이키에서 얼굴을 배경으로부터 떼어 낸다. 배경까지 따뜻하게 두면 화면 전체가 노랗게 죽는다.</li>
+        </ol>
+        <div class="prompt-box">
+          <pre id="prompt-key4">[KEY 4 — paste in this order, after the framing lines]
+shot from slightly above eye level at an intimate distance with 50-85mm natural compression.
++1 to +1.5 stop high-key exposure.
+Milky-white luminous highlights on window-side skin just short of clipping, gentle light falloff with warm translucent peach-ivory midtones, no harsh shadows.
+Low-saturation muted blue-gray to teal background creating clean color-temperature contrast against warm luminous skin.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Variable Guide</p>
+            <h2>변수 교체 가이드</h2>
+            <p class="sub">한 칸을 바꾸면 반드시 같이 바뀌는 문장이 있다 · 그것만 같이 손보면 빛과 크롭이 무너지지 않는다</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="vtable">
+            <caption>바꿀 때 같이 볼 것</caption>
+            <thead><tr><th>바꾸는 곳</th><th>예시</th><th>같이 바꿔야 하는 문장</th></tr></thead>
+            <tbody>
+              <tr><th>첫 줄 (인물·헤어·의상)</th><td>크림 리브 오프숄더 → 니트 가디건 · 셔츠 · 슬립</td><td>목선이 가려지면 <code>showing subtle collarbones</code>를 지운다. 소매가 사라지면 앞쪽에 흐려질 <code>forearm</code> 대신 <code>hand</code>로 바꾼다</td></tr>
+              <tr><th>프레임 · 크롭</th><td>무릎 접힌 근접 → 어깨 위 클로즈업 / 상반신</td><td><code>knees tucked</code>·<code>legs</code>를 지우고 <code>shoulders</code>·<code>hands</code>로. 초점거리는 85mm 쪽, <code>part of crown boldly cropped</code>는 유지</td></tr>
+              <tr><th>노출</th><td>하이키 → 보통 노출 · 어두운 실내</td><td><code>+1 to +1.5 stop</code>과 <code>high-key</code>를 함께 낮춘다. <code>Milky-white</code>는 <code>soft</code>로, <code>just short of clipping</code>은 유지하면 피부가 살아 있다</td></tr>
+              <tr><th>광원 방향</th><td>앞-오른쪽 시어 커튼 → 왼쪽 창 · 베란다 문</td><td><code>from front-right</code>와 하이라이트가 앉는 부위 <code>window-side skin</code>을 같이 바꾼다. 방향만 바꾸면 얼굴 반대쪽이 어둡게 남는다</td></tr>
+              <tr><th>배경 색온도</th><td>청회색~틸 → 베이지 · 회벽 · 딥그린</td><td><code>Low-saturation</code>은 유지하고 색만 교체. 따뜻한 배경이면 <code>color-temperature contrast</code>를 <code>tonal contrast</code>로 바꾼다</td></tr>
+              <tr><th>질감 · 3D 탈출</th><td>유지 기본값</td><td><code>natural skin pores and fine eyelash details preserved without plastic smoothing</code>는 지우지 않는다. 3D 느낌이 나면 <code>no CGI, no 3D render, no digital gloss</code> 부정문을 끝에 보강(GUIDE 06)</td></tr>
+              <tr><th>비율</th><td>2:3 → 9:16 · 4:5</td><td><code>Photorealistic 2:3 vertical close-up portrait</code>와 마지막 <code>Vertical 2:3 portrait</code> 두 곳을 같이 바꾼다. 한 곳만 바꾸면 프레임이 늘어난다</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Teaching Points</p>
+            <h2>강의 · 활용 포인트</h2>
+            <p class="sub">이 컷을 교재로 쓸 때 짚는 지점</p>
+          </div>
+        </div>
+        <ol class="points">
+          <li><b>하이키는 형용사가 아니라 숫자로 말한다</b> — <code>very bright</code> 대신 <code>+1 to +1.5 stop</code>. 스톱이 있어야 다음 컷에서 노출을 다시 맞출 수 있다.</li>
+          <li><b>하이라이트는 클리핑 직전에서 멈춘다</b> — <code>just short of clipping</code> 한 마디가 흰 피부와 타 버린 흰색을 가른다.</li>
+          <li><b>온도 대비가 얼굴을 띄운다</b> — 따뜻한 피부·차가운 배경. 하이키에서 얼굴 윤곽이 사라지는 가장 흔한 이유는 배경까지 같이 밝고 따뜻해지기 때문이다.</li>
+          <li><b>크롭은 "잘라낸다"고 말해야 잘린다</b> — <code>boldly cropped out</code>에 <code>part of crown</code>·<code>arms</code>·<code>legs</code>를 붙여 어디를 자를지 지정한다. <code>close-up</code> 한 단어로는 프레임이 잡히지 않는다.</li>
+          <li><b>초점거리로 얼굴 비율을 지킨다</b> — 50~85mm + 얕은 심도. 광각이면 코가 커지고, 심도가 깊으면 뒤 커튼 결까지 살아 인물이 배경에 붙는다.</li>
+          <li><b>손은 한 손만, 다섯 손가락</b> — 턱에 얹은 한 손과 아래를 가로지르는 팔뚝 하나. <code>Anatomically accurate 5-finger hand</code>를 빼면 손가락이 뭉개지면 보정하지 말고 다시 뽑는다.</li>
+          <li><b>첫 줄만 갈아끼우면 다른 컷이 된다</b> — 빛·크롭·질감 문장은 손대지 않는다. 의상만 바뀌면 쇄골·소매 문장 하나만 손보면 같은 시리즈로 묶인다(GUIDE 03).</li>
+          <li><b>2:3은 크롭에 여유가 남는다</b> — 1024×1536. 인스타 4:5 피드도 릴스 9:16도 위아래를 덜 잘라내고 쓸 수 있다.</li>
+        </ol>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <span>Prompt Archive · PRM-012</span>
+    <span><a href="./guides.html#guide-04">GUIDE 04 시간대별 자연광으로</a> · 2026.11.29 등록</span>
+  </footer>
+</div>
+
+
+<!-- 라이트박스 -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="이미지 크게 보기">
+  <button class="lb-btn lb-close" type="button" id="lbClose" aria-label="닫기">✕</button>
+  <div class="lb-imgwrap"><img id="lbImage" src="" alt=""></div>
+  <div class="lb-bar">
+    <span class="lb-cap" id="lbCap"></span>
+    <div class="lb-nav">
+      <a id="lbOpen" href="#" target="_blank" rel="noopener">원본 열기</a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var useLocal = document.documentElement.getAttribute('data-img-local') === 'true';
+
+  var heroImage = document.getElementById('heroImage');
+  var heroLink  = document.getElementById('heroLink');
+  var heroCap   = document.getElementById('heroCaption');
+
+  /* ── 라이트박스 ── */
+  var lb      = document.getElementById('lightbox');
+  var lbImage = document.getElementById('lbImage');
+  var lbCap   = document.getElementById('lbCap');
+  var lbOpen  = document.getElementById('lbOpen');
+  var lbClose = document.getElementById('lbClose');
+
+  function openLb() {
+    lbImage.src = (useLocal && heroLink.dataset.local) ? heroLink.dataset.local : heroImage.src;
+    lbImage.alt = heroImage.alt || '';
+    lbCap.textContent = heroCap ? heroCap.textContent : '';
+    lbOpen.href = lbImage.src;
+    lb.hidden = false;
+    document.body.style.overflow = 'hidden';
+    lbClose.focus();
+  }
+  function closeLb() {
+    lb.hidden = true;
+    lbImage.src = '';
+    document.body.style.overflow = '';
+  }
+
+  heroLink.addEventListener('click', function (e) { e.preventDefault(); openLb(); });
+  lbClose.addEventListener('click', closeLb);
+  lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function (e) { if (!lb.hidden && e.key === 'Escape') closeLb(); });
+
+  /* ── 복사 버튼 ── */
+  document.querySelectorAll('[data-copy]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var el = document.getElementById(btn.getAttribute('data-copy'));
+      if (!el) return;
+      var text = (el.innerText || el.textContent || '').trim();
+      var label = btn.textContent;
+      var done = function () {
+        btn.textContent = '복사됨 ✓';
+        btn.classList.add('is-done');
+        setTimeout(function () { btn.textContent = label; btn.classList.remove('is-done'); }, 1500);
+      };
+      var fallback = function () {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch (err) { alert('복사가 막혔습니다. 프롬프트를 직접 선택해 복사해 주세요.'); }
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(done).catch(fallback);
+      } else {
+        fallback();
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
