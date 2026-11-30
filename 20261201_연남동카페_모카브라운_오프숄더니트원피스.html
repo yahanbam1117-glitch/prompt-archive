@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="ko" data-img-local="true">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRM-017 · 룩북 · 연남동 햇살 카페 · 모카 브라운 오프숄더 니트 원피스</title>
+<meta name="description" content="연남동 골목 카페 창가, 오후 햇살이 테이블에 한 줄 내려앉은 자리. 모카 브라운 골지 오프숄더 니트 원피스, 몸 35도 턴과 어깨 너머 응시, 35mm 아이레벨과 배경 3층 설계. 프롬프트 원문·앞줄 교체 템플릿·핵심 포인트 4가지와 GUIDE 08 화각·앵글·배경 가이드를 함께 정리했습니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f7f5f1'/%3E%3Ctext x='50' y='68' font-size='54' font-family='Helvetica,Arial' font-weight='bold' text-anchor='middle' fill='%23a4551f'%3EP%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --paper:#f7f5f1;
+    --card:#fffefb;
+    --ink:#191a1c;
+    --ink-soft:#5c5f66;
+    --ink-faint:#8d8f95;
+    --line:#e2ddd4;
+    --line-strong:#cec7bb;
+    --accent:#a4551f;
+    --accent-soft:#f6ece4;
+    --code-bg:#fbf8f3;
+    --radius:4px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Helvetica Neue",Arial,sans-serif;
+    font-size:15px; line-height:1.7; letter-spacing:-.005em;
+    word-break:keep-all; overflow-wrap:anywhere;
+  }
+  img{display:block; max-width:100%}
+  button{font-family:inherit}
+  a{color:inherit}
+
+  .page{max-width:1240px; margin:0 auto; padding:0 clamp(16px,4vw,40px) 72px}
+
+  /* ── 마스트헤드 ─────────────────────────────────── */
+  .masthead{
+    display:flex; align-items:baseline; justify-content:space-between; gap:16px;
+    padding:22px 0 16px; border-bottom:1px solid var(--line-strong);
+    margin-bottom:clamp(24px,4vw,44px); flex-wrap:wrap;
+  }
+  .brand{font-size:12px; letter-spacing:.28em; text-transform:uppercase; font-weight:700; color:var(--ink)}
+  .brand a{text-decoration:none; color:inherit}
+  .brand span{color:var(--accent)}
+  .mast-note{font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint)}
+  .mast-links{display:flex; align-items:center; gap:18px; flex-wrap:wrap}
+  .mast-nav{display:flex; align-items:center; gap:4px}
+  .mast-nav a{
+    font-size:12px; letter-spacing:.06em; text-decoration:none; color:var(--ink-soft);
+    padding:5px 11px; border-radius:2px; transition:.16s ease;
+  }
+  .mast-nav a:hover{color:var(--accent); background:var(--accent-soft)}
+  .mast-nav a.is-active{background:var(--ink); color:#fff}
+
+  /* ── 2단 레이아웃 ───────────────────────────────── */
+  .layout{display:grid; grid-template-columns:minmax(0,390px) minmax(0,1fr); gap:clamp(26px,4.5vw,60px); align-items:start}
+
+  /* ── 좌: 비주얼 ─────────────────────────────────── */
+  .visual{min-width:0}
+  .hero{margin:0}
+  .hero-frame{
+    position:relative; display:block; width:100%; padding:0; border:1px solid var(--line-strong);
+    background:#ece9e2; border-radius:var(--radius); overflow:hidden; cursor:zoom-in;
+    aspect-ratio:9/16;
+  }
+  .hero-frame img{width:100%; height:100%; object-fit:cover; transition:transform .5s ease}
+  .hero-frame:hover img{transform:scale(1.015)}
+  .hero-frame::after{
+    content:"크게 보기"; position:absolute; right:10px; bottom:10px;
+    background:rgba(25,26,28,.72); color:#fff; font-size:11px; letter-spacing:.04em;
+    padding:4px 9px; border-radius:999px; opacity:0; transition:opacity .25s;
+  }
+  .hero-frame:hover::after{opacity:1}
+  .hero-cap{
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    padding:10px 2px 0; font-size:12.5px; color:var(--ink-soft);
+  }
+  .hero-cap b{font-weight:600; color:var(--ink)}
+
+  .label{
+    margin:0; font-size:11px; letter-spacing:.22em; text-transform:uppercase;
+    font-weight:700; color:var(--accent);
+  }
+  .light-card{
+    margin:24px 0 0; padding:14px 16px; border:1px solid var(--line);
+    background:var(--card); border-radius:var(--radius);
+  }
+  .light-card p{margin:0 0 8px; font-size:12.5px; color:var(--ink-soft); line-height:1.65}
+  .light-card p:last-child{margin:0}
+  .light-card b{color:var(--ink)}
+  .visual-note{margin:12px 0 0; font-size:11.5px; color:var(--ink-faint); line-height:1.5}
+
+  /* ── 우: 본문 ───────────────────────────────────── */
+  .detail{min-width:0}
+  .eyebrow{
+    display:flex; flex-wrap:wrap; align-items:center; gap:9px;
+    margin:0 0 14px; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);
+  }
+  .eyebrow .chip{
+    background:var(--ink); color:#fff; font-size:11px; letter-spacing:.12em;
+    padding:4px 9px; border-radius:2px; font-weight:700;
+  }
+  h1{
+    font-size:clamp(25px,2.6vw,36px); line-height:1.28; letter-spacing:-.03em;
+    margin:0 0 16px; font-weight:700;
+  }
+  .lede{margin:0 0 20px; font-size:15.5px; line-height:1.75; color:var(--ink-soft); font-weight:400}
+
+  .tags{display:flex; flex-wrap:wrap; gap:7px; margin:0 0 22px; padding:0; list-style:none}
+  .tags li{
+    font-size:12px; color:var(--ink-soft); border:1px solid var(--line-strong);
+    padding:3px 10px; border-radius:999px; background:transparent;
+  }
+
+  .specs{margin:0 0 26px; padding:16px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+  .specs dl{margin:0; display:grid; grid-template-columns:88px 1fr; gap:7px 14px; font-size:13.5px}
+  .specs dt{color:var(--ink-faint); font-size:12px; letter-spacing:.06em; text-transform:uppercase; padding-top:3px}
+  .specs dd{margin:0; color:var(--ink)}
+
+  .linkbox{
+    display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;
+    margin:0 0 30px; padding:14px 16px; border:1px solid var(--line-strong);
+    border-left:2px solid var(--accent); background:var(--card); border-radius:var(--radius);
+  }
+  .linkbox p{margin:0; font-size:12.8px; color:var(--ink-soft); line-height:1.6}
+  .linkbox b{display:block; color:var(--ink); font-size:13.5px; margin-bottom:3px; letter-spacing:-.01em}
+  .linkbox a.go-link{
+    font-size:12.5px; color:var(--accent); text-decoration:none; white-space:nowrap;
+    border-bottom:1px solid var(--line-strong); padding-bottom:1px;
+  }
+  .linkbox a.go-link:hover{border-color:var(--accent)}
+
+  .block{margin-bottom:34px}
+  .block-head{
+    display:flex; align-items:flex-start; justify-content:space-between; gap:14px;
+    flex-wrap:wrap; margin-bottom:12px;
+  }
+  .block-head h2{margin:4px 0 0; font-size:17.5px; letter-spacing:-.02em}
+  .block-head .sub{margin:5px 0 0; font-size:12.5px; color:var(--ink-faint); line-height:1.55}
+
+  .btn{
+    appearance:none; border:1px solid var(--ink); background:var(--ink); color:#fff;
+    font-size:12px; font-weight:600; letter-spacing:.02em; padding:7px 13px; border-radius:2px;
+    cursor:pointer; transition:background .18s, color .18s, border-color .18s; white-space:nowrap;
+  }
+  .btn:hover{background:#000}
+  .btn.is-done{background:var(--accent); border-color:var(--accent)}
+  .btn.ghost{background:transparent; color:var(--ink); border-color:var(--line-strong)}
+  .btn.ghost:hover{background:#fff; border-color:var(--ink)}
+
+  .prompt-box{
+    border:1px solid var(--line); border-left:2px solid var(--accent);
+    background:var(--code-bg); border-radius:var(--radius);
+  }
+  .prompt-box pre{
+    margin:0; padding:16px 18px; background:transparent;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
+    font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
+  }
+
+  .table-wrap{margin:0; overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
+  .vtable{width:100%; border-collapse:collapse; font-size:12.8px; min-width:560px}
+  .vtable caption{caption-side:top; text-align:left; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint); padding:10px 12px 8px}
+  .vtable th,.vtable td{padding:8px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; line-height:1.6}
+  .vtable thead th{font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint); background:#faf7f2; font-weight:700}
+  .vtable tbody tr:last-child td, .vtable tbody tr:last-child th{border-bottom:none}
+  .vtable tbody th{font-weight:700; color:var(--ink); white-space:nowrap}
+  .vtable code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:11.8px;
+    background:#f1ece3; padding:1px 4px; border-radius:2px;
+  }
+  .vtable a{color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line-strong)}
+
+  .points{margin:0; padding:0; list-style:none; counter-reset:p}
+  .points li{
+    position:relative; padding:0 0 16px 34px; font-size:14px; line-height:1.75; color:#2c2e33;
+  }
+  .points li::before{
+    counter-increment:p; content:counter(p,decimal-leading-zero);
+    position:absolute; left:0; top:2px; font-size:11px; font-weight:700;
+    letter-spacing:.06em; color:var(--accent);
+  }
+  .points li b{font-weight:700; color:var(--ink)}
+  .points code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12.2px;
+    background:#f1ece3; padding:1px 5px; border-radius:2px;
+  }
+
+  footer{
+    margin-top:52px; padding-top:18px; border-top:1px solid var(--line-strong);
+    display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+    font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint);
+  }
+  footer a{text-decoration:none; border-bottom:1px solid var(--line-strong)}
+  footer a:hover{color:var(--accent); border-color:var(--accent)}
+
+  /* ── 라이트박스 ─────────────────────────────────── */
+  .lightbox{position:fixed; inset:0; z-index:50; background:rgba(14,14,16,.94); display:flex; flex-direction:column; padding:18px}
+  .lightbox[hidden]{display:none}
+  .lb-imgwrap{flex:1; display:flex; align-items:center; justify-content:center; min-height:0}
+  .lightbox img{max-width:100%; max-height:100%; object-fit:contain; border-radius:2px}
+  .lb-bar{display:flex; align-items:center; justify-content:space-between; gap:14px; padding-top:12px; color:#e9e6e0; font-size:12.5px}
+  .lb-bar a{color:#fff; text-decoration:underline; text-underline-offset:3px}
+  .lb-btn{
+    appearance:none; background:transparent; border:1px solid rgba(255,255,255,.4); color:#fff;
+    width:32px; height:32px; border-radius:50%; cursor:pointer; font-size:14px; line-height:1;
+  }
+  .lb-btn:hover{background:rgba(255,255,255,.12)}
+  .lb-close{position:absolute; right:14px; top:12px; z-index:2}
+  .lb-cap{color:#cfcac2}
+
+  @media (max-width:900px){
+    .layout{grid-template-columns:1fr; gap:30px}
+    h1{font-size:26px}
+  }
+  @media (max-width:520px){
+    body{font-size:14.5px}
+    .specs dl{grid-template-columns:74px 1fr}
+    .prompt-box pre{font-size:12px; padding:14px}
+  }
+  @media print{
+    body{background:#fff}
+    .lightbox,.btn{display:none !important}
+    .layout{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="brand"><a href="./index.html">Prompt <span>Archive</span></a></div>
+    <div class="mast-links">
+      <nav class="mast-nav" aria-label="주요 메뉴"><a class="is-active" href="./index.html">프롬프트</a><a href="./guides.html">팁 · 가이드</a></nav>
+      <div class="mast-note">룩북 · 카페 Collection</div>
+    </div>
+  </header>
+
+  <main class="layout">
+
+    <!-- ─────────── 좌: 대표 이미지 ─────────── -->
+    <section class="visual" aria-label="이미지">
+      <figure class="hero">
+        <a class="hero-frame" id="heroLink" href="./images/20261201_연남동카페_모카브라운_오프숄더니트원피스.png" target="_blank" rel="noopener"
+           data-local="./images/20261201_연남동카페_모카브라운_오프숄더니트원피스.png">
+          <img id="heroImage" src="./images/20261201_연남동카페_모카브라운_오프숄더니트원피스.png"
+               data-local="./images/20261201_연남동카페_모카브라운_오프숄더니트원피스.png"
+               alt="연남동 골목 카페 창가 테이블에 앉아, 모카 브라운 골지 오프숄더 니트 원피스를 입고 어깨 너머로 카메라를 바라보는 룩북 컷">
+        </a>
+        <figcaption class="hero-cap">
+          <span id="heroCaption"><b>대표 컷 · 연남동 카페, 오후 세 시 창가</b></span>
+          <span>9:16</span>
+        </figcaption>
+      </figure>
+
+      <div class="light-card">
+        <p class="label" style="margin-bottom:8px">Light Note</p>
+        <p><b>주광</b> 창으로 들어온 낮은 오후 햇살 — 왼쪽에서 비껴 들어 테이블과 의자 팔걸이에 한 줄로 내려앉고, 어깨와 골지 결의 마루에만 금빛을 얹는다</p>
+        <p><b>보조</b> 흰 회벽과 창틀이 반사판이 되어 그늘 쪽 얼굴과 원피스 안쪽을 채운다. 실내 나머지는 한 스톱쯤 어둡다</p>
+        <p><b>노출</b> 햇살을 맞는 어깨는 살짝 날려 두고 그늘은 차갑게 남겨, 따뜻한 하이라이트와 차가운 그늘의 대비를 만든다</p>
+      </div>
+
+      <p class="visual-note">이미지를 누르면 원본 크기로 볼 수 있습니다.</p>
+    </section>
+
+    <!-- ─────────── 우: 정보 + 프롬프트 + 가이드 ─────────── -->
+    <section class="detail">
+      <p class="eyebrow">
+        <span class="chip">PRM-017</span>
+        <span>2026.12.01</span>
+        <span>·</span>
+        <span>룩북 / 카페</span>
+      </p>
+      <h1>연남동 햇살 카페 · 모카 브라운 오프숄더 니트 원피스</h1>
+      <p class="lede">연남동 골목 카페의 큰 창 옆, 오후 햇살이 테이블 위에 한 줄로 내려앉은 자리입니다. 모카 브라운 골지 니트가 넓게 접힌 어깨 밴드에서 시작해 가슴과 허리를 따라 흐르고, 허벅지 중간에서 끝납니다. 몸은 카메라에서 <b>35도</b> 틀어 어깨 너머로 돌아봤고, 카메라는 <b>35mm 아이레벨</b>이라 얼굴 왜곡 없이 테이블·창·책장이 함께 남았습니다. 손은 화면에 하나도 나오지 않습니다 — GUIDE 07의 가장 안전한 방식대로 양팔을 몸 뒤로 빼 프레임 밖에 두었습니다.</p>
+
+      <ul class="tags">
+        <li>#룩북</li>
+        <li>#니트원피스</li>
+        <li>#오프숄더</li>
+        <li>#모카브라운</li>
+        <li>#연남동</li>
+        <li>#오후햇살</li>
+        <li>#35mm</li>
+        <li>#손은프레임밖</li>
+      </ul>
+
+      <div class="specs">
+        <dl>
+          <dt>비율</dt><dd>9:16 세로 · 941 × 1672 px</dd>
+          <dt>구성</dt><dd>대표 1컷 · 머리부터 허벅지 중간, 몸 35도 턴 · 어깨 너머 응시</dd>
+          <dt>촬영</dt><dd>35mm 상당 · 아이레벨 · f/2.2 · 얕은 심도, 눈과 얼굴에 초점</dd>
+          <dt>조명</dt><dd>창으로 들어온 낮은 오후 햇살(왼쪽) + 회벽 반사광 · 테이블에 햇살 한 줄</dd>
+          <dt>질감</dt><dd>미세 센서 그레인 · 무광 피부 · 골지는 결까지만(광택 없이)</dd>
+          <dt>손 처리</dt><dd>화면에 손 없음 — 양팔을 몸 뒤로 빼 프레임 밖(GUIDE 07 · 손 배치 5원칙 ③)</dd>
+          <dt>의상 참고</dt><dd>특정 상품 없이 스타일 조합 — 모카 브라운 골지 오프숄더 니트 원피스 · 얇은 골드 체인</dd>
+          <dt>연령대</dt><dd>20대 초반 인상 · 프롬프트 22세</dd>
+        </dl>
+      </div>
+
+      <div class="linkbox">
+        <p><b>35mm와 배경 3층은 GUIDE 08에서 그대로 가져왔습니다</b>
+          화각이 인물과 배경의 비중을 어떻게 나누는지, 앵글이 체형을 어떻게 바꾸는지, 앞·중간·뒤 세 층으로 배경을 쌓는 법이 정리되어 있습니다. 손을 프레임 밖으로 빼는 원칙은 GUIDE 07에서 이어집니다.</p>
+        <a class="go-link" href="./guides.html#guide-08">GUIDE 08 · 화각·앵글·배경 →</a>
+      </div>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Final Prompt</p>
+            <h2>사용된 프롬프트 원문</h2>
+            <p class="sub">이 컷을 만든 영문 원문 그대로 · 인물 → 옷 → 자세 → 손 → 화각 → 배경 → 빛 순서</p>
+          </div>
+          <button class="btn" type="button" data-copy="prompt-base">프롬프트 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-base">Vertical 9:16 portrait. Raw candid iPhone photo taken on iPhone 15 Pro, 35mm equivalent lens at f/2.2, ISO 200, handheld waist-to-knee snap in a real cafe, camera at her eye level, fine real sensor grain, natural white balance, afternoon daylight, no beauty filter.
+
+A 22-year-old Korean woman with a clear, youthful K-pop girl-group idol face — round soft jawline, large clear eyes, small straight nose, gentle dusty-rose lips, luminous clean skin with fine natural texture, no freckles, no blemish emphasis. Her dark brown hair falls in loose soft waves past her shoulders with a few face-framing strands, side-parted. Natural everyday makeup, faint shine only on the nose and cheekbones. Natural upper-body volume against a narrow waist, a clear waist-to-hip contrast.
+
+Outfit: a mocha-brown fine-ribbed knit off-shoulder dress — a wide folded band across the collarbones leaving both shoulders bare, long fitted sleeves, the rib knit following the bust and waist before skimming the hips, hem at mid-thigh, one thin gold chain at the neck.
+
+Pose: sitting at a small wooden cafe table beside a tall window, body turned about 35 degrees away from the camera, the near shoulder turned toward the lens and a little lower, leaning slightly forward, face turned back over her shoulder toward the lens, chin slightly down, calm soft closed-mouth smile, eyes on the camera.
+
+Hands: no hand appears in the frame at all. Her near arm drops straight down along her side, the hand slipped behind her hip, out of the picture; her far arm is behind her back. No hand on the table, no hand on her knee, no hand near the face or hair.
+
+Setting: a small corner cafe in Yeonnam-dong Seoul in the afternoon — a pale wooden table with a small ceramic cup of coffee and a folded paper napkin, a bentwood chair, warm white plaster walls, a shelf of stacked books and a trailing plant behind her, the large window at the left showing a soft blurred street of low brick houses and parked bicycles, a few out-of-focus warm bulbs inside. Real lived-in cafe atmosphere, no people behind.
+
+Light: clear low afternoon sunlight pouring in through the big window at her left, a shaft of sun lying across the wooden table and the arm of the chair, warm golden highlights on her sunlit shoulder and along the knit rib, cooler shade in the rest of the room, soft window bounce filling the shadow side of her face, gentle falloff, faint dust in the air, muted warm film tones, lifted blacks, mild vignette.
+
+Shallow depth of field with sharp focus on her eyes, gentle background blur.
+
+No CGI, no 3D render, no plastic skin, no digital gloss, no beauty filter, no HDR glow, no perfect symmetry, no text, no logo, no watermark. Vertical 9:16 portrait.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Universal Template</p>
+            <h2>범용 템플릿 · 앞줄만 갈아끼우기</h2>
+            <p class="sub">첫 문장(인물·헤어·의상)만 바꾸면 같은 창가·같은 35도·같은 35mm·같은 배경 3층이 그대로 따라온다 · 두 번째 문장부터는 손대지 않는다</p>
+          </div>
+          <button class="btn" type="button" data-copy="prompt-template">템플릿 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-template">[LINE 1 — SWAP THIS LINE ONLY]
+A 22-year-old Korean woman with a clear, youthful K-pop girl-group idol face, dark brown hair in loose soft waves past her shoulders with face-framing strands, natural everyday makeup, wearing a mocha-brown fine-ribbed knit off-shoulder dress with a wide folded band across the collarbones and long fitted sleeves, the rib knit following the bust and waist before skimming the hips, hem at mid-thigh, one thin gold chain at the neck.
+
+[LINE 2 — KEEP AS IS]
+Vertical 9:16 portrait. Raw candid iPhone photo taken on iPhone 15 Pro, 35mm equivalent lens at f/2.2, ISO 200, handheld waist-to-knee snap in a real cafe, camera at her eye level, fine real sensor grain, natural white balance, afternoon daylight. Pose: sitting at a small wooden cafe table beside a tall window, body turned about 35 degrees away from the camera, the near shoulder turned toward the lens and a little lower, leaning slightly forward, face turned back over her shoulder toward the lens, chin slightly down, calm soft closed-mouth smile, eyes on the camera. Hands: no hand appears in the frame at all — her near arm drops down along her side with the hand slipped behind her hip, her far arm behind her back, no hand on the table, no hand on her knee, no hand near the face or hair. Setting: a small corner cafe in Yeonnam-dong Seoul in the afternoon, a pale wooden table with a small ceramic cup of coffee and a folded paper napkin in the near foreground out of focus, a bentwood chair, warm white plaster walls, a shelf of stacked books and a trailing plant behind her, a large window at the left showing a soft blurred street of low brick houses and parked bicycles, a little headroom above her hair, no people behind. Light: clear low afternoon sunlight pouring in through the big window at her left, a shaft of sun lying across the wooden table and the arm of the chair, warm golden highlights on her sunlit shoulder and along the knit rib, cooler shade in the rest of the room, soft window bounce filling the shadow side of her face, gentle falloff, faint dust in the air, muted warm film tones, lifted blacks, mild vignette. Shallow depth of field with sharp focus on her eyes, gentle background blur. No CGI, no 3D render, no plastic skin, no digital gloss, no beauty filter, no HDR glow, no perfect symmetry, no text, no watermark. Vertical 9:16 portrait.</pre>
+        </div>
+        <div class="table-wrap" style="margin-top:12px">
+          <table class="vtable">
+            <caption>첫 줄 교체 예시 — 이 세 가지만 바꿔도 다른 컷이 된다</caption>
+            <thead><tr><th>바꾸는 곳</th><th>첫 줄에 쓰는 문장</th><th>같이 손볼 것</th></tr></thead>
+            <tbody>
+              <tr><th>니트 색</th><td><code>mocha-brown</code> → <code>oatmeal beige</code> · <code>charcoal</code> · <code>deep burgundy</code></td><td>색만 바꾼다. <code>fine-ribbed</code>와 <code>wide folded band</code>를 유지해야 결과 어깨선이 그대로 산다</td></tr>
+              <tr><th>밴드 형태</th><td><code>off-shoulder</code> → <code>wide boat neck</code> · <code>mock neck</code></td><td>목선을 올리면 <code>leaving both shoulders bare</code>를 지우고, 대신 <code>the neckline sitting just below the collarbones</code>로 바꾼다</td></tr>
+              <tr><th>장소</th><td><code>Yeonnam-dong cafe</code> → 서점 창가 · 갤러리 벤치 · 테라스</td><td><code>pale wooden table</code>·<code>ceramic cup</code>·<code>shelf of books</code> 세 문장을 함께 바꾼다. 화각은 35mm 그대로 두면 배경 3층이 유지된다</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="block-head" style="margin-top:22px">
+          <div>
+            <p class="label">Editable Template · KR</p>
+            <h2>한글 수정용 템플릿</h2>
+            <p class="sub">영어가 낯설면 여기서 첫 칸만 고쳐 쓴다</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-template-kr">한글 템플릿 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-template-kr">[1줄 — 여기만 교체]
+22세 한국인 여성, 맑고 또렷한 K-pop 아이돌 같은 동안 얼굴, 다크 브라운 머리를 어깨 아래로 느슨한 웨이브로 늘어뜨리고 귀 앞에 잔머리 몇 가닥, 자연스러운 데일리 메이크업. 모카 브라운 골지 니트 오프숄더 원피스 — 쇄골 위로 넓게 접힌 밴드가 양쪽 어깨를 드러내고, 소매는 몸에 붙는 긴팔, 골지 결이 가슴과 허리를 따라 흐른 뒤 엉덩이를 스치고, 밑단은 허벅지 중간. 목에 얇은 골드 체인 하나.
+
+[2줄 — 그대로 고정]
+9:16 세로. 아이폰 15 Pro로 찍은 듯한 날것의 스냅 사진, 35mm 환산 f/2.2, ISO 200, 핸드헬드, 머리부터 허벅지 중간까지 프레이밍, 카메라는 인물의 눈높이, 실제 센서 그레인, 자연스러운 화이트밸런스, 오후 자연광. 자세: 큰 창 옆 작은 원목 카페 테이블에 앉아 몸은 카메라에서 약 35도 틀고, 가까운 쪽 어깨를 렌즈로 향하게 살짝 낮춘다. 몸을 조금 앞으로 숙이고 얼굴은 어깨 너머로 돌려 렌즈를 보며 턱은 살짝 내리고 입은 다문 편안한 미소, 눈은 카메라에. 손: 프레임에 손이 전혀 보이지 않는다. 가까운 쪽 팔은 몸 옆으로 곧게 내려 손을 힙 뒤로 넣어 화면 밖에 두고, 반대팔은 등 뒤에 둔다. 테이블 위에도, 무릎 위에도, 얼굴·머리 근처에도 손이 없다. 배경: 오후의 서울 연남동 골목 카페. 앞쪽에는 살짝 흐려진 페일 우드 테이블과 작은 세라믹 커피잔, 접힌 종이 냅킨. 중간은 인물. 뒤에는 따뜻한 흰 회벽, 쌓아 둔 책과 늘어지는 식물, 왼쪽의 큰 창으로 보이는 흐린 벽돌집 골목과 세워 둔 자전거, 안쪽에 흐릿한 전구 몇 개. 실제로 누군가 살던 듯한 카페 공기, 뒤에 사람 없음, 머리 위에 약간의 여백. 빛: 왼쪽 큰 창으로 들어오는 낮은 오후 햇살, 테이블과 의자 팔걸이에 누운 햇살 한 줄, 햇살을 받는 어깨와 골지 결의 마루에 따뜻한 금빛 하이라이트, 실내 나머지는 차가운 그늘, 그늘진 얼굴을 채우는 창 반사광, 부드러운 감쇠, 공중의 미세한 먼지, 저채도 필름 톤, 살짝 들어 올린 검정, 약한 비네트. 얕은 심도로 눈에 선명한 초점, 배경은 부드럽게 흐림. CGI·3D 렌더 없음, 플라스틱 피부 없음, 디지털 광택 없음, 뷰티 필터 없음, HDR 광택 없음, 완벽한 좌우 대칭 없음, 텍스트 없음, 워터마크 없음. 9:16 세로.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Key 4 Points</p>
+            <h2>이 컷을 만든 네 가지 — 넓은 밴드, 골지 결, 35도 턴, 손 빼기</h2>
+            <p class="sub">원문에서 실제로 결과를 가른 네 문장 · 초보자는 이 네 줄만 정확히 쓰면 컷이 달라진다</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-key4">4줄 복사</button>
+        </div>
+        <ol class="points">
+          <li><b>오프숄더는 '밴드 폭'을 먼저 정한다</b> — <code>a wide folded band across the collarbones leaving both shoulders bare</code>. 그냥 <code>off-shoulder</code>라고만 쓰면 어깨끈처럼 얇게 흘러내려 옷이 흐트러진 것처럼 보입니다. <b>넓게 접힌 밴드</b>라고 폭을 정해 주면 양어깨가 드러나도 단정하고, 쇄골 라인이 옷의 선이 됩니다.</li>
+          <li><b>골지는 '결'로 적고 광택은 금지한다</b> — <code>fine-ribbed knit</code> + <code>the rib knit following the bust and waist before skimming the hips</code>. <code>glossy</code>·<code>shiny</code>를 넣으면 니트가 라텍스처럼 되고 3D 질감이 살아납니다. 대신 <code>fine-ribbed</code>가 빛을 마루 단위로 끊어 주어 천의 두께가 남습니다(GUIDE 06).</li>
+          <li><b>35도 턴 + 어깨 너머가 얼굴과 허리를 동시에 살린다</b> — <code>body turned about 35 degrees away from the camera</code> + <code>face turned back over her shoulder toward the lens</code>. 몸을 돌리면 허리에서 옆선이 꺾여 잘록한 허리와 골반 대비가 남고, 얼굴은 돌려 정면을 잡아 두 번째 문장이 필요 없어집니다(GUIDE 07 · 01장).</li>
+          <li><b>손은 프레임 밖으로 빼는 것이 가장 안전하다</b> — <code>no hand appears in the frame at all … the hand slipped behind her hip, out of the picture</code>. 앉은 자세는 손이 무릎·테이블에 닿기 쉬워 손가락이 뭉개지는 자리가 많습니다. 손을 아예 지우면 틀릴 자리가 0이 되고, 시선은 얼굴과 어깨선으로 돌아옵니다(GUIDE 07 · 손 배치 5원칙 ③).</li>
+        </ol>
+        <div class="prompt-box">
+          <pre id="prompt-key4">[KEY 4 — paste in this order, after the clothing line]
+a wide folded band across the collarbones leaving both shoulders bare.
+fine-ribbed knit, the rib knit following the bust and waist before skimming the hips, hem at mid-thigh.
+body turned about 35 degrees away from the camera, the near shoulder turned toward the lens and a little lower, face turned back over her shoulder toward the lens.
+no hand appears in the frame at all — the hand slipped behind her hip, out of the picture.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Variable Guide</p>
+            <h2>변수 교체 가이드</h2>
+            <p class="sub">한 칸을 바꾸면 반드시 같이 바뀌는 문장이 있다 · 그것만 같이 손보면 밴드와 배경 3층이 무너지지 않는다</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="vtable">
+            <caption>바꿀 때 같이 볼 것</caption>
+            <thead><tr><th>바꾸는 곳</th><th>예시</th><th>같이 바꿔야 하는 문장</th></tr></thead>
+            <tbody>
+              <tr><th>헤어</th><td>웨이브 → 반묶음 · 로우 번 · 집게핀 업</td><td>묶으면 <code>loose soft waves past her shoulders</code>를 지우고 <code>soft face-framing strands</code>만 남긴다. 어깨가 드러나는 옷이라 목선이 비므로 잔머리 두 가닥이 있으면 목이 덜 휑하다</td></tr>
+              <tr><th>밴드 형태</th><td>오프숄더 → 보트넥 · 터틀넥</td><td><code>leaving both shoulders bare</code>를 지우고 <code>the neckline sitting just below the collarbones</code>로. 터틀넥이면 목선을 덮으므로 체인을 빼고 귀걸이로 시선을 옮긴다</td></tr>
+              <tr><th>소매</th><td>긴팔 → 반팔 · 민소매</td><td>반팔이면 <code>long fitted sleeves</code>를 <code>short fitted sleeves ending above the elbow</code>로. 소매가 짧아지면 팔이 프레임에 들어오기 쉬워 손 문장을 다시 확인한다</td></tr>
+              <tr><th>장소</th><td>연남동 카페 → 서점 창가 · 갤러리 벤치 · 테라스</td><td><code>pale wooden table</code>·<code>ceramic cup</code>·<code>shelf of books</code> 세 문장을 함께 바꾼다. 테이블이 없으면 앞층을 <code>near bookshelf edge</code>나 <code>railing</code>로 대체해 3층을 유지한다</td></tr>
+              <tr><th>자세</th><td>앉기 → 창가에 기대 서기</td><td>서면 <code>weight on her back leg, one hip lifted</code>를 넣고 <code>sitting at a small wooden table</code>를 <code>standing beside the window</code>로. 앉은 컷보다 다리가 길게 나온다</td></tr>
+              <tr><th>화각</th><td>35mm → 50mm · 85mm</td><td>화각을 올리면 배경이 사라지므로 <code>shelf of books</code>·<code>window</code>를 색으로만 적고 <code>shallow depth of field</code>를 반드시 함께 넣는다(GUIDE 08 · 05장)</td></tr>
+              <tr><th>비율</th><td>9:16 → 4:5 · 2:3</td><td><code>Vertical 9:16 portrait</code> 두 곳(첫 문장·마지막 문장)을 같이 바꾼다. 한 곳만 바꾸면 프레임이 늘어난다</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Teaching Points</p>
+            <h2>강의 · 활용 포인트</h2>
+            <p class="sub">이 컷을 교재로 쓸 때 짚는 지점</p>
+          </div>
+        </div>
+        <ol class="points">
+          <li><b>35mm를 골랐기 때문에 '공간 속 인물'이 됐다</b> — 24mm였으면 얼굴이 늘어나고, 85mm였으면 배경이 사라졌을 컷입니다. 35mm는 얼굴을 자연스럽게 두면서 창·책장·테이블을 남기는 화각입니다(GUIDE 08 · 03장).</li>
+          <li><b>배경은 세 층으로 읽힌다</b> — 앞(흐린 테이블·컵) / 중간(인물) / 뒤(책장·식물·창밖 거리). 세 층이 있어야 사진이 '배경 앞에 선 사람'이 아니라 '공간 안의 사람'이 됩니다(GUIDE 08 · 07장).</li>
+          <li><b>아이레벨은 얼굴 비율을 지켜 준다</b> — 앉은 컷에서 카메라를 눈높이에 두면 무릎과 허벅지가 화면 아래로 흐르고 얼굴은 정비례를 유지합니다. 살짝 아래로 내리면 다리는 길어지지만 턱 아래가 드러나 얼굴이 각져 보입니다.</li>
+          <li><b>오프숄더는 '흐트러짐'이 아니라 '구조'로 쓴다</b> — 넓게 접힌 밴드가 쇄골을 가로지르면 노출이 아니라 옷의 선으로 읽힙니다. 밴드 폭을 지정하지 않으면 어깨끈이 흘러내린 것처럼 보여 안전 필터도 흔들립니다.</li>
+          <li><b>골지 니트의 광은 결에서 나온다</b> — <code>fine-ribbed</code>가 빛을 마루 단위로 끊어 주기 때문에, 같은 조명에서도 새틴보다 훨씬 '천'처럼 보입니다. <code>glossy</code>를 넣는 순간 3D 렌더가 됩니다(GUIDE 06).</li>
+          <li><b>허리 대비는 한 문장으로 만든다</b> — <code>following the bust and waist before skimming the hips</code>. '슬림핏'이라는 단어 대신 <b>몸의 어느 지점을 따라가고 어디서 떨어지는지</b>를 적으면, 볼륨과 허리 대비가 같은 문장 안에서 정해집니다.</li>
+          <li><b>손을 빼는 것이 실력이다</b> — 손이 하나도 없는 컷은 어색하지 않습니다. 오히려 손이 화면 아래에서 작게 뭉개져 있는 것보다 훨씬 깔끔합니다. 대신 팔의 위치를 반드시 문장으로 정해 두어야 팔이 공중에 뜨지 않습니다(GUIDE 07).</li>
+          <li><b>실제 상품 없이 만드는 컷은 캡션이 다르다</b> — 이 컷은 특정 상품이 아니라 스타일 조합입니다. 그래서 캡션도 가격·링크 대신 <b>색·소재·핏·장소</b>로 씁니다. 상품을 붙이려면 나중에 같은 스타일의 실제 옷을 찾아 표만 추가하면 됩니다.</li>
+        </ol>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <span>Prompt Archive · PRM-017</span>
+    <span><a href="./guides.html#guide-08">GUIDE 08 화각·앵글·배경으로</a> · 2026.12.01 등록</span>
+  </footer>
+</div>
+
+<!-- 라이트박스 -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="이미지 크게 보기">
+  <button class="lb-btn lb-close" type="button" id="lbClose" aria-label="닫기">✕</button>
+  <div class="lb-imgwrap"><img id="lbImage" src="" alt=""></div>
+  <div class="lb-bar">
+    <span class="lb-cap" id="lbCap"></span>
+    <a id="lbOpen" href="#" target="_blank" rel="noopener">원본 열기</a>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var useLocal = document.documentElement.getAttribute('data-img-local') === 'true';
+  var heroImage = document.getElementById('heroImage');
+  var heroLink  = document.getElementById('heroLink');
+  var heroCap   = document.getElementById('heroCaption');
+
+  var lb      = document.getElementById('lightbox');
+  var lbImage = document.getElementById('lbImage');
+  var lbCap   = document.getElementById('lbCap');
+  var lbOpen  = document.getElementById('lbOpen');
+  var lbClose = document.getElementById('lbClose');
+
+  function openLb() {
+    lbImage.src = (useLocal && heroLink.dataset.local) ? heroLink.dataset.local : heroImage.src;
+    lbImage.alt = heroImage.alt || '';
+    lbCap.textContent = heroCap ? heroCap.textContent : '';
+    lbOpen.href = lbImage.src;
+    lb.hidden = false;
+    document.body.style.overflow = 'hidden';
+    lbClose.focus();
+  }
+  function closeLb() {
+    lb.hidden = true;
+    lbImage.src = '';
+    document.body.style.overflow = '';
+  }
+
+  heroLink.addEventListener('click', function (e) { e.preventDefault(); openLb(); });
+  lbClose.addEventListener('click', closeLb);
+  lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function (e) { if (!lb.hidden && e.key === 'Escape') closeLb(); });
+
+  document.querySelectorAll('[data-copy]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var el = document.getElementById(btn.getAttribute('data-copy'));
+      if (!el) return;
+      var text = (el.innerText || el.textContent || '').trim();
+      var label = btn.textContent;
+      var done = function () {
+        btn.textContent = '복사됨 ✓';
+        btn.classList.add('is-done');
+        setTimeout(function () { btn.textContent = label; btn.classList.remove('is-done'); }, 1500);
+      };
+      var fallback = function () {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch (err) { alert('복사가 막혔습니다. 프롬프트를 직접 선택해 복사해 주세요.'); }
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(done).catch(fallback);
+      } else {
+        fallback();
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
