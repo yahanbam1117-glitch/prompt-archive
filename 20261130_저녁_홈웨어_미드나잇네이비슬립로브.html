@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="ko" data-img-local="true">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRM-016 · 홈웨어 · 미드나잇 네이비 실키 슬립 &amp; 로브</title>
+<meta name="description" content="밤 아홉 시 아일랜드 바 앞, 미드나잇 네이비 실키 슬립 위에 같은 색 로브를 걸치고 한쪽 어깨만 흘러내린 홈웨어 컷. 낮게 묶은 로우 번, 따뜻한 실내 생활광, 스툴에 걸터앉은 3/4 시선. 프롬프트 원문·앞줄 교체 템플릿·핵심 포인트 4가지와 실제 판매 상품 표를 함께 정리했습니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f7f5f1'/%3E%3Ctext x='50' y='68' font-size='54' font-family='Helvetica,Arial' font-weight='bold' text-anchor='middle' fill='%23a4551f'%3EP%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --paper:#f7f5f1;
+    --card:#fffefb;
+    --ink:#191a1c;
+    --ink-soft:#5c5f66;
+    --ink-faint:#8d8f95;
+    --line:#e2ddd4;
+    --line-strong:#cec7bb;
+    --accent:#a4551f;
+    --accent-soft:#f6ece4;
+    --code-bg:#fbf8f3;
+    --radius:4px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Helvetica Neue",Arial,sans-serif;
+    font-size:15px; line-height:1.7; letter-spacing:-.005em;
+    word-break:keep-all; overflow-wrap:anywhere;
+  }
+  img{display:block; max-width:100%}
+  button{font-family:inherit}
+  a{color:inherit}
+
+  .page{max-width:1240px; margin:0 auto; padding:0 clamp(16px,4vw,40px) 72px}
+
+  /* ── 마스트헤드 ─────────────────────────────────── */
+  .masthead{
+    display:flex; align-items:baseline; justify-content:space-between; gap:16px;
+    padding:22px 0 16px; border-bottom:1px solid var(--line-strong);
+    margin-bottom:clamp(24px,4vw,44px); flex-wrap:wrap;
+  }
+  .brand{font-size:12px; letter-spacing:.28em; text-transform:uppercase; font-weight:700; color:var(--ink)}
+  .brand a{text-decoration:none; color:inherit}
+  .brand span{color:var(--accent)}
+  .mast-note{font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint)}
+  .mast-links{display:flex; align-items:center; gap:18px; flex-wrap:wrap}
+  .mast-nav{display:flex; align-items:center; gap:4px}
+  .mast-nav a{
+    font-size:12px; letter-spacing:.06em; text-decoration:none; color:var(--ink-soft);
+    padding:5px 11px; border-radius:2px; transition:.16s ease;
+  }
+  .mast-nav a:hover{color:var(--accent); background:var(--accent-soft)}
+  .mast-nav a.is-active{background:var(--ink); color:#fff}
+
+  /* ── 2단 레이아웃 ───────────────────────────────── */
+  .layout{display:grid; grid-template-columns:minmax(0,390px) minmax(0,1fr); gap:clamp(26px,4.5vw,60px); align-items:start}
+
+  /* ── 좌: 비주얼 ─────────────────────────────────── */
+  .visual{min-width:0}
+  .hero{margin:0}
+  .hero-frame{
+    position:relative; display:block; width:100%; padding:0; border:1px solid var(--line-strong);
+    background:#ece9e2; border-radius:var(--radius); overflow:hidden; cursor:zoom-in;
+    aspect-ratio:9/16;
+  }
+  .hero-frame img{width:100%; height:100%; object-fit:cover; transition:transform .5s ease}
+  .hero-frame:hover img{transform:scale(1.015)}
+  .hero-frame::after{
+    content:"크게 보기"; position:absolute; right:10px; bottom:10px;
+    background:rgba(25,26,28,.72); color:#fff; font-size:11px; letter-spacing:.04em;
+    padding:4px 9px; border-radius:999px; opacity:0; transition:opacity .25s;
+  }
+  .hero-frame:hover::after{opacity:1}
+  .hero-cap{
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    padding:10px 2px 0; font-size:12.5px; color:var(--ink-soft);
+  }
+  .hero-cap b{font-weight:600; color:var(--ink)}
+
+  .label{
+    margin:0; font-size:11px; letter-spacing:.22em; text-transform:uppercase;
+    font-weight:700; color:var(--accent);
+  }
+  .light-card{
+    margin:24px 0 0; padding:14px 16px; border:1px solid var(--line);
+    background:var(--card); border-radius:var(--radius);
+  }
+  .light-card p{margin:0 0 8px; font-size:12.5px; color:var(--ink-soft); line-height:1.65}
+  .light-card p:last-child{margin:0}
+  .light-card b{color:var(--ink)}
+  .visual-note{margin:12px 0 0; font-size:11.5px; color:var(--ink-faint); line-height:1.5}
+
+  /* ── 우: 본문 ───────────────────────────────────── */
+  .detail{min-width:0}
+  .eyebrow{
+    display:flex; flex-wrap:wrap; align-items:center; gap:9px;
+    margin:0 0 14px; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);
+  }
+  .eyebrow .chip{
+    background:var(--ink); color:#fff; font-size:11px; letter-spacing:.12em;
+    padding:4px 9px; border-radius:2px; font-weight:700;
+  }
+  h1{
+    font-size:clamp(25px,2.6vw,36px); line-height:1.28; letter-spacing:-.03em;
+    margin:0 0 16px; font-weight:700;
+  }
+  .lede{margin:0 0 20px; font-size:15.5px; line-height:1.75; color:var(--ink-soft); font-weight:400}
+
+  .tags{display:flex; flex-wrap:wrap; gap:7px; margin:0 0 22px; padding:0; list-style:none}
+  .tags li{
+    font-size:12px; color:var(--ink-soft); border:1px solid var(--line-strong);
+    padding:3px 10px; border-radius:999px; background:transparent;
+  }
+
+  .specs{margin:0 0 26px; padding:16px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+  .specs dl{margin:0; display:grid; grid-template-columns:88px 1fr; gap:7px 14px; font-size:13.5px}
+  .specs dt{color:var(--ink-faint); font-size:12px; letter-spacing:.06em; text-transform:uppercase; padding-top:3px}
+  .specs dd{margin:0; color:var(--ink)}
+
+  .linkbox{
+    display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;
+    margin:0 0 30px; padding:14px 16px; border:1px solid var(--line-strong);
+    border-left:2px solid var(--accent); background:var(--card); border-radius:var(--radius);
+  }
+  .linkbox p{margin:0; font-size:12.8px; color:var(--ink-soft); line-height:1.6}
+  .linkbox b{display:block; color:var(--ink); font-size:13.5px; margin-bottom:3px; letter-spacing:-.01em}
+  .linkbox a.go-link{
+    font-size:12.5px; color:var(--accent); text-decoration:none; white-space:nowrap;
+    border-bottom:1px solid var(--line-strong); padding-bottom:1px;
+  }
+  .linkbox a.go-link:hover{border-color:var(--accent)}
+
+  .block{margin-bottom:34px}
+  .block-head{
+    display:flex; align-items:flex-start; justify-content:space-between; gap:14px;
+    flex-wrap:wrap; margin-bottom:12px;
+  }
+  .block-head h2{margin:4px 0 0; font-size:17.5px; letter-spacing:-.02em}
+  .block-head .sub{margin:5px 0 0; font-size:12.5px; color:var(--ink-faint); line-height:1.55}
+
+  .btn{
+    appearance:none; border:1px solid var(--ink); background:var(--ink); color:#fff;
+    font-size:12px; font-weight:600; letter-spacing:.02em; padding:7px 13px; border-radius:2px;
+    cursor:pointer; transition:background .18s, color .18s, border-color .18s; white-space:nowrap;
+  }
+  .btn:hover{background:#000}
+  .btn.is-done{background:var(--accent); border-color:var(--accent)}
+  .btn.ghost{background:transparent; color:var(--ink); border-color:var(--line-strong)}
+  .btn.ghost:hover{background:#fff; border-color:var(--ink)}
+
+  .prompt-box{
+    border:1px solid var(--line); border-left:2px solid var(--accent);
+    background:var(--code-bg); border-radius:var(--radius);
+  }
+  .prompt-box pre{
+    margin:0; padding:16px 18px; background:transparent;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
+    font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
+  }
+
+  .table-wrap{margin:0; overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
+  .vtable{width:100%; border-collapse:collapse; font-size:12.8px; min-width:560px}
+  .vtable caption{caption-side:top; text-align:left; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint); padding:10px 12px 8px}
+  .vtable th,.vtable td{padding:8px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; line-height:1.6}
+  .vtable thead th{font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint); background:#faf7f2; font-weight:700}
+  .vtable tbody tr:last-child td, .vtable tbody tr:last-child th{border-bottom:none}
+  .vtable tbody th{font-weight:700; color:var(--ink); white-space:nowrap}
+  .vtable code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:11.8px;
+    background:#f1ece3; padding:1px 4px; border-radius:2px;
+  }
+  .vtable a{color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line-strong)}
+
+  .points{margin:0; padding:0; list-style:none; counter-reset:p}
+  .points li{
+    position:relative; padding:0 0 16px 34px; font-size:14px; line-height:1.75; color:#2c2e33;
+  }
+  .points li::before{
+    counter-increment:p; content:counter(p,decimal-leading-zero);
+    position:absolute; left:0; top:2px; font-size:11px; font-weight:700;
+    letter-spacing:.06em; color:var(--accent);
+  }
+  .points li b{font-weight:700; color:var(--ink)}
+  .points code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12.2px;
+    background:#f1ece3; padding:1px 5px; border-radius:2px;
+  }
+
+  footer{
+    margin-top:52px; padding-top:18px; border-top:1px solid var(--line-strong);
+    display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+    font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint);
+  }
+  footer a{text-decoration:none; border-bottom:1px solid var(--line-strong)}
+  footer a:hover{color:var(--accent); border-color:var(--accent)}
+
+  /* ── 라이트박스 ─────────────────────────────────── */
+  .lightbox{position:fixed; inset:0; z-index:50; background:rgba(14,14,16,.94); display:flex; flex-direction:column; padding:18px}
+  .lightbox[hidden]{display:none}
+  .lb-imgwrap{flex:1; display:flex; align-items:center; justify-content:center; min-height:0}
+  .lightbox img{max-width:100%; max-height:100%; object-fit:contain; border-radius:2px}
+  .lb-bar{display:flex; align-items:center; justify-content:space-between; gap:14px; padding-top:12px; color:#e9e6e0; font-size:12.5px}
+  .lb-bar a{color:#fff; text-decoration:underline; text-underline-offset:3px}
+  .lb-btn{
+    appearance:none; background:transparent; border:1px solid rgba(255,255,255,.4); color:#fff;
+    width:32px; height:32px; border-radius:50%; cursor:pointer; font-size:14px; line-height:1;
+  }
+  .lb-btn:hover{background:rgba(255,255,255,.12)}
+  .lb-close{position:absolute; right:14px; top:12px; z-index:2}
+  .lb-cap{color:#cfcac2}
+
+  @media (max-width:900px){
+    .layout{grid-template-columns:1fr; gap:30px}
+    h1{font-size:26px}
+  }
+  @media (max-width:520px){
+    body{font-size:14.5px}
+    .specs dl{grid-template-columns:74px 1fr}
+    .prompt-box pre{font-size:12px; padding:14px}
+  }
+  @media print{
+    body{background:#fff}
+    .lightbox,.btn{display:none !important}
+    .layout{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="brand"><a href="./index.html">Prompt <span>Archive</span></a></div>
+    <div class="mast-links">
+      <nav class="mast-nav" aria-label="주요 메뉴"><a class="is-active" href="./index.html">프롬프트</a><a href="./guides.html">팁 · 가이드</a></nav>
+      <div class="mast-note">홈웨어 · 저녁 Collection</div>
+    </div>
+  </header>
+
+  <main class="layout">
+
+    <!-- ─────────── 좌: 대표 이미지 ─────────── -->
+    <section class="visual" aria-label="이미지">
+      <figure class="hero">
+        <a class="hero-frame" id="heroLink" href="./images/20261130_저녁_홈웨어_미드나잇네이비슬립로브.png" target="_blank" rel="noopener"
+           data-local="./images/20261130_저녁_홈웨어_미드나잇네이비슬립로브.png">
+          <img id="heroImage" src="./images/20261130_저녁_홈웨어_미드나잇네이비슬립로브.png"
+               data-local="./images/20261130_저녁_홈웨어_미드나잇네이비슬립로브.png"
+               alt="밤 거실 아일랜드 바 앞 스툴에 앉아, 미드나잇 네이비 새틴 슬립 위에 같은 색 로브를 한쪽 어깨만 흘러내린 채 카메라를 바라보는 홈웨어 컷">
+        </a>
+        <figcaption class="hero-cap">
+          <span id="heroCaption"><b>대표 컷 · 밤 아홉 시, 아일랜드 바 앞에서</b></span>
+          <span>9:16</span>
+        </figcaption>
+      </figure>
+
+      <div class="light-card">
+        <p class="label" style="margin-bottom:8px">Light Note</p>
+        <p><b>주광</b> 어깨 뒤 플로어 램프 하나 — 2700K 남짓의 따뜻한 빛이 오른쪽 위에서 비껴 들어 얼굴 왼쪽에만 부드러운 그림자를 남긴다</p>
+        <p><b>보조</b> 천장 다운라이트가 정수리와 어깨선에 얇은 하이라이트를 얹고, 페일 오크 상판이 아래에서 빛을 되받아 턱 밑을 살린다</p>
+        <p><b>노출</b> 새틴의 광이 날아가지 않게 하이라이트를 반 스톱 눌러 두고, 창밖 도시 불빛은 흐린 보케만 남긴다</p>
+      </div>
+
+      <p class="visual-note">이미지를 누르면 원본 크기로 볼 수 있습니다.</p>
+    </section>
+
+    <!-- ─────────── 우: 정보 + 프롬프트 + 가이드 ─────────── -->
+    <section class="detail">
+      <p class="eyebrow">
+        <span class="chip">PRM-016</span>
+        <span>2026.11.30</span>
+        <span>·</span>
+        <span>홈웨어 / 슬립룩</span>
+      </p>
+      <h1>밤 아홉 시 · 미드나잇 네이비 실키 슬립 &amp; 로브</h1>
+      <p class="lede">불을 다 끄지 않은 집, 아일랜드 바 앞 낮은 스툴에 걸터앉은 한 컷입니다. 미드나잇 네이비 새틴 슬립 위에 같은 색 로브를 걸쳤는데, 로브가 한쪽 어깨에서 자연스럽게 흘러내려 <b>쇄골과 얇은 슬립 끈</b>만 드러납니다. 노출을 늘리는 대신 여백으로 두는 방식 — 새틴이 몸 라인을 따라 흐르고, 낮게 묶은 로우 번의 잔머리와 어깨 뒤 램프 하나가 '집에서 보낸 하루의 끝'을 만듭니다. 손은 허벅지 위에 얹은 <b>한 손만</b>, 위에서 비껴 내려다보는 구도로 손가락 다섯 개를 지켰습니다(GUIDE 07).</p>
+
+      <ul class="tags">
+        <li>#홈웨어</li>
+        <li>#실키슬립</li>
+        <li>#미드나잇네이비</li>
+        <li>#로브가운</li>
+        <li>#로우번</li>
+        <li>#여백의미</li>
+        <li>#밤의생활광</li>
+      </ul>
+
+      <div class="specs">
+        <dl>
+          <dt>비율</dt><dd>9:16 세로 · 941 × 1672 px</dd>
+          <dt>구성</dt><dd>대표 1컷 · 머리부터 무릎까지, 스툴에 걸터앉아 3/4 정면 응시</dd>
+          <dt>촬영</dt><dd>26mm 상당 · 눈높이보다 살짝 위 · 얕은 심도, 눈과 얼굴에 초점</dd>
+          <dt>조명</dt><dd>어깨 뒤 플로어 램프 1개 + 천장 다운라이트 · 따뜻한 실내 생활광</dd>
+          <dt>질감</dt><dd>미세 센서 그레인 · 무광 피부 · 새틴은 은은한 광까지만</dd>
+          <dt>의상 참고</dt><dd>실제 판매 상품 1종 — 실키 슬립 + 가운 세트, navy (아래 표)</dd>
+          <dt>연령대</dt><dd>20대 초반 인상 · 프롬프트 22세</dd>
+        </dl>
+      </div>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Shop the look</p>
+            <h2>이 컷의 옷 — 실제 판매 상품</h2>
+            <p class="sub">2026.11.30 저녁 확인 · 슬립과 로브가 한 세트로 나오는 상품입니다</p>
+          </div>
+          <a class="btn ghost" style="text-decoration:none" href="https://smartstore.naver.com/mon_blossom" target="_blank" rel="noopener">스토어 열기</a>
+        </div>
+        <div class="table-wrap">
+          <table class="vtable">
+            <caption>가격·배송비는 확인 시점 기준이며 판매처 사정으로 바뀔 수 있습니다</caption>
+            <thead><tr><th>구분</th><th>상품명 · 판매처</th><th>가격</th><th>배송비</th><th>링크</th></tr></thead>
+            <tbody>
+              <tr>
+                <th>세트</th>
+                <td>기본 실키 슬립 가운세트 화이트 베이지 네이비 블랙 핑크<br><span style="color:var(--ink-faint)">Monday Blossom · 가운 FREE(총장 83 / 가슴단면 52 / 소매 24cm) · 슬립 S·M(총장 66.5·68.5 / 가슴단면 44·46 / 엉덩이단면 49·50cm) · white·beige·black·pink·<b>navy</b> · 어깨끈 조절 불가·패드 없음</span></td>
+                <td>50,000원 → <b>45,000원</b> (10%)</td>
+                <td>2,500원<br><span style="color:var(--ink-faint)">100,000원 이상 무료<br>제주·도서 +3,000원</span></td>
+                <td><a href="https://smartstore.naver.com/mon_blossom/products/4270318833" target="_blank" rel="noopener">상품 보기</a></td>
+              </tr>
+              <tr>
+                <th>연출</th>
+                <td>스툴 · 페일 오크 아일랜드 상판 · 플로어 램프 · 유리컵<br><span style="color:var(--ink-faint)">상품이 아니라 배경·스타일링 소품입니다</span></td>
+                <td>—</td>
+                <td>—</td>
+                <td>—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="visual-note" style="margin-top:10px">이미지의 색은 미드나잇 네이비 톤으로 연출했고 실제 상품 색상명은 'navy'입니다. 상품은 레이스 없는 기본 실키 슬립+가운 세트로 구성은 이미지와 같고, 같은 navy라도 조명에 따라 화면과 실물 색감은 달라질 수 있습니다. 이 상품은 확인 시점 리뷰 0건(신규)입니다.</p>
+      </section>
+
+      <div class="linkbox">
+        <p><b>새틴은 '은은한 광'까지만 — GUIDE 06에서 그대로</b>
+          실크 새틴을 <code>glossy</code>·<code>shiny</code>로 쓰면 플라스틱 3D 질감이 되고, <code>subtle sheen</code>으로 눌러야 천의 무게가 남습니다. 어깨 흘러내림은 GUIDE 07의 '한 곳만 흐트러짐' 원칙과 이어집니다.</p>
+        <a class="go-link" href="./guides.html#guide-06">GUIDE 06 · 소재·3D 탈출 →</a>
+      </div>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Final Prompt</p>
+            <h2>사용된 프롬프트 원문</h2>
+            <p class="sub">이 컷을 만든 영문 원문 그대로 · 인물 → 옷 → 자세 → 손 → 배경 → 빛 순서</p>
+          </div>
+          <button class="btn" type="button" data-copy="prompt-base">프롬프트 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-base">Vertical 9:16 portrait. Raw candid iPhone photo taken on iPhone 15 Pro, 26mm equivalent lens at f/2.0, ISO 320, handheld half-body-to-knee snap in a real apartment living room, fine real sensor grain, natural white balance, warm indoor evening light, no beauty filter.
+
+A 22-year-old Korean woman with a clear, youthful K-pop girl-group idol face — round soft jawline, large clear eyes, small straight nose, gentle dusty-rose lips, luminous clean skin with fine natural texture, no freckles, no blemish emphasis. Her dark brown-black hair is pulled back into a loose, low natural bun that sits low at the nape of her neck, below her ears, small and slightly messy, with soft face-framing strands left out in front of her ears. Natural everyday makeup, faint shine only on the nose and cheekbones. Natural upper-body volume against a narrow waist, a clear waist-to-hip contrast.
+
+Outfit: a midnight-navy silk satin slip dress — thin spaghetti straps, a soft V neckline, bias-cut satin that follows the bust and hips with a subtle sheen, hem falling to mid-thigh — under a matching midnight-navy satin robe with long loose sleeves and a sash belt hanging untied. The robe has slipped down off one shoulder, leaving that shoulder and the thin slip strap bare, the fabric pooling at her upper arm, modest, the robe still covering her chest and most of her torso.
+
+Pose: sitting sideways on a low wooden bar stool beside a kitchen island, body turned about 30 degrees from the camera, knees together and angled away, one ankle hooked behind the other, leaning slightly forward, face turned to the lens with a calm, gentle half-smile, chin slightly down, eyes on the camera. Framing from just above the top of her head to her knees.
+
+Hands: only one hand is in view, small in the picture and low at the edge of the frame — her left hand rests on her own thigh, palm down, forearm relaxed, seen from slightly above and foreshortened, a compact natural hand with exactly five fingers of ordinary length, clear gaps between the fingers, a distinct thumb, short clean nails, anatomically correct, no fused fingers, no extra fingers, no webbing. Her right arm is tucked inside the robe sleeve and out of the frame. No other hand appears.
+
+Setting: a warm evening apartment kitchen and living room — a pale oak kitchen island with a honed stone countertop at the left edge, a low stool, a softly out-of-focus living room behind with a linen sofa, a floor lamp switched on, a bentwood chair and a tall window showing blurred city lights at night. Real lived-in home atmosphere, no people behind.
+
+Light: warm indoor living light from a single floor lamp behind her left shoulder plus a soft ceiling downlight, warm pools and gentle falloff, a faint rim of light along her shoulder and the satin edge, muted film tones, lifted blacks, mild vignette.
+
+No CGI, no 3D render, no plastic skin, no digital gloss, no beauty filter, no HDR glow, no perfect symmetry, no text, no logo, no watermark. Vertical 9:16 portrait.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Universal Template</p>
+            <h2>범용 템플릿 · 앞줄만 갈아끼우기</h2>
+            <p class="sub">첫 문장(인물·헤어·의상)만 바꾸면 같은 스툴·같은 30도·같은 로우 번이 그대로 따라온다 · 두 번째 문장부터는 손대지 않는다</p>
+          </div>
+          <button class="btn" type="button" data-copy="prompt-template">템플릿 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-template">[LINE 1 — SWAP THIS LINE ONLY]
+A 22-year-old Korean woman with a clear, youthful K-pop girl-group idol face, dark brown-black hair in a loose low bun at the nape of her neck with face-framing strands, natural everyday makeup, wearing a midnight-navy bias-cut satin slip dress with thin spaghetti straps and a soft V neckline under a matching navy satin robe with long loose sleeves, the robe slipped off one shoulder so the shoulder and one thin strap are bare.
+
+[LINE 2 — KEEP AS IS]
+Vertical 9:16 portrait. Raw candid iPhone photo taken on iPhone 15 Pro, 26mm equivalent lens at f/2.0, ISO 320, handheld half-body-to-knee snap in a real apartment living room, fine real sensor grain, natural white balance. Pose: sitting sideways on a low wooden bar stool beside a kitchen island, body turned about 30 degrees from the camera, knees together and angled away, one ankle hooked behind the other, leaning slightly forward, face turned toward the lens with a calm gentle half-smile, chin slightly down, eyes on the camera, framing from just above the top of her head to her knees. Hands: only one hand in view, small and low in the frame — her left hand resting on her own thigh, palm down, forearm relaxed, seen from slightly above and foreshortened, exactly five fingers of ordinary length with clear gaps, a distinct thumb, short clean nails, no fused or extra fingers; her right arm inside the robe sleeve, out of the frame; no other hand appears. Setting: a warm evening apartment kitchen and living room, a pale oak kitchen island with a honed stone countertop at the left edge, a low stool, a softly out-of-focus living room behind with a linen sofa, a floor lamp switched on, a bentwood chair and a tall window showing blurred city lights at night, no people behind. Light: warm indoor living light from a single floor lamp behind her left shoulder plus a soft ceiling downlight, warm pools and gentle falloff, a faint rim of light along her shoulder and the satin edge, muted film tones, lifted blacks, mild vignette. Shallow depth of field with sharp focus on her eyes, gentle background blur. No CGI, no 3D render, no plastic skin, no digital gloss, no beauty filter, no HDR glow, no perfect symmetry, no text, no watermark. Vertical 9:16 portrait.</pre>
+        </div>
+        <div class="table-wrap" style="margin-top:12px">
+          <table class="vtable">
+            <caption>첫 줄 교체 예시 — 이 세 가지만 바꿔도 다른 컷이 된다</caption>
+            <thead><tr><th>바꾸는 곳</th><th>첫 줄에 쓰는 문장</th><th>같이 손볼 것</th></tr></thead>
+            <tbody>
+              <tr><th>슬립 색</th><td><code>midnight-navy</code> → <code>deep wine</code> · <code>soft champagne</code> · <code>charcoal silver-gray</code></td><td>색만 바꾼다. <code>bias-cut satin</code>과 <code>subtle sheen</code>을 유지해야 몸 라인이 그대로 산다</td></tr>
+              <tr><th>로브 유무</th><td><code>under a matching satin robe</code> → 로브 없이 슬립 단독</td><td>로브 문장을 빼면 어깨 흘러내림 문장도 함께 지우고, 대신 <code>one thin strap slipping off her shoulder</code>로 여백을 만든다</td></tr>
+              <tr><th>장소</th><td><code>kitchen island</code> → 창가 다이닝 테이블 · 소파 옆 사이드 테이블</td><td><code>pale oak island</code>·<code>low stool</code>·<code>linen sofa</code> 세 문장을 함께 바꾼다</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="block-head" style="margin-top:22px">
+          <div>
+            <p class="label">Editable Template · KR</p>
+            <h2>한글 수정용 템플릿</h2>
+            <p class="sub">영어가 낯설면 여기서 첫 칸만 고쳐 쓴다</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-template-kr">한글 템플릿 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-template-kr">[1줄 — 여기만 교체]
+22세 한국인 여성, 맑고 또렷한 K-pop 아이돌 같은 동안 얼굴, 다크 브라운 블랙 머리를 목덜미 낮은 위치에 자연스럽게 묶은 로우 번(귀 앞 잔머리 몇 가닥), 자연스러운 데일리 메이크업. 미드나잇 네이비 바이어스 컷 새틴 슬립 원피스(얇은 끈·부드러운 브이넥) 위에 같은 색 새틴 로브를 걸치고, 로브가 한쪽 어깨에서 흘러내려 그 어깨와 슬립 끈 하나가 드러난 모습.
+
+[2줄 — 그대로 고정]
+9:16 세로. 아이폰 15 Pro로 찍은 듯한 날것의 스냅 사진, 26mm 환산 f/2.0, ISO 320, 핸드헬드, 머리부터 무릎까지 프레이밍, 실제 센서 그레인, 자연스러운 화이트밸런스. 자세: 주방 아일랜드 옆 낮은 원목 스툴에 비스듬히 걸터앉아 몸은 카메라에서 약 30도 틀고, 무릎은 모아 반대쪽으로 뺀다. 한쪽 발목을 다른 발 뒤에 걸고, 몸을 살짝 앞으로 숙인 채 얼굴은 렌즈를 향해 옅고 편안한 미소, 턱은 살짝 내리고 눈은 카메라에. 프레임은 머리 위에서 무릎까지. 손: 프레임에 보이는 손은 하나뿐이며 작게 잡힌다 — 왼손을 자기 허벅지 위에 손바닥을 아래로 얹고 팔뚝은 힘을 뺀다. 위에서 비껴 내려다보는 구도로 손이 짧게 보이고, 보통 길이의 손가락 정확히 다섯 개가 사이를 벌린 채 보이며 엄지가 따로, 손톱은 짧고 깨끗하다. 붙은 손가락도 여분의 손가락도 없고 손가락 사이 물갈퀴도 없다. 오른팔은 로브 소매 안에 넣어 프레임 밖으로 뺀다. 다른 손은 프레임에 없다. 배경: 따뜻한 저녁의 아파트 주방과 거실 — 왼쪽 아래 페일 오크 아일랜드와 무광 석재 상판, 낮은 스툴, 뒤로 부드럽게 흐려진 린넨 소파와 켜 둔 플로어 램프, 벤트우드 체어, 밤 도시 불빛이 흐린 커다란 창. 뒤쪽에 사람 없음. 빛: 왼쪽 어깨 뒤 플로어 램프 하나와 천장 다운라이트의 따뜻한 실내 생활광, 따뜻한 빛 웅덩이와 부드러운 감쇠, 어깨선과 새틴 가장자리에 얇은 림라이트, 저채도 필름 톤, 살짝 들어 올린 검정, 약한 비네트. 얕은 심도로 눈에 선명한 초점, 배경은 부드럽게 흐림. CGI·3D 렌더 없음, 플라스틱 피부 없음, 디지털 광택 없음, 뷰티 필터 없음, HDR 광택 없음, 완벽한 좌우 대칭 없음, 텍스트 없음, 워터마크 없음. 9:16 세로.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Key 4 Points</p>
+            <h2>이 컷을 만든 네 가지 — 흘러내린 어깨, 은은한 광, 걸터앉은 무게, 램프 하나</h2>
+            <p class="sub">원문에서 실제로 결과를 가른 네 문장 · 초보자는 이 네 줄만 정확히 쓰면 컷이 달라진다</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-key4">4줄 복사</button>
+        </div>
+        <ol class="points">
+          <li><b>여백은 '한쪽 어깨'에서 만든다</b> — <code>The robe has slipped down off one shoulder, leaving that shoulder and the thin slip strap bare</code> + <code>modest, the robe still covering her chest and most of her torso</code>. 노출을 늘리는 대신 <b>흐트러짐을 한 곳에만</b> 두면 나머지가 단정해 보이고 안전 필터도 지나간다. <code>modest</code>·<code>covering her chest</code>를 빼면 로브가 양쪽으로 벌어지며 컷의 결이 달라진다(GUIDE 07 · 02장).</li>
+          <li><b>새틴은 <code>subtle sheen</code>으로 눌러야 천이 된다</b> — <code>bias-cut satin that follows the bust and hips with a subtle sheen</code>. <code>glossy</code>·<code>shiny</code>·<code>silk</code>만 쓰면 플라스틱 광택이 살아 3D 질감이 된다. 바이어스 컷은 몸 라인을 따라 흐르는 결을 만들어 주고, 그 결이 있어야 광도 자연스럽다(GUIDE 06).</li>
+          <li><b>앉은 자세는 '무게 중심'을 문장으로 쓴다</b> — <code>sitting sideways on a low wooden bar stool beside a kitchen island, body turned about 30 degrees</code> + <code>leaning slightly forward, one ankle hooked behind the other</code>. 서 있는 컷과 달리 앉으면 골반이 넓어 보이기 쉬운데, 살짝 앞으로 숙이고 발목을 꼬면 허리와 힙 라인이 남는다. <code>3/4</code>은 얼굴로 정면을 잡아 준다.</li>
+          <li><b>생활광은 램프 하나로 제한한다</b> — <code>warm indoor living light from a single floor lamp behind her left shoulder plus a soft ceiling downlight</code>. 11월 밤 실내는 천장등만 켜면 얼굴이 밋밋해지고, 조명을 여러 개로 늘리면 그림자가 사라진다. 램프 하나 + 다운라이트의 <code>warm pools and gentle falloff</code>가 어깨선 림라이트를 만든다(GUIDE 04 · 밤 실내 프리셋).</li>
+        </ol>
+        <div class="prompt-box">
+          <pre id="prompt-key4">[KEY 4 — paste in this order, after the clothing line]
+The robe has slipped down off one shoulder, leaving that shoulder and the thin slip strap bare, modest, the robe still covering her chest and most of her torso.
+bias-cut satin that follows the bust and hips with a subtle sheen, hem falling to mid-thigh.
+sitting sideways on a low wooden bar stool beside a kitchen island, body turned about 30 degrees from the camera, leaning slightly forward, one ankle hooked behind the other.
+warm indoor living light from a single floor lamp behind her left shoulder plus a soft ceiling downlight, warm pools and gentle falloff, a faint rim of light along her shoulder and the satin edge.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Variable Guide</p>
+            <h2>변수 교체 가이드</h2>
+            <p class="sub">한 칸을 바꾸면 반드시 같이 바뀌는 문장이 있다 · 그것만 같이 손보면 어깨 흘러내림과 손이 무너지지 않는다</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="vtable">
+            <caption>바꿀 때 같이 볼 것</caption>
+            <thead><tr><th>바꾸는 곳</th><th>예시</th><th>같이 바꿔야 하는 문장</th></tr></thead>
+            <tbody>
+              <tr><th>헤어</th><td>로우 번 → 반묶음 · 집게핀 업 · 웨이브</td><td>업스타일이면 <code>face-framing strands</code>를 남긴다. 웨이브로 풀면 <code>low bun</code> 문장을 <code>loose waves over both shoulders</code>로 바꾸고 <code>below her ears</code>는 지운다</td></tr>
+              <tr><th>장소</th><td>아일랜드 바 → 창가 다이닝 테이블 · 소파 옆</td><td>테이블이면 <code>low stool</code>을 <code>upholstered dining chair</code>로, <code>pale oak island</code>를 <code>round wooden table</code>로. 스툴을 빼면 <code>one ankle hooked behind the other</code>는 유지 가능</td></tr>
+              <tr><th>자세</th><td>걸터앉기 → 벽에 기대 서기</td><td>서면 <code>leaning slightly forward</code>를 <code>hip resting against the wall</code>로, 무게중심 문장을 <code>weight on her back leg</code>로 다시 쓴다</td></tr>
+              <tr><th>소품</th><td>유리컵 → 머그컵 · 향초 · 접힌 니트</td><td>컵을 들게 하면 손 문장을 새로 써야 한다(<code>fingers wrapped around the mug, thumb over the rim</code>). 프레임에 손을 하나만 두려면 컵은 상판 위에 놓아 둔다</td></tr>
+              <tr><th>시간대</th><td>밤 → 해 질 무렵</td><td><code>warm indoor living light</code>를 <code>low evening daylight through the window</code>로, <code>blurred city lights at night</code>를 <code>soft dusk sky over the roofs</code>로 바꾼다</td></tr>
+              <tr><th>프레임</th><td>무릎까지 → 상반신 · 전신</td><td>상반신이면 허벅지 위 손이 프레임 밖으로 나가므로 손을 <code>at the robe sash</code>로 옮기고 손가락 문장을 다시 확인한다. 전신이면 <code>to her knees</code>를 <code>head to shoes</code>로</td></tr>
+              <tr><th>비율</th><td>9:16 → 4:5 · 2:3</td><td><code>Vertical 9:16 portrait</code> 두 곳(첫 문장·마지막 문장)을 같이 바꾼다. 한 곳만 바꾸면 프레임이 늘어난다</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Teaching Points</p>
+            <h2>강의 · 활용 포인트</h2>
+            <p class="sub">이 컷을 교재로 쓸 때 짚는 지점</p>
+          </div>
+        </div>
+        <ol class="points">
+          <li><b>홈웨어 컷의 완성도는 '배경의 생활감'에서 갈린다</b> — 스툴·아일랜드 상판·켜 둔 램프·흐린 도시 불빛. 스튜디오 배경을 쓰면 옷만 남고, 생활 공간을 쓰면 시간이 남는다.</li>
+          <li><b>노출은 '면적'이 아니라 '여백'으로</b> — 어깨 하나, 슬립 끈 하나. 드러낸 곳을 한 군데로 몰고 나머지를 감싸면 같은 양의 피부로도 훨씬 은근해진다.</li>
+          <li><b>손은 '작게 + 낮게'가 안전하다</b> — 손이 프레임 아래쪽에 작게 잡히면 확대하지 않는 한 뭉개짐이 덜 보이고, 허벅지나 상판에 <b>손바닥을 아래로</b> 얹으면 손가락이 각각 분리돼 보인다(GUIDE 07).</li>
+          <li><b>앉은 포즈는 골반이 관건</b> — <code>body turned 30 degrees</code> + <code>knees together</code> + <code>leaning slightly forward</code>. 이 세 문장이 없으면 정면으로 앉은 '증명사진 자세'가 나온다.</li>
+          <li><b>야간 실내는 화이트밸런스를 고정한다</b> — <code>natural white balance</code>를 빼면 램프 빛이 노랗게 치우쳐 피부가 누렇게 뜬다. <code>muted film tones</code>와 함께 쓰면 따뜻하되 흐물흐물하지 않다.</li>
+          <li><b>새틴의 광은 각도가 만든다</b> — 정면광에서는 광이 넓게 퍼져 인조 느낌이 나고, 비껴 든 램프 하나에서는 seam을 따라 선으로 남는다. <code>single floor lamp behind her left shoulder</code>가 그 각도를 잡아 준다.</li>
+          <li><b>실제 상품을 쓰면 캡션이 쉬워진다</b> — 이 컷은 스마트스토어에서 판매 중인 실키 슬립+가운 세트(navy)를 기준으로 만들었다. 색·구성·치수를 그대로 적을 수 있어 룩북과 커머스 글이 한 번에 끝난다.</li>
+          <li><b>9:16은 릴스 그대로</b> — 941×1672. 세로 스토리·릴스 커버에 크롭 손실 없이 쓰고, 피드 4:5로 쓸 때는 위아래만 조금 자른다.</li>
+        </ol>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <span>Prompt Archive · PRM-016</span>
+    <span><a href="./guides.html#guide-06">GUIDE 06 소재·3D 탈출로</a> · 2026.11.30 등록</span>
+  </footer>
+</div>
+
+<!-- 라이트박스 -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="이미지 크게 보기">
+  <button class="lb-btn lb-close" type="button" id="lbClose" aria-label="닫기">✕</button>
+  <div class="lb-imgwrap"><img id="lbImage" src="" alt=""></div>
+  <div class="lb-bar">
+    <span class="lb-cap" id="lbCap"></span>
+    <a id="lbOpen" href="#" target="_blank" rel="noopener">원본 열기</a>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var useLocal = document.documentElement.getAttribute('data-img-local') === 'true';
+  var heroImage = document.getElementById('heroImage');
+  var heroLink  = document.getElementById('heroLink');
+  var heroCap   = document.getElementById('heroCaption');
+
+  var lb      = document.getElementById('lightbox');
+  var lbImage = document.getElementById('lbImage');
+  var lbCap   = document.getElementById('lbCap');
+  var lbOpen  = document.getElementById('lbOpen');
+  var lbClose = document.getElementById('lbClose');
+
+  function openLb() {
+    lbImage.src = (useLocal && heroLink.dataset.local) ? heroLink.dataset.local : heroImage.src;
+    lbImage.alt = heroImage.alt || '';
+    lbCap.textContent = heroCap ? heroCap.textContent : '';
+    lbOpen.href = lbImage.src;
+    lb.hidden = false;
+    document.body.style.overflow = 'hidden';
+    lbClose.focus();
+  }
+  function closeLb() {
+    lb.hidden = true;
+    lbImage.src = '';
+    document.body.style.overflow = '';
+  }
+
+  heroLink.addEventListener('click', function (e) { e.preventDefault(); openLb(); });
+  lbClose.addEventListener('click', closeLb);
+  lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function (e) { if (!lb.hidden && e.key === 'Escape') closeLb(); });
+
+  document.querySelectorAll('[data-copy]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var el = document.getElementById(btn.getAttribute('data-copy'));
+      if (!el) return;
+      var text = (el.innerText || el.textContent || '').trim();
+      var label = btn.textContent;
+      var done = function () {
+        btn.textContent = '복사됨 ✓';
+        btn.classList.add('is-done');
+        setTimeout(function () { btn.textContent = label; btn.classList.remove('is-done'); }, 1500);
+      };
+      var fallback = function () {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch (err) { alert('복사가 막혔습니다. 프롬프트를 직접 선택해 복사해 주세요.'); }
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(done).catch(fallback);
+      } else {
+        fallback();
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
