@@ -229,12 +229,12 @@
     <div>
       <p class="eyebrow">Field Notes for Realistic AI People</p>
       <h1>팁 · 가이드</h1>
-      <p class="lede">실사 인물 프롬프트를 만드는 기준, 그 이미지를 영상·릴스로 넘길 때 AI 티를 걷어내는 연출법, 시간대별 자연광·골든아워 역광 세팅, 같은 얼굴로 시리즈를 뽑는 페이스 락과 안전 필터 대응법, 헤어·표정·시선을 키워드로 정리하는 법, 옷의 소재와 슬림 핏을 살리면서 3D AI 렌더링 느낌을 걷어내는 법, 몸을 트는 각도와 손가락이 뭉개지지 않게 손을 배치하는 법, 그리고 화각과 앵글로 배경 공간을 설계하는 법까지 여덟 편. 표와 문장, 검증된 영문 프롬프트를 그대로 복사해 쓸 수 있게 정리했습니다.</p>
+      <p class="lede">실사 인물 프롬프트를 만드는 기준, 그 이미지를 영상·릴스로 넘길 때 AI 티를 걷어내는 연출법, 시간대별 자연광·골든아워 역광 세팅, 같은 얼굴로 시리즈를 뽑는 페이스 락과 안전 필터 대응법, 헤어·표정·시선을 키워드로 정리하는 법, 옷의 소재와 슬림 핏을 살리면서 3D AI 렌더링 느낌을 걷어내는 법, 몸을 트는 각도와 손가락이 뭉개지지 않게 손을 배치하는 법, 그리고 화각과 앵글로 배경 공간을 설계하는 법, 그리고 같은 인물을 편집 입력으로 잠그고 릴스 스타트컷에서 히어로 영상까지 잇는 법까지 아홉 편. 표와 문장, 검증된 영문 프롬프트를 그대로 복사해 쓸 수 있게 정리했습니다.</p>
     </div>
     <div class="stats">
-      <div class="stat"><b>8</b><span>Guides</span></div>
-      <div class="stat"><b>64</b><span>Chapters</span></div>
-      <div class="stat"><b>53</b><span>Copy blocks</span></div>
+      <div class="stat"><b>9</b><span>Guides</span></div>
+      <div class="stat"><b>72</b><span>Chapters</span></div>
+      <div class="stat"><b>61</b><span>Copy blocks</span></div>
     </div>
   </section>
 
@@ -249,8 +249,9 @@
       <button class="chip" type="button" data-cat="g06">GUIDE 06 · 소재·슬림 핏</button>
       <button class="chip" type="button" data-cat="g07">GUIDE 07 · 포즈·손 처리</button>
       <button class="chip" type="button" data-cat="g08">GUIDE 08 · 화각·앵글·배경</button>
+      <button class="chip" type="button" data-cat="g09">GUIDE 09 · 동일 인물 고정</button>
     </div>
-    <span class="count">2026.12.01 정리</span>
+    <span class="count">2026.12.02 정리</span>
   </div>
 
   <main>
@@ -2394,11 +2395,317 @@ Shot at an 85mm equivalent focal length about 3m away, camera about 10cm above h
     </article>
   </section>
 
+  <!-- ══════════════════════════ GUIDE 09 ══════════════════════════ -->
+  <section class="guide" id="guide-09" data-guide="g09">
+    <div class="guide-head">
+      <p class="guide-label"><i></i>Guide 09</p>
+      <h2>동일 인물 일관성 고정(<code>--edit</code>·레퍼런스) &amp; 릴스 스타트컷 · 역동 모션 설계 실전 가이드</h2>
+      <p class="guide-sub">한 인물로 4컷을 뽑으면 네 명의 다른 사람이 나옵니다. 문장을 그대로 복사해도, 시드를 고정해도 얼굴은 매 컷 새로 그려지기 때문입니다. 이 장은 <strong>기준 컷 한 장을 편집 입력(<code>--edit</code>)으로 넣어 “새로 그리기”를 “고치기”로 바꾸는</strong> 방법을 다섯 단계로 세우고, 그렇게 만든 컷을 <strong>4컷 비하인드 세트</strong>와 <strong>Meta AI 10초 영상(릴스 스타트컷 → 히어로 클립)</strong>까지 끊기지 않게 잇는 법을 정리합니다. 손발이 뭉개지는 자리를 피하는 네 가지 자세와, 편집이 실패했을 때 무엇을 고쳐 다시 부르는지도 함께 담았습니다.</p>
+      <ul class="guide-toc">
+        <li><a href="#g09-1"><b>01</b>얼굴이 바뀌는 세 가지 이유</a></li>
+        <li><a href="#g09-2"><b>02</b>레퍼런스 규격</a></li>
+        <li><a href="#g09-3"><b>03</b><code>--edit</code> 5단계</a></li>
+        <li><a href="#g09-4"><b>04</b>편집 프롬프트 3분할</a></li>
+        <li><a href="#g09-5"><b>05</b>얼굴 잠금 문장</a></li>
+        <li><a href="#g09-6"><b>06</b>손·발 기형 회피</a></li>
+        <li><a href="#g09-7"><b>07</b>4컷 세트 설계</a></li>
+        <li><a href="#g09-8"><b>08</b>릴스 스타트컷 · 영상</a></li>
+      </ul>
+    </div>
+
+    <article class="chapter" id="g09-1">
+      <div class="chapter-no">01</div>
+      <div>
+        <h3>같은 문장을 써도 얼굴이 바뀌는 세 가지 이유</h3>
+        <p>첫째, <strong>매 컷이 새로 그려지기 때문</strong>입니다. 같은 프롬프트를 두 번 넣으면 모델은 “같은 사람”을 다시 그리는 것이 아니라 <em>그 문장에 맞는 사람</em>을 새로 만듭니다. 문장이 인물을 형용사로만 적고 있으면(“예쁜 22세 여성”) 그 형용사를 만족하는 사람이 매번 달라집니다.</p>
+        <p>둘째, <strong>구도가 바뀌면 장면이 인물을 이깁니다</strong>. 전신으로 넓게 잡으면 얼굴이 작아져 디테일이 사라지고, 앉거나 눕는 포즈에서는 턱선과 볼의 각도가 달라집니다. 셋째, <strong>표정과 화장이 얼굴형을 바꿉니다</strong>. 크게 웃으면 볼이 올라가 턱이 짧아지고, 아이라인을 바꾸면 눈매가 다른 사람이 됩니다.</p>
+        <p>해법은 하나입니다. <strong>기준 컷 한 장을 만들고, 다음 컷부터는 그 컷을 “편집 입력”으로 넣습니다.</strong> 새로 그리기가 아니라 고치기가 되면, 모델이 지켜야 할 것은 문장이 아니라 <em>이미 눈앞에 있는 얼굴</em>이 됩니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>새로 생성과 편집 입력의 차이</caption>
+            <thead><tr><th>구분</th><th>새로 생성(텍스트만)</th><th>편집 입력(<code>--edit</code>)</th></tr></thead>
+            <tbody>
+              <tr><th>모델이 하는 일</th><td>문장에 맞는 사람을 새로 그린다</td><td>이미 있는 사람의 얼굴을 유지하고 나머지를 바꾼다</td></tr>
+              <tr><th>얼굴 일치</th><td>컷마다 다르다. 운에 가깝다</td><td>기준 컷과 같은 사람으로 수렴한다</td></tr>
+              <tr><th>실패 양상</th><td>다른 사람이 나온다</td><td>얼굴은 남고 <b>손·소매·비율</b>이 흐트러진다</td></tr>
+              <tr><th>고치는 법</th><td>문장을 다시 쓴다</td><td><b>바꿀 것만</b> 한 줄씩 다시 부른다</td></tr>
+              <tr><th>쓰는 곳</th><td>첫 기준 컷, 단발 컷</td><td>2~4컷 세트, 같은 인물 시리즈, 릴스 스타트컷</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="note"><b>“같은 얼굴로 다시 그려줘”는 잘 안 통한다</b> — 텍스트만으로는 모델이 비교할 대상이 없습니다. 기준 이미지를 함께 넣는 순간 비교 대상이 생기고, 그때부터 “같은 사람”이 문장이 아니라 <b>조건</b>이 됩니다.</div>
+      </div>
+    </article>
+
+    <article class="chapter" id="g09-2">
+      <div class="chapter-no">02</div>
+      <div>
+        <h3>레퍼런스 규격 — 기준 컷 한 장을 제대로 만든다</h3>
+        <p>기준 컷이 나쁘면 뒤의 모든 컷이 나쁩니다. 편집 입력으로 쓰는 기준 컷은 <strong>얼굴을 판독하기 좋은 사진</strong>이어야 합니다. 예쁜 컷보다 <strong>정보가 많은 컷</strong>이 기준으로 좋습니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>기준 컷 7조건</caption>
+            <thead><tr><th>조건</th><th>이유</th></tr></thead>
+            <tbody>
+              <tr><th>한 사람만</th><td>두 사람이 있으면 모델이 어느 얼굴을 따를지 흔들린다</td></tr>
+              <tr><th>얼굴이 화면의 1/4 이상</th><td>얼굴이 작으면 편집할 때마다 이목구비가 뭉개진다</td></tr>
+              <tr><th>정면 또는 15도 이내</th><td>옆얼굴은 반대쪽 볼·턱선 정보가 없어 다음 컷에서 얼굴이 넓어진다</td></tr>
+              <tr><th>무표정 ~ 옅은 미소</th><td>크게 웃는 기준 컷은 다른 표정을 만들 때 입·볼이 무너진다</td></tr>
+              <tr><th>손이 화면에 없음</th><td>기준 컷의 손 모양이 다음 컷에 복사되어 기형이 따라온다</td></tr>
+              <tr><th>배경이 단순함</th><td>배경 요소가 많으면 편집할 때 배경이 인물을 밀어낸다</td></tr>
+              <tr><th>최종 비율과 같은 9:16</th><td>비율이 다르면 편집 첫 단계에서 크롭이 일어나 얼굴 비율이 틀어진다</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px">기준 컷은 보통 <strong>얼굴 중심의 상반신</strong>으로 뽑습니다. 전신 기준 컷은 얼굴이 작아 정보가 적고, 반대로 너무 붙은 클로즈업은 어깨·목 정보가 없어 전신으로 확장할 때 체형이 달라집니다. <strong>가슴 위 상반신</strong>이 가장 균형이 좋습니다.</p>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>기준 컷 규격 · 국문</p>
+            <button class="btn" type="button" data-copy="sn-g09-ref-kr">복사</button>
+          </div>
+          <pre id="sn-g09-ref-kr">[기준 컷 — 편집 입력용]
+한 사람만. 얼굴이 화면 세로의 4분의 1 이상. 정면에서 15도 이내. 무표정 또는 입을 다문 옅은 미소. 양손은 프레임 밖. 배경은 단순한 벽 하나 또는 창 하나. 9:16 세로. 강한 역광·마스크·선글라스·모자 없음. 얼굴에 초점이 선명하고 피부 결이 보이는 상태.</pre>
+        </div>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>기준 컷 규격 · 영문</p>
+            <button class="btn" type="button" data-copy="sn-g09-ref-en">복사</button>
+          </div>
+          <pre id="sn-g09-ref-en">[REFERENCE FRAME — for edit input]
+One person only. Her face fills at least a quarter of the vertical frame. Within 15 degrees of straight-on. Neutral expression or a faint closed-mouth smile. No hands in the frame. A simple background: one wall or one window. Vertical 9:16. No strong backlight, no mask, no sunglasses, no hat. Sharp focus on the face with visible skin texture.</pre>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="g09-3">
+      <div class="chapter-no">03</div>
+      <div>
+        <h3><code>--edit</code> 다섯 단계 — 기준 컷에서 4컷까지</h3>
+        <p>편집 입력은 <strong>“이 사진을 이렇게 고쳐 달라”</strong>는 지시입니다. 그래서 프롬프트의 성격이 새로 생성과 다릅니다. 새로 생성은 장면을 처음부터 서술하지만, 편집은 <strong>유지할 것 · 바꿀 것 · 고칠 것</strong>을 나눠 적습니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>다섯 단계</caption>
+            <thead><tr><th>단계</th><th>하는 일</th><th>판정 기준</th></tr></thead>
+            <tbody>
+              <tr><th>1 · 기준 컷</th><td>레퍼런스(지정 얼굴)나 새 생성으로 상반신 기준 컷 한 장을 만든다</td><td>얼굴이 선명하고 손이 없다 · GUIDE 05의 헤어·표정 문장을 함께 쓴다</td></tr>
+              <tr><th>2 · 1차 편집</th><td>기준 컷을 <code>--edit</code>으로 넣고 장면·의상·포즈를 바꾼다</td><td>얼굴이 기준 컷과 같은 사람인가</td></tr>
+              <tr><th>3 · 검수</th><td>얼굴 → 손 → 발 → 소매·옷선 순서로 원본 크기에서 확인한다</td><td>손가락 개수·손목 이음·옷 밑단이 살아 있는가</td></tr>
+              <tr><th>4 · 수정 편집</th><td>문제 하나만 골라 한 줄로 다시 부른다(04장 FIX)</td><td>고친 곳이 고쳐지고 나머지가 그대로인가</td></tr>
+              <tr><th>5 · 세트 확장</th><td>합격한 1번 컷을 베이스로 2~4번을 만든다</td><td>네 컷의 얼굴·의상·공간이 같은가</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px">명령은 한 줄입니다. 편집 입력을 넣고, 결과 파일 이름을 정해 두면 <strong>어느 컷에서 파생됐는지</strong>가 파일 이름으로 남습니다.</p>
+        <div class="note"><b>2번 컷부터는 “1번 컷”을 베이스로</b> — 기준 컷(상반신)에서 곧장 앉은 전신을 만들면 체형 정보가 없어 비율이 무너집니다. 1번 전신 컷을 먼저 합격시키고, 그 컷을 베이스로 앉기·바닥·셀카를 파생시키면 <b>체형과 의상 길이</b>가 함께 잠깁니다.</div>
+      </div>
+    </article>
+
+    <article class="chapter" id="g09-4">
+      <div class="chapter-no">04</div>
+      <div>
+        <h3>편집 프롬프트는 세 칸으로 쓴다 — KEEP · CHANGE · FIX</h3>
+        <p>편집이 실패하는 이유는 대개 <strong>바꿀 것과 지킬 것이 한 문장에 섞여 있기 때문</strong>입니다. 순서를 고정하면 결과가 안정됩니다. <strong>KEEP(유지)</strong>을 먼저, <strong>CHANGE(바꿀 것)</strong>을 다음, <strong>FIX(이번에 고칠 것)</strong>를 마지막에 둡니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>세 칸의 역할과 문장 예</caption>
+            <thead><tr><th>칸</th><th>무엇을 쓰는가</th><th>문장 예</th></tr></thead>
+            <tbody>
+              <tr><th>KEEP</th><td>얼굴·헤어·피부·나이·체형. 기준 컷에서 절대 바뀌면 안 되는 것</td><td><code>Keep the exact same woman: same face, same long dark hair, same skin</code></td></tr>
+              <tr><th>CHANGE</th><td>장면·의상·포즈·조명. 이번 컷에서 새로 만들 것</td><td><code>Change the scene and outfit: she stands in a quiet gallery at dusk wearing …</code></td></tr>
+              <tr><th>FIX</th><td>직전 결과에서 틀린 것 <b>하나</b>. 없으면 이 칸을 비운다</td><td><code>Her near hand is hidden behind the clutch, no fingers visible</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px">FIX는 <strong>한 번에 두 개까지</strong>입니다. 세 개를 넣으면 모델이 하나를 골라 고치고 나머지를 새로 그립니다. 그리고 FIX에는 <strong>부정문보다 결과 상태</strong>를 씁니다. “손가락이 뭉개지지 않게”보다 “손가락 네 개가 또렷하고 사이가 벌어져 있다”가 낫고, 가장 확실한 것은 <strong>“손이 화면에 없다”</strong>입니다(06장).</p>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>KEEP · CHANGE · FIX 템플릿 · 영문</p>
+            <button class="btn" type="button" data-copy="sn-g09-3part-en">복사</button>
+          </div>
+          <pre id="sn-g09-3part-en">[KEEP — never change]
+Keep the exact same woman: same face, same eyes, same nose and lips, same jawline, same long dark hair, same skin tone and texture.
+
+[CHANGE — this cut only]
+Change the scene and outfit: (place) … , (garment) … , (pose) …
+
+[FIX — one thing only, delete if none]
+Fix one thing: …
+
+[FRAME · LIGHT · TAIL]
+Vertical 9:16 portrait. 35mm equivalent, camera at (height), fine sensor grain, natural white balance. No CGI, no 3D render, no plastic skin, no digital gloss, no text, no logo, no bare feet.</pre>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="g09-5">
+      <div class="chapter-no">05</div>
+      <div>
+        <h3>얼굴 잠금 문장 — 무엇을 적어야 유지되는가</h3>
+        <p>“same woman as the reference”만으로는 부족할 때가 있습니다. 모델이 기준 이미지를 느슨하게 참조하면 <strong>분위기만 닮은 다른 사람</strong>이 나옵니다. 그럴 때는 얼굴을 <strong>여섯 항목으로 다시 적어</strong> 잠급니다. 이미지가 눈앞에 있어도, 문장이 그 이미지를 한 번 더 붙잡아 줍니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>얼굴 잠금 6항목</caption>
+            <thead><tr><th>항목</th><th>적는 방법</th><th>예</th></tr></thead>
+            <tbody>
+              <tr><th>눈</th><td>크기 + 눈꼬리 방향 + 쌍꺼풀</td><td><code>large clear eyes with a soft double lid, outer corners level</code></td></tr>
+              <tr><th>눈썹</th><td>두께 + 각도</td><td><code>soft straight brows, not arched</code></td></tr>
+              <tr><th>코</th><td>콧대 + 코끝</td><td><code>a small straight nose with a softly rounded tip</code></td></tr>
+              <tr><th>입</th><td>두께 + 입꼬리</td><td><code>full dusty-rose lips with a faint upturn at the corners</code></td></tr>
+              <tr><th>턱·볼</th><td>선의 형태</td><td><code>a soft V jawline with full cheeks</code></td></tr>
+              <tr><th>헤어·피부</th><td>형태·가르마 + 결·톤</td><td><code>long dark hair, side-parted, loose waves; clean skin with fine texture, no freckles</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px"><strong>함정 셋.</strong> ① 웃는 강도를 크게 바꾸면 볼이 올라가 턱이 짧아지고 다른 사람이 됩니다 — 표정은 “옅은 미소 ↔ 무표정” 안에서만 움직입니다. ② 화장을 바꾸면 눈매가 바뀝니다 — 아이라인·섀도 농도를 컷마다 같게 적습니다. ③ 헤어를 묶으면 이마와 턱선이 새로 드러나 얼굴이 넓어 보입니다 — 묶은 컷은 <code>soft face-framing strands</code>를 꼭 남깁니다(GUIDE 05).</p>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>얼굴 잠금 블록 · 영문</p>
+            <button class="btn" type="button" data-copy="sn-g09-lock-en">복사</button>
+          </div>
+          <pre id="sn-g09-lock-en">[FACE LOCK — paste right after KEEP]
+The same woman as the reference image: large clear eyes with a soft double lid, outer corners level, soft straight brows, a small straight nose with a softly rounded tip, full dusty-rose lips with a faint upturn at the corners, a soft V jawline with full cheeks, clean luminous skin with fine natural texture, no freckles. Long dark hair, side-parted, loose soft waves past her shoulders with a few face-framing strands. Natural everyday makeup, same as the reference. A 22-year-old Korean woman with clear, youthful K-pop girl-group idol features.</pre>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="g09-6">
+      <div class="chapter-no">06</div>
+      <div>
+        <h3>손·발이 뭉개지는 자리를 아예 만들지 않는다</h3>
+        <p>편집을 반복할수록 손은 더 위험해집니다. 얼굴을 유지하려고 픽셀을 붙잡는 동안, 작은 손은 형태를 잃습니다. 그래서 편집 기반 세트에서는 <strong>손을 “잘 그리는” 것이 아니라 “필요 없는 자세”를 고르는</strong> 쪽이 빠릅니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>손을 숨기는 네 가지 안전 자세 (위에서부터 안전한 순)</caption>
+            <thead><tr><th>방법</th><th>문장</th><th>주의</th></tr></thead>
+            <tbody>
+              <tr><th>① 프레임 밖</th><td><code>no hand appears in the frame at all</code></td><td>팔의 위치를 반드시 함께 적는다 — 안 적으면 팔이 공중에 뜬다</td></tr>
+              <tr><th>② 주머니</th><td><code>both hands tucked completely inside the jacket pockets, only her wrists visible</code></td><td>주머니가 실제로 있는 옷이어야 한다. 없으면 <code>side pockets</code>를 옷 문장에 먼저 넣는다</td></tr>
+              <tr><th>③ 소품 뒤</th><td><code>her hand completely hidden behind the clutch, no fingers visible</code></td><td>가방·컵·책이 손보다 커야 가려진다. 손가락이 삐져나오는지 확대 확인</td></tr>
+              <tr><th>④ 바닥 접지</th><td><code>both heels and toes fully visible, bare feet not shown</code></td><td>발은 손보다 쉽지만, 앉은 컷에서 발가락이 뭉개지면 신발 안으로 넣는다</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px">검수는 <strong>원본 크기에서 다섯 지점</strong>을 봅니다. ① 손가락 개수(엄지 포함 다섯) ② 손톱과 마디 ③ 손목과 소매의 이음 ④ 손이 사물에 닿는 지점 ⑤ 발가락·뒤꿈치와 신발 안쪽. 다섯 중 하나라도 뭉개졌으면 그 컷은 버리고 <strong>FIX 한 줄로 다시</strong> 부릅니다. 컷을 살리려고 문장을 길게 늘리는 것보다, 손이 없는 구도로 한 번 더 뽑는 편이 빠릅니다.</p>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>손·발 안전 블록 · 영문</p>
+            <button class="btn" type="button" data-copy="sn-g09-hand-en">복사</button>
+          </div>
+          <pre id="sn-g09-hand-en">[HANDS · FEET — pick one line only]
+No hands: No hand appears in the frame at all. Her near arm drops straight down along her side with the hand slipped behind her hip, out of the picture; her far arm is behind her back. No hand near the face, the hair or the hem.
+Pockets: Both hands are tucked completely inside the front pockets, only her wrists and sleeve cuffs visible — no fingers, no thumbs, no hands showing anywhere.
+Behind an object: Her hand is completely hidden behind the clutch she holds at her hip — only the bag is visible, no fingers or thumb visible at all.
+Feet: Both heels and toes fully visible, never bare feet, no sandals, no toes out of the shoes.</pre>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="g09-7">
+      <div class="chapter-no">07</div>
+      <div>
+        <h3>4컷 세트 설계 — 한 번의 편집으로 네 컷을 만들지 않는다</h3>
+        <p>세트는 <strong>네 번의 편집</strong>입니다. 한 번에 “네 가지 포즈”를 요청하면 네 컷이 한 장에 겹치거나, 한 포즈만 나옵니다. 컷마다 <strong>화각·카메라 높이·포즈·표정</strong>을 하나씩만 바꿔 네 번 부르고, 매번 <strong>합격한 1번 컷</strong>을 베이스로 씁니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>4컷 세트의 네 축 — 같은 사람, 다른 컷</caption>
+            <thead><tr><th>컷</th><th>포즈</th><th>화각·높이</th><th>표정·시선</th><th>이 컷의 역할</th></tr></thead>
+            <tbody>
+              <tr><th>1 · 전신</th><td>서서 걷다 뒤돌아보기, 무게는 뒷다리</td><td>26~35mm · 가슴 높이</td><td>옅은 미소 · 렌즈</td><td>세트의 기준 컷. 의상 실루엣과 공간을 먼저 확정</td></tr>
+              <tr><th>2 · 앉기</th><td>낮은 벤치·의자에 앉아 다리 꼬기, 상체 살짝 앞으로</td><td>35mm · 눈높이</td><td>무표정 · 살짝 옆</td><td>얼굴 각도 변화. 옷이 앉았을 때 어떻게 흐르는지</td></tr>
+              <tr><th>3 · 바닥</th><td>바닥·러그에 기대 앉아 무릎 세우기</td><td>28mm · 살짝 위에서</td><td>입꼬리만 · 렌즈</td><td>공간을 넓게, 체형을 작게. 세트의 여백 컷</td></tr>
+              <tr><th>4 · 셀카</th><td>팔을 뻗어 든 셀피, 어깨 기울임</td><td>24mm · 눈높이</td><td>옅은 미소 · 렌즈</td><td>얼굴 클로즈업. 릴스 스타트컷 후보</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px">순서가 중요합니다. <strong>1번이 합격하기 전에 2번을 뽑으면</strong> 세트 전체가 다른 사람이 됩니다. 1번에서 얼굴·의상·공간이 확정되면, 2~4번은 <code>KEEP</code>을 1번 문장 그대로 복사해 쓰고 <code>CHANGE</code>에 포즈·화각만 바꿔 넣습니다. 컷마다 <code>FIX</code>는 하나만.</p>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>4컷 포즈 4줄 · 영문 (CHANGE 칸에 하나씩)</p>
+            <button class="btn" type="button" data-copy="sn-g09-set4-en">복사</button>
+          </div>
+          <pre id="sn-g09-set4-en">[CUT 1 — full body, walking, look back]
+Change the pose: she walks slowly along the room and turns her head back over her shoulder toward the lens, weight on her back leg, front knee softly bent, one hand tucked into her pocket. Full body from head to shoes, 35mm at her chest height, a little floor below her shoes.
+[CUT 2 — seated, legs crossed]
+Change the pose: she sits at the low bench, legs crossed at the knee, upper body leaning slightly forward, chin slightly down, eyes off to the side. Waist-up to knee framing, 35mm at her eye level.
+[CUT 3 — sitting on the floor, knees up]
+Change the pose: she sits on the floor with her back against the wall, one knee up, elbow resting on it, looking into the lens with only the corners of her mouth lifted. Wide framing, 28mm from slightly above her eye level.
+[CUT 4 — selfie, arm out]
+Change the pose: she holds the phone out at arm's length and takes a selfie, her shoulder tilted, chin slightly down. 24mm, close on her face and shoulders, the room softly out of focus behind her.</pre>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="g09-8">
+      <div class="chapter-no">08</div>
+      <div>
+        <h3>스타트컷에서 히어로 클립까지 — Meta AI 10초 영상</h3>
+        <p>이미지 세트의 마지막 용도는 릴스입니다. Meta AI 영상 변환은 <strong>첫 프레임</strong>이 결과를 좌우합니다. 그래서 4컷 중 <strong>동작이 예상되는 컷</strong>(걷다 뒤돌아보기, 팔을 뻗은 셀카)을 스타트컷으로 고르고, 영상 프롬프트에는 <strong>장면 유지 · 카메라 무브 · 인물 동작 · 표정·시선 · 금지</strong> 다섯 줄만 씁니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>10초 영상 프롬프트의 다섯 줄</caption>
+            <thead><tr><th>줄</th><th>쓰는 내용</th><th>예</th></tr></thead>
+            <tbody>
+              <tr><th>① 장면 유지</th><td>첫 프레임의 공간·의상·조명을 그대로</td><td><code>Keep the same woman, same outfit, same room and light as the first frame.</code></td></tr>
+              <tr><th>② 카메라</th><td>무브 하나. 두 개를 섞지 않는다</td><td><code>The camera slowly pushes in / orbits to her left / stays still.</code></td></tr>
+              <tr><th>③ 동작</th><td>10초 안에 끝나는 동작 하나</td><td><code>She turns her head back toward the camera and takes one slow step.</code></td></tr>
+              <tr><th>④ 표정·시선</th><td>표정 변화의 도착점</td><td><code>Her expression stays calm, a faint smile at the end, eyes on the lens.</code></td></tr>
+              <tr><th>⑤ 금지</th><td>얼굴 변형·추가 인물·텍스트</td><td><code>No face morphing, no extra people, no text, no logo, no camera shake.</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px"><strong>3초 훅은 세 가지 중 하나</strong>면 충분합니다. ① 걷다가 뒤돌아보기(얼굴이 늦게 드러남) ② 카메라로 한 걸음 다가오기(거리 변화) ③ 손을 들어 인사하거나 머리카락을 넘기기(작은 동작). 훅이 하나를 넘으면 10초 안에 동작이 겹쳐 어색해집니다.</p>
+        <p><strong>대사는 히어로 클립 하나에만.</strong> 네 편 모두 말하게 하면 릴스가 광고처럼 들립니다. 히어로 클립에만 한 줄(예: “이 밤은 아직 안 끝났어.”)을 넣고 <code>she speaks one short line, lip-sync matches</code>를 적습니다. 나머지 세 편은 무대사로 두고, 자막은 편집 단계에서 얹습니다.</p>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>Meta AI 10초 영상 · 기본형 (영문)</p>
+            <button class="btn" type="button" data-copy="sn-g09-video-en">복사</button>
+          </div>
+          <pre id="sn-g09-video-en">[10-SECOND VIDEO — five lines only]
+Keep the same woman, the same face, the same outfit and the same room and light as the first frame — identical identity lock, no face change.
+The camera slowly pushes in from a full-body frame to a waist-up frame, a smooth ten-second move, no shake.
+She turns her head back toward the camera and takes one slow step forward, her hair moving slightly with the turn.
+Her expression stays calm and confident, a faint closed-mouth smile at the end, her eyes on the lens.
+No face morphing, no change of clothes, no extra people, no text, no logo, no subtitles, no exaggerated motion.</pre>
+        </div>
+        <div class="snippet">
+          <div class="snippet-head">
+            <p>히어로 클립 · 3초 훅 + 한 줄 대사 (영문)</p>
+            <button class="btn" type="button" data-copy="sn-g09-hook-en">복사</button>
+          </div>
+          <pre id="sn-g09-hook-en">[HERO CLIP — hook in the first 3 seconds, one spoken line]
+Keep the same woman, the same face, the same outfit and the same room as the first frame.
+She is facing away and turns back over her shoulder in the first three seconds, then holds the gaze.
+The camera slowly orbits to her left and settles as she speaks one short line: "The night isn't over yet."
+She speaks one short line with lip-sync that matches, calm and low, then a faint closed-mouth smile.
+Cinematic, shallow depth of field, warm practical light, no face morphing, no extra people, no text, no logo, no subtitles.</pre>
+        </div>
+        <h3 style="margin-top:26px">체크리스트</h3>
+        <ul class="checks">
+          <li>기준 컷이 한 사람이고 얼굴이 화면의 1/4 이상이다</li>
+          <li>기준 컷에 손이 없다</li>
+          <li>기준 컷의 비율이 최종 비율(9:16)과 같다</li>
+          <li>편집 프롬프트를 KEEP → CHANGE → FIX 순서로 썼다</li>
+          <li>KEEP에 얼굴 6항목(눈·눈썹·코·입·턱·헤어·피부)을 적었다</li>
+          <li>표정 강도를 컷마다 같게 유지했다(옅은 미소 ↔ 무표정)</li>
+          <li>FIX는 한 번에 하나만 넣었다</li>
+          <li>다음 컷은 <b>합격한 1번 컷</b>을 베이스로 만들었다</li>
+          <li>손을 네 가지 안전 자세 중 하나로 처리했다</li>
+          <li>원본 크기에서 손가락 5개·손목 이음·발가락을 확인했다</li>
+          <li>세트 네 컷의 얼굴·의상·공간이 같은가</li>
+          <li>스타트컷에 10초 안에 끝나는 동작이 하나 있다</li>
+          <li>영상 프롬프트에 카메라 무브를 하나만 넣었다</li>
+          <li>대사는 히어로 클립 한 편에만 넣었다</li>
+        </ul>
+        <div class="note"><b>적용 예</b> — 이 아홉 장을 실제 컷에 넣은 예가 <a href="./20261202_갤러리_샴페인새틴드레스_크롭트위드.html" style="color:var(--accent);border-bottom:1px solid var(--line-strong);text-decoration:none">PRM-022 · 저녁 미술관 · 샴페인 새틴 슬립 드레스 &amp; 크롭 트위드 재킷</a>입니다. 지정한 얼굴 레퍼런스를 <code>--edit</code> 입력으로 넣고, 1차에서 장면·의상·포즈를 바꾼 뒤 손을 주머니로 옮기고 실루엣을 다듬는 두 번의 FIX로 마무리했습니다. 네 컷 세트는 <a href="./20261201_비하인드_오프숄더데님.html" style="color:var(--accent);border-bottom:1px solid var(--line-strong);text-decoration:none">PRM-018</a>·<a href="./20261201_아침_오피스_와인랩니트.html" style="color:var(--accent);border-bottom:1px solid var(--line-strong);text-decoration:none">PRM-019</a>·<a href="./20261202_새벽_스트릿_MLB크롭패딩.html" style="color:var(--accent);border-bottom:1px solid var(--line-strong);text-decoration:none">PRM-021</a>에 같은 방식으로 적용되어 있습니다.</div>
+      </div>
+    </article>
+  </section>
+
   </main>
 
   <footer class="foot">
-    <span>Prompt Archive · Guide 01 – 08</span>
-    <span>카메라·렌즈 이름은 결과의 방향을 전달하는 조건입니다 · 2026.12.01 정리 · <a href="./index.html">프롬프트 아카이브로</a></span>
+    <span>Prompt Archive · Guide 01 – 09</span>
+    <span>카메라·렌즈 이름은 결과의 방향을 전달하는 조건입니다 · 2026.12.02 정리 · <a href="./index.html">프롬프트 아카이브로</a></span>
   </footer>
 
 </div>
