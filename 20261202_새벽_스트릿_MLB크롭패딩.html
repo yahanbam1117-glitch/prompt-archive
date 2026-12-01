@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="ko" data-img-local="true">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRM-021 · 스트릿·힙합 · 성수 밤골목 4컷 · MLB 크롭 숏패딩 &amp; 볼캡</title>
+<meta name="description" content="성수동 밤 골목에서 찍은 스트릿·힙합 4컷. MLB 크롭 숏패딩과 크림 볼캡, 워시드 블랙 와이드 데님, 캔버스 스니커즈로 걷며 뒤돌아보기·셔터 벽에 기대기·가드레일 걸터앉기·셀카까지 같은 얼굴·의상·공간을 유지했습니다. 실제 판매 상품 정보, 이미지 프롬프트 원문과 Meta AI 10초 영상 프롬프트 4종(히어로 컷은 대사·오빗 포함), 일관성 잠금 문구를 함께 정리했습니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f7f5f1'/%3E%3Ctext x='50' y='68' font-size='54' font-family='Helvetica,Arial' font-weight='bold' text-anchor='middle' fill='%232f6f63'%3EP%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --paper:#f7f5f1;
+    --card:#fffefb;
+    --ink:#191a1c;
+    --ink-soft:#5c5f66;
+    --ink-faint:#8d8f95;
+    --line:#e2ddd4;
+    --line-strong:#cec7bb;
+    --accent:#2f6f63;
+    --accent-soft:#e9f2ef;
+    --code-bg:#fbf8f3;
+    --radius:4px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Helvetica Neue",Arial,sans-serif;
+    font-size:15px; line-height:1.7; letter-spacing:-.005em;
+    word-break:keep-all; overflow-wrap:anywhere;
+  }
+  img{display:block; max-width:100%}
+  button{font-family:inherit}
+  a{color:inherit}
+
+  .page{max-width:1240px; margin:0 auto; padding:0 clamp(16px,4vw,40px) 72px}
+
+  /* ── 마스트헤드 ─────────────────────────────────── */
+  .masthead{
+    display:flex; align-items:baseline; justify-content:space-between; gap:16px;
+    padding:22px 0 16px; border-bottom:1px solid var(--line-strong);
+    margin-bottom:clamp(24px,4vw,44px); flex-wrap:wrap;
+  }
+  .brand{font-size:12px; letter-spacing:.28em; text-transform:uppercase; font-weight:700; color:var(--ink)}
+  .brand a{text-decoration:none; color:inherit}
+  .brand span{color:var(--accent)}
+  .mast-note{font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint)}
+  .mast-links{display:flex; align-items:center; gap:18px; flex-wrap:wrap}
+  .mast-nav{display:flex; align-items:center; gap:4px}
+  .mast-nav a{
+    font-size:12px; letter-spacing:.06em; text-decoration:none; color:var(--ink-soft);
+    padding:5px 11px; border-radius:2px; transition:.16s ease;
+  }
+  .mast-nav a:hover{color:var(--accent); background:var(--accent-soft)}
+  .mast-nav a.is-active{background:var(--ink); color:#fff}
+
+  /* ── 2단 레이아웃 ───────────────────────────────── */
+  .layout{display:grid; grid-template-columns:minmax(0,390px) minmax(0,1fr); gap:clamp(26px,4.5vw,60px); align-items:start}
+
+  /* ── 좌: 비주얼 ─────────────────────────────────── */
+  .visual{min-width:0}
+  .hero{margin:0}
+  .hero-frame{
+    position:relative; display:block; width:100%; padding:0; border:1px solid var(--line-strong);
+    background:#ece9e2; border-radius:var(--radius); overflow:hidden; cursor:zoom-in;
+    aspect-ratio:9/16;
+  }
+  .hero-frame img{width:100%; height:100%; object-fit:cover; transition:transform .5s ease}
+  .hero-frame:hover img{transform:scale(1.015)}
+  .hero-frame::after{
+    content:"크게 보기"; position:absolute; right:10px; bottom:10px;
+    background:rgba(25,26,28,.72); color:#fff; font-size:11px; letter-spacing:.04em;
+    padding:4px 9px; border-radius:999px; opacity:0; transition:opacity .25s;
+  }
+  .hero-frame:hover::after{opacity:1}
+  .hero-count{
+    position:absolute; left:10px; top:10px; z-index:2;
+    background:rgba(25,26,28,.78); color:#fff; font-size:11px; letter-spacing:.12em;
+    padding:3px 8px; border-radius:2px;
+  }
+  .hero-cap{
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    padding:10px 2px 0; font-size:12.5px; color:var(--ink-soft);
+  }
+  .hero-cap b{font-weight:600; color:var(--ink)}
+
+  .cutstrip{
+    display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px;
+    margin:14px 0 0;
+  }
+  .cut{
+    position:relative; display:block; padding:0; border:1px solid var(--line);
+    background:#ece9e2; border-radius:2px; overflow:hidden; cursor:pointer; aspect-ratio:9/16;
+    transition:border-color .16s ease, transform .16s ease;
+  }
+  .cut img{width:100%; height:100%; object-fit:cover}
+  .cut span{
+    position:absolute; left:4px; bottom:4px; font-size:10px; letter-spacing:.08em;
+    color:#fff; background:rgba(25,26,28,.7); padding:1px 5px; border-radius:2px;
+  }
+  .cut:hover{border-color:var(--ink-soft)}
+  .cut.is-on{border-color:var(--accent); box-shadow:0 0 0 2px var(--accent-soft)}
+
+  .label{
+    margin:0; font-size:11px; letter-spacing:.22em; text-transform:uppercase;
+    font-weight:700; color:var(--accent);
+  }
+  .light-card{
+    margin:24px 0 0; padding:14px 16px; border:1px solid var(--line);
+    background:var(--card); border-radius:var(--radius);
+  }
+  .light-card p{margin:0 0 8px; font-size:12.5px; color:var(--ink-soft); line-height:1.65}
+  .light-card p:last-child{margin:0}
+  .light-card b{color:var(--ink)}
+  .visual-note{margin:12px 0 0; font-size:11.5px; color:var(--ink-faint); line-height:1.5}
+
+  /* ── 우: 본문 ───────────────────────────────────── */
+  .detail{min-width:0}
+  .eyebrow{
+    display:flex; flex-wrap:wrap; align-items:center; gap:9px;
+    margin:0 0 14px; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);
+  }
+  .eyebrow .chip{
+    background:var(--ink); color:#fff; font-size:11px; letter-spacing:.12em;
+    padding:4px 9px; border-radius:2px; font-weight:700;
+  }
+  h1{
+    font-size:clamp(25px,2.6vw,36px); line-height:1.28; letter-spacing:-.03em;
+    margin:0 0 16px; font-weight:700;
+  }
+  .lede{margin:0 0 20px; font-size:15.5px; line-height:1.75; color:var(--ink-soft); font-weight:400}
+  .lede b{color:var(--ink); font-weight:600}
+
+  .tags{display:flex; flex-wrap:wrap; gap:7px; margin:0 0 22px; padding:0; list-style:none}
+  .tags li{
+    font-size:12px; color:var(--ink-soft); border:1px solid var(--line-strong);
+    padding:3px 10px; border-radius:999px; background:transparent;
+  }
+
+  .specs{margin:0 0 26px; padding:16px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+  .specs dl{margin:0; display:grid; grid-template-columns:88px 1fr; gap:7px 14px; font-size:13.5px}
+  .specs dt{color:var(--ink-faint); font-size:12px; letter-spacing:.06em; text-transform:uppercase; padding-top:3px}
+  .specs dd{margin:0; color:var(--ink)}
+
+  .linkbox{
+    display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;
+    margin:0 0 30px; padding:14px 16px; border:1px solid var(--line-strong);
+    border-left:2px solid var(--accent); background:var(--card); border-radius:var(--radius);
+  }
+  .linkbox p{margin:0; font-size:12.8px; color:var(--ink-soft); line-height:1.6}
+  .linkbox b{display:block; color:var(--ink); font-size:13.5px; margin-bottom:3px; letter-spacing:-.01em}
+  .linkbox a.go-link{
+    font-size:12.5px; color:var(--accent); text-decoration:none; white-space:nowrap;
+    border-bottom:1px solid var(--line-strong); padding-bottom:1px;
+  }
+  .linkbox a.go-link:hover{border-color:var(--accent)}
+
+  .block{margin-bottom:34px}
+  .block-head{
+    display:flex; align-items:flex-start; justify-content:space-between; gap:14px;
+    flex-wrap:wrap; margin-bottom:12px;
+  }
+  .block-head h2{margin:4px 0 0; font-size:17.5px; letter-spacing:-.02em}
+  .block-head h2 small{display:block; font-size:12px; font-weight:600; letter-spacing:.1em; color:var(--ink-faint); text-transform:uppercase; margin-bottom:4px}
+  .block-head .sub{margin:5px 0 0; font-size:12.5px; color:var(--ink-faint); line-height:1.55}
+
+  .btn{
+    appearance:none; border:1px solid var(--ink); background:var(--ink); color:#fff;
+    font-size:12px; font-weight:600; letter-spacing:.02em; padding:7px 13px; border-radius:2px;
+    cursor:pointer; transition:background .18s, color .18s, border-color .18s; white-space:nowrap;
+  }
+  .btn:hover{background:#000}
+  .btn.is-done{background:var(--accent); border-color:var(--accent)}
+  .btn.ghost{background:transparent; color:var(--ink); border-color:var(--line-strong)}
+  .btn.ghost:hover{background:#fff; border-color:var(--ink)}
+
+  .prompt-box{
+    border:1px solid var(--line); border-left:2px solid var(--accent);
+    background:var(--code-bg); border-radius:var(--radius);
+  }
+  .prompt-box pre{
+    margin:0; padding:16px 18px; background:transparent;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
+    font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
+  }
+
+  /* 영상 프롬프트 4종 */
+  .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
+  .vblock-head{
+    display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
+    padding:11px 14px; border-bottom:1px solid var(--line); background:#faf7f2;
+    border-radius:var(--radius) var(--radius) 0 0;
+  }
+  .vblock-head .t{margin:0; font-size:13.5px; font-weight:700; letter-spacing:-.01em}
+  .vblock-head .t em{font-style:normal; color:var(--accent); letter-spacing:.08em; font-size:11px; margin-right:8px; text-transform:uppercase}
+  .vblock-head .m{margin:2px 0 0; font-size:11.5px; color:var(--ink-faint)}
+  .vblock .prompt-box{border:0; border-left:0; background:transparent; border-radius:0}
+  .vblock .prompt-box pre{font-size:12.2px; line-height:1.8; max-height:320px; overflow:auto}
+
+  .table-wrap{margin:0; overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
+  .vtable{width:100%; border-collapse:collapse; font-size:12.8px; min-width:560px}
+  .vtable caption{caption-side:top; text-align:left; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint); padding:10px 12px 8px}
+  .vtable th,.vtable td{padding:8px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; line-height:1.6}
+  .vtable thead th{font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint); background:#faf7f2; font-weight:700}
+  .vtable tbody tr:last-child td, .vtable tbody tr:last-child th{border-bottom:none}
+  .vtable tbody th{font-weight:700; color:var(--ink); white-space:nowrap}
+  .vtable code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:11.8px;
+    background:#f1ece3; padding:1px 4px; border-radius:2px;
+  }
+  .vtable a{color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line-strong)}
+
+  .points{margin:0; padding:0; list-style:none; counter-reset:p}
+  .points li{
+    position:relative; padding:0 0 16px 34px; font-size:14px; line-height:1.75; color:#2c2e33;
+  }
+  .points li::before{
+    counter-increment:p; content:counter(p,decimal-leading-zero);
+    position:absolute; left:0; top:2px; font-size:11px; font-weight:700;
+    letter-spacing:.06em; color:var(--accent);
+  }
+  .points li b{font-weight:700; color:var(--ink)}
+  .points code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12.2px;
+    background:#f1ece3; padding:1px 5px; border-radius:2px;
+  }
+
+  footer{
+    margin-top:52px; padding-top:18px; border-top:1px solid var(--line-strong);
+    display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+    font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint);
+  }
+  footer a{text-decoration:none; border-bottom:1px solid var(--line-strong)}
+  footer a:hover{color:var(--accent); border-color:var(--accent)}
+
+  /* ── 라이트박스 ─────────────────────────────────── */
+  .lightbox{position:fixed; inset:0; z-index:50; background:rgba(14,14,16,.95); display:flex; flex-direction:column; padding:18px}
+  .lightbox[hidden]{display:none}
+  .lb-imgwrap{flex:1; display:flex; align-items:center; justify-content:center; min-height:0; position:relative}
+  .lightbox img{max-width:100%; max-height:100%; object-fit:contain; border-radius:2px}
+  .lb-bar{display:flex; align-items:center; justify-content:space-between; gap:14px; padding-top:12px; color:#e9e6e0; font-size:12.5px}
+  .lb-bar a{color:#fff; text-decoration:underline; text-underline-offset:3px}
+  .lb-btn{
+    appearance:none; background:transparent; border:1px solid rgba(255,255,255,.4); color:#fff;
+    width:32px; height:32px; border-radius:50%; cursor:pointer; font-size:14px; line-height:1;
+  }
+  .lb-btn:hover{background:rgba(255,255,255,.12)}
+  .lb-close{position:absolute; right:14px; top:12px; z-index:3}
+  .lb-nav{
+    position:absolute; top:50%; transform:translateY(-50%); z-index:2;
+    width:44px; height:44px; font-size:20px; background:rgba(14,14,16,.55);
+  }
+  .lb-prev{left:10px}
+  .lb-next{right:10px}
+  .lb-cap{color:#cfcac2}
+  .lb-tools{display:flex; align-items:center; gap:12px}
+
+  @media (max-width:900px){
+    .layout{grid-template-columns:1fr; gap:30px}
+    h1{font-size:26px}
+  }
+  @media (max-width:520px){
+    body{font-size:14.5px}
+    .specs dl{grid-template-columns:74px 1fr}
+    .prompt-box pre{font-size:12px; padding:14px}
+    .cutstrip{gap:6px}
+    .lb-nav{width:38px; height:38px; font-size:17px}
+  }
+  @media print{
+    body{background:#fff}
+    .lightbox,.btn{display:none !important}
+    .layout{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="brand"><a href="./index.html">Prompt <span>Archive</span></a></div>
+    <div class="mast-links">
+      <nav class="mast-nav" aria-label="주요 메뉴"><a class="is-active" href="./index.html">프롬프트</a><a href="./guides.html">팁 · 가이드</a></nav>
+      <div class="mast-note">새벽 스트릿 · 4 Cuts Collection</div>
+    </div>
+  </header>
+
+  <main class="layout">
+
+    <!-- ─────────── 좌: 4컷 갤러리 ─────────── -->
+    <section class="visual" aria-label="4컷 갤러리">
+      <figure class="hero">
+        <a class="hero-frame" id="heroLink" href="./images/20261202_새벽_스트릿_MLB크롭패딩_1.png" target="_blank" rel="noopener"
+           data-local="./images/20261202_새벽_스트릿_MLB크롭패딩_1.png">
+          <span class="hero-count" id="heroCount">1 / 4</span>
+          <img id="heroImage" src="./images/20261202_새벽_스트릿_MLB크롭패딩_1.png"
+               data-local="./images/20261202_새벽_스트릿_MLB크롭패딩_1.png"
+               alt="성수동 밤 골목, 검정 크롭 숏패딩과 크림 볼캡 차림으로 걸어가다 어깨 너머로 돌아보는 스트릿 컷">
+        </a>
+        <figcaption class="hero-cap">
+          <span id="heroCaption"><b>컷 1 · 골목을 걸으며 뒤돌아보기</b> · VIDEO 1 MAIN</span>
+          <span>9:16</span>
+        </figcaption>
+      </figure>
+
+      <div class="cutstrip" id="cutstrip" role="group" aria-label="4컷 선택">
+        <button class="cut is-on" type="button" data-i="0" aria-label="컷 1 · 골목을 걸으며 뒤돌아보기 보기">
+          <img src="./images/thumbs/20261202_새벽_스트릿_MLB크롭패딩_1_480.jpg" alt="컷 1 썸네일 · 걸으며 뒤돌아보기" loading="lazy">
+          <span>01</span>
+        </button>
+        <button class="cut" type="button" data-i="1" aria-label="컷 2 · 셔터 벽에 기대 옆을 보기">
+          <img src="./images/thumbs/20261202_새벽_스트릿_MLB크롭패딩_2_480.jpg" alt="컷 2 썸네일 · 셔터 벽에 기대기" loading="lazy">
+          <span>02</span>
+        </button>
+        <button class="cut" type="button" data-i="2" aria-label="컷 3 · 가드레일에 걸터앉아 올려다보기">
+          <img src="./images/thumbs/20261202_새벽_스트릿_MLB크롭패딩_3_480.jpg" alt="컷 3 썸네일 · 가드레일 걸터앉기" loading="lazy">
+          <span>03</span>
+        </button>
+        <button class="cut" type="button" data-i="3" aria-label="컷 4 · 팔 뻗은 셀카">
+          <img src="./images/thumbs/20261202_새벽_스트릿_MLB크롭패딩_4_480.jpg" alt="컷 4 썸네일 · 팔 뻗은 셀카" loading="lazy">
+          <span>04</span>
+        </button>
+      </div>
+
+      <div class="light-card">
+        <p class="label" style="margin-bottom:8px">Light Note</p>
+        <p><b>주광</b> 골목 가로등의 나트륨 불빛 — 얼굴 한쪽에만 앉고 골목 전체를 고르게 밝히지는 않는다</p>
+        <p><b>보조</b> 편의점 형광(차가운 초록·흰색)과 상점 네온, 젖은 아스팔트 반사가 다리와 패딩 밑단에 색을 얹는다. 스트로브·보조광 없음</p>
+        <p><b>노출</b> 생활광 그대로. 나일론 패딩의 광택과 데님의 결이 살아나고 골목 모서리 그림자가 남아 <b>새벽 거리 스냅</b>처럼 읽힌다</p>
+      </div>
+
+      <p class="visual-note">썸네일을 누르면 그 컷으로 바뀌고, 이미지를 누르면 원본 크기 라이트박스가 열립니다(‹ › · ←/→ 로 컷 이동).</p>
+    </section>
+
+    <!-- ─────────── 우: 정보 + 프롬프트 + 영상 프롬프트 ─────────── -->
+    <section class="detail">
+      <p class="eyebrow">
+        <span class="chip">PRM-021</span>
+        <span>2026.12.02</span>
+        <span>·</span>
+        <span>스트릿 / 힙합</span>
+      </p>
+      <h1>성수 밤골목 4컷 · MLB 크롭 숏패딩 &amp; 볼캡</h1>
+      <p class="lede">새벽 두 시, <b>성수동 골목</b>에서 스태프가 아이폰으로 한 장씩 찍어 준 것 같은 <b>스트릿·힙합 4컷</b>입니다. 철제 셔터와 적재 상자, 스쿠터, 편의점 형광, 젖은 아스팔트가 있는 골목에서 <b>같은 얼굴·같은 의상(검정 광택 크롭 숏패딩 + 크림 무지 볼캡 + 블랙 터틀넥 + 워시드 블랙 와이드 데님 + 검정 캔버스 스니커즈)</b>으로 ① 걸으며 어깨 너머로 뒤돌아보고 ② 셔터 벽에 기대 옆을 보고 ③ 가드레일에 걸터앉아 아래에서 올려다보고 ④ 팔을 뻗어 셀카를 찍었습니다. 오늘 아침·어제 저녁 컷(오피스 라운지·드레싱룸)에서 <b>공간·의상·헤어·색</b>을 모두 바꿔, 정기 컷이 같은 세트로 보이지 않게 했습니다. 이번에는 4컷의 <b>화각과 얼굴 각도를 네 축으로 분리</b>하고, 4번 셀카를 <b>짧은 대사·오빗이 들어간 히어로 클립</b>으로 설계했습니다.</p>
+
+      <ul class="tags">
+        <li>#스트릿</li>
+        <li>#힙합</li>
+        <li>#숏패딩</li>
+        <li>#볼캡</li>
+        <li>#와이드데님</li>
+        <li>#4컷</li>
+        <li>#릴스스타트컷</li>
+        <li>#MetaAI영상</li>
+      </ul>
+
+      <div class="specs">
+        <dl>
+          <dt>비율</dt><dd>9:16 세로 · 941 × 1672 px · 4컷</dd>
+          <dt>구성</dt><dd>4컷 세트 — 걸으며 뒤돌아보기(전신) · 셔터 벽에 기대기(무릎 위) · 가드레일 걸터앉기(로우앵글) · 셀카(클로즈업)</dd>
+          <dt>촬영</dt><dd>아이폰 후면 26mm·35mm·28mm 상당 · 1인 핸드헬드 · 생활광 (셀카는 전면 24mm)</dd>
+          <dt>조명</dt><dd>골목 나트륨 가로등 + 편의점 형광 + 상점 네온 · 화보 스트로브 없음</dd>
+          <dt>질감</dt><dd>미세 센서 그레인 · 무광 피부 · 나일론 패딩의 광택과 데님 결 그대로</dd>
+          <dt>손 처리</dt><dd>컷 1·2·3은 두 손을 패딩 주머니에 넣어 프레임 밖, 컷 4는 팔을 뻗어 프레임 밖(GUIDE 07)</dd>
+          <dt>의상 참고</dt><dd>MLB 「여성 셔링 후드 크롭패딩 뉴욕양키스(BLACK)」 299,000원 → 쿠폰가 249,000원 · MLB 「헤리티지 언스트럭쳐 볼캡 뉴욕양키스(CREAM)」 36,000원 → 쿠폰가 17,100원 · 무신사 스탠다드 「커먼 브러쉬 와이드 데님 팬츠(워시드 블랙)」 49,900원 → 39,390원 · 아디다스 「삼바 OG(Black)」 149,000원 → 104,300원 — 상세 표는 아래</dd>
+          <dt>영상 활용</dt><dd>각 컷을 Meta AI 첫 프레임으로 → 9:16 · 10초 · 컷 전환 없는 한 장면 (4번만 대사·오빗)</dd>
+          <dt>연령대</dt><dd>20대 초반 인상 · 프롬프트 21세</dd>
+        </dl>
+      </div>
+
+      <div class="linkbox">
+        <p><b>이 세트는 GUIDE 07(포즈·손 처리)과 GUIDE 08(화각·앵글), GUIDE 02(영상 연출)을 그대로 씁니다</b>
+          손을 주머니로 넣어 아예 프레임 밖으로 빼는 법은 GUIDE 07, 전신·니샷·로우앵글·셀카의 화각과 앵글 선택은 GUIDE 08, 한 장을 10초 영상으로 옮길 때 무엇을 잠그고 무엇을 움직일지(그리고 히어로 컷에서 어디까지 대사를 허용할지)는 GUIDE 02에 있습니다.</p>
+        <a class="go-link" href="./guides.html#guide-07">GUIDE 07 · 포즈·손 처리 →</a>
+      </div>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">4 Cuts</p>
+            <h2>4컷 구성과 영상 역할</h2>
+            <p class="sub">화각·고개 각도·표정을 네 축으로 분리 · 같은 공간·같은 옷·같은 얼굴이 전제</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="vtable">
+            <caption>컷별 포즈 · 프레이밍 · 영상 역할</caption>
+            <thead><tr><th>컷</th><th>포즈</th><th>프레이밍</th><th>영상 역할</th></tr></thead>
+            <tbody>
+              <tr><th>1</th><td>골목을 걸어가다 오른 어깨 너머로 카메라를 돌아보기 · 두 손은 패딩 주머니 · 크롭 기장과 와이드 데님 실루엣 노출</td><td>모자 위 ~ 스니커즈 밑창 · 가슴 높이 26mm</td><td>VIDEO 1 — MAIN</td></tr>
+              <tr><th>2</th><td>철제 셔터에 등·어깨를 대고 3/4로 서서 오른쪽 골목 응시 · 발목 교차, 한 발은 벽 밑에 · 두 손 주머니 · 거의 옆모습</td><td>무릎 위 ~ 모자 위 · 허리 높이 35mm</td><td>VIDEO 2 — BEHIND THE SCENES</td></tr>
+              <tr><th>3</th><td>골목 어귀 가드레일에 비스듬히 걸터앉아 두 다리 교차 · 스니커즈 두 짝 노출 · 아래에서 올려다보며 옅은 미소</td><td>무릎 ~ 모자 위 · 무릎 높이 로우앵글 28mm</td><td>VIDEO 3 — STREET MOMENT</td></tr>
+              <tr><th>4</th><td>오른팔을 뻗어 24mm 전면 셀카 · 고개를 어깨 쪽으로 기울이고 눈으로만 웃는 표정 · 소매가 오른쪽 아래 모서리를 채움</td><td>가슴 위 ~ 모자 · 살짝 위에서 내려오는 앵글</td><td>VIDEO 4 — HERO CUT</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Products</p>
+            <h2>이 컷의 실제 판매 상품 4</h2>
+            <p class="sub">2026-12-02 02시 확인 · 가격은 화면 표기 기준이며 쿠폰·행사로 달라질 수 있음</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="vtable">
+            <caption>상품 · 판매처 · 가격 · 배송</caption>
+            <thead><tr><th>부위</th><th>상품 / 옵션</th><th>판매처 · 가격</th><th>배송</th></tr></thead>
+            <tbody>
+              <tr><th>상의</th><td>MLB 여성 셔링 후드 크롭패딩 뉴욕양키스 (BLACK) · <code>3FDJBD666-50BKS</code> · 오리솜털 80% · XS~L</td><td>MLB 공식몰 · 299,000원 → <b>쿠폰가 249,000원</b><br><a href="https://www.mlb-korea.com/product-detail/3FDJBD666-50BKS" target="_blank" rel="noopener">상품 페이지</a></td><td>전 상품 무료배송·무료반품 · 로젠택배 · 평균 2일</td></tr>
+              <tr><th>모자</th><td>MLB 헤리티지 언스트럭쳐 볼캡 뉴욕양키스 (CREAM) · <code>7ACPB115N-50CRS</code> · 면 100%</td><td>MLB 공식몰 · 36,000원 → <b>쿠폰가 17,100원</b><br><a href="https://www.mlb-korea.com/product-detail/7ACPB115N-50CRS" target="_blank" rel="noopener">상품 페이지</a></td><td>전 상품 무료배송</td></tr>
+              <tr><th>하의</th><td>무신사 스탠다드 커먼 브러쉬 와이드 데님 팬츠 [워시드 블랙] · 후기 4.8 / 204</td><td>무신사 · 49,900원 → <b>39,390원</b> (21%)<br><a href="https://www.musinsa.com/products/4644793" target="_blank" rel="noopener">상품 페이지</a></td><td>전 상품 무료배송 · 22시까지 결제 시 12.05(토) 도착보장 표기</td></tr>
+              <tr><th>신발</th><td>아디다스 삼바 OG (Black) · <code>JR0887</code> · 후기 4.7 / 208</td><td>아디다스 공식 스토어 · 149,000원 → <b>104,300원</b> (30%)<br><a href="https://www.adidas.co.kr/%EC%82%BC%EB%B0%94-og/JR0887.html" target="_blank" rel="noopener">상품 페이지</a></td><td>50,000원 이상 무료, 미만 2,500원 · 평균 3~7일</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="prompt-box" style="margin-top:10px">
+          <pre id="product-note">이미지 속 볼캡은 로고 없는 무지 크림 캡으로 생성했습니다. 생성 모델이 임의의 타 브랜드 마크를 그려 넣어 실제 상품과 어긋나는 일이 있어, 브랜드 마크는 이미지에서 빼고 상품·가격·판매처는 이 표에만 사실대로 적었습니다. 패딩의 크롭 기장·광택 나일론, 데님의 워시드 블랙과 와이드 실루엣, 스니커즈 형태는 실제 상품 기준입니다.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Image Prompt</p>
+            <h2>이미지 프롬프트 — 장면 기본 블록 + 포즈 한 줄</h2>
+            <p class="sub">1번 컷은 지정된 <b>미인형 얼굴 레퍼런스를 편집 입력</b>으로, 2~4번은 <b>1번 컷을 편집 베이스</b>로 생성했습니다 · 아래는 그때의 기본 블록 하나 + 컷별 포즈 한 줄 구조를 그대로 정리한 재현본입니다</p>
+          </div>
+          <button class="btn" type="button" data-copy="prompt-base">기본 블록 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-base">Vertical 9:16 portrait. Raw candid iPhone behind-the-scenes photo taken on iPhone 15 Pro, 26mm equivalent lens at f/2.0, handheld street snap in a narrow Seongsu-dong back alley at 10 pm, fine real sensor grain, natural white balance, sodium streetlamp ambient light, no beauty filter.
+
+A 21-year-old Korean woman with a clear, youthful K-pop girl-group idol face — large clear almond eyes, small straight nose, plump heart-shaped lips, soft full cheeks, luminous clean skin with fine natural texture, no freckles. Natural everyday makeup, faint shine only on the nose and cheekbones. Long dark brown-black hair pulled into a low ponytail through the cap opening, a few face-framing strands left out. Natural upper-body volume against a narrow waist, a clear waist-to-hip contrast.
+
+Outfit: a glossy black cropped puffer down jacket with a shirring hood, waist-length, voluminous sleeves, worn open over a fitted black ribbed turtleneck; wide washed-black denim pants with a loose straight leg breaking over black low-top canvas sneakers with white rubber toe caps; a completely plain cream cotton baseball cap with a blank front panel, no logo, no emblem, no text, brim low over her brow.
+
+Setting: a narrow Seongsu-dong back alley at night — closed corrugated metal shutters with faded paint, grey concrete block wall, stacked plastic crates, a parked scooter, overhead cables, a convenience-store glow at the far end, damp asphalt with soft reflections. Real lived-in street, no people in the background.
+
+Light: warm sodium streetlamp from above plus cool green-white convenience-store spill, wet-road reflections, gentle falloff at the frame edges, muted film tones, lifted blacks, mild vignette.
+
+No CGI, no 3D render, no plastic skin, no digital gloss, no beauty filter, no HDR glow, no perfect symmetry, no readable text, no logo, no watermark. Vertical 9:16 portrait.</pre>
+        </div>
+        <div class="prompt-box" style="margin-top:10px">
+          <pre id="prompt-poses">[POSE 1 — 걸으며 뒤돌아보기]
+Pose: walking away down the alley, body angled about three-quarter from the camera, both hands pushed into the puffer pockets, right shoulder leading; her head turns over her right shoulder back toward the lens with a cool relaxed expression, chin slightly down; framing from just above the cap to the sneaker soles, camera at chest height, 26mm.
+
+[POSE 2 — 셔터 벽에 기대기]
+Pose: standing with her upper back and one shoulder flat against a wide ribbed metal shutter, body three-quarter to the camera, one ankle crossed over the other with the front sneaker resting on its toe, both hands in the pockets; head turned fully toward the alley in near profile, eyes off-frame, calm closed lips; framing from mid-thigh to above the cap, camera at waist height, 35mm.
+
+[POSE 3 — 가드레일 걸터앉기]
+Pose: sitting sideways on a low metal guardrail at the mouth of the alley, hip perched on the rail, both legs crossed at the ankles with the sneakers dangling, torso twisted toward the lens, both hands tucked in the pockets; head tilted down toward the camera with a playful closed-mouth smile, eyes into the lens; framing from the knees to above the cap, camera at knee height tilted slightly up, 28mm.
+
+[POSE 4 — 팔 뻗은 셀카]
+Pose: front-camera selfie at arm length, her right arm extended toward the lens so the puffer sleeve enters the lower right corner (phone out of frame), framed from the middle of her chest up, head tilted about 20 degrees toward her raised shoulder, playful teasing look with one eyebrow slightly raised and lips just apart, mild 24mm front-camera perspective.</pre>
+        </div>
+        <div class="block-head" style="margin-top:10px">
+          <div><p class="sub" style="margin:0">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 신발·손이 프레임에 들어오는 컷은 발끝·손가락을 한 번 더 확인하고, 뭉개지면 그 컷만 다시 뽑는 편이 안전합니다.</p></div>
+          <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Meta AI · 10s Video</p>
+            <h2>Meta AI 10초 영상 프롬프트 4종</h2>
+            <p class="sub">9:16 · 10초 · 한 편 = 한 장면 연속(컷 전환 없음) · <b>4번만 짧은 대사(립싱크) + 오빗·푸시인</b>, 1~3번은 무대사 · 각 컷 이미지를 <b>첫 프레임으로 업로드</b>한 뒤 그대로 붙여넣기 · 맨 끝 <b>v5.0 §10 일관성 잠금 문구는 지우지 않습니다</b></p>
+          </div>
+          <button class="btn" type="button" data-copy="video-all">4종 전체 복사</button>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Video 1</em>MAIN — 3/4 사이드 트래킹, 걸으며 뒤돌아보기</p>
+              <p class="m">첫 프레임 `_1.png` · 0-2초 걸어가기 / 2-7초 카메라가 3/4로 따라감 / 7-10초 어깨 너머 응시</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="video-1">복사</button>
+          </div>
+          <div class="prompt-box"><pre id="video-1">Use the uploaded image as the first frame. Vertical 9:16, 10 seconds, one continuous shot, no cuts, no text.
+
+A narrow Seongsu-dong back alley at 10 pm. A young Korean woman in a glossy black cropped puffer jacket, plain cream baseball cap, black turtleneck, wide washed-black denim and black low-top canvas sneakers walks away down the wet asphalt, both hands in her puffer pockets.
+
+0-2s: she walks away from the camera, shoulders relaxed, the puffer hem bouncing slightly with her step.
+2-7s: the camera follows her at a three-quarter side angle, tracking backward at walking pace, keeping her full body in frame as the shuttered storefronts slide past behind her.
+7-10s: she turns her head over her right shoulder toward the lens, holds the look for a beat, then faces forward again and keeps walking.
+
+Camera: smooth 3/4 side tracking with a gentle backward dolly, chest height, no zoom, no orbit, no cut. Keep her hands inside the pockets so no fingers are visible, and keep both sneakers in frame at the bottom of the shot. Sodium streetlamp and convenience-store spill light, wet reflections, realistic nylon sheen, real skin texture, subtle grain, candid iPhone look, no CG or 3D gloss, no beauty filter, no text overlay.
+
+The uploaded reference image is the definitive source for the character's identity and appearance.
+Preserve the exact same recognizable face, original adult age appearance, facial proportions, body silhouette, original body volume, bust-to-waist relationship, and outfit fit throughout the entire video.
+Do not replace the original face with a generic AI beauty face or a similar-looking person.
+Do not make the character appear older or younger.
+Do not reduce, flatten, compress, or reshape the original body during movement.
+The same face and body proportions must remain consistent in the opening, middle, and final frames.
+Only the requested action, natural facial expression, and controlled camera movement may change.
+Design the movement around the original character rather than reconstructing a different character.
+Identity preservation and body proportion consistency take priority over dramatic movement and cinematic effects.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Video 2</em>BEHIND THE SCENES — 느린 돌리 푸시인, 시선이 렌즈로</p>
+              <p class="m">첫 프레임 `_2.png` · 0-2초 골목 응시 / 2-7초 푸시인 + 고개 돌리기 / 7-10초 옅은 미소 유지</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="video-2">복사</button>
+          </div>
+          <div class="prompt-box"><pre id="video-2">Use the uploaded image as the first frame. Vertical 9:16, 10 seconds, one continuous shot, no cuts, no text.
+
+The same alley, in front of a wide ribbed metal shutter. The young Korean woman in the same black cropped puffer, cream cap, black turtleneck, wide black denim and black canvas sneakers stands with her back against the shutter, one ankle crossed over the other, both hands in her pockets, looking off down the street.
+
+0-2s: she stands still against the shutter, breathing, her gaze away from the camera.
+2-7s: the camera pushes in slowly from a knee-up medium shot to a waist-up framing, and her chin turns from the alley back toward the lens without moving her body.
+7-10s: she holds the lens with a cool, barely-there smile and a slow blink.
+
+Camera: one continuous slow dolly push-in, no zoom snap, no orbit, no cut, waist height. Keep her hands in the pockets and both sneakers visible at the bottom of the frame. Sodium lamp from the right, cool sign light from the alley, realistic puffer nylon, real skin texture, subtle grain, candid iPhone look, no CG or 3D gloss, no beauty filter, no text overlay.
+
+The uploaded reference image is the definitive source for the character's identity and appearance.
+Preserve the exact same recognizable face, original adult age appearance, facial proportions, body silhouette, original body volume, bust-to-waist relationship, and outfit fit throughout the entire video.
+Do not replace the original face with a generic AI beauty face or a similar-looking person.
+Do not make the character appear older or younger.
+Do not reduce, flatten, compress, or reshape the original body during movement.
+The same face and body proportions must remain consistent in the opening, middle, and final frames.
+Only the requested action, natural facial expression, and controlled camera movement may change.
+Design the movement around the original character rather than reconstructing a different character.
+Identity preservation and body proportion consistency take priority over dramatic movement and cinematic effects.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Video 3</em>STREET MOMENT — 스니커즈에서 얼굴로 로우앵글 스윕</p>
+              <p class="m">첫 프레임 `_3.png` · 0-2초 발끝에서 위로 / 2-7초 올려다보는 시선 + 미소 / 7-10초 낮은 하프 오빗</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="video-3">복사</button>
+          </div>
+          <div class="prompt-box"><pre id="video-3">Use the uploaded image as the first frame. Vertical 9:16, 10 seconds, one continuous shot, no cuts, no text.
+
+The mouth of the same alley at night. The young Korean woman in the same black cropped puffer, plain cream cap, black turtleneck, wide black denim and black canvas sneakers sits sideways on a low metal guardrail, both legs crossed at the ankles, both hands tucked in her pockets, the wet street and neon reflections behind her.
+
+0-2s: the camera starts low at her sneakers and sweeps upward in one continuous move, past the wide black denim, the cropped puffer hem, until it reaches her face.
+2-7s: as the camera rises she lifts her chin and looks down into the lens with a small, playful closed-mouth smile.
+7-10s: the camera settles just below her eye level and drifts a few degrees to the side, a slow low-angle half-orbit, while she holds the look.
+
+Camera: one continuous low-angle upward sweep into a gentle half-orbit, 28mm wide-angle, no cut, no zoom snap. Keep both sneakers visible at the start of the move and her hands hidden in the pockets throughout. Neon shop light and wet road reflections, realistic denim texture, real skin texture, subtle grain, candid iPhone look, no CG or 3D gloss, no beauty filter, no text overlay.
+
+The uploaded reference image is the definitive source for the character's identity and appearance.
+Preserve the exact same recognizable face, original adult age appearance, facial proportions, body silhouette, original body volume, bust-to-waist relationship, and outfit fit throughout the entire video.
+Do not replace the original face with a generic AI beauty face or a similar-looking person.
+Do not make the character appear older or younger.
+Do not reduce, flatten, compress, or reshape the original body during movement.
+The same face and body proportions must remain consistent in the opening, middle, and final frames.
+Only the requested action, natural facial expression, and controlled camera movement may change.
+Design the movement around the original character rather than reconstructing a different character.
+Identity preservation and body proportion consistency take priority over dramatic movement and cinematic effects.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Video 4</em>HERO CUT — 대사 "이 밤은 아직 안 끝났어." + 시네마틱 오빗·푸시인</p>
+              <p class="m">첫 프레임 `_4.png` · 0-3초 프런트→사이드 오빗 / 3-7초 한 줄 립싱크 / 7-10초 푸시인 + 미소로 정지</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="video-4">복사</button>
+          </div>
+          <div class="prompt-box"><pre id="video-4">Use the uploaded image as the first frame. Vertical 9:16, 10 seconds, one continuous shot, no cuts, no text.
+
+A night alley in Seongsu-dong, pink and green neon blurred behind her. The same young Korean woman in the glossy black cropped puffer, plain cream cap, black turtleneck and wide black denim holds her phone at arm length in a close-up selfie, then lowers it slightly.
+
+0-3s: continuous cinematic orbit — the camera swings from her front three-quarter around to her side while she keeps her face toward the lens, cap brim shading one eye.
+3-7s: she speaks one short Korean line to the camera, lips moving naturally in sync with the words "이 밤은 아직 안 끝났어." ("This night isn't over yet."), voice low and close to the mic, street ambience under it.
+7-10s: the camera pushes in the last few centimetres for a tight portrait as she finishes the line with a small smirk and one eyebrow lifting, then holds the pose.
+
+Camera: one continuous cinematic orbit combined with a slow dolly push-in, 24mm selfie perspective that widens slightly through the move, no cut, no zoom snap, no shake beyond a natural handheld feel. Keep her real face shape, the same bust volume, narrow waist and shoulder width in every frame; do not let the orbit turn her into a different person. Add clean lip-sync for the single Korean line only — no other dialogue. Neon bokeh, wet asphalt reflections, realistic puffer nylon and denim texture, real skin texture with visible pores, subtle grain, candid iPhone look, no CG or 3D gloss, no beauty filter, no text overlay.
+
+The uploaded reference image is the definitive source for the character's identity and appearance.
+Preserve the exact same recognizable face, original adult age appearance, facial proportions, body silhouette, original body volume, bust-to-waist relationship, and outfit fit throughout the entire video.
+Do not replace the original face with a generic AI beauty face or a similar-looking person.
+Do not make the character appear older or younger.
+Do not reduce, flatten, compress, or reshape the original body during movement.
+The same face and body proportions must remain consistent in the opening, middle, and final frames.
+Only the requested action, natural facial expression, and controlled camera movement may change.
+Design the movement around the original character rather than reconstructing a different character.
+Identity preservation and body proportion consistency take priority over dramatic movement and cinematic effects.</pre></div>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Operating Notes</p>
+            <h2>4편 공통 운용 메모</h2>
+            <p class="sub">크레딧을 아끼는 순서와, 히어로 컷에서 얼굴이 바뀔 때 붙이는 한 줄</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="video-notes">메모 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="video-notes">- 크레딧 아끼는 순서: 2번(정지 + 느린 푸시인) → 1번(걷기 + 트래킹) → 3번(로우앵글 스윕) → 4번(대사 + 오빗) 순으로 짧게 테스트하고, 얼굴·체형 유지가 통과한 것만 확장하세요. 히어로(4번)는 대사와 오빗이 함께 들어가 인물 교체 리스크가 가장 큽니다.
+- 립싱크는 짧은 한 문장만: 대사를 늘리면 입 모양이 어긋나고 얼굴이 다시 그려집니다. 10초 클립에는 "이 밤은 아직 안 끝났어." 정도가 한계입니다.
+- 오빗에서 얼굴이 바뀌면 프롬프트 맨 앞에 `Keep the same face and bust volume as the first frame while orbiting.`를 한 줄 추가하고 오빗 각도를 90도 이내로 줄이세요.
+- 로고는 영상에도 넣지 않습니다. 모자·패딩에 임의의 브랜드 마크가 생기면 실제 상품과 어긋나므로 `plain cap, no logo, no emblem`을 유지하세요.
+- 1~3번은 무대사입니다. 소리는 현장 룸톤(가로등 전기음, 먼 차 소리)만 상정하고 음원은 릴스 편집 단계에서 얹는 편이 안전합니다.
+- 4편 모두 컷 전환은 없습니다. 카메라가 움직여도 한 장면 안에서 끝나야 Meta AI가 다른 인물을 만들지 않습니다.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Key 4 Points</p>
+            <h2>이 세트를 만든 네 가지 — 얼굴 레퍼런스, 로고 없는 캡, 주머니, 네 개의 앵글</h2>
+            <p class="sub">정기 컷이 매번 같은 세트처럼 보이지 않게 만드는 네 가지 · 영상으로 넘어갈 때 그대로 이어집니다</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-key4">4줄 복사</button>
+        </div>
+        <ol class="points">
+          <li><b>얼굴은 레퍼런스를 편집 입력으로 넣는다</b> — 12/1에 지정된 미인형 얼굴 사진을 <code>--edit</code> 베이스로 넣고, 문장으로는 <code>large clear almond eyes</code>·<code>small straight nose</code>·<code>plump heart-shaped lips</code>·<code>soft full cheeks</code>만 보강했습니다. “예쁜 얼굴”이라고 쓰는 것보다 실제 사진을 넣는 쪽이 이목구비가 훨씬 정확하게 따라옵니다.</li>
+          <li><b>로고는 이미지에서 빼고 spec에 적는다</b> — 볼캡에 생성 모델이 다른 브랜드의 마크를 그려 넣으면 실제 상품(MLB)과 어긋납니다. 이번에는 <code>plain cream cap, blank front panel, no logo, no emblem</code>으로 다시 뽑아 로고를 지웠고, 브랜드·상품·가격은 표에만 사실대로 남겼습니다. 상품을 특정하는 힘은 이미지의 마크가 아니라 spec이 가집니다.</li>
+          <li><b>손은 위치로 푼다</b> — 컷 1·2·3은 두 손을 패딩 주머니에 넣어 아예 프레임 밖으로 뺐고, 컷 4는 팔을 뻗어 손이 프레임 밖입니다. 손을 “잘 그려 달라”가 아니라 <b>어디에 두게 할지</b>로 정리했습니다. 스트릿 룩은 주머니에 손을 넣는 자세가 자연스러워 이 방식이 특히 잘 맞습니다.</li>
+          <li><b>앵글은 네 축으로 나눈다</b> — ① 전신·가슴 높이·정면에서 돌아보기 ② 무릎 위·허리 높이·옆모습 ③ 무릎 높이 로우앵글·얼굴 정면 ④ 클로즈업·위에서 내려오는 셀피. 화각(26·35·28·24mm)과 카메라 높이, 고개 방향, 표정을 모두 다르게 잡아 4컷이 복붙처럼 보이지 않게 했습니다.</li>
+        </ol>
+        <div class="prompt-box">
+          <pre id="prompt-key4">[KEY 4 — 이번 세트에 붙인 순서]
+1. 얼굴: 지정 레퍼런스 사진을 --edit 입력으로 (이목구비 3~4가지만 문장으로 보강).
+2. 로고: 볼캡은 plain cream cap · blank front panel · no logo로 다시 뽑고, 브랜드는 spec 표에만.
+3. 손: 컷 1·2·3 주머니(프레임 밖) / 컷 4 팔을 뻗어 프레임 밖.
+4. 앵글: 26mm 전신 돌아보기 · 35mm 허리 높이 옆모습 · 28mm 로우앵글 · 24mm 셀피 — 네 축 전부 다르게.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Variable Guide</p>
+            <h2>변수 교체 가이드</h2>
+            <p class="sub">한 칸을 바꾸면 반드시 같이 바뀌는 문장이 있다 · 그것만 같이 손보면 4컷 통일과 영상 잠금이 무너지지 않는다</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="vtable">
+            <caption>바꿀 때 같이 볼 것</caption>
+            <thead><tr><th>바꾸는 곳</th><th>예시</th><th>같이 바꿔야 하는 문장</th></tr></thead>
+            <tbody>
+              <tr><th>의상</th><td>블랙 크롭 패딩 → 스투시·아디다스 트랙 집업, MLB 바시티 자켓</td><td>이번 세트의 핵심 문장은 <code>glossy black cropped puffer with a shirring hood, waist-length</code>다. 트랙 집업으로 바꾸면 <code>glossy</code>·<code>puffer</code>를 지우고 <code>matte nylon track jacket with a stand collar</code>로 대체한다. 4컷 전부 같은 옷이어야 하므로 네 컷을 다시 뽑는다</td></tr>
+              <tr><th>모자</th><td>크림 무지 볼캡 → 블랙 NY 로고 캡 · 비니</td><td>로고를 넣고 싶어도 생성 모델은 글자를 뭉개거나 다른 브랜드 마크를 그린다. 로고는 이미지에서 빼고 <code>plain cap</code>을 유지한 뒤 브랜드는 spec에 적는 편이 안전하다. 비니로 바꾸면 <code>brim low over her brow</code>를 지우고 <code>beanie pulled down over the ears</code>로 바꾼다</td></tr>
+              <tr><th>공간</th><td>성수 골목 → 홍대 걷고싶은거리 · 한남동 이면도로 · 실내 주차장</td><td><code>corrugated metal shutters</code>·<code>stacked plastic crates</code>·<code>parked scooter</code> 세 문장을 함께 바꾼다. 이 세 개가 “서울 밤 골목”을 만드는 장치라 하나만 남아도 어색해진다. 실내로 옮기면 <code>wet asphalt reflections</code>도 지운다</td></tr>
+              <tr><th>시간대</th><td>밤 10시 → 새벽 4시 · 해질녘</td><td>나트륨 가로등은 <code>sodium streetlamp</code>, 새벽은 <code>pre-dawn blue ambience</code>, 해질녘은 <code>low warm sunset raking light</code>로 바꾸고 <code>no studio lighting</code>은 유지한다</td></tr>
+              <tr><th>컷 수</th><td>4컷 → 3컷 · 6컷</td><td>컷을 줄여도 <b>전신·니샷·로우앵글·셀카</b> 네 축 중 셋은 남기는 편이 릴스 구성이 편하다. 영상 프롬프트는 컷당 1편이므로 6컷이면 10초 6편이 된다</td></tr>
+              <tr><th>영상 길이</th><td>10초 → 6초 · 15초</td><td>프롬프트의 <code>0-2s / 2-7s / 7-10s</code> 세 구간을 길이에 맞춰 다시 나눈다. 히어로 컷의 대사는 6초로 줄이면 문장을 더 짧게 잘라야 립싱크가 맞는다</td></tr>
+              <tr><th>상품</th><td>MLB 크롭 패딩 → 다른 판매 상품</td><td>상품을 바꾸면 spec의 상품명·판매처·가격·배송비·URL을 새 값으로 갱신하고, 이미지가 실제 상품 구조(크롭 기장·셔링 후드·나일론 광택)를 벗어나지 않았는지 다시 확인한다. 쿠폰가·행사가는 확인 시점을 함께 적는다</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Teaching Points</p>
+            <h2>강의 · 활용 포인트</h2>
+            <p class="sub">이 세트를 교재로 쓸 때 짚는 지점</p>
+          </div>
+        </div>
+        <ol class="points">
+          <li><b>얼굴 고정은 “설명”보다 “입력”이 강하다</b> — 레퍼런스 사진 한 장을 편집 입력으로 넣고 문장은 <b>눈매·코·입술</b>만 보강하면 나머지는 사진이 데려옵니다.</li>
+          <li><b>브랜드 협업 컷은 로고를 이미지에 맡기지 않는다</b> — 생성 모델은 빈 캡에도 로고를 그려 넣고, 그 로고가 다른 브랜드면 상품 설명 전체가 어긋납니다. 이번처럼 <b>무지 캡으로 다시 뽑고</b> 브랜드·가격·링크는 spec 표가 책임지는 구성이 재현과 검증에 모두 안전합니다.</li>
+          <li><b>앵글 네 축이 “복붙”을 막는다</b> — 화각(26·35·28·24mm), 카메라 높이(가슴·허리·무릎·눈 위), 고개 방향(뒤돌아보기·옆모습·정면·기울임), 표정(무표정·옅은 미소·장난기)을 각각 다르게 지정하면 같은 옷·같은 골목인데도 네 장이 다른 사진이 됩니다.</li>
+          <li><b>스트릿은 주머니가 손 문제를 해결한다</b> — 패딩·카고·와이드 데님에는 주머니가 크게 보입니다. 손을 넣으면 손가락을 그릴 필요가 없고, 어깨가 올라가 실루엣도 스트릿처럼 보입니다.</li>
+          <li><b>로우앵글은 신발과 다리를 살린다</b> — 무릎 높이에서 올려다보면 와이드 데님의 낙과 스니커즈가 화면의 절반을 차지해, 상품(바지·신발)이 가장 잘 보이는 컷이 됩니다.</li>
+          <li><b>히어로 컷만 대사를 허용한다</b> — 10초 클립에서 대사는 입 모양 변화로 얼굴이 다시 그려질 위험이 있습니다. 그래서 1~3번은 무대사로 두고, <b>4번 한 편에만 짧은 한 문장 + 오빗</b>을 넣어 릴스의 후킹을 만들었습니다.</li>
+          <li><b>카메라 무빙은 “한 동작”만</b> — 트래킹·푸시인·로우앵글 스윕·오빗을 각 컷에 하나씩만 배치했습니다. 한 클립에 두 동작을 겹치면 인물이 교체될 확률이 확 올라갑니다.</li>
+          <li><b>전날과 다른 축을 최소 두 개 바꾼다</b> — 오늘 아침은 오피스 라운지·와인 니트, 어제 저녁은 드레싱룸·세이지 슬립이었고, 이번은 성수 골목·블랙 패딩·크림 캡입니다. 공간·의상·색·헤어를 함께 바꾸면 다른 회차로 읽힙니다.</li>
+        </ol>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <span>Prompt Archive · PRM-021</span>
+    <span><a href="./guides.html#guide-02">GUIDE 02 영상 연출로</a> · 2026.12.02 등록 · 비교·보정 문구 없는 최종본</span>
+  </footer>
+</div>
+
+<!-- 라이트박스 -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="이미지 크게 보기">
+  <button class="lb-btn lb-close" type="button" id="lbClose" aria-label="닫기">✕</button>
+  <div class="lb-imgwrap">
+    <button class="lb-btn lb-nav lb-prev" type="button" id="lbPrev" aria-label="이전 컷">‹</button>
+    <img id="lbImage" src="" alt="">
+    <button class="lb-btn lb-nav lb-next" type="button" id="lbNext" aria-label="다음 컷">›</button>
+  </div>
+  <div class="lb-bar">
+    <span class="lb-cap" id="lbCap"></span>
+    <span class="lb-tools">
+      <span id="lbCount" style="letter-spacing:.12em"></span>
+      <a id="lbOpen" href="#" target="_blank" rel="noopener">원본 열기</a>
+    </span>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var useLocal = document.documentElement.getAttribute('data-img-local') === 'true';
+
+  var CUTS = [
+    { file: '20261202_새벽_스트릿_MLB크롭패딩_1.png',
+      cap: '<b>컷 1 · 골목을 걸으며 뒤돌아보기</b> · VIDEO 1 MAIN',
+      alt: '성수동 밤 골목, 검정 크롭 숏패딩과 크림 볼캡 차림으로 걸어가다 어깨 너머로 돌아보는 스트릿 컷' },
+    { file: '20261202_새벽_스트릿_MLB크롭패딩_2.png',
+      cap: '<b>컷 2 · 셔터 벽에 기대 옆을 보기</b> · VIDEO 2 BEHIND THE SCENES',
+      alt: '철제 셔터에 기대어 옆 골목을 응시하는 같은 인물·같은 의상의 스트릿 컷' },
+    { file: '20261202_새벽_스트릿_MLB크롭패딩_3.png',
+      cap: '<b>컷 3 · 가드레일에 걸터앉아 올려다보기</b> · VIDEO 3 STREET MOMENT',
+      alt: '가드레일에 걸터앉아 로우앵글로 올려다보는 같은 인물의 스트릿 컷' },
+    { file: '20261202_새벽_스트릿_MLB크롭패딩_4.png',
+      cap: '<b>컷 4 · 팔 뻗은 셀카</b> · VIDEO 4 HERO CUT',
+      alt: '팔을 뻗어 찍은 클로즈업 셀카, 고개를 기울인 같은 인물의 스트릿 컷' }
+  ];
+
+  var i = 0;
+  var heroImage = document.getElementById('heroImage');
+  var heroLink  = document.getElementById('heroLink');
+  var heroCap   = document.getElementById('heroCaption');
+  var heroCount = document.getElementById('heroCount');
+  var thumbs    = Array.prototype.slice.call(document.querySelectorAll('#cutstrip .cut'));
+
+  var lb      = document.getElementById('lightbox');
+  var lbImage = document.getElementById('lbImage');
+  var lbCap   = document.getElementById('lbCap');
+  var lbCount = document.getElementById('lbCount');
+  var lbOpen  = document.getElementById('lbOpen');
+  var lbClose = document.getElementById('lbClose');
+  var lbPrev  = document.getElementById('lbPrev');
+  var lbNext  = document.getElementById('lbNext');
+
+  function path(file) { return './images/' + file; }
+
+  function show(n, syncLb) {
+    i = (n + CUTS.length) % CUTS.length;
+    var c = CUTS[i];
+    heroImage.src = path(c.file);
+    heroImage.dataset.local = path(c.file);
+    heroImage.alt = c.alt;
+    heroLink.href = path(c.file);
+    heroLink.dataset.local = path(c.file);
+    heroCap.innerHTML = c.cap;
+    heroCount.textContent = (i + 1) + ' / ' + CUTS.length;
+    thumbs.forEach(function (t, k) { t.classList.toggle('is-on', k === i); });
+    if (syncLb && !lb.hidden) {
+      lbImage.src = path(c.file);
+      lbImage.alt = c.alt;
+      lbCap.textContent = c.cap.replace(/<[^>]+>/g, '');
+      lbCount.textContent = (i + 1) + ' / ' + CUTS.length;
+      lbOpen.href = path(c.file);
+    }
+  }
+
+  thumbs.forEach(function (t) {
+    t.addEventListener('click', function () { show(parseInt(t.dataset.i, 10), true); });
+  });
+
+  function openLb() {
+    var c = CUTS[i];
+    lbImage.src = path(c.file);
+    lbImage.alt = c.alt;
+    lbCap.textContent = c.cap.replace(/<[^>]+>/g, '');
+    lbCount.textContent = (i + 1) + ' / ' + CUTS.length;
+    lbOpen.href = path(c.file);
+    lb.hidden = false;
+    document.body.style.overflow = 'hidden';
+    lbClose.focus();
+  }
+  function closeLb() {
+    lb.hidden = true;
+    lbImage.src = '';
+    document.body.style.overflow = '';
+  }
+
+  heroLink.addEventListener('click', function (e) { e.preventDefault(); openLb(); });
+  lbClose.addEventListener('click', closeLb);
+  lbPrev.addEventListener('click', function (e) { e.stopPropagation(); show(i - 1, true); });
+  lbNext.addEventListener('click', function (e) { e.stopPropagation(); show(i + 1, true); });
+  lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !lb.hidden) closeLb();
+    if (lb.hidden) return;
+    if (e.key === 'ArrowLeft') show(i - 1, true);
+    if (e.key === 'ArrowRight') show(i + 1, true);
+  });
+
+  document.querySelectorAll('[data-copy]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var id = btn.getAttribute('data-copy');
+      var text;
+      if (id === 'video-all') {
+        text = [1, 2, 3, 4].map(function (n) {
+          var el = document.getElementById('video-' + n);
+          return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
+        }).join('\n\n' + '─'.repeat(40) + '\n\n');
+      } else {
+        var el = document.getElementById(id);
+        if (!el) return;
+        text = (el.innerText || el.textContent || '').trim();
+      }
+      var label = btn.textContent;
+      var done = function () {
+        btn.textContent = '복사됨 ✓';
+        btn.classList.add('is-done');
+        setTimeout(function () { btn.textContent = label; btn.classList.remove('is-done'); }, 1500);
+      };
+      var fallback = function () {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch (err) { alert('복사가 막혔습니다. 프롬프트를 직접 선택해 복사해 주세요.'); }
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(done).catch(fallback);
+      } else {
+        fallback();
+      }
+    });
+  });
+
+  show(0, false);
+})();
+</script>
+</body>
+</html>
