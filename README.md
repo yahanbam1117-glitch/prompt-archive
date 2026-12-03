@@ -4,8 +4,10 @@ AI 실사 룩북 프롬프트를 이미지와 함께 정리한 정적 아카이�
 GitHub Pages로 바로 열리는 웹 카탈로그이며, 상세 페이지에서 프롬프트 원문을 복사할 수 있습니다.
 
 - 메인(갤러리): `index.html`
-- 팁 · 가이드: `guides.html` (GUIDE 01 카메라·렌즈 / 02 영상 연출 / 03 페이스 락 / 04 조명·역광 / 05 헤어·표정·시선 / 06 소재·슬림 핏 / 07 포즈·손 처리 / 08 화각·앵글·배경 / 09 동일 인물 고정·릴스 스타트컷 / 10 겨울 소재·소품 디테일)
+- 가이드북: `guides.html` (GUIDE 01 카메라·렌즈 / 02 영상 연출 / 03 페이스 락 / 04 조명·역광 / 05 헤어·표정·시선 / 06 소재·슬림 핏 / 07 포즈·손 처리 / 08 화각·앵글·배경 / 09 동일 인물 고정·릴스 스타트컷 / 10 겨울 소재·소품 디테일)
 - 상세 페이지: `PRM-001` ~ `PRM-026`
+- 안내: `about.html` (소개·이미지 제작 원칙·문의) · `privacy.html` (개인정보·쿠키·광고·제휴 고지) · `sitemap.html` (사람용 전체 목록)
+- 검색엔진: `robots.txt` · `sitemap.xml` (모든 HTML 페이지 포함)
 - 이미지: `images/` (원본 PNG — PRM-001~011·013~026은 9:16 · 941×1672, PRM-012는 2:3 · 1024×1536) · `images/thumbs/` (목록·썸네일용 720px·480px 경량본)
 
 ## 수록 목록
@@ -63,7 +65,7 @@ PRM-026은 **20대코디** 정기 회차로, 2026 FW 아우터의 중심인 **�
 
 ## 팁 · 가이드 (`guides.html`)
 
-상단 메뉴의 `팁 · 가이드`에서 열 편을 읽습니다. 모든 페이지 헤더에 `프롬프트` / `팁 · 가이드` 네비게이션이 있습니다.
+상단 메뉴의 `가이드북`에서 열 편을 읽습니다. 모든 페이지 헤더에 `프롬프트` / `가이드북` / `소개` 내비게이션이 있습니다.
 
 | ID | 제목 | 구성 |
 | --- | --- | --- |
@@ -80,6 +82,23 @@ PRM-026은 **20대코디** 정기 회차로, 2026 FW 아우터의 중심인 **�
 
 열 가이드 모두 핵심 문장에 원클릭 복사 버튼이 있고, 상단 칩으로 가이드별로 볼 수 있습니다.
 
+## SEO·수익화 규격 (2026-12-03 정비)
+
+모든 HTML 페이지는 같은 머리말·꼬리말 규격을 씁니다. 새 페이지를 만들 때도 그대로 따라 주세요.
+
+- `<head>` 안 `<!-- SEO:START -->` … `<!-- SEO:END -->` 블록: canonical, robots, Open Graph, Twitter, JSON-LD(`WebSite`+`Article`/`CollectionPage`/`AboutPage`), 그리고 검색·광고 코드를 꽂는 **연동 슬롯 주석**. 슬롯은 구글 서치콘솔·네이버 서치어드바이저 확인 코드, 애드센스 스크립트, 광고 단위 위치를 가리킵니다.
+- 푸터 사이트 내비: `프롬프트 · 가이드북 · 소개 · 개인정보처리방침 · 사이트맵` (`<nav class="foot-nav">`).
+- 새 페이지를 추가하면 `robots.txt`는 그대로 두고 `sitemap.xml`에 `<url>` 한 줄을 추가합니다. (절대 URL은 `https://yahanbam1117-glitch.github.io/prompt-archive/…`)
+- 일괄 재생성 스크립트: 워크스페이스 `tools/seo_upgrade.py`(머리말·푸터·사이트맵), `tools/shop_cards.py`(제휴 카드). 실행하면 기존 블록을 지우고 다시 넣으므로 여러 번 돌려도 안전합니다.
+
+### 착용 아이템(제휴) 카드
+
+실제 판매 상품 링크가 있는 상세 페이지에는 본문 상단(스펙 표 아래)과 본문 하단에 `<!-- SHOP-TOP -->` · `<!-- SHOP-BOTTOM -->` 블록이 들어갑니다.
+
+- 마크업: `<section class="shop">` → `<ul class="shop-grid">` → `<li class="shop-card">` (부위 `.shop-part` · 상품명 `.shop-name` · 판매처 `.shop-mall` · 가격 `.shop-price` · 버튼 `.shop-cta`)
+- 모든 상품 링크에 `data-affiliate="direct"`(현재 일반 링크) · `rel="noopener sponsored nofollow"`. **쿠팡 파트너스 등 제휴 링크로 바꿀 때는 `href`만 교체하고 `data-affiliate="coupang"`처럼 값을 바꿉니다.** 카드 하단 고지 문구는 그대로 둡니다.
+- 상품 구조화 데이터(`SHOP-LD`)는 같은 페이지 `<head>`에 `Product`/`Offer` `ItemList`로 들어갑니다.
+
 ## 파일 규칙
 
 - 이미지: `{YYYYMMDD}_{주제}_{세부}.png`
@@ -92,7 +111,9 @@ PRM-026은 **20대코디** 정기 회차로, 2026 FW 아우터의 중심인 **�
 
 1. `images/`에 9:16 원본 PNG를 위 규칙으로 올립니다.
 2. 상세 페이지 HTML을 같은 규칙으로 올립니다. 이미지 경로는 `./images/...` 상대경로를 씁니다.
-3. `index.html`의 카드 그리드에 카드를 한 장 추가합니다. (`data-cat` 카테고리, `data-age` 연령대 — `early20`·`mid20`·`late20`, `data-key` 검색어 포함) 연령대 배지는 `.thumb` 안에 `<span class="age-badge">20대 중반</span>`로 넣고, 상세 페이지 `.specs`에도 `<dt>연령대</dt>` 행을 둡니다.
+3. `index.html`의 카드 그리드에 카드를 한 장 추가합니다. (`data-cat` 카테고리, `data-age` 연령대 — `early20`·`mid20`·`late20`, `data-key` 검색어 포함) 연령대 배지는 `.thumb` 안에 `<span class="age-badge">20대 중반</span>`로 넣고, 상세 페이지 `.specs`에도 `<dt>연령대</dt>` 행을 둡니다. **카드는 그리드의 맨 끝(최신)에 넣습니다** — 첫 화면의 ‘오늘의 추천’ 카드가 마지막 카드를 자동으로 집어 보여 줍니다.
+4. 상세 페이지 `<head>`에 SEO 블록(canonical·OG·JSON-LD), 푸터에 `.foot-nav`를 넣습니다. 실제 판매 상품 링크가 있으면 `shop` 카드 블록도 함께 넣습니다(`tools/seo_upgrade.py`, `tools/shop_cards.py` 규격 참고).
+5. `sitemap.xml`에 새 페이지 `<url>`을 추가하고 `index.html`의 통계 숫자(Prompts·Cuts·Guides)를 갱신합니다.
 
 ## 참고
 

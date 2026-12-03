@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 검색엔진 사이트맵
+Sitemap: https://yahanbam1117-glitch.github.io/prompt-archive/sitemap.xml
