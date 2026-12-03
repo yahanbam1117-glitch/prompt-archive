@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사이트맵 · Prompt Archive — 프롬프트 {{COUNT}}건 · 가이드 {{GUIDES}}편 전체 목록</title>
+<meta name="description" content="Prompt Archive의 전체 목록입니다. AI 실사 룩북 프롬프트 {{COUNT}}건(PRM-001~{{LAST}})을 오피스룩·20대코디·스트릿·룩북·홈웨어 등 의상 카테고리별로, 실전 가이드 {{GUIDES}}편을 주제별로 한 페이지에 모았습니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f7f5f1'/%3E%3Ctext x='50' y='68' font-size='54' font-family='Helvetica,Arial' font-weight='bold' text-anchor='middle' fill='%23a4551f'%3EP%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --paper:#f7f5f1; --card:#fffefb; --ink:#191a1c; --ink-soft:#5c5f66; --ink-faint:#8d8f95;
+    --line:#e2ddd4; --line-strong:#cec7bb; --accent:#a4551f; --accent-soft:#f6ece4; --radius:4px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Helvetica Neue",Arial,sans-serif;
+    font-size:15px; line-height:1.7; letter-spacing:-.005em; word-break:keep-all; overflow-wrap:anywhere;
+  }
+  a{color:inherit}
+  .page{max-width:1240px; margin:0 auto; padding:0 clamp(16px,4vw,40px) 72px}
+  .masthead{
+    display:flex; align-items:baseline; justify-content:space-between; gap:16px;
+    padding:22px 0 16px; border-bottom:1px solid var(--line-strong);
+    margin-bottom:clamp(24px,4vw,44px); flex-wrap:wrap;
+  }
+  .brand{font-size:12px; letter-spacing:.28em; text-transform:uppercase; font-weight:700}
+  .brand a{text-decoration:none}
+  .brand span{color:var(--accent)}
+  .mast-links{display:flex; align-items:center; gap:18px; flex-wrap:wrap}
+  .mast-nav{display:flex; align-items:center; gap:4px}
+  .mast-nav a{font-size:12px; letter-spacing:.06em; text-decoration:none; color:var(--ink-soft); padding:5px 11px; border-radius:2px; transition:.16s ease}
+  .mast-nav a:hover{color:var(--accent); background:var(--accent-soft)}
+  .mast-nav a.is-active{background:var(--ink); color:#fff}
+  .mast-note{font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint)}
+
+  .doc{max-width:900px; margin:0 auto}
+  .eyebrow{font-size:11px; letter-spacing:.26em; text-transform:uppercase; color:var(--accent); font-weight:700; margin:0 0 10px}
+  h1{margin:0 0 14px; font-size:clamp(25px,3.2vw,34px); line-height:1.3; letter-spacing:-.03em}
+  .lede{margin:0 0 22px; color:var(--ink-soft); font-size:14.5px}
+  .jump{display:flex; flex-wrap:wrap; gap:6px; margin:0 0 clamp(22px,3.4vw,34px)}
+  .jump a{font-size:12px; text-decoration:none; border:1px solid var(--line-strong); border-radius:999px; padding:5px 12px; color:var(--ink-soft); background:var(--card)}
+  .jump a:hover{border-color:var(--accent); color:var(--accent); background:var(--accent-soft)}
+  .cat{margin:0 0 clamp(22px,3.4vw,34px)}
+  .cat h3{display:flex; align-items:baseline; gap:9px; margin:0 0 8px; padding-bottom:7px; border-bottom:1px solid var(--line-strong); font-size:15px; letter-spacing:-.01em}
+  .cat h3 em{font-style:normal; font-size:11px; color:var(--ink-faint); letter-spacing:.14em}
+  .rows{margin:0; padding:0; list-style:none}
+  .row{display:grid; grid-template-columns:82px minmax(0,1fr) auto; gap:4px 14px; align-items:baseline; padding:9px 2px; border-bottom:1px solid var(--line)}
+  .row:last-child{border-bottom:0}
+  .rid{font-size:11px; letter-spacing:.1em; font-weight:700; color:var(--accent)}
+  .rtitle{font-size:14px; text-decoration:none; color:var(--ink); line-height:1.5}
+  .rtitle:hover{color:var(--accent); text-decoration:underline; text-underline-offset:3px}
+  .rmeta{font-size:11.5px; color:var(--ink-faint); text-align:right}
+  .grow{grid-template-columns:82px minmax(0,1fr)}
+  .grow .rmeta{grid-column:2; text-align:left; margin-top:2px}
+  .pages{display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:10px; margin-top:10px}
+  .pages a{display:block; text-decoration:none; padding:13px 15px; background:var(--card); border:1px solid var(--line-strong); border-radius:var(--radius)}
+  .pages a:hover{border-color:var(--accent)}
+  .pages b{display:block; font-size:13.5px; margin-bottom:2px}
+  .pages span{font-size:12px; color:var(--ink-soft)}
+  .foot{
+    margin-top:clamp(38px,6vw,64px); padding-top:18px; border-top:1px solid var(--line-strong);
+    display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap;
+    font-size:12px; color:var(--ink-faint); letter-spacing:.04em;
+  }
+  .foot-nav{display:flex; flex-wrap:wrap; gap:6px 16px; width:100%; padding-bottom:12px; margin-bottom:2px; border-bottom:1px dashed var(--line)}
+  .foot-nav a{text-decoration:none; color:var(--ink-soft)}
+  .foot-nav a:hover{color:var(--accent)}
+  .foot-nav a.is-here{color:var(--ink); font-weight:600}
+  @media (max-width:640px){
+    .row{grid-template-columns:66px minmax(0,1fr)}
+    .rmeta{grid-column:2; text-align:left}
+    .rid{font-size:10px}
+    .rtitle{font-size:13.5px}
+  }
+</style>
+<!-- SEO:START (자동 생성 · tools/seo_upgrade.py) -->
+<link rel="canonical" href="https://yahanbam1117-glitch.github.io/prompt-archive/sitemap.html">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="author" content="Prompt Archive">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Prompt Archive">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="사이트맵 · Prompt Archive — 프롬프트 {{COUNT}}건 · 가이드 {{GUIDES}}편 전체 목록">
+<meta property="og:description" content="Prompt Archive의 전체 목록입니다. AI 실사 룩북 프롬프트 {{COUNT}}건(PRM-001~{{LAST}})을 오피스룩·20대코디·스트릿·룩북·홈웨어 등 의상 카테고리별로, 실전 가이드 {{GUIDES}}편을 주제별로 한 페이지에 모았습니다.">
+<meta property="og:url" content="https://yahanbam1117-glitch.github.io/prompt-archive/sitemap.html">
+<meta property="og:image" content="https://yahanbam1117-glitch.github.io/prompt-archive/images/thumbs/20261203_%EC%95%84%EC%B9%A8_20%EB%8C%80%EC%BD%94%EB%94%94_%EB%B8%8C%EB%9D%BC%EC%9A%B4%EB%AC%B4%EC%8A%A4%ED%83%95_720.jpg">
+<meta property="og:image:alt" content="Prompt Archive 대표 이미지">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="사이트맵 · Prompt Archive — 프롬프트 {{COUNT}}건 · 가이드 {{GUIDES}}편 전체 목록">
+<meta name="twitter:description" content="Prompt Archive의 전체 목록입니다. AI 실사 룩북 프롬프트 {{COUNT}}건(PRM-001~{{LAST}})을 오피스룩·20대코디·스트릿·룩북·홈웨어 등 의상 카테고리별로, 실전 가이드 {{GUIDES}}편을 주제별로 한 페이지에 모았습니다.">
+<meta name="twitter:image" content="https://yahanbam1117-glitch.github.io/prompt-archive/images/thumbs/20261203_%EC%95%84%EC%B9%A8_20%EB%8C%80%EC%BD%94%EB%94%94_%EB%B8%8C%EB%9D%BC%EC%9A%B4%EB%AC%B4%EC%8A%A4%ED%83%95_720.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/#org",
+      "name": "Prompt Archive",
+      "url": "https://yahanbam1117-glitch.github.io/prompt-archive/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/#website",
+      "name": "Prompt Archive",
+      "alternateName": "AI 실사 룩북 프롬프트 아카이브",
+      "url": "https://yahanbam1117-glitch.github.io/prompt-archive/",
+      "inLanguage": "ko-KR",
+      "description": "AI 실사 룩북 프롬프트 아카이브. PRM-001~{{LAST}} 에디토리얼 화보·역광·테라스·오피스룩·홈웨어·레더 룩북·측면 셀카·창가 하이키 근접 컷·안국 골목 프레피 룩북·연남동 카페 룩북·비하인드 4컷 세트·성수 밤골목 스트릿 4컷·저녁 미술관 새틴 드레스 컷·아침 빵집 골목 니트 셋업 4컷·겨울 골목 캐멀 울 코트 & 크림 케이블 니트 컷·겨울 아침 한강 산책로 브라운 숏 무스탕 4컷과 Meta AI 10초 영상 프롬프트, 응용 포즈, 소품·겨울 소재 가이드, 강의 활용 포인트를 이미지와 함께 모았습니다.",
+      "publisher": {
+        "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/sitemap.html#webpage",
+      "url": "https://yahanbam1117-glitch.github.io/prompt-archive/sitemap.html",
+      "name": "사이트맵 · Prompt Archive — 프롬프트 {{COUNT}}건 · 가이드 {{GUIDES}}편 전체 목록",
+      "description": "Prompt Archive의 전체 목록입니다. AI 실사 룩북 프롬프트 {{COUNT}}건(PRM-001~{{LAST}})을 오피스룩·20대코디·스트릿·룩북·홈웨어 등 의상 카테고리별로, 실전 가이드 {{GUIDES}}편을 주제별로 한 페이지에 모았습니다.",
+      "inLanguage": "ko-KR",
+      "isPartOf": {
+        "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/#website"
+      }
+    }
+  ]
+}
+</script>
+<!-- ── 연동 슬롯 ─────────────────────────────────────────────
+     검색엔진·광고 코드는 아래 주석 줄을 지우고 그 자리에 붙여넣으면 됩니다.
+     [SLOT:google-site-verification]  <meta name="google-site-verification" content="...">
+     [SLOT:naver-site-verification]   <meta name="naver-site-verification" content="...">
+     [SLOT:adsense-adsense.js]        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXX"></script>
+     [SLOT:adsense-unit-top]          본문 상단 광고 단위 (ins.adsbygoogle)
+     [SLOT:adsense-unit-bottom]       본문 하단 광고 단위 (ins.adsbygoogle)
+     ───────────────────────────────────────────────────────── -->
+<!-- SEO:END -->
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="brand"><a href="./index.html">Prompt <span>Archive</span></a></div>
+    <div class="mast-links">
+      <nav class="mast-nav" aria-label="주요 메뉴">
+        <a href="./index.html">프롬프트</a>
+        <a href="./guides.html">가이드북</a>
+        <a href="./about.html">소개</a>
+      </nav>
+      <div class="mast-note">Sitemap · All Pages</div>
+    </div>
+  </header>
+
+  <main class="doc">
+    <p class="eyebrow">Index of everything</p>
+    <h1>사이트맵</h1>
+    <p class="lede">프롬프트 컬렉션 26건과 실전 가이드 {{GUIDES}}편을 한 페이지에 모았습니다. 카테고리를 누르면 해당 묶음으로, 제목을 누르면 상세 페이지로 이동합니다.</p>
+
+    <nav class="jump" aria-label="카테고리 바로가기">
+      <a href="#cat-collection">프롬프트 컬렉션 ({{COUNT}})</a>
+      <a href="#cat-guides">가이드북 ({{GUIDES}})</a>
+      <a href="#cat-site">사이트 안내</a>
+    </nav>
+
+    <h2 id="cat-collection" style="margin:0 0 16px; font-size:17px; letter-spacing:-.02em">프롬프트 컬렉션 · {{COUNT}}건</h2>
+{{SECTIONS}}
+
+    <section class="cat" id="cat-guides">
+      <h3><span>가이드북</span><em>{{GUIDES}}편</em></h3>
+      <ul class="rows">
+{{GUIDES_ROWS}}
+      </ul>
+    </section>
+
+    <section class="cat" id="cat-site">
+      <h3><span>사이트 안내</span><em>5개</em></h3>
+      <div class="pages">
+        <a href="./index.html"><b>프롬프트 목록 →</b><span>최신 컬렉션과 카테고리·연령대 필터</span></a>
+        <a href="./guides.html"><b>가이드북 →</b><span>실사 인물 프롬프트 실전 노트 10편</span></a>
+        <a href="./about.html"><b>소개 →</b><span>운영 방식 · 이미지 제작 원칙 · 문의</span></a>
+        <a href="./privacy.html"><b>개인정보처리방침 →</b><span>쿠키 · 광고 · 제휴 링크 고지</span></a>
+        <a href="./sitemap.xml"><b>XML 사이트맵 →</b><span>검색엔진용 전체 URL 목록</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <nav class="foot-nav" aria-label="사이트 안내">
+      <a href="./index.html">프롬프트</a>
+      <a href="./guides.html">가이드북</a>
+      <a href="./about.html">소개</a>
+      <a href="./privacy.html">개인정보처리방침</a>
+      <a href="./sitemap.html" class="is-here" aria-current="page">사이트맵</a>
+    </nav>
+    <span>Prompt Archive · 프롬프트 {{COUNT}}건 · 가이드 {{GUIDES}}편</span>
+    <span>모든 이미지는 AI 생성 이미지입니다.</span>
+  </footer>
+
+</div>
+</body>
+</html>
