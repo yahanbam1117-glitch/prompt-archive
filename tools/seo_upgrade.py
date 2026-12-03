@@ -13,7 +13,18 @@ from urllib.parse import quote
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://yahanbam1117-glitch.github.io/prompt-archive/"
-REP_IMG = BASE + quote("images/thumbs/20261203_아침_20대코디_브라운무스탕_720.jpg")
+def _rep_img():
+    """대표 이미지(OG) = images/thumbs 안에서 가장 최근에 만들어진 _720.jpg."""
+    d = os.path.join(SITE, "images", "thumbs")
+    cands = [f for f in os.listdir(d) if f.endswith("_720.jpg")] if os.path.isdir(d) else []
+    if not cands:
+        return BASE
+    main = [f for f in cands if f.endswith("_1_720.jpg")] or cands
+    f = max(main, key=lambda x: os.path.getmtime(os.path.join(d, x)))
+    return BASE + quote("images/thumbs/" + f)
+
+
+REP_IMG = _rep_img()
 
 HEAD_START = "<!-- SEO:START (자동 생성 · tools/seo_upgrade.py) -->"
 HEAD_END = "<!-- SEO:END -->"
