@@ -270,11 +270,17 @@
     .lightbox,.btn{display:none !important}
     .layout{grid-template-columns:1fr}
   }
+  /* FOOTNAV:START */
+  .foot-nav{display:flex; flex-wrap:wrap; gap:6px 16px; width:100%; padding-bottom:10px; margin-bottom:0; border-bottom:1px dashed var(--line)}
+  .foot-nav a{text-decoration:none; border-bottom:0; color:var(--ink-soft); letter-spacing:.04em}
+  .foot-nav a:hover{color:var(--accent)}
+  .foot-nav a.is-here{color:var(--ink); font-weight:600}
+  /* FOOTNAV:END */
   /* SHOP:START */
   .shop{margin:24px 0 0; padding:16px 18px 18px; border:1px solid var(--line-strong); background:var(--card); border-radius:var(--radius)}
   .shop-label{margin:0 0 4px; font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; font-weight:700; color:var(--accent)}
   .shop h2{margin:0 0 12px; font-size:16px; letter-spacing:-.015em; line-height:1.4}
-  .shop-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(196px,1fr)); gap:10px; margin:0; padding:0; list-style:none}
+  .shop-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(238px,1fr)); gap:10px; margin:0; padding:0; list-style:none}
   .shop-card{display:flex; flex-direction:column; gap:5px; padding:12px 13px 13px; border:1px solid var(--line); border-radius:2px; background:#fff}
   .shop-part{align-self:flex-start; font-size:10px; letter-spacing:.1em; font-weight:700; text-transform:uppercase; color:var(--accent); background:var(--accent-soft); padding:2px 7px; border-radius:2px}
   .shop-name{font-size:13.5px; line-height:1.45; font-weight:600; text-decoration:none; color:var(--ink)}
@@ -296,13 +302,7 @@
   @media (max-width:520px){
     .shop-grid{grid-template-columns:1fr}
   }
-  /* SHOP:END */  /* FOOTNAV:START */
-  .foot-nav{display:flex; flex-wrap:wrap; gap:6px 16px; width:100%; padding-bottom:10px; margin-bottom:0; border-bottom:1px dashed var(--line)}
-  .foot-nav a{text-decoration:none; border-bottom:0; color:var(--ink-soft); letter-spacing:.04em}
-  .foot-nav a:hover{color:var(--accent)}
-  .foot-nav a.is-here{color:var(--ink); font-weight:600}
-  /* FOOTNAV:END */
-</style>
+  /* SHOP:END */</style>
 <!-- SEO:START (자동 생성 · tools/seo_upgrade.py) -->
 <link rel="canonical" href="https://yahanbam1117-glitch.github.io/prompt-archive/20261203_%EC%83%88%EB%B2%BD_%EC%8A%A4%ED%8A%B8%EB%A6%BF_%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%A7%91%EC%97%85.html">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
