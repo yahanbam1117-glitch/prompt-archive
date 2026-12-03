@@ -55,20 +55,10 @@ DATA = {
          "29,000원", "32,000원", 29000,
          "https://smartstore.naver.com/neuna-mood/products/13850809390"),
     ]),
-    "20261130_저녁_홈웨어_미드나잇네이비슬립로브.html": ("PRM-016", [
-        ("세트", "기본 실키 슬립 &amp; 가운 세트", "Monday Blossom · 네이버 스마트스토어",
-         "45,000원", "50,000원", 45000,
-         "https://smartstore.naver.com/mon_blossom/products/4270318833"),
-    ]),
     "20261201_아침_오피스_와인랩니트.html": ("PRM-019", [
         ("원피스", "엑스 랩 골지 니트 긴팔 미니원피스", "아임베이글 · 네이버 스마트스토어",
          "26,900원", None, 26900,
          "https://smartstore.naver.com/imbagel/products/3710367619"),
-    ]),
-    "20261201_저녁_홈웨어_블루슬립로브.html": ("PRM-020", [
-        ("세트", "실크 슬립 &amp; 로브 가운 세트 (미우 세트)", "바이로브 · 네이버 스마트스토어",
-         "28,800원", None, 28800,
-         "https://smartstore.naver.com/doremi00/products/5635883785"),
     ]),
     "20261202_새벽_스트릿_MLB크롭패딩.html": ("PRM-021", [
         ("아우터", "MLB 여성 셔링 후드 크롭패딩 뉴욕양키스 (BLACK)", "MLB 공식몰",
