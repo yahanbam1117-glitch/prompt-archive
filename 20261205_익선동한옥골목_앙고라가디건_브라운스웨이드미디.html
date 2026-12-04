@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="ko" data-img-local="true">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRM-028 · 룩북 · 익선동 한옥 골목 겨울 저녁 · 오트밀 앙고라 케이블 가디건 &amp; 브라운 스웨이드 A라인 미디</title>
+<meta name="description" content="겨울 저녁 블루아워의 익선동 한옥 골목. 오트밀 앙고라 케이블 가디건을 앞을 열어 입고 크림 리브 니트 위로 허리선과 가슴 볼륨을 남기고, 브라운 스웨이드 A라인 미디스커트에 체크 울 머플러·블랙 앵클부츠를 맞춘 전신 룩북. 회색 돌담·기와·판석 세 재질과 종이 랜턴의 빛을 짝지어 공간감을 살린 단독 생성 컷으로, 순수 프롬프트 원문·시안 3본 비교·안전 4줄·범용 템플릿을 함께 정리했습니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f7f5f1'/%3E%3Ctext x='50' y='68' font-size='54' font-family='Helvetica,Arial' font-weight='bold' text-anchor='middle' fill='%23a4551f'%3EP%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --paper:#f7f5f1;
+    --card:#fffefb;
+    --ink:#191a1c;
+    --ink-soft:#5c5f66;
+    --ink-faint:#8d8f95;
+    --line:#e2ddd4;
+    --line-strong:#cec7bb;
+    --accent:#a4551f;
+    --accent-soft:#f6ece4;
+    --code-bg:#fbf8f3;
+    --radius:4px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Helvetica Neue",Arial,sans-serif;
+    font-size:15px; line-height:1.7; letter-spacing:-.005em;
+    word-break:keep-all; overflow-wrap:anywhere;
+  }
+  img{display:block; max-width:100%}
+  button{font-family:inherit}
+  a{color:inherit}
+
+  .page{max-width:1240px; margin:0 auto; padding:0 clamp(16px,4vw,40px) 72px}
+
+  /* ── 마스트헤드 ─────────────────────────────────── */
+  .masthead{
+    display:flex; align-items:baseline; justify-content:space-between; gap:16px;
+    padding:22px 0 16px; border-bottom:1px solid var(--line-strong);
+    margin-bottom:clamp(24px,4vw,44px); flex-wrap:wrap;
+  }
+  .brand{font-size:12px; letter-spacing:.28em; text-transform:uppercase; font-weight:700; color:var(--ink)}
+  .brand a{text-decoration:none; color:inherit}
+  .brand span{color:var(--accent)}
+  .mast-note{font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint)}
+  .mast-links{display:flex; align-items:center; gap:18px; flex-wrap:wrap}
+  .mast-nav{display:flex; align-items:center; gap:4px}
+  .mast-nav a{
+    font-size:12px; letter-spacing:.06em; text-decoration:none; color:var(--ink-soft);
+    padding:5px 11px; border-radius:2px; transition:.16s ease;
+  }
+  .mast-nav a:hover{color:var(--accent); background:var(--accent-soft)}
+  .mast-nav a.is-active{background:var(--ink); color:#fff}
+
+  /* ── 2단 레이아웃 ───────────────────────────────── */
+  .layout{display:grid; grid-template-columns:minmax(0,390px) minmax(0,1fr); gap:clamp(26px,4.5vw,60px); align-items:start}
+
+  /* ── 좌: 비주얼 ─────────────────────────────────── */
+  .visual{min-width:0}
+  .hero{margin:0}
+  .hero-frame{
+    position:relative; display:block; width:100%; padding:0; border:1px solid var(--line-strong);
+    background:#ece9e2; border-radius:var(--radius); overflow:hidden; cursor:zoom-in;
+    aspect-ratio:9/16;
+  }
+  .hero-frame img{width:100%; height:100%; object-fit:cover; transition:transform .5s ease}
+  .hero-frame:hover img{transform:scale(1.015)}
+  .hero-frame::after{
+    content:"크게 보기"; position:absolute; right:10px; bottom:10px;
+    background:rgba(25,26,28,.72); color:#fff; font-size:11px; letter-spacing:.04em;
+    padding:4px 9px; border-radius:999px; opacity:0; transition:opacity .25s;
+  }
+  .hero-frame:hover::after{opacity:1}
+  .hero-cap{
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    padding:10px 2px 0; font-size:12.5px; color:var(--ink-soft);
+  }
+  .hero-cap b{font-weight:600; color:var(--ink)}
+
+  .label{
+    margin:0; font-size:11px; letter-spacing:.22em; text-transform:uppercase;
+    font-weight:700; color:var(--accent);
+  }
+  .light-card{
+    margin:24px 0 0; padding:14px 16px; border:1px solid var(--line);
+    background:var(--card); border-radius:var(--radius);
+  }
+  .light-card p{margin:0 0 8px; font-size:12.5px; color:var(--ink-soft); line-height:1.65}
+  .light-card p:last-child{margin:0}
+  .light-card b{color:var(--ink)}
+  .visual-note{margin:12px 0 0; font-size:11.5px; color:var(--ink-faint); line-height:1.5}
+
+  /* ── 우: 본문 ───────────────────────────────────── */
+  .detail{min-width:0}
+  .eyebrow{
+    display:flex; flex-wrap:wrap; align-items:center; gap:9px;
+    margin:0 0 14px; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);
+  }
+  .eyebrow .chip{
+    background:var(--ink); color:#fff; font-size:11px; letter-spacing:.12em;
+    padding:4px 9px; border-radius:2px; font-weight:700;
+  }
+  h1{
+    font-size:clamp(25px,2.6vw,36px); line-height:1.28; letter-spacing:-.03em;
+    margin:0 0 16px; font-weight:700;
+  }
+  .lede{margin:0 0 20px; font-size:15.5px; line-height:1.75; color:var(--ink-soft); font-weight:400}
+
+  .tags{display:flex; flex-wrap:wrap; gap:7px; margin:0 0 22px; padding:0; list-style:none}
+  .tags li{
+    font-size:12px; color:var(--ink-soft); border:1px solid var(--line-strong);
+    padding:3px 10px; border-radius:999px; background:transparent;
+  }
+
+  .specs{margin:0 0 26px; padding:16px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+  .specs dl{margin:0; display:grid; grid-template-columns:88px 1fr; gap:7px 14px; font-size:13.5px}
+  .specs dt{color:var(--ink-faint); font-size:12px; letter-spacing:.06em; text-transform:uppercase; padding-top:3px}
+  .specs dd{margin:0; color:var(--ink)}
+
+  .linkbox{
+    display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;
+    margin:0 0 30px; padding:14px 16px; border:1px solid var(--line-strong);
+    border-left:2px solid var(--accent); background:var(--card); border-radius:var(--radius);
+  }
+  .linkbox p{margin:0; font-size:12.8px; color:var(--ink-soft); line-height:1.6}
+  .linkbox b{display:block; color:var(--ink); font-size:13.5px; margin-bottom:3px; letter-spacing:-.01em}
+  .linkbox a.go-link{
+    font-size:12.5px; color:var(--accent); text-decoration:none; white-space:nowrap;
+    border-bottom:1px solid var(--line-strong); padding-bottom:1px;
+  }
+  .linkbox a.go-link:hover{border-color:var(--accent)}
+
+  .block{margin-bottom:34px}
+  .block-head{
+    display:flex; align-items:flex-start; justify-content:space-between; gap:14px;
+    flex-wrap:wrap; margin-bottom:12px;
+  }
+  .block-head h2{margin:4px 0 0; font-size:17.5px; letter-spacing:-.02em}
+  .block-head .sub{margin:5px 0 0; font-size:12.5px; color:var(--ink-faint); line-height:1.55}
+
+  .btn{
+    appearance:none; border:1px solid var(--ink); background:var(--ink); color:#fff;
+    font-size:12px; font-weight:600; letter-spacing:.02em; padding:7px 13px; border-radius:2px;
+    cursor:pointer; transition:background .18s, color .18s, border-color .18s; white-space:nowrap;
+  }
+  .btn:hover{background:#000}
+  .btn.is-done{background:var(--accent); border-color:var(--accent)}
+  .btn.ghost{background:transparent; color:var(--ink); border-color:var(--line-strong)}
+  .btn.ghost:hover{background:#fff; border-color:var(--ink)}
+
+  .prompt-box{
+    border:1px solid var(--line); border-left:2px solid var(--accent);
+    background:var(--code-bg); border-radius:var(--radius);
+  }
+  .prompt-box pre{
+    margin:0; padding:16px 18px; background:transparent;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
+    font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
+  }
+
+  .table-wrap{margin:0; overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
+  .vtable{width:100%; border-collapse:collapse; font-size:12.8px; min-width:560px}
+  .vtable caption{caption-side:top; text-align:left; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint); padding:10px 12px 8px}
+  .vtable th,.vtable td{padding:8px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; line-height:1.6}
+  .vtable thead th{font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint); background:#faf7f2; font-weight:700}
+  .vtable tbody tr:last-child td, .vtable tbody tr:last-child th{border-bottom:none}
+  .vtable tbody th{font-weight:700; color:var(--ink); white-space:nowrap}
+  .vtable code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:11.8px;
+    background:#f1ece3; padding:1px 4px; border-radius:2px;
+  }
+  .vtable a{color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line-strong)}
+
+  .points{margin:0; padding:0; list-style:none; counter-reset:p}
+  .points li{
+    position:relative; padding:0 0 16px 34px; font-size:14px; line-height:1.75; color:#2c2e33;
+  }
+  .points li::before{
+    counter-increment:p; content:counter(p,decimal-leading-zero);
+    position:absolute; left:0; top:2px; font-size:11px; font-weight:700;
+    letter-spacing:.06em; color:var(--accent);
+  }
+  .points li b{font-weight:700; color:var(--ink)}
+  .points code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12.2px;
+    background:#f1ece3; padding:1px 5px; border-radius:2px;
+  }
+
+  footer{
+    margin-top:52px; padding-top:18px; border-top:1px solid var(--line-strong);
+    display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+    font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint);
+  }
+  footer a{text-decoration:none; border-bottom:1px solid var(--line-strong)}
+  footer a:hover{color:var(--accent); border-color:var(--accent)}
+
+  /* ── 라이트박스 ─────────────────────────────────── */
+  .lightbox{position:fixed; inset:0; z-index:50; background:rgba(14,14,16,.94); display:flex; flex-direction:column; padding:18px}
+  .lightbox[hidden]{display:none}
+  .lb-imgwrap{flex:1; display:flex; align-items:center; justify-content:center; min-height:0}
+  .lightbox img{max-width:100%; max-height:100%; object-fit:contain; border-radius:2px}
+  .lb-bar{display:flex; align-items:center; justify-content:space-between; gap:14px; padding-top:12px; color:#e9e6e0; font-size:12.5px}
+  .lb-bar a{color:#fff; text-decoration:underline; text-underline-offset:3px}
+  .lb-btn{
+    appearance:none; background:transparent; border:1px solid rgba(255,255,255,.4); color:#fff;
+    width:32px; height:32px; border-radius:50%; cursor:pointer; font-size:14px; line-height:1;
+  }
+  .lb-btn:hover{background:rgba(255,255,255,.12)}
+  .lb-close{position:absolute; right:14px; top:12px; z-index:2}
+  .lb-cap{color:#cfcac2}
+
+  @media (max-width:900px){
+    .layout{grid-template-columns:1fr; gap:30px}
+    h1{font-size:26px}
+  }
+  @media (max-width:520px){
+    body{font-size:14.5px}
+    .specs dl{grid-template-columns:74px 1fr}
+    .prompt-box pre{font-size:12px; padding:14px}
+  }
+  @media print{
+    body{background:#fff}
+    .lightbox,.btn{display:none !important}
+    .layout{grid-template-columns:1fr}
+  }
+  /* FOOTNAV:START */
+  .foot-nav{display:flex; flex-wrap:wrap; gap:6px 16px; width:100%; padding-bottom:10px; margin-bottom:0; border-bottom:1px dashed var(--line)}
+  .foot-nav a{text-decoration:none; border-bottom:0; color:var(--ink-soft); letter-spacing:.04em}
+  .foot-nav a:hover{color:var(--accent)}
+  .foot-nav a.is-here{color:var(--ink); font-weight:600}
+  /* FOOTNAV:END */
+</style>
+<!-- SEO:START (자동 생성 · tools/seo_upgrade.py) -->
+<link rel="canonical" href="https://yahanbam1117-glitch.github.io/prompt-archive/20261205_%EC%9D%B5%EC%84%A0%EB%8F%99%ED%95%9C%EC%98%A5%EA%B3%A8%EB%AA%A9_%EC%95%99%EA%B3%A0%EB%9D%BC%EA%B0%80%EB%94%94%EA%B1%B4_%EB%B8%8C%EB%9D%BC%EC%9A%B4%EC%8A%A4%EC%9B%A8%EC%9D%B4%EB%93%9C%EB%AF%B8%EB%94%94.html">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="author" content="Prompt Archive">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Prompt Archive">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="PRM-028 · 룩북 · 익선동 한옥 골목 겨울 저녁 · 오트밀 앙고라 케이블 가디건 &amp; 브라운 스웨이드 A라인 미디">
+<meta property="og:description" content="겨울 저녁 블루아워의 익선동 한옥 골목. 오트밀 앙고라 케이블 가디건을 앞을 열어 입고 크림 리브 니트 위로 허리선과 가슴 볼륨을 남기고, 브라운 스웨이드 A라인 미디스커트에 체크 울 머플러·블랙 앵클부츠를 맞춘 전신 룩북. 회색 돌담·기와·판석 세 재질과 종이 랜턴의 빛을 짝지어 공간감을 살린 단독 생성 컷으로, 순수 프롬프트 원문·시안 3본 비교·안전 4줄·범용 템플릿을 함께 정리했습니다.">
+<meta property="og:url" content="https://yahanbam1117-glitch.github.io/prompt-archive/20261205_%EC%9D%B5%EC%84%A0%EB%8F%99%ED%95%9C%EC%98%A5%EA%B3%A8%EB%AA%A9_%EC%95%99%EA%B3%A0%EB%9D%BC%EA%B0%80%EB%94%94%EA%B1%B4_%EB%B8%8C%EB%9D%BC%EC%9A%B4%EC%8A%A4%EC%9B%A8%EC%9D%B4%EB%93%9C%EB%AF%B8%EB%94%94.html">
+<meta property="og:image" content="https://yahanbam1117-glitch.github.io/prompt-archive/images/20261205_%EC%9D%B5%EC%84%A0%EB%8F%99%ED%95%9C%EC%98%A5%EA%B3%A8%EB%AA%A9_%EC%95%99%EA%B3%A0%EB%9D%BC%EA%B0%80%EB%94%94%EA%B1%B4_%EB%B8%8C%EB%9D%BC%EC%9A%B4%EC%8A%A4%EC%9B%A8%EC%9D%B4%EB%93%9C%EB%AF%B8%EB%94%94.png">
+<meta property="og:image:alt" content="겨울 저녁 블루아워의 익선동 한옥 골목, 오트밀 앙고라 케이블 가디건과 브라운 스웨이드 A라인 미디스커트에 체크 울 머플러와 블랙 앵클부츠를 입은 20대 여성이 어깨 너머로 돌아보는 전신 룩북 컷">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PRM-028 · 룩북 · 익선동 한옥 골목 겨울 저녁 · 오트밀 앙고라 케이블 가디건 &amp; 브라운 스웨이드 A라인 미디">
+<meta name="twitter:description" content="겨울 저녁 블루아워의 익선동 한옥 골목. 오트밀 앙고라 케이블 가디건을 앞을 열어 입고 크림 리브 니트 위로 허리선과 가슴 볼륨을 남기고, 브라운 스웨이드 A라인 미디스커트에 체크 울 머플러·블랙 앵클부츠를 맞춘 전신 룩북. 회색 돌담·기와·판석 세 재질과 종이 랜턴의 빛을 짝지어 공간감을 살린 단독 생성 컷으로, 순수 프롬프트 원문·시안 3본 비교·안전 4줄·범용 템플릿을 함께 정리했습니다.">
+<meta name="twitter:image" content="https://yahanbam1117-glitch.github.io/prompt-archive/images/20261205_%EC%9D%B5%EC%84%A0%EB%8F%99%ED%95%9C%EC%98%A5%EA%B3%A8%EB%AA%A9_%EC%95%99%EA%B3%A0%EB%9D%BC%EA%B0%80%EB%94%94%EA%B1%B4_%EB%B8%8C%EB%9D%BC%EC%9A%B4%EC%8A%A4%EC%9B%A8%EC%9D%B4%EB%93%9C%EB%AF%B8%EB%94%94.png">
+<meta property="article:published_time" content="2026-12-05">
+<meta property="article:section" content="룩북 / 한옥 골목">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/#org",
+      "name": "Prompt Archive",
+      "url": "https://yahanbam1117-glitch.github.io/prompt-archive/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/#website",
+      "name": "Prompt Archive",
+      "alternateName": "AI 실사 룩북 프롬프트 아카이브",
+      "url": "https://yahanbam1117-glitch.github.io/prompt-archive/",
+      "inLanguage": "ko-KR",
+      "description": "AI 실사 룩북 프롬프트 아카이브. PRM-002~028 에디토리얼 화보·역광·테라스·오피스룩·홈웨어·레더 룩북·측면 셀카·창가 하이키 근접 컷·안국 골목 프레피 룩북·연남동 카페 룩북·비하인드 4컷 세트·성수 밤골목 스트릿 4컷·저녁 미술관 새틴 드레스 컷·아침 빵집 골목 니트 셋업 4컷·겨울 골목 캐멀 울 코트 & 크림 케이블 니트 컷·겨울 아침 한강 산책로 브라운 숏 무스탕 4컷·새벽 지하주차장 커버낫 바시티 4컷·익선동 한옥 골목 앙고라 가디건 컷과 Meta AI 10초 영상 프롬프트, 응용 포즈, 소품·겨울 소재·봄여름 소재·장소별 배경 사전 가이드, 강의 활용 포인트를 이미지와 함께 모았습니다.",
+      "publisher": {
+        "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/#org"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/20261205_%EC%9D%B5%EC%84%A0%EB%8F%99%ED%95%9C%EC%98%A5%EA%B3%A8%EB%AA%A9_%EC%95%99%EA%B3%A0%EB%9D%BC%EA%B0%80%EB%94%94%EA%B1%B4_%EB%B8%8C%EB%9D%BC%EC%9A%B4%EC%8A%A4%EC%9B%A8%EC%9D%B4%EB%93%9C%EB%AF%B8%EB%94%94.html#article",
+      "headline": "PRM-028 · 룩북 · 익선동 한옥 골목 겨울 저녁 · 오트밀 앙고라 케이블 가디건 &amp; 브라운 스웨이드 A라인 미디",
+      "description": "겨울 저녁 블루아워의 익선동 한옥 골목. 오트밀 앙고라 케이블 가디건을 앞을 열어 입고 크림 리브 니트 위로 허리선과 가슴 볼륨을 남기고, 브라운 스웨이드 A라인 미디스커트에 체크 울 머플러·블랙 앵클부츠를 맞춘 전신 룩북. 회색 돌담·기와·판석 세 재질과 종이 랜턴의 빛을 짝지어 공간감을 살린 단독 생성 컷으로, 순수 프롬프트 원문·시안 3본 비교·안전 4줄·범용 템플릿을 함께 정리했습니다.",
+      "image": [
+        "https://yahanbam1117-glitch.github.io/prompt-archive/images/20261205_%EC%9D%B5%EC%84%A0%EB%8F%99%ED%95%9C%EC%98%A5%EA%B3%A8%EB%AA%A9_%EC%95%99%EA%B3%A0%EB%9D%BC%EA%B0%80%EB%94%94%EA%B1%B4_%EB%B8%8C%EB%9D%BC%EC%9A%B4%EC%8A%A4%EC%9B%A8%EC%9D%B4%EB%93%9C%EB%AF%B8%EB%94%94.png"
+      ],
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "inLanguage": "ko-KR",
+      "articleSection": "룩북 / 한옥 골목",
+      "author": {
+        "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/#org"
+      },
+      "publisher": {
+        "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/#org"
+      },
+      "isAccessibleForFree": true,
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/20261205_%EC%9D%B5%EC%84%A0%EB%8F%99%ED%95%9C%EC%98%A5%EA%B3%A8%EB%AA%A9_%EC%95%99%EA%B3%A0%EB%9D%BC%EA%B0%80%EB%94%94%EA%B1%B4_%EB%B8%8C%EB%9D%BC%EC%9A%B4%EC%8A%A4%EC%9B%A8%EC%9D%B4%EB%93%9C%EB%AF%B8%EB%94%94.html"
+      },
+      "isPartOf": {
+        "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "프롬프트",
+          "item": "https://yahanbam1117-glitch.github.io/prompt-archive/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "룩북 / 한옥 골목"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "PRM-028 · 룩북 · 익선동 한옥 골목 겨울 저녁 · 오트밀 앙고라 케이블 가디건 &amp; 브라운 스웨이드 A라인 미디"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- ── 연동 슬롯 ─────────────────────────────────────────────
+     검색엔진·광고 코드는 아래 주석 줄을 지우고 그 자리에 붙여넣으면 됩니다.
+     [SLOT:google-site-verification]  <meta name="google-site-verification" content="...">
+     [SLOT:naver-site-verification]   <meta name="naver-site-verification" content="...">
+     [SLOT:adsense-adsense.js]        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXX"></script>
+     [SLOT:adsense-unit-top]          본문 상단 광고 단위 (ins.adsbygoogle)
+     [SLOT:adsense-unit-bottom]       본문 하단 광고 단위 (ins.adsbygoogle)
+     ───────────────────────────────────────────────────────── -->
+<!-- SEO:END -->
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="brand"><a href="./index.html">Prompt <span>Archive</span></a></div>
+    <div class="mast-links">
+      <nav class="mast-nav" aria-label="주요 메뉴"><a class="is-active" href="./index.html">프롬프트</a><a href="./guides.html">가이드북</a><a href="./about.html">소개</a></nav>
+      <div class="mast-note">룩북 · 한옥 골목 Collection</div>
+    </div>
+  </header>
+
+  <main class="layout">
+
+    <!-- ─────────── 좌: 대표 이미지 ─────────── -->
+    <section class="visual" aria-label="이미지">
+      <figure class="hero">
+        <a class="hero-frame" id="heroLink" href="./images/20261205_익선동한옥골목_앙고라가디건_브라운스웨이드미디.png" target="_blank" rel="noopener"
+           data-local="./images/20261205_익선동한옥골목_앙고라가디건_브라운스웨이드미디.png">
+          <img id="heroImage" src="./images/20261205_익선동한옥골목_앙고라가디건_브라운스웨이드미디.png"
+               data-local="./images/20261205_익선동한옥골목_앙고라가디건_브라운스웨이드미디.png"
+               alt="겨울 저녁 블루아워의 익선동 한옥 골목, 오트밀 앙고라 케이블 가디건과 브라운 스웨이드 A라인 미디스커트에 체크 울 머플러와 블랙 앵클부츠를 입은 20대 여성이 어깨 너머로 돌아보는 전신 룩북 컷">
+        </a>
+        <figcaption class="hero-cap">
+          <span id="heroCaption"><b>대표 컷 · 겨울 저녁 여섯 시, 익선동 한옥 골목</b></span>
+          <span>9:16</span>
+        </figcaption>
+      </figure>
+
+      <div class="light-card">
+        <p class="label" style="margin-bottom:8px">Light Note</p>
+        <p><b>주광</b> 해가 진 직후의 블루아워 하늘빛이 위에서 깔린다 — 골목 전체가 차가운 회청색으로 눌리고, 돌담과 판석의 이음선이 또렷해진다</p>
+        <p><b>보조</b> 오른쪽 어깨 뒤 종이 랜턴 하나. 앙고라 헤일로와 머플러 끝을 따뜻하게 물들이는 림라이트 역할만 하고, 얼굴은 왼쪽 한옥 창에서 새어 나오는 빛이 고르게 채운다</p>
+        <p><b>노출</b> 크림 니트가 가장 밝은 면이 되도록 눌러 잡는다 — 니트가 날아가면 케이블 능선이 사라지고 맨살처럼 보인다. 골목 끝 창문 불빛은 작게 남겨 깊이의 끝을 만든다</p>
+      </div>
+
+      <p class="visual-note">이미지를 누르면 원본 크기로 볼 수 있습니다.</p>
+    </section>
+
+    <!-- ─────────── 우: 정보 + 프롬프트 + 가이드 ─────────── -->
+    <section class="detail">
+      <p class="eyebrow">
+        <span class="chip">PRM-028</span>
+        <span>2026.12.05</span>
+        <span>·</span>
+        <span>룩북 / 한옥 골목</span>
+      </p>
+      <h1>익선동 한옥 골목 겨울 저녁 · 오트밀 앙고라 케이블 가디건 &amp; 브라운 스웨이드 A라인 미디</h1>
+      <p class="lede">해가 지고 하늘이 아직 파랗게 남은 여섯 시, 익선동 골목입니다. 오트밀 앙고라 케이블 가디건을 <b>단추 하나도 잠그지 않고 열어</b> 앞자락이 갈라지게 두었고, 그 사이로 크림 리브 니트가 가슴 볼륨과 좁은 허리를 그대로 드러냅니다. 아래는 브라운 스웨이드 A라인 미디스커트 — 자연허리에 얹은 좁은 허리 밴드에서 곧게 떨어져 <b>허리와 골반의 대비</b>가 남습니다. 체크 울 머플러는 목에 <b>한 번 낮게</b> 둘러 양끝을 앞으로 떨어뜨려 쇄골선을 막지 않게 했고, 손은 양쪽 가디건 주머니에 넣어 리브 커프만 보입니다. 이 컷은 <b>레퍼런스도 <code>--edit</code>도 쓰지 않고 프롬프트 한 벌로 새로 뽑은 단독 생성 컷</b>이며, GUIDE 12의 <b>장소별 배경 사전</b>(담장·판석·대문 세 재질, 앞·중간·뒤 세 층, 블루아워 + 랜턴 짝)을 한 화면에 모은 예시입니다.</p>
+
+      <ul class="tags">
+        <li>#룩북</li>
+        <li>#한옥골목</li>
+        <li>#익선동</li>
+        <li>#앙고라가디건</li>
+        <li>#스웨이드미디</li>
+        <li>#체크머플러</li>
+        <li>#블루아워</li>
+        <li>#단독생성</li>
+      </ul>
+
+      <div class="specs">
+        <dl>
+          <dt>비율</dt><dd>9:16 세로 · 941 × 1672 px</dd>
+          <dt>구성</dt><dd>대표 1컷 · 전신(머리~부츠) · 몸 30도 턴 · 얼굴은 어깨 너머로 돌려 응시</dd>
+          <dt>촬영</dt><dd>35mm 상당 · 가슴 높이에서 아주 살짝 올려 · 얕은 심도, 눈에 초점 · 센서 그레인</dd>
+          <dt>조명</dt><dd>블루아워 하늘빛 위에서 + 오른쪽 어깨 뒤 종이 랜턴 림 + 왼쪽 한옥 창의 확산 채움 · 얼굴 진 그림자 없음</dd>
+          <dt>질감</dt><dd>앙고라 헤일로가 랜턴 빛을 받아 테두리가 살아남 · 케이블 능선이 그림자로 · 스웨이드는 무광 · 니트 하이라이트 날림 없음</dd>
+          <dt>손 처리</dt><dd>양손 가디건 앞주머니 · 리브 커프만 보이고 손가락은 프레임 밖</dd>
+          <dt>소품</dt><dd>체크 울 머플러(목에 한 번 낮게) · 블랙 레더 앵클 부츠(낮은 블록 굽, 두 짝 분리)</dd>
+          <dt>생성 방식</dt><dd>순수 프롬프트 단일 생성(레퍼런스·<code>--edit</code> 미사용) → 시안 3본 비교 → C본 채택</dd>
+          <dt>의상 참고</dt><dd>특정 상품 없이 스타일 조합 — 오트밀 앙고라 케이블 가디건(오픈) · 크림 리브 니트 · 브라운 스웨이드 A라인 미디 · 불투명 타이츠 · 블랙 앵클 부츠</dd>
+          <dt>연령대</dt><dd>20대 초반 인상 · 프롬프트 21세</dd>
+        </dl>
+      </div>
+
+      <div class="linkbox">
+        <p><b>이 컷은 GUIDE 12(장소별 배경 사전)의 여덟 장을 그대로 씁니다</b>
+          배경을 재질·깊이·광 세 칸으로 적는 법(02장), 한옥 골목의 담장·바닥·끝에 보이는 것(04장), 블루아워와 랜턴의 짝(07장), 배경 금지 꼬리 4줄(08장)까지 한 편에 정리되어 있습니다.</p>
+        <a class="go-link" href="./guides.html#guide-12">GUIDE 12 · 장소별 배경 사전으로 →</a>
+      </div>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Final Prompt</p>
+            <h2>순수 프롬프트 원문 — 레퍼런스도 편집도 없이 이 한 벌로</h2>
+            <p class="sub">인물 → 의상(소재 → 실루엣 → 소품) → 자세·손 → 공간(재질·깊이·광) → 금지어, 여섯 문단 · 순서를 바꾸면 손과 배경이 먼저 무너진다</p>
+          </div>
+          <button class="btn" type="button" data-copy="prompt-base">프롬프트 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-base">Vertical 9:16 portrait, full-body fashion lookbook photograph, raw candid iPhone 15 Pro snap, 35mm equivalent at f/2.2, ISO 400, handheld, camera at her chest height with a very slight upward tilt, straight verticals, head to boots in frame with stone paving below her, shallow depth of field with sharp focus on her eyes, fine real sensor grain, natural white balance, realistic skin texture with visible pores, slight facial asymmetry, no beauty filter.
+
+A 21-year-old Korean woman with the clear, bright face of a K-pop girl-group visual center: a slim V-shaped jawline tapering to a small pointed chin, softly full cheeks, large clear almond eyes with a soft double lid and a bright catchlight, soft straight brows, a small straight nose with a softly rounded tip, full dusty-rose lips with a faint upturn at the corners, luminous clean skin, no freckles, no blemish emphasis. Long dark brown hair, side-parted, tucked behind one ear and falling in soft loose waves past her shoulders. Natural everyday makeup with a faint shine only on the nose and cheekbones. A slim hourglass figure that is not hidden by bulk: a full round bust, a narrow cinched waist, rounded hips, long slim legs.
+
+Outfit: a slim oatmeal angora cable-knit cardigan with a soft fuzzy halo, deep ribbed cuffs and hem, hanging open with no buttons fastened so the front falls apart and shows the narrow waist and the curve of her bust, the hem ending at her high hip. Underneath, a fine cream ribbed knit top with a rounded neckline that follows her bust and tucks into the skirt. A brown suede A-line midi skirt with a narrow high waistband at her natural waist, the soft suede falling in a clean A shape to mid-calf. Opaque dark tights. A checked wool scarf in muted camel, cream and grey, looped once low around her neck so both ends fall straight down her front below her collarbone. Black leather ankle boots with a low block heel, both boots fully visible and clearly separated, toes closed, no bare feet.
+
+Pose: standing alone on the narrow hanok alley, her body turned about 30 degrees away from the camera, weight on her back leg, one boot slightly forward, head turned back over her shoulder toward the lens, chin a little down, calm confident gaze into the camera with a faint closed-mouth smile. Both hands are tucked into the cardigan's front pockets with only the ribbed cuffs visible, no fingers showing.
+
+Setting: a narrow hanok alley in Ikseon-dong, Seoul, on a clear early-winter evening at blue hour. Low traditional walls of grey stone and clay on both sides, dark tiled hanok eaves cutting the sky above, a warm paper lantern glowing beside a small wooden door behind her, dry vines on the wall, worn grey stone paving under her boots, a few dry leaves in the gutter, a soft glow of another hanok window further down the alley. No people, no cars, no signs, no clutter, a little headroom above her hair.
+
+Light: cool blue-hour sky light from above as the base, one warm paper lantern behind her right shoulder rimming the edge of the angora halo and the wool scarf, a soft warm spill from a hanok window on her left filling her face evenly, gentle falloff into the alley, no hard shadow across her face or nose, no blown-out highlight on the knit.
+
+No CGI, no 3D render, no plastic skin, no digital gloss, no melted blended knit texture, no plasticky suede, no extra fingers, no long spidery fingers, no floating hands, no text, no logo, no brand marks, no watermark, no bare feet, no toe cleavage, no visible underwear, no sheer fabric. Vertical 9:16 portrait.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Draft → Final</p>
+            <h2>초안에서 바꾼 세 문장 — 단추를 풀고, 턱선을 세우고, 머플러를 낮췄다</h2>
+            <p class="sub">세 본을 뽑아 보고 <b>결과가 아니라 원인 문장</b>을 고쳤습니다 · 편집으로 덧대는 대신 다시 뽑는 쪽</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="vtable">
+            <caption>무엇이 문제였고 어느 문장을 바꿨나</caption>
+            <thead><tr><th>문제</th><th>처음 썼던 문장</th><th>바꾼 문장</th><th>결과</th></tr></thead>
+            <tbody>
+              <tr><th>가디건이 박스처럼 떠 허리가 사라짐</th><td><code>slim through the body, ribbed cuffs and hem, buttoned at the middle only</code></td><td><code>hanging open with no buttons fastened so the front falls apart and shows the narrow waist and the curve of her bust</code></td><td>앞자락이 갈라지며 크림 니트의 허리선과 가슴 볼륨이 남고, 가디건은 프레임 역할만 한다</td></tr>
+              <tr><th>턱선이 둥글고 볼이 부풀어 보임</th><td><code>a soft V jawline with full cheeks</code></td><td><code>a slim V-shaped jawline tapering to a small pointed chin, softly full cheeks</code></td><td>어깨 너머로 돌린 얼굴이 갸름하게 살고, 20대 초반 인상이 유지된다</td></tr>
+              <tr><th>머플러가 목과 쇄골을 덮어 상체가 뭉침</th><td><code>looped once around her neck and hanging down her front</code></td><td><code>looped once low around her neck so both ends fall straight down her front below her collarbone</code></td><td>목선이 살고, 머플러 끝이 세로선을 만들어 인물이 길어 보인다</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-wrap" style="margin-top:12px">
+          <table class="vtable">
+            <caption>시안 세 본 — 한 장만 채택, 고친 본은 없다</caption>
+            <thead><tr><th>시안</th><th>달랐던 점</th><th>판정</th></tr></thead>
+            <tbody>
+              <tr><th>A</th><td>가디건 단추를 가운데만 잠근 박스형 실루엣, 턴 35도</td><td>폐기 — 얼굴과 결은 좋으나 가디건이 허리를 덮어 상체가 한 덩어리로 보이고 가슴 볼륨이 사라짐</td></tr>
+              <tr><th>B</th><td>가디건을 열고 턴 35도, 머플러를 목에 바짝</td><td>폐기 — 실루엣은 좋으나 얼굴이 둥글고 짧아 보이며, 머플러가 쇄골을 덮어 목이 사라짐</td></tr>
+              <tr><th>C</th><td>가디건 오픈 + 턴 30도, 머플러 낮게 한 번, V라인 턱선</td><td><b>채택</b> — 941 × 1672, 허리·가슴선·턱선·손(주머니)·부츠 두 짝 정상, 로고·글자 없음</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="visual-note" style="margin-top:10px">앙고라·모헤어처럼 <b>털이 있는 소재</b>는 빛을 받는 테두리에서 결이 가장 잘 보입니다. 그래서 이 컷은 랜턴을 <b>정면이 아니라 어깨 뒤</b>에 두었습니다 — 정면에 두면 털이 안개처럼 번지고 얼굴이 뭉개집니다(GUIDE 10 · 02장 / GUIDE 12 · 07장).</p>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Safe Lines</p>
+            <h2>마지막에 붙이는 네 줄 — 털 · 손 · 부츠 · 배경 유령</h2>
+            <p class="sub">이 네 줄이 있으면 앙고라가 솜사탕이 되거나, 손가락이 붙거나, 뒤에 사람이 서는 일이 크게 줄어든다</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-safe">안전 4줄 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-safe">A slim angora cable-knit cardigan with a soft fuzzy halo that catches the rim light, a thick raised cable running down each front panel, deep rib at the cuffs and hem — no melted blended knit texture, no cotton-candy fuzz swallowing the cables.
+Both hands are tucked into the cardigan's front pockets with only the ribbed cuffs visible, no fingers showing, no floating hands, no extra fingers.
+Black leather ankle boots with a low block heel, both boots fully visible and clearly separated, toes closed, no bare feet, no toe cleavage, opaque dark tights.
+No extra people in the background, no faces in windows, no shop signs, no readable letters, no logo, no brand marks, no watermark, straight verticals, no melted stone or tile texture.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Universal Template</p>
+            <h2>범용 템플릿 · 앞줄만 갈아끼우기</h2>
+            <p class="sub">첫 문단(인물·의상·소품)만 바꾸면 같은 30도 턴·같은 주머니 손·같은 한옥 골목·같은 블루아워가 그대로 따라온다 · 두 번째 문단부터는 손대지 않는다</p>
+          </div>
+          <button class="btn" type="button" data-copy="prompt-template">템플릿 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-template">[LINE 1 — SWAP THIS LINE ONLY]
+A 21-year-old Korean woman with a clear, youthful K-pop girl-group idol face, a slim V-shaped jawline tapering to a small pointed chin, large clear almond eyes, long dark brown hair side-parted in loose soft waves past her shoulders with one side tucked behind her ear, natural everyday makeup, a slim hourglass figure with a full bust, a narrow waist and rounded hips. Wearing a slim oatmeal angora cable-knit cardigan with a soft fuzzy halo and deep ribbed cuffs, hanging open with no buttons fastened, over a fine cream ribbed knit top with a rounded neckline that follows her bust, tucked into a brown suede A-line midi skirt with a narrow high waistband at her natural waist, opaque dark tights, a checked wool scarf in muted camel, cream and grey looped once low around her neck with both ends falling straight down her front, black leather ankle boots with a low block heel.
+
+[LINE 2 — KEEP AS IS]
+Vertical 9:16 portrait. It is a raw candid iPhone photo taken on iPhone 15 Pro, 35mm equivalent at f/2.2, ISO 400, handheld full-body snap in a narrow hanok alley at blue hour, camera at her chest height with a very slight upward tilt, straight verticals, fine real sensor grain, natural white balance. Pose: standing alone, her body turned about 30 degrees away from the camera, weight on her back leg, one boot slightly forward, head turned back over her shoulder toward the lens, chin a little down, calm confident gaze into the camera with a faint closed-mouth smile. Hands: both hands tucked into the cardigan's front pockets with only the ribbed cuffs visible, no fingers showing. Setting: a narrow hanok alley in Ikseon-dong, Seoul, on a clear early-winter evening at blue hour, low traditional walls of grey stone and clay on both sides, dark tiled hanok eaves cutting the sky above, a warm paper lantern glowing beside a small wooden door behind her, dry vines on the wall, worn grey stone paving under her boots, a few dry leaves in the gutter, a soft glow of another hanok window further down the alley, no people, no cars, no signs, a little headroom above her hair. Light: cool blue-hour sky light from above as the base, one warm paper lantern behind her right shoulder rimming the edge of the angora halo and the wool scarf, a soft warm spill from a hanok window on her left filling her face evenly, gentle falloff, no hard shadow across her face or nose, no blown-out highlight on the knit, muted cool film tones, lifted blacks, mild vignette. Shallow depth of field with sharp focus on her eyes. No CGI, no 3D render, no plastic skin, no digital gloss, no melted blended knit texture, no plasticky suede, no extra fingers, no floating hands, no text, no logo, no monogram, no brand marks, no watermark, no bare feet, no toe cleavage. Vertical 9:16 portrait.</pre>
+        </div>
+        <div class="table-wrap" style="margin-top:12px">
+          <table class="vtable">
+            <caption>첫 줄 교체 예시 — 이 세 가지만 바꿔도 다른 컷이 된다</caption>
+            <thead><tr><th>바꾸는 곳</th><th>첫 줄에 쓰는 문장</th><th>같이 손볼 것</th></tr></thead>
+            <tbody>
+              <tr><th>가디건</th><td><code>a slim oatmeal angora cable-knit cardigan</code> → <code>a cropped grey wool cardigan</code> · <code>a chunky cream mohair cardigan</code></td><td>크롭이면 <code>the hem ending at her high hip</code>를 <code>ending just above the waistband</code>로. 청키·모헤어면 <code>soft fuzzy halo</code>는 유지하고 케이블 대신 <code>textured rib</code>로 바꾼다</td></tr>
+              <tr><th>스커트</th><td><code>a brown suede A-line midi skirt</code> → <code>a black wool straight midi</code> · <code>a dark indigo denim midi</code></td><td>A라인을 지우면 <code>falling in a clean A shape</code>를 <code>falling straight from the hip</code>으로. <code>narrow high waistband</code>는 어떤 스커트든 유지(GUIDE 12 · 07장)</td></tr>
+              <tr><th>장소</th><td><code>a narrow hanok alley in Ikseon-dong</code> → 성수 골목 · 북카페 창가 · 지하주차장</td><td>GUIDE 12의 장소별 블록을 통째로 교체한다. 성수면 벽돌·셔터, 북카페면 창가 확산광, 주차장이면 형광등으로 광을 바꾼다</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="block-head" style="margin-top:22px">
+          <div>
+            <p class="label">Editable Template · KR</p>
+            <h2>한글 수정용 템플릿</h2>
+            <p class="sub">영어가 낯설면 여기서 첫 칸만 고쳐 쓴다</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-template-kr">한글 템플릿 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-template-kr">[1줄 — 여기만 교체]
+21세 한국인 여성, 맑고 또렷한 K-pop 아이돌 같은 동안 얼굴, 작은 턱끝으로 좁아지는 갸름한 V자 턱선에 부드러운 볼, 크고 맑은 눈, 다크 브라운 머리를 옆 가르마로 어깨 아래까지 느슨한 웨이브, 한쪽 귀 뒤로 넘김, 자연스러운 데일리 메이크업. 볼륨 있는 상체, 잘록한 허리, 둥근 골반의 슬림한 모래시계 체형. 오트밀 앙고라 케이블 가디건 — 부드러운 털 헤일로, 소매 끝과 밑단은 깊은 고무단, 단추는 하나도 잠그지 않고 앞을 열어 허리선과 가슴 볼륨이 보이게, 밑단은 골반 위. 그 안에 크림 리브 니트 — 둥근 넥라인, 가슴을 따르는 핏, 스커트 안으로 넣어 입음. 브라운 스웨이드 A라인 미디 스커트 — 자연허리의 좁은 하이웨스트 밴드, 무광 스웨이드가 종아리 중간까지 곧게 떨어지는 A자. 불투명 다크 타이츠. 카멜·크림·그레이 체크 울 머플러 — 목에 한 번 낮게 둘러 양끝이 쇄골 아래로 곧게 떨어짐. 블랙 레더 앵클 부츠 — 낮은 블록 굽.
+
+[2줄 — 그대로 고정]
+9:16 세로. 아이폰 15 Pro로 찍은 듯한 날것의 스냅, 35mm 환산 f/2.2, ISO 400, 핸드헬드, 머리부터 부츠까지 전신, 카메라는 가슴 높이에서 아주 살짝 올려, 수직선이 곧다, 실제 센서 그레인, 자연스러운 화이트밸런스. 자세: 혼자 서서 몸은 카메라에서 약 30도 틀고 무게는 뒷다리에, 한쪽 부츠를 살짝 앞으로, 얼굴은 어깨 너머 렌즈 쪽으로 돌려 턱은 살짝 내리고, 차분하고 자신 있는 눈빛으로 카메라를 보며 입은 다문 옅은 미소. 손: 양손을 가디건 앞주머니에 넣어 리브 커프만 보이게, 손가락은 보이지 않게. 배경: 이른 겨울 맑은 저녁 블루아워의 좁은 익선동 한옥 골목. 양쪽으로 회색 돌과 흙으로 쌓은 낮은 전통 담장, 위로 어두운 기와 처마가 하늘을 가르고, 뒤편 작은 나무 대문 옆에 따뜻한 종이 랜턴 하나, 담장에 마른 덩굴, 부츠 아래 닳은 회색 판석, 골목 옆 배수로에 마른 낙엽 몇 장, 골목 끝 다른 한옥 창문 불빛 하나. 사람 없음, 차 없음, 간판 없음, 머리 위 약간의 여백. 빛: 위에서 깔리는 블루아워 하늘빛이 기본, 오른쪽 어깨 뒤 종이 랜턴이 앙고라 헤일로와 머플러 끝을 따뜻하게 물들임, 왼쪽 한옥 창에서 새어 나오는 부드러운 빛이 얼굴을 고르게 채움, 골목 안쪽으로 부드럽게 떨어짐, 코와 뺨을 가로지르는 진 그림자 없음, 니트의 흰색이 날아가지 않음, 저채도 쿨 필름 톤, 살짝 들어 올린 검정, 약한 비네트. 얕은 심도로 눈에 선명한 초점. CGI·3D 렌더 없음, 플라스틱 피부 없음, 디지털 광택 없음, 뭉개진 니트 질감 없음, 플라스틱 같은 스웨이드 없음, 솜사탕처럼 번진 털 없음, 손가락 추가 없음, 떠 있는 손 없음, 텍스트 없음, 로고 없음, 모노그램 없음, 브랜드 마크 없음, 워터마크 없음, 맨발 없음, 발가락 노출 없음, 배경에 다른 사람 없음. 9:16 세로.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Key 4 Points</p>
+            <h2>이 컷을 만든 네 가지 — 앙고라 헤일로, 오픈 가디건, 낮은 머플러, 주머니 손</h2>
+            <p class="sub">원문에서 실제로 결과를 가른 네 문장 · 초보자는 이 네 줄만 정확히 쓰면 컷이 달라진다</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-key4">4줄 복사</button>
+        </div>
+        <ol class="points">
+          <li><b>앙고라는 “따뜻한 니트”가 아니라 “헤일로”로 적는다</b> — <code>a soft fuzzy halo</code> + <code>a thick raised cable running down each front panel</code>. <code>fluffy</code>·<code>cozy</code>로 가면 털이 케이블을 삼켜 <b>솜사탕</b>이 되고, 케이블이 사라지면 그냥 회색 덩어리입니다. 털은 <b>테두리에서 빛을 받는다</b>고 적어야 살아납니다(GUIDE 10 · 02장 / GUIDE 12 · 07장).</li>
+          <li><b>가디건은 “입히는” 것이 아니라 “열어 두는” 것이다</b> — <code>hanging open with no buttons fastened so the front falls apart and shows the narrow waist and the curve of her bust</code>. 단추를 잠그면 겨울옷은 곧바로 박스가 됩니다. 열린 앞자락이 세로선 두 개를 만들고, 그 사이로 허리와 가슴선이 남습니다(GUIDE 10 · 03장).</li>
+          <li><b>머플러는 목이 아니라 “쇄골 아래”에 둔다</b> — <code>looped once low around her neck so both ends fall straight down her front below her collarbone</code>. 목에 바짝 감으면 턱과 어깨가 붙어 목이 사라지고 상체가 한 덩어리가 됩니다. 낮게 한 번 + 앞으로 떨어뜨리면 <b>세로선</b>이 하나 더 생깁니다.</li>
+          <li><b>손은 주머니에, 커프만 남긴다</b> — <code>both hands are tucked into the cardigan's front pockets with only the ribbed cuffs visible, no fingers showing</code>. 겨울 컷에서 가장 안전한 손 처리입니다. 손가락을 그리지 않으니 뭉개질 것이 없고, 팔꿈치가 굽어 <b>허리 위치</b>까지 함께 표시됩니다(GUIDE 07 · 02장).</li>
+        </ol>
+        <div class="prompt-box">
+          <pre id="prompt-key4">[KEY 4 — paste in this order, after the clothing line]
+a slim oatmeal angora cable-knit cardigan with a soft fuzzy halo, deep ribbed cuffs and hem, and a thick raised cable running down each front panel.
+hanging open with no buttons fastened so the front falls apart and shows the narrow waist and the curve of her bust, the hem ending at her high hip.
+a checked wool scarf in muted camel, cream and grey, looped once low around her neck so both ends fall straight down her front below her collarbone.
+both hands are tucked into the cardigan's front pockets with only the ribbed cuffs visible, no fingers showing.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Variable Guide</p>
+            <h2>변수 교체 가이드</h2>
+            <p class="sub">한 칸을 바꾸면 반드시 같이 바뀌는 문장이 있다 · 그것만 같이 손보면 30도 턴과 블루아워가 무너지지 않는다</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="vtable">
+            <caption>바꿀 때 같이 볼 것</caption>
+            <thead><tr><th>바꾸는 곳</th><th>예시</th><th>같이 바꿔야 하는 문장</th></tr></thead>
+            <tbody>
+              <tr><th>가디건 소재</th><td>앙고라 → 모헤어 · 캐시미어 · 울</td><td><code>soft fuzzy halo</code>는 모헤어·앙고라에만. 캐시미어·울이면 <code>a soft brushed surface</code>로 바꾸고 <code>no cotton-candy fuzz</code>를 지운다</td></tr>
+              <tr><th>가디건 색</th><td>오트밀 → 그레이 · 네이비 · 버건디</td><td>색만 바꾼다. 어두운 색이면 랜턴 림이 약해지므로 <code>rimming the edge of the angora halo</code>를 <code>a thin warm rim on her shoulder</code>로 바꿔 살린다</td></tr>
+              <tr><th>스커트</th><td>브라운 스웨이드 A라인 → 울 스트레이트 · 데님 미디</td><td>A라인을 지우면 <code>falling in a clean A shape</code>를 <code>falling straight from the hip</code>로. <code>narrow high waistband at her natural waist</code>는 유지해야 허리 대비가 남는다</td></tr>
+              <tr><th>머플러</th><td>체크 울 → 무지 캐시미어 · 목도리 없이 터틀넥</td><td>머플러를 빼면 목선이 비므로 <code>a fine cream turtleneck</code>으로 바꾸고 <code>one thin gold chain</code>을 넣지 않는다(터틀넥 위 체인은 목을 뭉갠다)</td></tr>
+              <tr><th>부츠</th><td>앵클 → 미들 · 첼시 · 삭스부츠</td><td>목이 길어지면 스커트 단과 겹친다 — <code>the skirt hem just covering the boot top</code>을 함께 넣는다. <code>no bare feet</code>는 유지</td></tr>
+              <tr><th>장소</th><td>한옥 골목 → 성수 골목 · 북카페 · 지하주차장</td><td>GUIDE 12의 장소 블록을 통째로 교체한다. 재질 세 개와 광원 하나를 함께 바꾸지 않으면 빛의 방향이 두 개가 된다</td></tr>
+              <tr><th>시간대</th><td>블루아워 → 낮 · 밤</td><td>낮이면 <code>cool blue-hour sky light</code>를 <code>low winter sun raking from her left</code>로, 밤이면 <code>one warm tungsten street lamp</code>로. 랜턴 문장은 밤에만 남긴다</td></tr>
+              <tr><th>포즈</th><td>어깨 너머 턴 → 담장에 기대기 · 걸어오기</td><td>기대면 <code>weight on her back leg</code>를 지우고 <code>her shoulder resting lightly against the wall</code>. 걸으면 <code>the scarf ends swinging slightly</code>를 넣고 손은 그대로 주머니에(GUIDE 09 · 07장)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Teaching Points</p>
+            <h2>강의 · 활용 포인트</h2>
+            <p class="sub">이 컷을 교재로 쓸 때 짚는 지점</p>
+          </div>
+        </div>
+        <ol class="points">
+          <li><b>골목은 “골목”이 아니라 담장·바닥·대문 세 재질이다</b> — <code>grey stone and clay wall</code> · <code>worn grey stone paving</code> · <code>small dark wooden gate</code>. 장소 이름을 세 번 반복하는 것보다 재질 세 개가 배경을 훨씬 정확히 고정합니다(GUIDE 12 · 02·04장).</li>
+          <li><b>블루아워는 “어두운 시간”이 아니라 “파란 빛 + 따뜻한 점”이다</b> — 하늘빛만 있으면 인물이 회색이 됩니다. 랜턴 하나, 창문 불빛 하나가 <b>따뜻한 점</b>으로 들어와야 화면이 살고, 그 점이 곧 깊이의 끝이 됩니다(07장).</li>
+          <li><b>랜턴은 얼굴이 아니라 어깨 뒤에</b> — <code>behind her right shoulder rimming the edge</code>. 정면에 두면 얼굴에 진 그림자가 생기고, 털은 안개처럼 번집니다. 림라이트로만 쓰고 얼굴은 반대쪽 창으로 채웁니다.</li>
+          <li><b>겨울 컷은 “레이어의 경계선”이 전부다</b> — 가디건 앞자락 두 줄, 머플러 두 줄, 스커트 허리 밴드 한 줄. 이 세로선이 서면 옷이 겹겹이 읽히고, 없으면 한 덩어리 코트가 됩니다(GUIDE 10 · 03장).</li>
+          <li><b>손을 안 그리는 것이 가장 좋은 손 처리다</b> — 주머니에 넣고 커프만 남기면 손가락 검수 자체가 필요 없습니다. 겨울 컷에서 재생성 원인의 절반이 손인 것을 생각하면, 손을 <b>지우는 선택</b>이 가장 경제적입니다(GUIDE 07 · 02장).</li>
+          <li><b>A라인은 “A”라고 써야 A가 된다</b> — <code>falling in a clean A shape to mid-calf</code>. <code>midi skirt</code>만 쓰면 모델은 곧게 떨어지는 H라인을 그립니다. A라인의 핵심은 허리 밴드의 좁음과 밑단의 넓음 <b>두 값</b>입니다.</li>
+          <li><b>스웨이드는 무광이라고 적어야 가죽이 되지 않는다</b> — <code>the soft suede</code> + <code>no plasticky suede</code>. 광택이 돌면 스커트가 라텍스로 보이고, 이 컷에서는 그것이 가장 큰 AI 티가 됩니다.</li>
+          <li><b>이 컷은 릴스 스타트컷으로 바로 쓸 수 있다</b> — 어깨 너머로 돌아보는 자세라 10초 영상에서 <code>takes one slow step toward the lantern</code>이나 <code>turns her head back toward the alley</code>로 이어 가기 쉽습니다. 세트를 만들 때는 이 컷을 1번으로 두고 걷기·문 앞 정지·셀카를 파생시킵니다(GUIDE 09 · 07장).</li>
+        </ol>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <nav class="foot-nav" aria-label="사이트 안내">
+      <a href="./index.html">프롬프트</a>
+      <a href="./guides.html">가이드북</a>
+      <a href="./about.html">소개</a>
+      <a href="./privacy.html">개인정보처리방침</a>
+      <a href="./sitemap.html">사이트맵</a>
+    </nav>
+    <span>Prompt Archive · PRM-028</span>
+    <span><a href="./guides.html#guide-12">GUIDE 12 장소별 배경 사전으로</a> · 2026.12.05 등록</span>
+  </footer>
+</div>
+
+<!-- 라이트박스 -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="이미지 크게 보기">
+  <button class="lb-btn lb-close" type="button" id="lbClose" aria-label="닫기">✕</button>
+  <div class="lb-imgwrap"><img id="lbImage" src="" alt=""></div>
+  <div class="lb-bar">
+    <span class="lb-cap" id="lbCap"></span>
+    <a id="lbOpen" href="#" target="_blank" rel="noopener">원본 열기</a>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var useLocal = document.documentElement.getAttribute('data-img-local') === 'true';
+  var heroImage = document.getElementById('heroImage');
+  var heroLink  = document.getElementById('heroLink');
+  var heroCap   = document.getElementById('heroCaption');
+
+  var lb      = document.getElementById('lightbox');
+  var lbImage = document.getElementById('lbImage');
+  var lbCap   = document.getElementById('lbCap');
+  var lbOpen  = document.getElementById('lbOpen');
+  var lbClose = document.getElementById('lbClose');
+
+  function openLb() {
+    lbImage.src = (useLocal && heroLink.dataset.local) ? heroLink.dataset.local : heroImage.src;
+    lbImage.alt = heroImage.alt || '';
+    lbCap.textContent = heroCap ? heroCap.textContent : '';
+    lbOpen.href = lbImage.src;
+    lb.hidden = false;
+    document.body.style.overflow = 'hidden';
+    lbClose.focus();
+  }
+  function closeLb() {
+    lb.hidden = true;
+    lbImage.src = '';
+    document.body.style.overflow = '';
+  }
+
+  heroLink.addEventListener('click', function (e) { e.preventDefault(); openLb(); });
+  lbClose.addEventListener('click', closeLb);
+  lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function (e) { if (!lb.hidden && e.key === 'Escape') closeLb(); });
+
+  document.querySelectorAll('[data-copy]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var el = document.getElementById(btn.getAttribute('data-copy'));
+      if (!el) return;
+      var text = (el.innerText || el.textContent || '').trim();
+      var label = btn.textContent;
+      var done = function () {
+        btn.textContent = '복사됨 ✓';
+        btn.classList.add('is-done');
+        setTimeout(function () { btn.textContent = label; btn.classList.remove('is-done'); }, 1500);
+      };
+      var fallback = function () {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch (err) { alert('복사가 막혔습니다. 프롬프트를 직접 선택해 복사해 주세요.'); }
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(done).catch(fallback);
+      } else {
+        fallback();
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
