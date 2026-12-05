@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="ko" data-img-local="true">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRM-031 · 룩북 · 망원동 겨울 늦은 오후 · 브라운 스웨이드 트러커 자켓 &amp; 오프화이트 케이블 니트 &amp; 다크 인디고 와이드 데님 &amp; 블랙 첼시부츠</title>
+<meta name="description" content="겨울 늦은 오후 망원동 작은 LP 레코드숍. 브라운 스웨이드 트러커 자켓을 열어 입고 오프화이트 케이블 니트 위로 허리선과 가슴 볼륨을 남기고, 다크 인디고 와이드 데님과 블랙 첼시부츠를 맞춘 전신 룩북. 몸 40도에 고개만 3/4로 돌리고 턱을 살짝 당겨 턱선을 세운 단독 생성 컷으로, 순수 프롬프트 원문·시안 4본 비교·안전 4줄·범용 템플릿을 함께 정리했습니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f7f5f1'/%3E%3Ctext x='50' y='68' font-size='54' font-family='Helvetica,Arial' font-weight='bold' text-anchor='middle' fill='%23a4551f'%3EP%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --paper:#f7f5f1;
+    --card:#fffefb;
+    --ink:#191a1c;
+    --ink-soft:#5c5f66;
+    --ink-faint:#8d8f95;
+    --line:#e2ddd4;
+    --line-strong:#cec7bb;
+    --accent:#a4551f;
+    --accent-soft:#f6ece4;
+    --code-bg:#fbf8f3;
+    --radius:4px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Helvetica Neue",Arial,sans-serif;
+    font-size:15px; line-height:1.7; letter-spacing:-.005em;
+    word-break:keep-all; overflow-wrap:anywhere;
+  }
+  img{display:block; max-width:100%}
+  button{font-family:inherit}
+  a{color:inherit}
+
+  .page{max-width:1240px; margin:0 auto; padding:0 clamp(16px,4vw,40px) 72px}
+
+  /* ── 마스트헤드 ─────────────────────────────────── */
+  .masthead{
+    display:flex; align-items:baseline; justify-content:space-between; gap:16px;
+    padding:22px 0 16px; border-bottom:1px solid var(--line-strong);
+    margin-bottom:clamp(24px,4vw,44px); flex-wrap:wrap;
+  }
+  .brand{font-size:12px; letter-spacing:.28em; text-transform:uppercase; font-weight:700; color:var(--ink)}
+  .brand a{text-decoration:none; color:inherit}
+  .brand span{color:var(--accent)}
+  .mast-note{font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint)}
+  .mast-links{display:flex; align-items:center; gap:18px; flex-wrap:wrap}
+  .mast-nav{display:flex; align-items:center; gap:4px}
+  .mast-nav a{
+    font-size:12px; letter-spacing:.06em; text-decoration:none; color:var(--ink-soft);
+    padding:5px 11px; border-radius:2px; transition:.16s ease;
+  }
+  .mast-nav a:hover{color:var(--accent); background:var(--accent-soft)}
+  .mast-nav a.is-active{background:var(--ink); color:#fff}
+
+  /* ── 2단 레이아웃 ───────────────────────────────── */
+  .layout{display:grid; grid-template-columns:minmax(0,390px) minmax(0,1fr); gap:clamp(26px,4.5vw,60px); align-items:start}
+
+  /* ── 좌: 비주얼 ─────────────────────────────────── */
+  .visual{min-width:0}
+  .hero{margin:0}
+  .hero-frame{
+    position:relative; display:block; width:100%; padding:0; border:1px solid var(--line-strong);
+    background:#ece9e2; border-radius:var(--radius); overflow:hidden; cursor:zoom-in;
+    aspect-ratio:9/16;
+  }
+  .hero-frame img{width:100%; height:100%; object-fit:cover; transition:transform .5s ease}
+  .hero-frame:hover img{transform:scale(1.015)}
+  .hero-frame::after{
+    content:"크게 보기"; position:absolute; right:10px; bottom:10px;
+    background:rgba(25,26,28,.72); color:#fff; font-size:11px; letter-spacing:.04em;
+    padding:4px 9px; border-radius:999px; opacity:0; transition:opacity .25s;
+  }
+  .hero-frame:hover::after{opacity:1}
+  .hero-cap{
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    padding:10px 2px 0; font-size:12.5px; color:var(--ink-soft);
+  }
+  .hero-cap b{font-weight:600; color:var(--ink)}
+
+  .label{
+    margin:0; font-size:11px; letter-spacing:.22em; text-transform:uppercase;
+    font-weight:700; color:var(--accent);
+  }
+  .light-card{
+    margin:24px 0 0; padding:14px 16px; border:1px solid var(--line);
+    background:var(--card); border-radius:var(--radius);
+  }
+  .light-card p{margin:0 0 8px; font-size:12.5px; color:var(--ink-soft); line-height:1.65}
+  .light-card p:last-child{margin:0}
+  .light-card b{color:var(--ink)}
+  .visual-note{margin:12px 0 0; font-size:11.5px; color:var(--ink-faint); line-height:1.5}
+
+  /* ── 우: 본문 ───────────────────────────────────── */
+  .detail{min-width:0}
+  .eyebrow{
+    display:flex; flex-wrap:wrap; align-items:center; gap:9px;
+    margin:0 0 14px; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);
+  }
+  .eyebrow .chip{
+    background:var(--ink); color:#fff; font-size:11px; letter-spacing:.12em;
+    padding:4px 9px; border-radius:2px; font-weight:700;
+  }
+  h1{
+    font-size:clamp(25px,2.6vw,36px); line-height:1.28; letter-spacing:-.03em;
+    margin:0 0 16px; font-weight:700;
+  }
+  .lede{margin:0 0 20px; font-size:15.5px; line-height:1.75; color:var(--ink-soft); font-weight:400}
+
+  .tags{display:flex; flex-wrap:wrap; gap:7px; margin:0 0 22px; padding:0; list-style:none}
+  .tags li{
+    font-size:12px; color:var(--ink-soft); border:1px solid var(--line-strong);
+    padding:3px 10px; border-radius:999px; background:transparent;
+  }
+
+  .specs{margin:0 0 26px; padding:16px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+  .specs dl{margin:0; display:grid; grid-template-columns:88px 1fr; gap:7px 14px; font-size:13.5px}
+  .specs dt{color:var(--ink-faint); font-size:12px; letter-spacing:.06em; text-transform:uppercase; padding-top:3px}
+  .specs dd{margin:0; color:var(--ink)}
+
+  .linkbox{
+    display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;
+    margin:0 0 30px; padding:14px 16px; border:1px solid var(--line-strong);
+    border-left:2px solid var(--accent); background:var(--card); border-radius:var(--radius);
+  }
+  .linkbox p{margin:0; font-size:12.8px; color:var(--ink-soft); line-height:1.6}
+  .linkbox b{display:block; color:var(--ink); font-size:13.5px; margin-bottom:3px; letter-spacing:-.01em}
+  .linkbox a.go-link{
+    font-size:12.5px; color:var(--accent); text-decoration:none; white-space:nowrap;
+    border-bottom:1px solid var(--line-strong); padding-bottom:1px;
+  }
+  .linkbox a.go-link:hover{border-color:var(--accent)}
+
+  .block{margin-bottom:34px}
+  .block-head{
+    display:flex; align-items:flex-start; justify-content:space-between; gap:14px;
+    flex-wrap:wrap; margin-bottom:12px;
+  }
+  .block-head h2{margin:4px 0 0; font-size:17.5px; letter-spacing:-.02em}
+  .block-head .sub{margin:5px 0 0; font-size:12.5px; color:var(--ink-faint); line-height:1.55}
+
+  .btn{
+    appearance:none; border:1px solid var(--ink); background:var(--ink); color:#fff;
+    font-size:12px; font-weight:600; letter-spacing:.02em; padding:7px 13px; border-radius:2px;
+    cursor:pointer; transition:background .18s, color .18s, border-color .18s; white-space:nowrap;
+  }
+  .btn:hover{background:#000}
+  .btn.is-done{background:var(--accent); border-color:var(--accent)}
+  .btn.ghost{background:transparent; color:var(--ink); border-color:var(--line-strong)}
+  .btn.ghost:hover{background:#fff; border-color:var(--ink)}
+
+  .prompt-box{
+    border:1px solid var(--line); border-left:2px solid var(--accent);
+    background:var(--code-bg); border-radius:var(--radius);
+  }
+  .prompt-box pre{
+    margin:0; padding:16px 18px; background:transparent;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
+    font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
+  }
+
+  .table-wrap{margin:0; overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
+  .vtable{width:100%; border-collapse:collapse; font-size:12.8px; min-width:560px}
+  .vtable caption{caption-side:top; text-align:left; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint); padding:10px 12px 8px}
+  .vtable th,.vtable td{padding:8px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; line-height:1.6}
+  .vtable thead th{font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint); background:#faf7f2; font-weight:700}
+  .vtable tbody tr:last-child td, .vtable tbody tr:last-child th{border-bottom:none}
+  .vtable tbody th{font-weight:700; color:var(--ink); white-space:nowrap}
+  .vtable code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:11.8px;
+    background:#f1ece3; padding:1px 4px; border-radius:2px;
+  }
+  .vtable a{color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line-strong)}
+
+  .points{margin:0; padding:0; list-style:none; counter-reset:p}
+  .points li{
+    position:relative; padding:0 0 16px 34px; font-size:14px; line-height:1.75; color:#2c2e33;
+  }
+  .points li::before{
+    counter-increment:p; content:counter(p,decimal-leading-zero);
+    position:absolute; left:0; top:2px; font-size:11px; font-weight:700;
+    letter-spacing:.06em; color:var(--accent);
+  }
+  .points li b{font-weight:700; color:var(--ink)}
+  .points code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12.2px;
+    background:#f1ece3; padding:1px 5px; border-radius:2px;
+  }
+
+  footer{
+    margin-top:52px; padding-top:18px; border-top:1px solid var(--line-strong);
+    display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+    font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint);
+  }
+  footer a{text-decoration:none; border-bottom:1px solid var(--line-strong)}
+  footer a:hover{color:var(--accent); border-color:var(--accent)}
+
+  /* ── 라이트박스 ─────────────────────────────────── */
+  .lightbox{position:fixed; inset:0; z-index:50; background:rgba(14,14,16,.94); display:flex; flex-direction:column; padding:18px}
+  .lightbox[hidden]{display:none}
+  .lb-imgwrap{flex:1; display:flex; align-items:center; justify-content:center; min-height:0}
+  .lightbox img{max-width:100%; max-height:100%; object-fit:contain; border-radius:2px}
+  .lb-bar{display:flex; align-items:center; justify-content:space-between; gap:14px; padding-top:12px; color:#e9e6e0; font-size:12.5px}
+  .lb-bar a{color:#fff; text-decoration:underline; text-underline-offset:3px}
+  .lb-btn{
+    appearance:none; background:transparent; border:1px solid rgba(255,255,255,.4); color:#fff;
+    width:32px; height:32px; border-radius:50%; cursor:pointer; font-size:14px; line-height:1;
+  }
+  .lb-btn:hover{background:rgba(255,255,255,.12)}
+  .lb-close{position:absolute; right:14px; top:12px; z-index:2}
+  .lb-cap{color:#cfcac2}
+
+  @media (max-width:900px){
+    .layout{grid-template-columns:1fr; gap:30px}
+    h1{font-size:26px}
+  }
+  @media (max-width:520px){
+    body{font-size:14.5px}
+    .specs dl{grid-template-columns:74px 1fr}
+    .prompt-box pre{font-size:12px; padding:14px}
+  }
+  @media print{
+    body{background:#fff}
+    .lightbox,.btn{display:none !important}
+    .layout{grid-template-columns:1fr}
+  }
+  /* FOOTNAV:START */
+  .foot-nav{display:flex; flex-wrap:wrap; gap:6px 16px; width:100%; padding-bottom:10px; margin-bottom:0; border-bottom:1px dashed var(--line)}
+  .foot-nav a{text-decoration:none; border-bottom:0; color:var(--ink-soft); letter-spacing:.04em}
+  .foot-nav a:hover{color:var(--accent)}
+  .foot-nav a.is-here{color:var(--ink); font-weight:600}
+  /* FOOTNAV:END */
+</style>
+<!-- SEO:START (자동 생성 · tools/seo_upgrade.py) -->
+<link rel="canonical" href="https://yahanbam1117-glitch.github.io/prompt-archive/20261206_%EB%A7%9D%EC%9B%90%EB%8F%99%EB%A0%88%EC%BD%94%EB%93%9C%EC%88%8D_%EC%8A%A4%EC%9B%A8%EC%9D%B4%EB%93%9C%ED%8A%B8%EB%9F%AC%EC%BB%A4.html">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="author" content="Prompt Archive">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Prompt Archive">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="PRM-031 · 룩북 · 망원동 겨울 늦은 오후 · 브라운 스웨이드 트러커 자켓 &amp; 오프화이트 케이블 니트 &amp; 다크 인디고 와이드 데님 &amp; 블랙 첼시부츠">
+<meta property="og:description" content="겨울 늦은 오후 망원동 작은 LP 레코드숍. 브라운 스웨이드 트러커 자켓을 열어 입고 오프화이트 케이블 니트 위로 허리선과 가슴 볼륨을 남기고, 다크 인디고 와이드 데님과 블랙 첼시부츠를 맞춘 전신 룩북. 몸 40도에 고개만 3/4로 돌리고 턱을 살짝 당겨 턱선을 세운 단독 생성 컷으로, 순수 프롬프트 원문·시안 4본 비교·안전 4줄·범용 템플릿을 함께 정리했습니다.">
+<meta property="og:url" content="https://yahanbam1117-glitch.github.io/prompt-archive/20261206_%EB%A7%9D%EC%9B%90%EB%8F%99%EB%A0%88%EC%BD%94%EB%93%9C%EC%88%8D_%EC%8A%A4%EC%9B%A8%EC%9D%B4%EB%93%9C%ED%8A%B8%EB%9F%AC%EC%BB%A4.html">
+<meta property="og:image" content="https://yahanbam1117-glitch.github.io/prompt-archive/images/20261206_%EB%A7%9D%EC%9B%90%EB%8F%99%EB%A0%88%EC%BD%94%EB%93%9C%EC%88%8D_%EC%8A%A4%EC%9B%A8%EC%9D%B4%EB%93%9C%ED%8A%B8%EB%9F%AC%EC%BB%A4.png">
+<meta property="og:image:alt" content="겨울 늦은 오후 망원동 LP 레코드숍, 브라운 스웨이드 트러커 자켓과 오프화이트 케이블 니트, 다크 인디고 와이드 데님, 블랙 첼시부츠를 입은 20대 여성이 LP 재킷을 들어 보며 고개만 돌려 카메라를 보는 전신 룩북 컷">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PRM-031 · 룩북 · 망원동 겨울 늦은 오후 · 브라운 스웨이드 트러커 자켓 &amp; 오프화이트 케이블 니트 &amp; 다크 인디고 와이드 데님 &amp; 블랙 첼시부츠">
+<meta name="twitter:description" content="겨울 늦은 오후 망원동 작은 LP 레코드숍. 브라운 스웨이드 트러커 자켓을 열어 입고 오프화이트 케이블 니트 위로 허리선과 가슴 볼륨을 남기고, 다크 인디고 와이드 데님과 블랙 첼시부츠를 맞춘 전신 룩북. 몸 40도에 고개만 3/4로 돌리고 턱을 살짝 당겨 턱선을 세운 단독 생성 컷으로, 순수 프롬프트 원문·시안 4본 비교·안전 4줄·범용 템플릿을 함께 정리했습니다.">
+<meta name="twitter:image" content="https://yahanbam1117-glitch.github.io/prompt-archive/images/20261206_%EB%A7%9D%EC%9B%90%EB%8F%99%EB%A0%88%EC%BD%94%EB%93%9C%EC%88%8D_%EC%8A%A4%EC%9B%A8%EC%9D%B4%EB%93%9C%ED%8A%B8%EB%9F%AC%EC%BB%A4.png">
+<meta property="article:published_time" content="2026-12-06">
+<meta property="article:section" content="룩북 / 레코드숍">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/#org",
+      "name": "Prompt Archive",
+      "url": "https://yahanbam1117-glitch.github.io/prompt-archive/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/#website",
+      "name": "Prompt Archive",
+      "alternateName": "AI 실사 룩북 프롬프트 아카이브",
+      "url": "https://yahanbam1117-glitch.github.io/prompt-archive/",
+      "inLanguage": "ko-KR",
+      "description": "AI 실사 룩북 프롬프트 아카이브. PRM-002~031 에디토리얼 화보·역광·테라스·오피스룩·홈웨어·레더 룩북·측면 셀카·창가 하이키 근접 컷·안국 골목 프레피 룩북·연남동 카페 룩북·비하인드 4컷 세트·성수 밤골목 스트릿 4컷·저녁 미술관 새틴 드레스 컷·아침 빵집 골목 니트 셋업 4컷·겨울 골목 캐멀 울 코트 & 크림 케이블 니트 컷·겨울 아침 한강 산책로 브라운 숏 무스탕 4컷·새벽 지하주차장 커버낫 바시티 4컷·익선동 한옥 골목 앙고라 가디건 컷·아침 옥상 네이비 퀼팅 블루종 4컷·새벽 코인세탁방 노스페이스 2000 눕시 4컷·망원동 레코드숍 스웨이드 트러커 컷과 Meta AI 10초 영상 프롬프트, 응용 포즈, 소품·겨울 소재·봄여름 소재·장소별 배경 사전·얼굴 각도 설계 가이드, 강의 활용 포인트를 이미지와 함께 모았습니다.",
+      "publisher": {
+        "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/#org"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/20261206_%EB%A7%9D%EC%9B%90%EB%8F%99%EB%A0%88%EC%BD%94%EB%93%9C%EC%88%8D_%EC%8A%A4%EC%9B%A8%EC%9D%B4%EB%93%9C%ED%8A%B8%EB%9F%AC%EC%BB%A4.html#article",
+      "headline": "PRM-031 · 룩북 · 망원동 겨울 늦은 오후 · 브라운 스웨이드 트러커 자켓 &amp; 오프화이트 케이블 니트 &amp; 다크 인디고 와이드 데님 &amp; 블랙 첼시부츠",
+      "description": "겨울 늦은 오후 망원동 작은 LP 레코드숍. 브라운 스웨이드 트러커 자켓을 열어 입고 오프화이트 케이블 니트 위로 허리선과 가슴 볼륨을 남기고, 다크 인디고 와이드 데님과 블랙 첼시부츠를 맞춘 전신 룩북. 몸 40도에 고개만 3/4로 돌리고 턱을 살짝 당겨 턱선을 세운 단독 생성 컷으로, 순수 프롬프트 원문·시안 4본 비교·안전 4줄·범용 템플릿을 함께 정리했습니다.",
+      "image": [
+        "https://yahanbam1117-glitch.github.io/prompt-archive/images/20261206_%EB%A7%9D%EC%9B%90%EB%8F%99%EB%A0%88%EC%BD%94%EB%93%9C%EC%88%8D_%EC%8A%A4%EC%9B%A8%EC%9D%B4%EB%93%9C%ED%8A%B8%EB%9F%AC%EC%BB%A4.png"
+      ],
+      "datePublished": "2026-12-06",
+      "dateModified": "2026-12-06",
+      "inLanguage": "ko-KR",
+      "articleSection": "룩북 / 레코드숍",
+      "author": {
+        "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/#org"
+      },
+      "publisher": {
+        "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/#org"
+      },
+      "isAccessibleForFree": true,
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/20261206_%EB%A7%9D%EC%9B%90%EB%8F%99%EB%A0%88%EC%BD%94%EB%93%9C%EC%88%8D_%EC%8A%A4%EC%9B%A8%EC%9D%B4%EB%93%9C%ED%8A%B8%EB%9F%AC%EC%BB%A4.html"
+      },
+      "isPartOf": {
+        "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "프롬프트",
+          "item": "https://yahanbam1117-glitch.github.io/prompt-archive/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "룩북 / 레코드숍"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "PRM-031 · 룩북 · 망원동 겨울 늦은 오후 · 브라운 스웨이드 트러커 자켓 &amp; 오프화이트 케이블 니트 &amp; 다크 인디고 와이드 데님 &amp; 블랙 첼시부츠"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- ── 연동 슬롯 ─────────────────────────────────────────────
+     검색엔진·광고 코드는 아래 주석 줄을 지우고 그 자리에 붙여넣으면 됩니다.
+     [SLOT:google-site-verification]  <meta name="google-site-verification" content="...">
+     [SLOT:naver-site-verification]   <meta name="naver-site-verification" content="...">
+     [SLOT:adsense-adsense.js]        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXX"></script>
+     [SLOT:adsense-unit-top]          본문 상단 광고 단위 (ins.adsbygoogle)
+     [SLOT:adsense-unit-bottom]       본문 하단 광고 단위 (ins.adsbygoogle)
+     ───────────────────────────────────────────────────────── -->
+<!-- SEO:END -->
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="brand"><a href="./index.html">Prompt <span>Archive</span></a></div>
+    <div class="mast-links">
+      <nav class="mast-nav" aria-label="주요 메뉴"><a class="is-active" href="./index.html">프롬프트</a><a href="./guides.html">가이드북</a><a href="./about.html">소개</a></nav>
+      <div class="mast-note">룩북 · 망원동 레코드숍 Collection</div>
+    </div>
+  </header>
+
+  <main class="layout">
+
+    <!-- ─────────── 좌: 대표 이미지 ─────────── -->
+    <section class="visual" aria-label="이미지">
+      <figure class="hero">
+        <a class="hero-frame" id="heroLink" href="./images/20261206_망원동레코드숍_스웨이드트러커.png" target="_blank" rel="noopener"
+           data-local="./images/20261206_망원동레코드숍_스웨이드트러커.png">
+          <img id="heroImage" src="./images/20261206_망원동레코드숍_스웨이드트러커.png"
+               data-local="./images/20261206_망원동레코드숍_스웨이드트러커.png"
+               alt="겨울 늦은 오후 망원동 LP 레코드숍, 브라운 스웨이드 트러커 자켓과 오프화이트 케이블 니트, 다크 인디고 와이드 데님, 블랙 첼시부츠를 입은 20대 여성이 LP 재킷을 들어 보며 고개만 돌려 카메라를 보는 전신 룩북 컷">
+        </a>
+        <figcaption class="hero-cap">
+          <span id="heroCaption"><b>대표 컷 · 겨울 늦은 오후, 망원동 작은 레코드숍</b></span>
+          <span>9:16</span>
+        </figcaption>
+      </figure>
+
+      <div class="light-card">
+        <p class="label" style="margin-bottom:8px">Light Note</p>
+        <p><b>주광</b> 왼쪽 큰 창으로 들어오는 낮은 겨울 해 — 얼굴 정면에서 45도, 살짝 위. 눈 밑·코밑을 파고들지 않게 각도를 잡아 얼굴에 그림자가 남지 않는다</p>
+        <p><b>보조</b> 오른쪽 어깨 뒤 카운터의 작은 스탠드 램프 하나. 머리카락과 스웨이드 칼라 테두리에만 따뜻한 림을 만들고, 얼굴은 창의 중성 낮빛이 채운다</p>
+        <p><b>노출</b> 오프화이트 니트가 가장 밝은 면 — 케이블 능선이 날아가지 않게 눌러 잡고, 다크 인디고 데님은 검정으로 뭉개지지 않게 살린다. 얼굴에는 앰버·옐로 캐스트 없이 중성 피부톤</p>
+      </div>
+
+      <p class="visual-note">이미지를 누르면 원본 크기로 볼 수 있습니다.</p>
+    </section>
+
+    <!-- ─────────── 우: 정보 + 프롬프트 + 가이드 ─────────── -->
+    <section class="detail">
+      <p class="eyebrow">
+        <span class="chip">PRM-031</span>
+        <span>2026.12.06</span>
+        <span>·</span>
+        <span>룩북 / 레코드숍</span>
+      </p>
+      <h1>망원동 겨울 늦은 오후 · 브라운 스웨이드 트러커 자켓 &amp; 오프화이트 케이블 니트 &amp; 다크 인디고 와이드 데님 &amp; 블랙 첼시부츠</h1>
+      <p class="lede">겨울 늦은 오후, 망원동의 작은 LP 레코드숍입니다. 브라운 스웨이드 트러커 자켓을 <b>단추를 잠그지 않고 열어</b> 앞자락이 갈라지게 두었고, 그 사이로 오프화이트 케이블 니트가 가슴 볼륨과 좁은 허리를 그대로 드러냅니다. 아래는 다크 인디고 와이드 데님 — 자연허리에 얹은 좁은 하이웨스트 밴드에서 곧게 떨어져 <b>허리와 골반의 대비</b>가 남습니다. 몸은 카메라 쪽으로 40도, <b>고개만 돌려 3/4 각도</b>로 렌즈를 보고 턱을 살짝 당겨 턱선을 세웠습니다. 한 손은 LP 재킷 모서리를 가슴 높이로 들어 엄지와 네 손가락이 재킷 끝에 보이고, 다른 손은 나무 수납함 테두리에 손바닥을 얹었습니다. 두 첼시부츠는 프레임 안에 온전히, 한 발은 앞으로. 이 컷은 <b>레퍼런스도 <code>--edit</code>도 쓰지 않고 프롬프트 한 벌로 새로 뽑은 단독 생성 컷</b>이며, GUIDE 13의 <b>각도·광학·기하</b> 여덟 장을 한 화면에 시연한 예시입니다.</p>
+
+      <ul class="tags">
+        <li>#룩북</li>
+        <li>#레코드숍</li>
+        <li>#망원동</li>
+        <li>#스웨이드트러커</li>
+        <li>#케이블니트</li>
+        <li>#와이드데님</li>
+        <li>#첼시부츠</li>
+        <li>#단독생성</li>
+      </ul>
+
+      <div class="specs">
+        <dl>
+          <dt>비율</dt><dd>9:16 세로 · 941 × 1672 px</dd>
+          <dt>구성</dt><dd>대표 1컷 · 전신(머리~두 부츠) · 몸 40도 턴 · 고개만 3/4로 돌려 응시 · 턱 살짝 당김</dd>
+          <dt>촬영</dt><dd>50mm 상당 · 가슴 높이에서 촬영 · 얕은 심도, 눈에 초점 · 센서 그레인</dd>
+          <dt>조명</dt><dd>왼쪽 창의 낮은 겨울 해 45도(살짝 위) + 오른쪽 어깨 뒤 스탠드 램프 림 · 눈 밑·코밑 그림자 없음 · 얼굴 앰버 캐스트 없음</dd>
+          <dt>질감</dt><dd>스웨이드 기모가 빛을 받아 테두리가 살아남 · 케이블 능선이 그림자로 · 데님 트윌 결 · 부츠는 무광 블랙 레더</dd>
+          <dt>손 처리</dt><dd>오른손 LP 재킷 모서리(엄지+네 손가락) · 왼손 수납함 테두리에 손바닥 아래로 · 손가락 다섯 개씩 확인</dd>
+          <dt>소품</dt><dd>LP 재킷 한 장 · 나무 LP 수납함 · 벽면 레코드 재킷(색면으로만, 글자 없음)</dd>
+          <dt>생성 방식</dt><dd>순수 프롬프트 단일 생성(레퍼런스·<code>--edit</code> 미사용) → 시안 4본 비교 → D본 채택</dd>
+          <dt>의상 참고</dt><dd>특정 상품 없이 스타일 조합 — 브라운 스웨이드 트러커 자켓(오픈) · 오프화이트 케이블 니트 · 다크 인디고 와이드 데님 · 블랙 첼시부츠</dd>
+          <dt>연령대</dt><dd>20대 초반 인상 · 프롬프트 21세</dd>
+        </dl>
+      </div>
+
+      <div class="linkbox">
+        <p><b>이 컷은 GUIDE 13(각도를 바꿔도 무너지지 않는 얼굴)의 여덟 장을 그대로 씁니다</b>
+          얼굴이 늙어 보이는 네 순간(01장), 각도 3구간에서 살아남는 요소(02장), 50mm가 얼굴에 안전한 이유(03장), 눈 밑 그림자를 지우는 광원 각도(04장), 입꼬리 3mm 표정(05장)까지 한 편에 정리되어 있습니다.</p>
+        <a class="go-link" href="./guides.html#guide-13">GUIDE 13 · 각도를 바꿔도 무너지지 않는 얼굴로 →</a>
+      </div>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Final Prompt</p>
+            <h2>순수 프롬프트 원문 — 레퍼런스도 편집도 없이 이 한 벌로</h2>
+            <p class="sub">인물 → 의상(소재 → 실루엣) → 자세·손 → 공간(재질·깊이·광) → 금지어, 여섯 문단 · 순서를 바꾸면 얼굴 각도와 손이 먼저 무너진다</p>
+          </div>
+          <button class="btn" type="button" data-copy="prompt-base">프롬프트 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-base">Vertical 9:16 portrait, fashion lookbook photograph, raw candid iPhone 15 Pro snap aesthetic, 50mm equivalent at f/2.0, ISO 400, handheld, camera at her chest height, framed from just above her head down to the floor below both boots with a small margin under the soles, straight verticals, shallow depth of field with sharp focus on her eyes, fine real sensor grain, natural white balance, single standalone frame, no collage, no grid.
+
+A 21-year-old Korean woman with the clear bright face of a K-pop girl-group visual center: a slim sharp V-shaped jawline tapering to a small pointed chin, a short midface, cheeks that are slim rather than full, large clear almond eyes with a soft double lid and a bright catchlight, no heavy eyelids, soft straight brows, a small straight nose with a thin bridge and a softly rounded tip, full dusty-rose lips with a faint upturn at the corners, clean neutral skin with a faint pink undertone, no amber or yellow or tan cast on the face, no deep nasolabial folds, no sagging along the jaw, no shadow under the eyes, no tired look. Long dark brown hair in soft loose waves past her shoulders, one side falling over the front of her shoulder, a few fine baby hairs at the hairline. Natural everyday makeup with a faint shine only on the nose and cheekbones. Realistic skin texture with visible pores and fine baby hairs, yet no ageing, no hollow cheeks. A slim hourglass figure that is not hidden by bulk: a full round bust, a narrow waist, rounded hips, long slim legs.
+
+Outfit: a brown suede trucker jacket with a pointed collar, two chest flap pockets and a cropped hem at her high hip, worn open so the front hangs apart and shows the knit and the waist; underneath a chunky off-white cable-knit sweater with thick raised cable braids running down the front, ribbed cuffs and hem, following her bust and tucked into the waistband; dark indigo wide-leg denim with a narrow high waistband at her natural waist, the wide leg falling straight and long over the boots; black leather Chelsea boots with elastic side panels and a low block heel, both boots completely inside the frame and clearly separated, toes closed, no bare feet.
+
+Pose: standing right beside a waist-high wooden LP bin, her body turned about 40 degrees away from the camera while her head turns back to a three-quarter angle toward the lens, chin slightly tucked so the jaw line stays defined, calm confident gaze into the camera with a faint closed-mouth smile. Her right hand holds an LP sleeve up at her chest height by its corner, her thumb on the front of the sleeve and four fingers wrapped along its edge, all five fingers visible and separated; her left hand rests palm down on the near wooden rim of the bin at her hip height, her fingers curling over the front edge, five fingers visible. One boot placed slightly forward, weight on her back leg, a slight twist through her waist, shoulders relaxed.
+
+Setting: a small neighbourhood vinyl record shop in Mangwon-dong, Seoul, on a late winter afternoon. Old wooden LP bins with rows of worn record sleeves, record sleeves pinned along the wall reading only as soft abstract colour blocks, a wooden counter, a small warm stand lamp on the counter, a large shop window on her left with low winter sun coming through, faint dust in the air. Foreground: the edge of the near LP bin softly out of focus. Background: the sleeves and shelves falling into a soft warm blur. A little headroom above her hair, no other people, no shop signs, no readable letters.
+
+Light: low winter sun through the window on her left as the key at about 45 degrees from slightly above, but the light on her face stays clean neutral daylight, not orange and not warm tinted; the under-eye and under-nose areas stay filled, no shadow under the eyes, no shadow under the nose, no dark patch on the cheek; one warm stand lamp behind her right shoulder as a soft rim on her hair and the suede collar; neutral daylight white balance, clean neutral skin tone, no amber or yellow cast on the face.
+
+No CGI, no 3D render, no wax skin, no digital gloss, no amber cast, no yellow cast, no orange cast, no extra fingers, no long spidery fingers, no floating hands, no merged fingers, no text, no logos, no brand marks, no watermark, no bare feet, no toe cleavage, no missing boots, no cropped boots, no duplicated limbs, no fisheye distortion. Vertical 9:16 portrait.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Draft → Final</p>
+            <h2>초안에서 바꾼 세 문장 — 볼을 줄이고, 발끝을 살리고, 손을 붙였다</h2>
+            <p class="sub">네 본을 뽑아 보고 <b>결과가 아니라 원인 문장</b>을 고쳤습니다 · 편집으로 덧대는 대신 다시 뽑는 쪽</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="vtable">
+            <caption>무엇이 문제였고 어느 문장을 바꿨나</caption>
+            <thead><tr><th>문제</th><th>처음 썼던 문장</th><th>바꾼 문장</th><th>결과</th></tr></thead>
+            <tbody>
+              <tr><th>볼이 부풀고 중안부가 길어 보임</th><td><code>softly full cheeks, a small pointed chin</code></td><td><code>a short midface, cheeks that are slim rather than full</code></td><td>고개를 돌려도 얼굴이 짧고 갸름하게 살고, 20대 초반 인상이 유지된다</td></tr>
+              <tr><th>앞 부츠 앞코가 프레임 아래로 잘림</th><td><code>framed from her head to her knees</code></td><td><code>framed down to the floor below both boots with a small margin under the soles</code></td><td>두 첼시부츠가 분리된 채 온전히 들어오고, 발끝이 잘리지 않는다</td></tr>
+              <tr><th>왼손이 수납함 위에 떠 보임</th><td><code>her left hand rests on the wooden bin</code></td><td><code>rests palm down on the near wooden rim of the bin at her hip height, her fingers curling over the front edge</code></td><td>손바닥이 테두리를 감싸 접지가 생기고, 손가락 다섯 개가 자연스럽게 남는다</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-wrap" style="margin-top:12px">
+          <table class="vtable">
+            <caption>시안 네 본 — 한 장만 채택, 고친 본은 없다</caption>
+            <thead><tr><th>시안</th><th>달랐던 점</th><th>판정</th></tr></thead>
+            <tbody>
+              <tr><th>A</th><td>LP 재킷을 가슴 높이에서 잡고 수납함에 왼손을 얹은 구도, 턴 40도</td><td>폐기 — 얼굴과 손 접지는 좋으나 케이블 짜임이 약하고 얼굴에 따뜻한 기운이 돌며 부츠가 프레임 끝에 닿음</td></tr>
+              <tr><th>B</th><td>케이블 니트를 강조하고 머리를 한쪽으로 넘긴 구도</td><td>폐기 — 니트는 좋으나 앞 부츠 앞코가 잘리고, LP를 잡은 손가락이 세 개로 뭉개지며 볼이 부풀어 보임</td></tr>
+              <tr><th>C</th><td>부츠와 얼굴이 좋고 케이블도 선명, 왼손을 뒤쪽 나무 상자에 얹음</td><td>폐기 — 왼손이 상자 위에 떠 보이고 손목이 꺾여 접지가 사라짐</td></tr>
+              <tr><th>D</th><td>몸 40도 + 고개만 3/4, 턱 당김, LP 모서리 잡기, 수납함 테두리에 손바닥</td><td><b>채택</b> — 941 × 1672, 턱선·중안부·눈 크기 정상, 손가락 5개씩, 두 부츠 분리, 로고·글자 없음</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="visual-note" style="margin-top:10px">스웨이드처럼 <b>기모가 있는 소재</b>는 빛을 받는 테두리에서 결이 가장 잘 보입니다. 그래서 스탠드 램프를 <b>정면이 아니라 어깨 뒤</b>에 두었습니다 — 정면에 두면 얼굴에 주황 기운이 돌고 스웨이드가 한 덩어리로 뭉갭니다(GUIDE 13 · 04장 / GUIDE 10 · 02장).</p>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Safe Lines</p>
+            <h2>마지막에 붙이는 네 줄 — 턱선 · 손 · 부츠 · 배경</h2>
+            <p class="sub">이 네 줄이 있으면 고개를 돌려도 턱이 뭉개지거나, 손가락이 붙거나, 부츠가 잘리거나, 뒤에 글자가 생기는 일이 크게 줄어든다</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-safe">안전 4줄 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-safe">A slim sharp V-shaped jawline tapering to a small pointed chin, a short midface, cheeks that are slim rather than full, chin slightly tucked so the jaw line stays defined even with her head turned — no soft heavy jaw, no lengthened midface, no sagging under the chin.
+Her right hand holds the LP sleeve by its corner with her thumb and exactly four separated fingers visible, her left hand rests palm down on the wooden rim with five relaxed fingers curling over the front edge — no merged fingers, no extra fingers, no floating hands.
+Black leather Chelsea boots with a low block heel, both boots completely inside the frame, clearly separated, toes closed, no bare feet, no toe cleavage, no cropped boots.
+No extra people in the background, no faces in the record sleeves, no shop signs, no readable letters, no logo, no brand marks, no watermark, straight verticals, no melted wood texture.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Universal Template</p>
+            <h2>범용 템플릿 · 앞줄만 갈아끼우기</h2>
+            <p class="sub">첫 문단(인물·의상·소품)만 바꾸면 같은 40도 턴·같은 3/4 고개·같은 레코드숍·같은 겨울 오후 빛이 그대로 따라온다 · 두 번째 문단부터는 손대지 않는다</p>
+          </div>
+          <button class="btn" type="button" data-copy="prompt-template">템플릿 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-template">[LINE 1 — SWAP THIS LINE ONLY]
+A 21-year-old Korean woman with a clear, youthful K-pop girl-group visual center face, a slim sharp V-shaped jawline tapering to a small pointed chin, a short midface, large clear almond eyes, long dark brown hair in soft loose waves past her shoulders with one side over the front of her shoulder, natural everyday makeup, a slim hourglass figure with a full bust, a narrow waist and rounded hips. Wearing a brown suede trucker jacket with a pointed collar and two chest flap pockets, worn open, over a chunky off-white cable-knit sweater with thick raised cable braids tucked into dark indigo wide-leg denim with a narrow high waistband, black leather Chelsea boots with a low block heel.
+
+[LINE 2 — KEEP AS IS]
+Vertical 9:16 portrait. It is a raw candid iPhone photo taken on iPhone 15 Pro, 50mm equivalent at f/2.0, ISO 400, handheld, camera at her chest height, framed from just above her head down to the floor below both boots with a small margin under the soles, straight verticals, fine real sensor grain, natural white balance. Pose: standing right beside a waist-high wooden LP bin, her body turned about 40 degrees away from the camera while her head turns back to a three-quarter angle toward the lens, chin slightly tucked so the jaw line stays defined, calm confident gaze into the camera with a faint closed-mouth smile, one boot slightly forward, weight on her back leg. Hands: her right hand holds an LP sleeve up at her chest height by its corner, her thumb on the front of the sleeve and four fingers wrapped along its edge, all five fingers visible and separated; her left hand rests palm down on the near wooden rim of the bin at her hip height, her fingers curling over the front edge. Setting: a small neighbourhood vinyl record shop in Mangwon-dong, Seoul, on a late winter afternoon, old wooden LP bins with rows of worn record sleeves, record sleeves pinned along the wall reading only as soft abstract colour blocks, a wooden counter, a small warm stand lamp, a large shop window on her left with low winter sun coming through, faint dust in the air, no people, no shop signs, no readable letters, a little headroom above her hair. Light: low winter sun through the window at about 45 degrees from slightly above as the key, the light on her face staying clean neutral daylight, the under-eye and under-nose areas filled with no shadow, one warm stand lamp behind her right shoulder as a soft rim on her hair and the suede collar, neutral white balance, muted cool film tones, lifted blacks, mild vignette. Shallow depth of field with sharp focus on her eyes. No CGI, no 3D render, no wax skin, no digital gloss, no amber cast, no yellow cast, no extra fingers, no merged fingers, no floating hands, no text, no logo, no monogram, no brand marks, no watermark, no bare feet, no toe cleavage, no cropped boots. Vertical 9:16 portrait.</pre>
+        </div>
+        <div class="table-wrap" style="margin-top:12px">
+          <table class="vtable">
+            <caption>첫 줄 교체 예시 — 이 세 가지만 바꿔도 다른 컷이 된다</caption>
+            <thead><tr><th>바꾸는 곳</th><th>첫 줄에 쓰는 문장</th><th>같이 손볼 것</th></tr></thead>
+            <tbody>
+              <tr><th>자켓</th><td><code>a brown suede trucker jacket</code> → <code>a black leather trucker jacket</code> · <code>a camel wool cropped jacket</code></td><td>레더면 <code>a soft matte finish</code>를 넣고 <code>no plasticky sheen</code>. 울이면 <code>raised chest flap pockets</code>는 유지하되 <code>a brushed surface</code>로 바꾼다</td></tr>
+              <tr><th>니트</th><td><code>a chunky off-white cable-knit sweater</code> → <code>a cream ribbed turtleneck</code> · <code>a grey mohair crewneck</code></td><td>터틀넥이면 목선이 올라가므로 <code>a thin gold chain</code>을 넣지 않는다. 모헤어면 <code>soft fuzzy halo</code>로 바꾸고 케이블 대신 <code>brushed texture</code></td></tr>
+              <tr><th>장소</th><td><code>a small neighbourhood vinyl record shop in Mangwon-dong</code> → 서점 · 북카페 · 갤러리</td><td>GUIDE 13은 장소를 바꾸지 않아도 되지만, 바꾸면 광원을 하나만 남긴다(04장). 서점이면 창가 확산, 갤러리면 벽 반사광</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="block-head" style="margin-top:22px">
+          <div>
+            <p class="label">Editable Template · KR</p>
+            <h2>한글 수정용 템플릿</h2>
+            <p class="sub">영어가 낯설면 여기서 첫 칸만 고쳐 쓴다</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-template-kr">한글 템플릿 복사</button>
+        </div>
+        <div class="prompt-box">
+          <pre id="prompt-template-kr">[1줄 — 여기만 교체]
+21세 한국인 여성, 맑고 또렷한 K-pop 아이돌 같은 동안 얼굴, 작은 턱끝으로 좁아지는 갸름하고 날렵한 V자 턱선, 짧은 중안부, 부푸는 볼이 아니라 갸름한 볼, 크고 맑은 아몬드 눈에 얇은 쌍꺼풀과 또렷한 캐치라이트, 무거운 눈꺼풀 없음, 부드러운 일자 눈썹, 콧대가 얇고 콧끝이 부드럽게 둥근 작은 코, 도톰한 더스티로즈 입술에 입꼬리가 살짝 올라감, 붉은기 살짝 도는 맑은 중성 피부, 얼굴에 앰버·옐로·태닝 기운 없음, 깊은 팔자주름 없음, 턱선을 따라 처짐 없음, 눈 밑 그림자 없음, 피곤해 보이지 않음. 다크 브라운 긴 머리를 어깨 아래로 부드러운 웨이브, 한쪽은 어깨 앞으로, 이마 경계에 잔머리 몇 가닥. 자연스러운 데일리 메이크업, 코와 광대에만 옅은 광택. 실제 피부 질감에 모공과 잔머리가 보이나 늙거나 꺼져 보이지 않음. 볼륨 있는 상체, 잘록한 허리, 둥근 골반의 슬림한 모래시계 체형.
+
+[2줄 — 그대로 고정]
+9:16 세로. 아이폰 15 Pro로 찍은 듯한 날것의 스냅, 50mm 환산 f/2.0, ISO 400, 핸드헬드, 카메라는 가슴 높이, 머리 바로 위부터 두 부츠 아래 바닥까지 작은 여백을 두고 프레임, 수직선이 곧다, 실제 센서 그레인, 자연스러운 화이트밸런스. 자세: 허리 높이 나무 LP 수납함 바로 옆에 서서 몸은 카메라에서 약 40도 틀고, 고개만 3/4 각도로 돌려 렌즈를 보며 턱을 살짝 당겨 턱선을 세우고, 차분하고 자신 있는 눈빛으로 입은 다문 옅은 미소. 손: 오른손은 LP 재킷 모서리를 가슴 높이에서 잡아 엄지는 재킷 앞면에, 네 손가락은 재킷 끝을 따라 감싸고 다섯 개가 모두 보이게, 왼손은 수납함 가까운 쪽 나무 테두리에 손바닥을 얹고 손가락을 앞 모서리로 살짝 감아 다섯 개가 보이게. 한쪽 부츠를 살짝 앞으로, 무게는 뒷다리에, 허리에 살짝 비틀림, 어깨는 편하게. 배경: 겨울 늦은 오후 서울 망원동의 작은 LP 레코드숍. 낡은 나무 LP 수납함에 마모된 레코드 재킷이 꽂혀 있고, 벽면 레코드 재킷은 추상적인 색면으로만 읽히며, 나무 카운터, 작은 따뜻한 스탠드 램프 하나, 왼쪽 큰 창으로 낮은 겨울 해가 들어오고, 공기 중에 옅은 먼지. 앞 — 가까운 수납함 모서리가 부드럽게 초점 밖. 뒤 — 재킷과 선반이 따뜻한 흐림으로. 머리 위 약간의 여백, 사람 없음, 간판 없음, 읽히는 글자 없음. 빛: 왼쪽 창의 낮은 겨울 해가 정면 45도 살짝 위에서 주광, 얼굴에 닿는 빛은 맑은 중성 낮빛으로 주황빛이 돌지 않게, 눈 밑과 코밑이 채워져 눈 밑 그림자·코밑 그림자·광대 위 어두운 반점 없음, 오른쪽 어깨 뒤 스탠드 램프가 머리카락과 스웨이드 칼라에 부드러운 림, 중성 화이트밸런스, 저채도 쿨 필름 톤, 살짝 들어 올린 검정, 약한 비네트. 얕은 심도로 눈에 선명한 초점. CGI·3D 렌더 없음, 밀랍 피부 없음, 디지털 광택 없음, 앰버 캐스트 없음, 옐로 캐스트 없음, 손가락 추가 없음, 손가락 붙음 없음, 떠 있는 손 없음, 텍스트 없음, 로고 없음, 모노그램 없음, 브랜드 마크 없음, 워터마크 없음, 맨발 없음, 발가락 노출 없음, 잘린 부츠 없음, 배경에 다른 사람 없음. 9:16 세로.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Key 4 Points</p>
+            <h2>이 컷을 만든 네 가지 — 40도 몸·3/4 고개, 케이블, 45도 창빛, 손의 접지</h2>
+            <p class="sub">원문에서 실제로 결과를 가른 네 문장 · 초보자는 이 네 줄만 정확히 쓰면 컷이 달라진다</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-key4">4줄 복사</button>
+        </div>
+        <ol class="points">
+          <li><b>몸은 40도, 고개만 3/4, 턱은 살짝 당긴다</b> — <code>her body turned about 40 degrees away from the camera while her head turns back to a three-quarter angle toward the lens, chin slightly tucked so the jaw line stays defined</code>. 몸까지 정면으로 돌리면 어깨가 넓어지고, 고개만 돌리면 턱선이 그대로 살아 <b>얼굴이 길어지지 않습니다</b>(GUIDE 13 · 02장).</li>
+          <li><b>케이블은 “케이블”이라고, 오픈 자켓은 “열어서”</b> — <code>thick raised cable braids running down the front</code> + <code>worn open so the front hangs apart and shows the knit and the waist</code>. 리브로 뭉개지면 니트가 민소매처럼 보이고, 자켓을 잠그면 겨울옷이 곧바로 박스가 됩니다(GUIDE 06 · 02장).</li>
+          <li><b>창빛은 45도 살짝 위, 얼굴은 중성</b> — <code>low winter sun through the window on her left as the key at about 45 degrees from slightly above ... the light on her face stays clean neutral daylight</code>. 빛을 정면에 두면 눈 밑·코밑 그림자가 생기고, 낮은 해를 정면으로 받으면 얼굴이 주황으로 물듭니다(GUIDE 13 · 04장).</li>
+          <li><b>손은 “잡는 곳”과 “얹는 곳”을 따로 적는다</b> — <code>holds an LP sleeve up at her chest height by its corner, her thumb ... and four fingers wrapped along its edge</code> / <code>rests palm down on the near wooden rim ... fingers curling over the front edge</code>. 손가락 수를 세는 것보다 <b>물체와 닿는 방식</b>을 적는 쪽이 훨씬 안정적입니다(GUIDE 07 · 02장).</li>
+        </ol>
+        <div class="prompt-box">
+          <pre id="prompt-key4">[KEY 4 — paste in this order, after the clothing line]
+her body turned about 40 degrees away from the camera while her head turns back to a three-quarter angle toward the lens, chin slightly tucked so the jaw line stays defined.
+a chunky off-white cable-knit sweater with thick raised cable braids running down the front, worn open so the front hangs apart and shows the knit and the waist.
+low winter sun through the window on her left as the key at about 45 degrees from slightly above, the light on her face stays clean neutral daylight, no shadow under the eyes, no shadow under the nose.
+her right hand holds an LP sleeve by its corner with her thumb and four separated fingers visible, her left hand rests palm down on the wooden rim with five relaxed fingers curling over the front edge.</pre>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Variable Guide</p>
+            <h2>변수 교체 가이드</h2>
+            <p class="sub">한 칸을 바꾸면 반드시 같이 바뀌는 문장이 있다 · 그것만 같이 손보면 40도 턴과 3/4 고개가 무너지지 않는다</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="vtable">
+            <caption>바꿀 때 같이 볼 것</caption>
+            <thead><tr><th>바꾸는 곳</th><th>예시</th><th>같이 바꿔야 하는 문장</th></tr></thead>
+            <tbody>
+              <tr><th>니트</th><td>오프화이트 케이블 → 크림 리브 터틀넥 · 그레이 모헤어</td><td>터틀넥이면 <code>follows her bust</code>는 유지하고 목선 문장을 빼야 턱이 가려지지 않는다. 모헤어면 <code>soft fuzzy halo</code>로 바꾸고 <code>no cotton-candy fuzz</code>를 더한다</td></tr>
+              <tr><th>자켓</th><td>브라운 스웨이드 트러커 → 블랙 레더 · 카멜 울 크롭</td><td>레더면 <code>a soft matte finish</code>와 <code>no plasticky sheen</code>, 울이면 <code>a brushed surface</code>로. <code>two chest flap pockets</code>는 트러커의 표식이라 유지</td></tr>
+              <tr><th>데님</th><td>다크 인디고 와이드 → 미디엄 스트레이트 · 블랙</td><td><code>the wide leg falling straight and long over the boots</code>를 <code>falling straight to the ankle</code>로. <code>narrow high waistband at her natural waist</code>는 유지해야 허리 대비가 남는다</td></tr>
+              <tr><th>부츠</th><td>블랙 첼시 → 로퍼 · 앵클 부츠 · 삭스부츠</td><td>로퍼면 <code>elastic side panels</code>를 빼고 <code>a low block heel</code>은 유지. 앵클이면 <code>the denim hem just covering the boot top</code>을 넣는다. <code>both boots completely inside the frame</code>은 항상 유지</td></tr>
+              <tr><th>장소</th><td>레코드숍 → 서점 · 북카페 · 갤러리</td><td>광원을 하나만 남긴다 — 서점이면 창가 확산, 갤러리면 벽 반사광. <code>old wooden LP bins</code>를 장소 재질로 통째로 교체(GUIDE 12 · 02장)</td></tr>
+              <tr><th>시간대</th><td>겨울 늦은 오후 → 흐린 날 · 블루아워</td><td>흐리면 <code>low winter sun</code>을 <code>flat overcast daylight</code>로, 블루아워면 <code>cool blue-hour sky</code> + 램프 하나로. <code>no amber cast on the face</code>는 어느 때든 유지</td></tr>
+              <tr><th>포즈</th><td>서서 LP 들기 → 수납함에 기대기 · 레코드 넘기기</td><td>기대면 <code>weight on her back leg</code>를 지우고 <code>her hip resting against the bin</code>. 레코드를 넘기면 오른손을 <code>flipping through the sleeves</code>로 바꾸고 왼손은 테두리에 그대로(GUIDE 07 · 05장)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Teaching Points</p>
+            <h2>강의 · 활용 포인트</h2>
+            <p class="sub">이 컷을 교재로 쓸 때 짚는 지점</p>
+          </div>
+        </div>
+        <ol class="points">
+          <li><b>얼굴이 늙어 보이는 건 조명이 아니라 각도다</b> — 고개를 크게 돌리면 중안부가 늘고 턱 아래가 눌립니다. <code>chin slightly tucked</code> 한 줄이 턱선을 세우고, <code>a short midface</code>가 얼굴 비율을 지킵니다(GUIDE 13 · 01·02장).</li>
+          <li><b>3/4는 “얼굴만” 돌리는 각도다</b> — 몸은 40도, 고개는 렌즈 쪽 30~45도. 몸과 얼굴을 같이 돌리면 어깨가 넓어지고 목이 짧아 보입니다. 이 컷은 <b>몸과 고개의 각도를 따로</b> 적어 그 문제를 피했습니다(02장).</li>
+          <li><b>50mm는 얼굴을 가장 덜 왜곡한다</b> — 24mm 근접은 코와 중안부를 늘리고, 85mm는 얼굴을 평평하게 만듭니다. 50mm에서 한두 걸음 물러나 전신을 담으면 얼굴 비율과 부츠가 함께 살아납니다(03장).</li>
+          <li><b>겨울 해는 “따뜻한 빛”이 아니라 “낮은 각도”다</b> — 낮은 해를 정면으로 받으면 얼굴이 앰버로 물듭니다. 창은 옆에서 45도, 얼굴은 <code>clean neutral daylight</code>로 고정하고, 따뜻함은 <b>어깨 뒤 램프의 림</b>으로만 넣습니다(04장).</li>
+          <li><b>표정은 입꼬리 3mm면 충분하다</b> — <code>a faint closed-mouth smile</code>. 크게 웃으면 광대가 올라가고 눈이 작아집니다. 이 컷의 <code>calm confident gaze</code>가 20대 초반 인상을 지킨 이유입니다(05장).</li>
+          <li><b>손가락은 “개수”보다 “접지”로 잡는다</b> — <code>thumb on the front of the sleeve and four fingers wrapped along its edge</code>처럼 물체와 닿는 방식을 적으면 모델이 손을 <b>하나의 동작</b>으로 그립니다. 주머니에 숨기는 것보다 손이 살아 있는 컷이 훨씬 좋습니다(GUIDE 07 · 02장).</li>
+          <li><b>부츠가 프레임에 남으려면 위에서 여백을 먼저 정한다</b> — <code>a small margin under the soles</code>. 머리 위 여백만 정하고 아래를 비우면 발끝이 잘립니다. 전신 컷은 <b>위아래 여백을 한 쌍</b>으로 적습니다(03장).</li>
+          <li><b>이 컷은 8컷 매트릭스의 “30도 3/4 어깨너머” 칸이다</b> — 같은 인물·같은 옷으로 정면 무표정, 45도 눈웃음, 측면 턱선, 로우앵글을 파생시키면 한 세트가 됩니다. 얼굴 잠금 6줄은 GUIDE 13 · 06장에 있습니다(07·08장).</li>
+        </ol>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <nav class="foot-nav" aria-label="사이트 안내">
+      <a href="./index.html">프롬프트</a>
+      <a href="./guides.html">가이드북</a>
+      <a href="./about.html">소개</a>
+      <a href="./privacy.html">개인정보처리방침</a>
+      <a href="./sitemap.html">사이트맵</a>
+    </nav>
+    <span>Prompt Archive · PRM-031</span>
+    <span><a href="./guides.html#guide-13">GUIDE 13 얼굴 설계로</a> · 2026.12.06 등록</span>
+  </footer>
+</div>
+
+<!-- 라이트박스 -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="이미지 크게 보기">
+  <button class="lb-btn lb-close" type="button" id="lbClose" aria-label="닫기">✕</button>
+  <div class="lb-imgwrap"><img id="lbImage" src="" alt=""></div>
+  <div class="lb-bar">
+    <span class="lb-cap" id="lbCap"></span>
+    <a id="lbOpen" href="#" target="_blank" rel="noopener">원본 열기</a>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var useLocal = document.documentElement.getAttribute('data-img-local') === 'true';
+  var heroImage = document.getElementById('heroImage');
+  var heroLink  = document.getElementById('heroLink');
+  var heroCap   = document.getElementById('heroCaption');
+
+  var lb      = document.getElementById('lightbox');
+  var lbImage = document.getElementById('lbImage');
+  var lbCap   = document.getElementById('lbCap');
+  var lbOpen  = document.getElementById('lbOpen');
+  var lbClose = document.getElementById('lbClose');
+
+  function openLb() {
+    lbImage.src = (useLocal && heroLink.dataset.local) ? heroLink.dataset.local : heroImage.src;
+    lbImage.alt = heroImage.alt || '';
+    lbCap.textContent = heroCap ? heroCap.textContent : '';
+    lbOpen.href = lbImage.src;
+    lb.hidden = false;
+    document.body.style.overflow = 'hidden';
+    lbClose.focus();
+  }
+  function closeLb() {
+    lb.hidden = true;
+    lbImage.src = '';
+    document.body.style.overflow = '';
+  }
+
+  heroLink.addEventListener('click', function (e) { e.preventDefault(); openLb(); });
+  lbClose.addEventListener('click', closeLb);
+  lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function (e) { if (!lb.hidden && e.key === 'Escape') closeLb(); });
+
+  document.querySelectorAll('[data-copy]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var el = document.getElementById(btn.getAttribute('data-copy'));
+      if (!el) return;
+      var text = (el.innerText || el.textContent || '').trim();
+      var label = btn.textContent;
+      var done = function () {
+        btn.textContent = '복사됨 ✓';
+        btn.classList.add('is-done');
+        setTimeout(function () { btn.textContent = label; btn.classList.remove('is-done'); }, 1500);
+      };
+      var fallback = function () {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch (err) { alert('복사가 막혔습니다. 프롬프트를 직접 선택해 복사해 주세요.'); }
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(done).catch(fallback);
+      } else {
+        fallback();
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
