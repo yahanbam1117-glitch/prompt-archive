@@ -78,7 +78,7 @@
   .count{font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-faint)}
 
   /* ── 가이드 섹션 ────────────────────────────────── */
-  .guide{margin:0 0 clamp(46px,7vw,78px); scroll-margin-top:20px}
+  .guide{margin:0 0 clamp(46px,7vw,78px); scroll-margin-top:72px}
   .guide-head{padding-bottom:18px; border-bottom:1px solid var(--line-strong)}
   .guide-label{
     display:inline-flex; align-items:center; gap:8px; margin:0 0 12px;
@@ -103,7 +103,7 @@
   /* ── 장 ─────────────────────────────────────────── */
   .chapter{
     display:grid; grid-template-columns:44px minmax(0,1fr); gap:0 clamp(10px,2vw,22px);
-    padding:clamp(22px,3vw,32px) 0; border-bottom:1px solid var(--line); scroll-margin-top:16px;
+    padding:clamp(22px,3vw,32px) 0; border-bottom:1px solid var(--line); scroll-margin-top:72px;
   }
   .chapter:last-child{border-bottom:none}
   .chapter-no{
@@ -209,6 +209,125 @@
     .masthead{gap:10px}
     .mast-links{width:100%; justify-content:space-between}
   }
+  /* ── 주제 메뉴 바 ───────────────────────────────── */
+  .topicbar{
+    position:sticky; top:0; z-index:60;
+    margin:0 0 clamp(18px,3vw,28px);
+    background:rgba(247,245,241,.94);
+    -webkit-backdrop-filter:saturate(150%) blur(8px);
+    backdrop-filter:saturate(150%) blur(8px);
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line-strong);
+  }
+  .topicbar-inner{display:flex; align-items:center; gap:8px; padding:8px 0}
+  .topicchips{display:flex; gap:6px; flex:1 1 auto; min-width:0; overflow-x:auto; scrollbar-width:none; padding:2px 1px}
+  .topicchips::-webkit-scrollbar{display:none}
+  .topicchip{
+    flex:0 0 auto; border:1px solid transparent; background:transparent; color:var(--ink-soft);
+    padding:7px 12px; border-radius:999px; font-size:12.5px; letter-spacing:.01em;
+    cursor:pointer; white-space:nowrap; transition:.16s ease;
+  }
+  .topicchip:hover{color:var(--accent); background:var(--accent-soft)}
+  .topicchip.is-on{background:var(--ink); border-color:var(--ink); color:#fff}
+  .topicbar-note{flex:0 0 auto; font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-faint)}
+
+  /* ── 주제별 카드 목차 ───────────────────────────── */
+  .overview{margin:0 0 clamp(34px,5vw,54px)}
+  .ov-head{
+    display:flex; align-items:flex-end; justify-content:space-between; gap:14px 24px; flex-wrap:wrap;
+    padding-bottom:14px; border-bottom:1px solid var(--line-strong); margin-bottom:22px;
+  }
+  .ov-head h2{margin:0; font-size:clamp(19px,2.3vw,24px); line-height:1.3; letter-spacing:-.025em}
+  .ov-head p{margin:7px 0 0; font-size:13px; color:var(--ink-soft); max-width:62ch}
+  .ov-head .count{align-self:flex-end; white-space:nowrap}
+  .ov-group{margin:0 0 clamp(22px,3vw,32px)}
+  .ov-group:last-child{margin-bottom:0}
+  .ov-ghead{
+    display:flex; align-items:baseline; gap:8px; flex-wrap:wrap;
+    margin:0 0 12px; font-size:14px; font-weight:700; letter-spacing:-.01em;
+  }
+  .ov-ghead .ov-emoji{font-size:15px}
+  .ov-gcount{margin-left:auto; font-size:10.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint); font-weight:400}
+  .ov-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(258px,1fr)); gap:12px}
+  .ov-card{
+    display:flex; flex-direction:column; gap:8px; padding:16px 16px 14px;
+    background:var(--card); border:1px solid var(--line); border-top:2px solid var(--tc,var(--line-strong));
+    border-radius:var(--radius); text-decoration:none; color:inherit;
+    transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  }
+  .ov-card:hover{border-color:var(--line-strong); border-top-color:var(--tc); transform:translateY(-2px); box-shadow:0 8px 20px rgba(25,26,28,.06)}
+  .ov-card:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+  .ov-card[data-topic="camera"]{--tc:#a4551f; --tb:#f6ece4}
+  .ov-card[data-topic="portrait"]{--tc:#8a4b6b; --tb:#f7ecf1}
+  .ov-card[data-topic="fashion"]{--tc:#5d6b3a; --tb:#eef0e4}
+  .ov-card[data-topic="video"]{--tc:#3f5a72; --tb:#e9eef3}
+  .ov-meta{display:flex; align-items:center; gap:8px; flex-wrap:wrap}
+  .ov-num{font-size:11px; font-weight:700; letter-spacing:.12em; color:var(--ink-faint); font-variant-numeric:tabular-nums}
+  .ov-badge{font-size:10.5px; font-weight:700; padding:3px 8px; border-radius:999px; background:var(--tb,#f2eee7); color:var(--tc,#5c5f66)}
+  .ov-ch{margin-left:auto; font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint)}
+  .ov-title{font-size:15.5px; font-weight:700; line-height:1.45; letter-spacing:-.02em; color:var(--ink)}
+  .ov-sum{font-size:12.5px; line-height:1.6; color:var(--ink-soft); flex:1}
+  .ov-more{font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); font-weight:700; margin-top:2px}
+  .ov-card:hover .ov-more{text-decoration:underline}
+
+  /* ── 집중 보기 안내선 ───────────────────────────── */
+  .focus-head{display:none; align-items:center; gap:14px; flex-wrap:wrap; margin:0 0 20px; padding-bottom:12px; border-bottom:1px solid var(--line)}
+  .focus-head .backlink{
+    font-size:12.5px; font-weight:700; letter-spacing:.02em; text-decoration:none; color:var(--ink);
+    padding:5px 11px; border:1px solid var(--line-strong); border-radius:999px; background:var(--card);
+  }
+  .focus-head .backlink:hover{color:var(--accent); border-color:var(--accent); background:var(--accent-soft)}
+  .focus-crumb{margin-left:auto; font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint)}
+
+  /* ── 가이드 이전·다음 ───────────────────────────── */
+  .guide-nav{
+    display:none; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); gap:10px; align-items:stretch;
+    margin:clamp(28px,4vw,40px) 0 0; padding-top:18px; border-top:1px solid var(--line-strong);
+  }
+  .gn-link{
+    display:flex; flex-direction:column; gap:3px; padding:12px 14px; min-width:0;
+    border:1px solid var(--line); border-radius:var(--radius); background:var(--card);
+    text-decoration:none; color:inherit; transition:.16s ease;
+  }
+  .gn-link:hover{border-color:var(--ink-soft)}
+  .gn-link small{font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint)}
+  .gn-link span{font-size:13px; font-weight:700; letter-spacing:-.01em; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .gn-link.next{text-align:right; align-items:flex-end}
+  .gn-link.is-empty{visibility:hidden}
+  .gn-home{
+    display:flex; align-items:center; justify-content:center; padding:0 16px;
+    border:1px solid var(--line-strong); border-radius:var(--radius); background:transparent;
+    color:var(--ink-soft); font-size:12px; text-decoration:none; white-space:nowrap;
+  }
+  .gn-home:hover{color:var(--accent); border-color:var(--accent); background:var(--accent-soft)}
+
+  /* ── 보기 상태 (JS가 클래스로 제어 · 본문은 DOM에 유지) ── */
+  html.js body.view-overview .guide{display:none}
+  html.js body.view-focus .overview{display:none}
+  html.js body.view-focus .guide{display:none}
+  html.js body.view-focus .guide.is-open{display:block}
+  html.js body.view-focus .focus-head{display:flex}
+  html.js body.view-focus .guide-nav{display:grid}
+  .ov-group.is-off{display:none}
+  .ov-card.is-off{display:none}
+  html.js body:not(.view-focus):not(.view-overview) .guide{display:none}
+
+  @media (max-width:720px){
+    .topicbar-inner{padding:7px 0}
+    .topicbar-note{display:none}
+    .ov-grid{grid-template-columns:1fr}
+    .ov-card{padding:14px 14px 12px}
+    .ov-gcount{width:100%; margin-left:23px}
+    .guide-nav{grid-template-columns:1fr; gap:8px}
+    .gn-link.next{text-align:left; align-items:flex-start}
+    .gn-home{order:3; padding:10px}
+    .focus-crumb{display:none}
+  }
+  @media print{
+    .topicbar,.focus-head,.guide-nav{display:none !important}
+    html.js body .guide{display:block !important}
+    html.js body .overview{display:block !important}
+    .ov-card{break-inside:avoid}
+  }
   /* FOOTNAV:START */
   .foot-nav{display:flex; flex-wrap:wrap; gap:6px 16px; width:100%; padding-bottom:10px; margin-bottom:0; border-bottom:1px dashed var(--line)}
   .foot-nav a{text-decoration:none; border-bottom:0; color:var(--ink-soft); letter-spacing:.04em}
@@ -216,6 +335,7 @@
   .foot-nav a.is-here{color:var(--ink); font-weight:600}
   /* FOOTNAV:END */
 </style>
+<script>document.documentElement.classList.add('js');</script>
 <!-- SEO:START (자동 생성 · tools/seo_upgrade.py) -->
 <link rel="canonical" href="https://yahanbam1117-glitch.github.io/prompt-archive/guides.html">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
@@ -359,29 +479,136 @@
     </div>
   </section>
 
-  <div class="controls">
-    <div class="chips" id="chips" role="group" aria-label="가이드 목차">
-      <button class="chip is-on" type="button" data-cat="all">전체</button>
-      <button class="chip" type="button" data-cat="g01">GUIDE 01 · 카메라 &amp; 렌즈</button>
-      <button class="chip" type="button" data-cat="g02">GUIDE 02 · 영상 연출</button>
-      <button class="chip" type="button" data-cat="g03">GUIDE 03 · 페이스 락</button>
-      <button class="chip" type="button" data-cat="g04">GUIDE 04 · 조명·역광</button>
-      <button class="chip" type="button" data-cat="g05">GUIDE 05 · 헤어·표정·시선</button>
-      <button class="chip" type="button" data-cat="g06">GUIDE 06 · 소재·슬림 핏</button>
-      <button class="chip" type="button" data-cat="g07">GUIDE 07 · 포즈·손 처리</button>
-      <button class="chip" type="button" data-cat="g08">GUIDE 08 · 화각·앵글·배경</button>
-      <button class="chip" type="button" data-cat="g09">GUIDE 09 · 동일 인물 고정</button>
-      <button class="chip" type="button" data-cat="g10">GUIDE 10 · 소품·겨울 소재</button>
-      <button class="chip" type="button" data-cat="g11">GUIDE 11 · 여름 소재·얇은 옷</button>
-      <button class="chip" type="button" data-cat="g12">GUIDE 12 · 장소별 배경 사전</button>
+  <div class="topicbar" role="navigation" aria-label="주제별 가이드 메뉴">
+    <div class="topicbar-inner">
+      <div class="topicchips" id="topicChips">
+        <button class="topicchip is-on" type="button" data-topic="all" aria-pressed="true">전체 목차 (12)</button>
+        <button class="topicchip" type="button" data-topic="camera" aria-pressed="false">📸 카메라·빛·공간 (4)</button>
+        <button class="topicchip" type="button" data-topic="portrait" aria-pressed="false">👩 얼굴·헤어·포즈 (3)</button>
+        <button class="topicchip" type="button" data-topic="fashion" aria-pressed="false">👗 의상·소재·실루엣 (3)</button>
+        <button class="topicchip" type="button" data-topic="video" aria-pressed="false">🎬 릴스·영상·응용 (2)</button>
+      </div>
+      <span class="topicbar-note">Guides 01–12</span>
     </div>
-    <span class="count">2026.12.05 정리</span>
   </div>
 
   <main>
 
+  <div class="focus-head">
+    <a class="backlink" href="#overview">← 목차로</a>
+    <span class="focus-crumb" id="focusCrumb"></span>
+  </div>
+
+  <!-- ── 주제별 카드 목차 ───────────────────────────── -->
+  <section class="overview" id="overview" aria-labelledby="ovTitle">
+    <div class="ov-head">
+      <div>
+        <p class="eyebrow">Browse by topic</p>
+        <h2 id="ovTitle">주제별 가이드 목차</h2>
+        <p id="ovSub">열두 편을 네 주제로 묶었습니다. 주제를 고르면 그 주제의 카드만 남고, 카드를 누르면 그 가이드 한 편만 펼쳐집니다.</p>
+      </div>
+      <span class="count" id="ovCount">12편 · 96챕터 · 4주제</span>
+    </div>
+
+    <div class="ov-group" data-topic="camera">
+      <h3 class="ov-ghead"><span class="ov-emoji">📸</span> 카메라·빛·공간 <span class="ov-gcount">4편 · 32챕터</span></h3>
+      <div class="ov-grid">
+        <a class="ov-card" href="#guide-01" data-num="1" data-topic="camera">
+          <span class="ov-meta"><span class="ov-num">01</span><span class="ov-badge">카메라·빛·공간</span><span class="ov-ch">8챕터</span></span>
+          <span class="ov-title">실사 인물 프롬프트 · 카메라 &amp; 렌즈 촬영 가이드</span>
+          <span class="ov-sum">피부 결점 대신 사람·빛·공간을 맞춰 실사감을 만드는 기본기와 카메라·렌즈 프리셋.</span>
+          <span class="ov-more">가이드 열기 →</span>
+        </a>
+        <a class="ov-card" href="#guide-04" data-num="4" data-topic="camera">
+          <span class="ov-meta"><span class="ov-num">04</span><span class="ov-badge">카메라·빛·공간</span><span class="ov-ch">8챕터</span></span>
+          <span class="ov-title">시간대별 자연광 · 역광 세팅 실전 가이드</span>
+          <span class="ov-sum">아침 창가·골든아워 역광·흐린 날·밤 조명, 바로 붙이는 조명 프리셋 3종.</span>
+          <span class="ov-more">가이드 열기 →</span>
+        </a>
+        <a class="ov-card" href="#guide-08" data-num="8" data-topic="camera">
+          <span class="ov-meta"><span class="ov-num">08</span><span class="ov-badge">카메라·빛·공간</span><span class="ov-ch">8챕터</span></span>
+          <span class="ov-title">카메라 화각(24~85mm) · 앵글 &amp; 배경 공간 설계 실전 가이드</span>
+          <span class="ov-sum">24·35·50·85mm 화각과 앵글, 배경을 앞·중간·뒤 3층으로 쌓는 설계.</span>
+          <span class="ov-more">가이드 열기 →</span>
+        </a>
+        <a class="ov-card" href="#guide-12" data-num="12" data-topic="camera">
+          <span class="ov-meta"><span class="ov-num">12</span><span class="ov-badge">카메라·빛·공간</span><span class="ov-ch">8챕터</span></span>
+          <span class="ov-title">장소·공간별 배경 키워드 사전 &amp; 공간감 살리는 소품·빛 짝짓기</span>
+          <span class="ov-sum">한옥 골목·북카페·갤러리 등 여섯 장소를 재질 3·깊이 3층·광 1로 적는 사전.</span>
+          <span class="ov-more">가이드 열기 →</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="ov-group" data-topic="portrait">
+      <h3 class="ov-ghead"><span class="ov-emoji">👩</span> 얼굴·헤어·포즈 <span class="ov-gcount">3편 · 24챕터</span></h3>
+      <div class="ov-grid">
+        <a class="ov-card" href="#guide-03" data-num="3" data-topic="portrait">
+          <span class="ov-meta"><span class="ov-num">03</span><span class="ov-badge">얼굴·헤어·포즈</span><span class="ov-ch">8챕터</span></span>
+          <span class="ov-title">동일 얼굴 고정(페이스 락) &amp; 룩북 프롬프트 실전 다듬기</span>
+          <span class="ov-sum">같은 얼굴로 시리즈를 뽑는 페이스 락 3단계와 안전 필터를 통과하는 문장 치환.</span>
+          <span class="ov-more">가이드 열기 →</span>
+        </a>
+        <a class="ov-card" href="#guide-05" data-num="5" data-topic="portrait">
+          <span class="ov-meta"><span class="ov-num">05</span><span class="ov-badge">얼굴·헤어·포즈</span><span class="ov-ch">8챕터</span></span>
+          <span class="ov-title">헤어 · 표정 · 시선 키워드 사전 실전 가이드</span>
+          <span class="ov-sum">헤어 형태·질감·잔머리, 표정 6종, 시선 4종을 키워드로 채우는 사전.</span>
+          <span class="ov-more">가이드 열기 →</span>
+        </a>
+        <a class="ov-card" href="#guide-07" data-num="7" data-topic="portrait">
+          <span class="ov-meta"><span class="ov-num">07</span><span class="ov-badge">얼굴·헤어·포즈</span><span class="ov-ch">8챕터</span></span>
+          <span class="ov-title">포즈 · 손 처리 &amp; 손가락 망침 방지 실전 가이드</span>
+          <span class="ov-sum">몸 30~45도, 손 배치 5원칙, 무게중심 S라인과 거리별 포즈 프리셋.</span>
+          <span class="ov-more">가이드 열기 →</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="ov-group" data-topic="fashion">
+      <h3 class="ov-ghead"><span class="ov-emoji">👗</span> 의상·소재·실루엣 <span class="ov-gcount">3편 · 24챕터</span></h3>
+      <div class="ov-grid">
+        <a class="ov-card" href="#guide-06" data-num="6" data-topic="fashion">
+          <span class="ov-meta"><span class="ov-num">06</span><span class="ov-badge">의상·소재·실루엣</span><span class="ov-ch">8챕터</span></span>
+          <span class="ov-title">의상 소재 · 실루엣 핏 &amp; 3D AI 필체 탈출 실전 가이드</span>
+          <span class="ov-sum">골지·실크·데님·가죽의 결, 슬림 핏 문장, 3D 렌더링 느낌을 걷어내는 처방.</span>
+          <span class="ov-more">가이드 열기 →</span>
+        </a>
+        <a class="ov-card" href="#guide-10" data-num="10" data-topic="fashion">
+          <span class="ov-meta"><span class="ov-num">10</span><span class="ov-badge">의상·소재·실루엣</span><span class="ov-ch">8챕터</span></span>
+          <span class="ov-title">겨울 소재 &amp; 소품 디테일 연출 실전 가이드</span>
+          <span class="ov-sum">울·케이블 니트·퍼·패딩을 결로 적고 가방·부츠·주얼리를 세 칸으로 고정.</span>
+          <span class="ov-more">가이드 열기 →</span>
+        </a>
+        <a class="ov-card" href="#guide-11" data-num="11" data-topic="fashion">
+          <span class="ov-meta"><span class="ov-num">11</span><span class="ov-badge">의상·소재·실루엣</span><span class="ov-ch">8챕터</span></span>
+          <span class="ov-title">봄·여름 소재 &amp; 얇은 옷에서 실루엣·피부를 지키는 실전 가이드</span>
+          <span class="ov-sum">린넨·시어서커·코튼·시폰을 짜임·비침·주름으로, 얇은 옷의 실루엣과 피부.</span>
+          <span class="ov-more">가이드 열기 →</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="ov-group" data-topic="video">
+      <h3 class="ov-ghead"><span class="ov-emoji">🎬</span> 릴스·영상·응용 <span class="ov-gcount">2편 · 16챕터</span></h3>
+      <div class="ov-grid">
+        <a class="ov-card" href="#guide-02" data-num="2" data-topic="video">
+          <span class="ov-meta"><span class="ov-num">02</span><span class="ov-badge">릴스·영상·응용</span><span class="ov-ch">8챕터</span></span>
+          <span class="ov-title">이미지에서 영상(릴스)까지, AI 티 빼는 5단계 연출법</span>
+          <span class="ov-sum">금지어 제거부터 표정 타임라인까지, 영상에서 AI 티를 걷어내는 5단계.</span>
+          <span class="ov-more">가이드 열기 →</span>
+        </a>
+        <a class="ov-card" href="#guide-09" data-num="9" data-topic="video">
+          <span class="ov-meta"><span class="ov-num">09</span><span class="ov-badge">릴스·영상·응용</span><span class="ov-ch">8챕터</span></span>
+          <span class="ov-title">동일 인물 일관성 고정 &amp; 릴스 스타트컷 · 역동 모션 설계 실전 가이드</span>
+          <span class="ov-sum">--edit 레퍼런스로 얼굴을 고정하고 릴스 스타트컷에서 히어로 모션까지.</span>
+          <span class="ov-more">가이드 열기 →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- ══════════════════════════ GUIDE 01 ══════════════════════════ -->
-  <section class="guide" id="guide-01" data-guide="g01">
+  <section class="guide" id="guide-01" data-guide="g01" data-topic="camera" data-short="카메라 & 렌즈">
     <div class="guide-head">
       <p class="guide-label"><i></i>Guide 01</p>
       <h2>실사 인물 프롬프트 · 카메라 &amp; 렌즈 촬영 가이드</h2>
@@ -568,7 +795,7 @@
   </section>
 
   <!-- ══════════════════════════ GUIDE 02 ══════════════════════════ -->
-  <section class="guide" id="guide-02" data-guide="g02">
+  <section class="guide" id="guide-02" data-guide="g02" data-topic="video" data-short="영상 연출 5단계">
     <div class="guide-head">
       <p class="guide-label"><i></i>Guide 02</p>
       <h2>이미지에서 영상(릴스)까지, AI 티 빼는 5단계 연출법</h2>
@@ -812,7 +1039,7 @@ Small natural head movements and breathing throughout. He looks like a real pers
   </section>
 
   <!-- ══════════════════════════ GUIDE 03 ══════════════════════════ -->
-  <section class="guide" id="guide-03" data-guide="g03">
+  <section class="guide" id="guide-03" data-guide="g03" data-topic="portrait" data-short="페이스 락">
     <div class="guide-head">
       <p class="guide-label"><i></i>Guide 03</p>
       <h2>동일 얼굴 고정(페이스 락) &amp; 룩북 프롬프트 실전 다듬기</h2>
@@ -1041,7 +1268,7 @@ Fashion lookbook photography, clean composition, natural skin texture, no beauty
   </section>
 
   <!-- ══════════════════════════ GUIDE 04 ══════════════════════════ -->
-  <section class="guide" id="guide-04" data-guide="g04">
+  <section class="guide" id="guide-04" data-guide="g04" data-topic="camera" data-short="조명·역광">
     <div class="guide-head">
       <p class="guide-label"><i></i>Guide 04</p>
       <h2>시간대별 자연광 · 역광 세팅 실전 가이드</h2>
@@ -1285,7 +1512,7 @@ No flash, no HDR, no daylight white balance.</pre>
   </section>
 
   <!-- ══════════════════════════ GUIDE 05 ══════════════════════════ -->
-  <section class="guide" id="guide-05" data-guide="g05">
+  <section class="guide" id="guide-05" data-guide="g05" data-topic="portrait" data-short="헤어·표정·시선">
     <div class="guide-head">
       <p class="guide-label"><i></i>Guide 05</p>
       <h2>헤어 · 표정 · 시선 키워드 사전 실전 가이드</h2>
@@ -1591,7 +1818,7 @@ Not a passport photo, not a stiff pose, not a doll face, no beauty filter, no di
   </section>
 
   <!-- ══════════════════════════ GUIDE 06 ══════════════════════════ -->
-  <section class="guide" id="guide-06" data-guide="g06">
+  <section class="guide" id="guide-06" data-guide="g06" data-topic="fashion" data-short="소재·슬림 핏">
     <div class="guide-head">
       <p class="guide-label"><i></i>Guide 06</p>
       <h2>의상 소재 · 실루엣 핏 &amp; 3D AI 필체 탈출 실전 가이드</h2>
@@ -1924,11 +2151,12 @@ Leather: a thin low-lustre sheen along the sleeve and the shoulder, the rest of 
   </section>
 
   <!-- ══════════════════════════ GUIDE 07 ══════════════════════════ -->
-  <section class="guide" id="guide-07" data-guide="g07">
+  <section class="guide" id="guide-07" data-guide="g07" data-topic="portrait" data-short="포즈·손 처리">
     <div class="guide-head">
       <p class="guide-label"><i></i>Guide 07</p>
       <h2>포즈 · 손 처리 &amp; 손가락 망침 방지 실전 가이드</h2>
       <p class="guide-sub">얼굴과 빛과 옷을 다 잡아도 몸이 정면으로 굳어 있거나 손가락이 한 덩어리로 붙어 있으면 컷이 한 번에 무너집니다. 몸을 30~45도 트는 각도, 손을 하나만 살리고 위치까지 지정하는 다섯 원칙, 다리와 무게중심으로 만드는 S라인, 카메라 거리별 포즈 세트를 순서대로 세우고, 마지막에 프리셋 A·B·C로 조립합니다.</p>
+      <div class="note"><b>2026.12.05 보완 — 숨기지 말고 상호작용</b> — 손발을 프레임 밖으로 빼기만 하면 몸이 다시 납작해집니다. 소품·가구·머리카락과 <strong>상호작용</strong>하게 두는 쪽이 훨씬 입체적입니다. 다만 손가락이 붙거나 발 모양이 무너진 컷은 억지로 고치지 말고 <strong>그 컷을 버리고 다시 뽑으세요</strong>. 02장의 “한 손만” 원칙은 손이 뭉개지기 쉬운 클로즈업의 기준으로 읽고, 상호작용 컷에서는 무엇을 어떻게 만지는지까지 적습니다 — <code>her fingers resting on the railing, thumb outside, hair lifted behind one ear</code>.</div>
       <ul class="guide-toc">
         <li><a href="#g07-1"><b>01</b>몸 각도 30~45도</a></li>
         <li><a href="#g07-2"><b>02</b>손 배치 5원칙</a></li>
@@ -2221,7 +2449,7 @@ No fused fingers, no extra fingers, no hand touching the face, no hand in the ha
   </section>
 
   <!-- ══════════════════════════ GUIDE 08 ══════════════════════════ -->
-  <section class="guide" id="guide-08" data-guide="g08">
+  <section class="guide" id="guide-08" data-guide="g08" data-topic="camera" data-short="화각·앵글·배경">
     <div class="guide-head">
       <p class="guide-label"><i></i>Guide 08</p>
       <h2>카메라 화각(24~85mm) · 앵글 &amp; 배경 공간 설계 실전 가이드</h2>
@@ -2520,7 +2748,7 @@ Shot at an 85mm equivalent focal length about 3m away, camera about 10cm above h
   </section>
 
   <!-- ══════════════════════════ GUIDE 09 ══════════════════════════ -->
-  <section class="guide" id="guide-09" data-guide="g09">
+  <section class="guide" id="guide-09" data-guide="g09" data-topic="video" data-short="동일 인물·릴스 모션">
     <div class="guide-head">
       <p class="guide-label"><i></i>Guide 09</p>
       <h2>동일 인물 일관성 고정(<code>--edit</code>·레퍼런스) &amp; 릴스 스타트컷 · 역동 모션 설계 실전 가이드</h2>
@@ -2826,7 +3054,7 @@ Cinematic, shallow depth of field, warm practical light, no face morphing, no ex
   </section>
 
   <!-- ══════════════════════════ GUIDE 10 ══════════════════════════ -->
-  <section class="guide" id="guide-10" data-guide="g10">
+  <section class="guide" id="guide-10" data-guide="g10" data-topic="fashion" data-short="겨울 소재·소품">
     <div class="guide-head">
       <p class="guide-label"><i></i>Guide 10</p>
       <h2>겨울 소재(울·케이블 니트·퍼·패딩·부츠) &amp; 소품(가방·신발·주얼리) 디테일 연출 실전 가이드</h2>
@@ -3127,7 +3355,7 @@ C · Night interior: A warm tungsten pendant above and a floor lamp behind her s
   </section>
 
   <!-- ══════════════════════════ GUIDE 11 ══════════════════════════ -->
-  <section class="guide" id="guide-11" data-guide="g11">
+  <section class="guide" id="guide-11" data-guide="g11" data-topic="fashion" data-short="여름 소재·얇은 옷">
     <div class="guide-head">
       <p class="guide-label"><i></i>Guide 11</p>
       <h2>봄·여름 소재(린넨·시어서커·코튼·시폰·샌들) &amp; 얇은 옷에서 실루엣·피부를 지키는 실전 가이드</h2>
@@ -3427,7 +3655,7 @@ C · Golden evening: Low golden evening sun comes in from her left, warm and sof
   </section>
 
   <!-- ══════════════════════════ GUIDE 12 ══════════════════════════ -->
-  <section class="guide" id="guide-12" data-guide="g12">
+  <section class="guide" id="guide-12" data-guide="g12" data-topic="camera" data-short="장소별 배경 사전">
     <div class="guide-head">
       <p class="guide-label"><i></i>Guide 12</p>
       <h2>장소·공간별 배경 키워드 사전(한옥 골목·북카페·갤러리·성수 테라스·한강·지하주차장) &amp; 공간감 살리는 소품·빛 짝짓기</h2>
@@ -3732,6 +3960,12 @@ No CGI, no 3D render, no painted backdrop look, no cut-out edge around her, no f
     </article>
   </section>
 
+  <nav class="guide-nav" id="guideNav" aria-label="가이드 이전·다음">
+    <a class="gn-link prev" id="navPrev" href="#guide-01"><small>이전 가이드</small><span>—</span></a>
+    <a class="gn-home" href="#overview">목차로</a>
+    <a class="gn-link next" id="navNext" href="#guide-02"><small>다음 가이드</small><span>—</span></a>
+  </nav>
+
   </main>
 
   <footer class="foot">
@@ -3752,23 +3986,161 @@ No CGI, no 3D render, no painted backdrop look, no cut-out edge around her, no f
 (function () {
   'use strict';
 
-  /* ── 목차 필터 ── */
-  var chips   = Array.prototype.slice.call(document.querySelectorAll('.chip'));
-  var guides  = Array.prototype.slice.call(document.querySelectorAll('.guide'));
+  var body     = document.body;
+  var guides   = Array.prototype.slice.call(document.querySelectorAll('.guide'));
+  var cards    = Array.prototype.slice.call(document.querySelectorAll('.ov-card'));
+  var chips    = Array.prototype.slice.call(document.querySelectorAll('.topicchip'));
+  var groups   = Array.prototype.slice.call(document.querySelectorAll('.ov-group'));
+  var overview = document.getElementById('overview');
+  var crumb    = document.getElementById('focusCrumb');
+  var ovSub    = document.getElementById('ovSub');
+  var ovCount  = document.getElementById('ovCount');
+  var navPrev  = document.getElementById('navPrev');
+  var navNext  = document.getElementById('navNext');
+
+  var TOPIC = {
+    camera:   { label: '카메라·빛·공간',   sub: '렌즈·화각·빛·장소 — 컷의 뼈대를 정하는 네 편.',        count: '4편 · 32챕터' },
+    portrait: { label: '얼굴·헤어·포즈',   sub: '얼굴을 잠그고 표정과 손을 세우는 세 편.',              count: '3편 · 24챕터' },
+    fashion:  { label: '의상·소재·실루엣', sub: '소재의 결과 실루엣 — 옷이 티 나지 않게 하는 세 편.',    count: '3편 · 24챕터' },
+    video:    { label: '릴스·영상·응용',   sub: '이미지에서 릴스로 넘어갈 때의 두 편.',                 count: '2편 · 16챕터' }
+  };
+  var ALL_SUB   = '열두 편을 네 주제로 묶었습니다. 주제를 고르면 그 주제의 카드만 남고, 카드를 누르면 그 가이드 한 편만 펼쳐집니다.';
+  var ALL_COUNT = '12편 · 96챕터 · 4주제';
+
+  var byNum = {};
+  var order = [];
+  guides.forEach(function (g) {
+    var n = parseInt(g.id.replace('guide-', ''), 10);
+    if (!isNaN(n)) { byNum[n] = g; order.push(n); }
+  });
+
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+
+  function setChips(topic) {
+    chips.forEach(function (c) {
+      var on = c.getAttribute('data-topic') === topic;
+      c.classList.toggle('is-on', on);
+      c.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
+  function setNav(link, n, label) {
+    if (!link) return;
+    var small = link.querySelector('small');
+    var span  = link.querySelector('span');
+    if (!n || !byNum[n]) {
+      link.classList.add('is-empty');
+      link.setAttribute('aria-hidden', 'true');
+      link.removeAttribute('href');
+      if (small) small.textContent = label;
+      if (span) span.textContent = '—';
+      return;
+    }
+    link.classList.remove('is-empty');
+    link.removeAttribute('aria-hidden');
+    link.setAttribute('href', '#guide-' + pad(n));
+    if (small) small.textContent = label;
+    if (span) span.textContent = pad(n) + ' · ' + (byNum[n].getAttribute('data-short') || '');
+  }
+
+  function openGuide(n, anchor) {
+    var g = byNum[n];
+    if (!g) { showOverview('all', true); return; }
+    var topic = g.getAttribute('data-topic') || 'all';
+
+    body.classList.remove('view-overview');
+    body.classList.add('view-focus');
+    guides.forEach(function (x) { x.classList.toggle('is-open', x === g); });
+    setChips(topic);
+
+    var i = order.indexOf(n);
+    setNav(navPrev, order[i - 1], '이전 가이드');
+    setNav(navNext, order[i + 1], '다음 가이드');
+    if (crumb) {
+      crumb.textContent = 'Guide ' + pad(n) + ' / ' + pad(order.length) +
+        (TOPIC[topic] ? ' · ' + TOPIC[topic].label : '');
+    }
+
+    var target = (anchor && document.getElementById(anchor)) || g;
+    window.requestAnimationFrame(function () {
+      target.scrollIntoView({ behavior: 'auto', block: 'start' });
+    });
+  }
+
+  function showOverview(topic, scroll) {
+    topic = TOPIC[topic] ? topic : 'all';
+    body.classList.remove('view-focus');
+    body.classList.add('view-overview');
+    guides.forEach(function (x) { x.classList.remove('is-open'); });
+    groups.forEach(function (grp) {
+      grp.classList.toggle('is-off', topic !== 'all' && grp.getAttribute('data-topic') !== topic);
+    });
+    cards.forEach(function (card) {
+      card.classList.toggle('is-off', topic !== 'all' && card.getAttribute('data-topic') !== topic);
+    });
+    setChips(topic);
+    if (ovSub) ovSub.textContent = topic === 'all' ? ALL_SUB : TOPIC[topic].sub;
+    if (ovCount) ovCount.textContent = topic === 'all' ? ALL_COUNT : TOPIC[topic].count;
+    if (scroll && overview) {
+      window.requestAnimationFrame(function () {
+        overview.scrollIntoView({ behavior: 'auto', block: 'start' });
+      });
+    }
+  }
+
+  var started = false;
+
+  function route() {
+    var h = location.hash.replace(/^#/, '');
+    try { h = decodeURIComponent(h); } catch (e) {}
+    var mGuide = /^guide-(\d{1,2})$/.exec(h);
+    var mChap  = /^g(\d{2})-(\d+)$/.exec(h);
+    var mTopic = /^topic-([a-z]+)$/.exec(h);
+
+    if (mGuide) {
+      openGuide(parseInt(mGuide[1], 10));
+    } else if (mChap) {
+      openGuide(parseInt(mChap[1], 10), h);
+    } else if (mTopic) {
+      showOverview(mTopic[1], started);
+    } else if (h === 'overview') {
+      showOverview('all', started);
+    } else {
+      var el = document.getElementById(h);
+      var g = el ? el.closest('.guide') : null;
+      if (g) openGuide(parseInt(g.id.replace('guide-', ''), 10), h);
+      else showOverview('all', started);
+    }
+    started = true;
+  }
+
+  function go(hash) {
+    var url = hash ? '#' + hash : location.pathname + location.search;
+    if (location.hash === (hash ? '#' + hash : '')) { route(); return; }
+    try { history.pushState(null, '', url); }
+    catch (e) { location.hash = hash; return; }
+    route();
+  }
+
+  cards.forEach(function (card) {
+    card.addEventListener('click', function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+      e.preventDefault();
+      var n = parseInt(card.getAttribute('data-num'), 10);
+      if (!isNaN(n)) go('guide-' + pad(n));
+    });
+  });
 
   chips.forEach(function (chip) {
     chip.addEventListener('click', function () {
-      var cat = chip.dataset.cat;
-      chips.forEach(function (c) { c.classList.toggle('is-on', c === chip); });
-      guides.forEach(function (g) {
-        g.classList.toggle('hidden', cat !== 'all' && g.dataset.guide !== cat);
-      });
-      if (cat !== 'all') {
-        var target = document.querySelector('.guide[data-guide="' + cat + '"]');
-        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
+      var t = chip.getAttribute('data-topic');
+      if (t === 'all') go('');
+      else go('topic-' + t);
     });
   });
+
+  window.addEventListener('hashchange', route);
+  window.addEventListener('popstate', route);
 
   /* ── 복사 버튼 ── */
   document.querySelectorAll('[data-copy]').forEach(function (btn) {
@@ -3800,7 +4172,10 @@ No CGI, no 3D render, no painted backdrop look, no cut-out edge around her, no f
       }
     });
   });
+
+  route();
 })();
 </script>
 </body>
+
 </html>
