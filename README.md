@@ -115,7 +115,7 @@ PRM-031은 **룩북** 정기 회차이자 GUIDE 13(얼굴 각도·광학 설계)
 - 주제별 카드 목차(`.ov-card`)도 함께 추가한다: `href="#guide-NN"`, `data-num`, `data-topic`, 번호·주제 배지·제목·한 줄 요약·챕터 수.
 - 번호는 문서 순서대로 매기고, 이전·다음 가이드 네비는 번호순을 따른다(주제순이 아님).
 - 분류가 핲갈리면 “이 컷을 바르게 뽑는 데 가장 크게 작용하는 것”을 기준으로 고른다: 카메라·렌즈·광·장소 → `camera`, 얼굴·머리·몸·손 → `portrait`, 옷·소재·소품 → `fashion`, 영상·모션·편집 → `video`.
-- 본문 12편은 SEO·기존 `#guide-NN` 링크를 위해 DOM에서 지우지 않고 CSS/JS로만 보이고 숨긴다. `tools/seo_upgrade.py`·`tools/build_sitemap.py`는 이 구조를 건드리지 않으므로, 수정 후 두 스크립트를 돌려 확인한다.
+- 본문 13편은 SEO·기존 `#guide-NN` 링크를 위해 DOM에서 지우지 않고 CSS/JS로만 보이고 숨긴다. `tools/seo_upgrade.py`·`tools/build_sitemap.py`는 이 구조를 건드리지 않으므로, 수정 후 두 스크립트를 돌려 확인한다.
 
 ## SEO·수익화 규격 (2026-12-03 정비)
 
