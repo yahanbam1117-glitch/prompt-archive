@@ -118,6 +118,17 @@ DATA = {
          "52,960원", "89,000원", 52960,
          "https://www.musinsa.com/products/2785378"),
     ]),
+    "20261206_새벽_스트릿_노스페이스눕시.html": ("PRM-030", [
+        ("아우터", "노스페이스 여성 2000 눕시 자켓 (NJ1DR92B) BROWN_SUGAR", "노스페이스 공식몰",
+         "349,000원", "399,000원", 349000,
+         "https://www.thenorthfacekorea.co.kr/product/NJ1DR92B"),
+        ("하의", "디키즈 캔버스 더블니 카고 팬츠 (Dark Brown)", "무신사",
+         "119,200원", "149,000원", 119200,
+         "https://www.musinsa.com/products/5419341"),
+        ("신발", "아식스 젤 카야노 14 (1201A019.107) WHITE/SLATE GREY", "아식스 공식 온라인스토어",
+         "189,000원", None, 189000,
+         "https://www.asics.co.kr/p/AKR_112539372-107"),
+    ]),
     "20261203_아침_20대코디_브라운무스탕.html": ("PRM-026", [
         ("아우터", "8 seconds 리버시블 하이넥 숏 무스탕 (356X3VCM2D)", "SSF SHOP",
          "149,900원", None, 149900,
