@@ -335,7 +335,15 @@
   .foot-nav a.is-here{color:var(--ink); font-weight:600}
   /* FOOTNAV:END */
 </style>
-<script>document.documentElement.classList.add('js');</script>
+<script>
+  (function () {
+    document.documentElement.classList.add('js');
+    if (location.hash) {
+      window.__bootHash = location.hash;
+      try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+    }
+  })();
+</script>
 <!-- SEO:START (자동 생성 · tools/seo_upgrade.py) -->
 <link rel="canonical" href="https://yahanbam1117-glitch.github.io/prompt-archive/guides.html">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
@@ -4017,6 +4025,15 @@ No CGI, no 3D render, no painted backdrop look, no cut-out edge around her, no f
 
   function pad(n) { return (n < 10 ? '0' : '') + n; }
 
+  function jump(el) {
+    if (!el) return;
+    var html = document.documentElement;
+    var prev = html.style.scrollBehavior;
+    html.style.scrollBehavior = 'auto';
+    el.scrollIntoView({ block: 'start' });
+    html.style.scrollBehavior = prev;
+  }
+
   function setChips(topic) {
     chips.forEach(function (c) {
       var on = c.getAttribute('data-topic') === topic;
@@ -4063,9 +4080,7 @@ No CGI, no 3D render, no painted backdrop look, no cut-out edge around her, no f
     }
 
     var target = (anchor && document.getElementById(anchor)) || focusHead || g;
-    window.requestAnimationFrame(function () {
-      target.scrollIntoView({ behavior: 'auto', block: 'start' });
-    });
+    window.requestAnimationFrame(function () { jump(target); });
   }
 
   function showOverview(topic, scroll) {
@@ -4083,16 +4098,15 @@ No CGI, no 3D render, no painted backdrop look, no cut-out edge around her, no f
     if (ovSub) ovSub.textContent = topic === 'all' ? ALL_SUB : TOPIC[topic].sub;
     if (ovCount) ovCount.textContent = topic === 'all' ? ALL_COUNT : TOPIC[topic].count;
     if (scroll && overview) {
-      window.requestAnimationFrame(function () {
-        overview.scrollIntoView({ behavior: 'auto', block: 'start' });
-      });
+      window.requestAnimationFrame(function () { jump(overview); });
     }
   }
 
   var started = false;
 
   function route() {
-    var h = location.hash.replace(/^#/, '');
+    var boot = (!started && window.__bootHash) ? window.__bootHash : '';
+    var h = (location.hash || boot).replace(/^#/, '');
     try { h = decodeURIComponent(h); } catch (e) {}
     var mGuide = /^guide-(\d{1,2})$/.exec(h);
     var mChap  = /^g(\d{2})-(\d+)$/.exec(h);
@@ -4111,6 +4125,9 @@ No CGI, no 3D render, no painted backdrop look, no cut-out edge around her, no f
       var g = el ? el.closest('.guide') : null;
       if (g) openGuide(parseInt(g.id.replace('guide-', ''), 10), h);
       else showOverview('all', started);
+    }
+    if (!started && boot && !location.hash) {
+      try { history.replaceState(null, '', boot); } catch (e) {}
     }
     started = true;
   }
