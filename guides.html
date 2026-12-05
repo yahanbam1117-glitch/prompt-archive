@@ -270,7 +270,7 @@
   .ov-card:hover .ov-more{text-decoration:underline}
 
   /* ── 집중 보기 안내선 ───────────────────────────── */
-  .focus-head{display:none; align-items:center; gap:14px; flex-wrap:wrap; margin:0 0 20px; padding-bottom:12px; border-bottom:1px solid var(--line)}
+  .focus-head{display:none; align-items:center; gap:14px; flex-wrap:wrap; margin:0 0 20px; padding-bottom:12px; border-bottom:1px solid var(--line); scroll-margin-top:64px}
   .focus-head .backlink{
     font-size:12.5px; font-weight:700; letter-spacing:.02em; text-decoration:none; color:var(--ink);
     padding:5px 11px; border:1px solid var(--line-strong); border-radius:999px; background:var(--card);
@@ -494,7 +494,7 @@
 
   <main>
 
-  <div class="focus-head">
+  <div class="focus-head" id="focusHead">
     <a class="backlink" href="#overview">← 목차로</a>
     <span class="focus-crumb" id="focusCrumb"></span>
   </div>
@@ -3995,6 +3995,7 @@ No CGI, no 3D render, no painted backdrop look, no cut-out edge around her, no f
   var crumb    = document.getElementById('focusCrumb');
   var ovSub    = document.getElementById('ovSub');
   var ovCount  = document.getElementById('ovCount');
+  var focusHead = document.getElementById('focusHead');
   var navPrev  = document.getElementById('navPrev');
   var navNext  = document.getElementById('navNext');
 
@@ -4061,7 +4062,7 @@ No CGI, no 3D render, no painted backdrop look, no cut-out edge around her, no f
         (TOPIC[topic] ? ' · ' + TOPIC[topic].label : '');
     }
 
-    var target = (anchor && document.getElementById(anchor)) || g;
+    var target = (anchor && document.getElementById(anchor)) || focusHead || g;
     window.requestAnimationFrame(function () {
       target.scrollIntoView({ behavior: 'auto', block: 'start' });
     });
