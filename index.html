@@ -1084,7 +1084,8 @@
     var meta = [];
     if (cut && cut.textContent.trim()) meta.push(cut.textContent.trim());
     if (age && age.textContent.trim()) meta.push(age.textContent.trim());
-    meta.push('프롬프트 원문 · 판매 상품 링크');
+    var key = last.getAttribute('data-key') || '';
+    meta.push(key.indexOf('실제 판매 상품') >= 0 ? '프롬프트 원문 · 판매 상품 링크' : '프롬프트 원문 · 촬영 설정');
     box.querySelector('#featureMeta').textContent = meta.join(' · ');
     box.hidden = false;
 
