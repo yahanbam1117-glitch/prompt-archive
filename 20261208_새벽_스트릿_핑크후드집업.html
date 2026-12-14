@@ -182,7 +182,6 @@
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
     font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
   }
-  .pose-actions{display:flex; flex-wrap:wrap; gap:6px; padding:12px 18px 0; border-top:1px dashed var(--line)}
 
   /* 영상 프롬프트 4종 */
   .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
@@ -618,26 +617,66 @@ Setting: an empty underground pedestrian corridor at 2 a.m., brightly lit and cl
 Light: bright white fluorescent ceiling light filling the corridor evenly, plus a soft direct on-camera flash fill. Clean neutral grade with a faint cool cast, no amber or yellow cast, no wax or plastic smoothing: real skin with micro-pores, subsurface scattering, visible cotton fleece loops and ribbed knit, fine film grain, subtle handheld motion blur in the background only.
 
 single standalone frame, no collage, no grid, no split screen, no text, no letters, no numbers, no logo, no emblem, no watermark.</pre>
-          <div class="pose-actions">
-            <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-1">1번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-2">2번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-3">3번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-4">4번 포즈</button>
-          </div>
-          <pre id="prompt-poses">[POSE 1 - 타일 벽에 기댄 스탠딩]
-Pose: she stands with her shoulder lightly against the white tiled wall, turned about 25 degrees from the camera, weight on her back leg, chin lifted, looking straight into the lens. Her near palm rests flat on the tiled wall at shoulder height with all five fingers separated; her other hand holds the cream tote strap at her thigh with four fingers curled around the webbing and the thumb visible. Full body from head to sneaker soles, camera at chest height, 35mm, slightly off-axis, not symmetrical.
-
-[POSE 2 - 난간에 손 얹고 어깨 너머]
-Pose: she stands at the head of the stair where the tiled wall ends, one hand resting on the flat top of the steel handrail with the fingers curling over the far edge. Her torso is twisted thirty to forty degrees away from the camera and her head turns further to look back down the corridor over her shoulder, chin slightly dipped, eyes to the lens in side-glance. Her other hand holds the tote strap. Front foot carries her weight, back foot slightly behind, both sneakers fully in frame, camera at hip height, 35mm.
-
-[POSE 3 - 잔머리를 넘기며 3/4 뒤돌아보기]
-Pose: medium three-quarter back view, the tote on her shoulder. Her right hand rests on the tote strap at her chest; her left hand is lifted to the temple, the fingers lightly pinching one thin strand of hair and tucking it behind her ear, five distinct fingers. Her torso is turned three-quarters away from the camera while her face comes back over her shoulder with a bright open-lipped smile, eyes to the lens. Framing from the top of her head to her knees, camera at chin height, 50mm.
-
-[POSE 4 - 걸어오는 로우앵글 히어로]
-Pose: low-angle hero frame, camera at knee height tilted up. She is caught mid-stride toward the camera, right foot planted forward, left heel just lifting, the wide cream pant leg swinging with the step, both sneakers fully visible and correctly proportioned. Her right hand loosely grips the front hem of the open hoodie at her waist with five fingers curled into the cotton; her left arm hangs slightly away from her body with the hand open and relaxed. Chin lowered, looking straight down into the lens with a cool confident half-smile, 24mm.</pre>
-          <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 옷·같은 공간은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>후드집업 지퍼가 올라가 화이트 탱크와 허리선이 가려지지 않았는지</b>, 손이 난간·스트랩·머리카락 같은 물건에 실제로 닿아 있는지, 로우앵글에서 스니커즈가 길쭉하게 늘어나지 않았는지 확대해 확인합니다.</p>
         </div>
+
+        <div class="block-head" style="margin-top:18px">
+          <div>
+            <p class="label">Pose Prompts</p>
+            <h2>포즈별 4줄 복사</h2>
+            <p class="sub">기본 블록 아래에 원하는 포즈 4줄을 붙여 컷별로 복사해 쓰세요.</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-poses-all">포즈 전체 복사</button>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 1</em>타일 벽에 기댄 스탠딩</p>
+              <p class="m">컷 1</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-1">포즈 1 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-1">[POSE 1 - 타일 벽에 기댄 스탠딩]
+Pose: she stands with her shoulder lightly against the white tiled wall, turned about 25 degrees from the camera, weight on her back leg, chin lifted, looking straight into the lens. Her near palm rests flat on the tiled wall at shoulder height with all five fingers separated; her other hand holds the cream tote strap at her thigh with four fingers curled around the webbing and the thumb visible. Full body from head to sneaker soles, camera at chest height, 35mm, slightly off-axis, not symmetrical.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 2</em>난간에 손 얹고 어깨 너머</p>
+              <p class="m">컷 2</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-2">포즈 2 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-2">[POSE 2 - 난간에 손 얹고 어깨 너머]
+Pose: she stands at the head of the stair where the tiled wall ends, one hand resting on the flat top of the steel handrail with the fingers curling over the far edge. Her torso is twisted thirty to forty degrees away from the camera and her head turns further to look back down the corridor over her shoulder, chin slightly dipped, eyes to the lens in side-glance. Her other hand holds the tote strap. Front foot carries her weight, back foot slightly behind, both sneakers fully in frame, camera at hip height, 35mm.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 3</em>잔머리를 넘기며 3/4 뒤돌아보기</p>
+              <p class="m">컷 3</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-3">포즈 3 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-3">[POSE 3 - 잔머리를 넘기며 3/4 뒤돌아보기]
+Pose: medium three-quarter back view, the tote on her shoulder. Her right hand rests on the tote strap at her chest; her left hand is lifted to the temple, the fingers lightly pinching one thin strand of hair and tucking it behind her ear, five distinct fingers. Her torso is turned three-quarters away from the camera while her face comes back over her shoulder with a bright open-lipped smile, eyes to the lens. Framing from the top of her head to her knees, camera at chin height, 50mm.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 4</em>걸어오는 로우앵글 히어로</p>
+              <p class="m">컷 4</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-4">포즈 4 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-4">[POSE 4 - 걸어오는 로우앵글 히어로]
+Pose: low-angle hero frame, camera at knee height tilted up. She is caught mid-stride toward the camera, right foot planted forward, left heel just lifting, the wide cream pant leg swinging with the step, both sneakers fully visible and correctly proportioned. Her right hand loosely grips the front hem of the open hoodie at her waist with five fingers curled into the cotton; her left arm hangs slightly away from her body with the hand open and relaxed. Chin lowered, looking straight down into the lens with a cool confident half-smile, 24mm.</pre></div>
+        </div>
+
+        <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 옷·같은 공간은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>후드집업 지퍼가 올라가 화이트 탱크와 허리선이 가려지지 않았는지</b>, 손이 난간·스트랩·머리카락 같은 물건에 실제로 닿아 있는지, 로우앵글에서 스니커즈가 길쭉하게 늘어나지 않았는지 확대해 확인합니다.</p>
       </section>
 
       <section class="block">
@@ -1015,19 +1054,16 @@ CUT4 히어로 립싱크 첫 음절 (2초) → CUT1 스탠딩 푸시인 (3초) �
     btn.addEventListener('click', function () {
       var id = btn.getAttribute('data-copy');
       var text;
-      if (id === 'video-all') {
+      if (id === 'prompt-poses-all') {
+        text = [1, 2, 3, 4].map(function (n) {
+          var el = document.getElementById('prompt-pose-' + n);
+          return el ? (el.textContent || '').trim() : '';
+        }).join('\n\n');
+      } else if (id === 'video-all') {
         text = [1, 2, 3, 4].map(function (n) {
           var el = document.getElementById('video-' + n);
           return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
         }).join('\n\n' + '─'.repeat(40) + '\n\n');
-      } else if (/^prompt-pose-[1-4]$/.test(id)) {
-        var n = id.slice(-1);
-        var el = document.getElementById('prompt-poses');
-        if (!el) return;
-        var raw = (el.innerText || el.textContent || '').trim();
-        var m = raw.match(new RegExp('(\\[POSE\\s*' + n + '\\b[\\s\\S]*?)(?=\\n\\s*\\[POSE|$)'));
-        if (!m) return;
-        text = m[1].trim();
       } else {
         var el = document.getElementById(id);
         if (!el) return;

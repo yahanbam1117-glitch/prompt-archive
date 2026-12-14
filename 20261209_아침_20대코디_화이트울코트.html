@@ -182,7 +182,6 @@
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
     font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
   }
-  .pose-actions{display:flex; flex-wrap:wrap; gap:6px; padding:12px 18px 0; border-top:1px dashed var(--line)}
 
   /* 영상 프롬프트 4종 */
   .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
@@ -611,26 +610,66 @@ Outfit: a cream white wool handmade half coat with a soft raglan shoulder and an
 Setting: a bright minimalist white gallery lobby at nine in the morning. White plaster walls, pale limestone floor, a tall dark-framed window on the right with bare winter branches outside, a soft blush pink abstract canvas on the wall, a stone vase with bare twigs. No signboard, no lettering, no labels anywhere in the frame.
 
 Light: bright low winter sun raking long warm stripes across the floor, the white walls bouncing a clean fill onto her face, exposure about half a stop above neutral, neutral white balance around 5200K, clean cool-neutral skin tone, no yellow or amber cast, no blown-out highlights, no pink tint on her skin. 35mm equivalent lens, natural handheld framing, flexible f-stop, fine film grain. Photorealistic, not 3D render, not CG, no collage, no grid, no text, no letters, no numbers, no logo, no emblem, no watermark.</pre>
-          <div class="pose-actions">
-            <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-1">1번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-2">2번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-3">3번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-4">4번 포즈</button>
-          </div>
-          <pre id="prompt-poses">[POSE 1 - 갤러리 로비 스탠딩]
-Pose: she stands three-quarters to the camera beside the white plaster wall, weight on the left leg, feet a comfortable step apart, both black platform loafers planted flat on the pale limestone floor and fully inside the frame with clear space between them, the right loafer slightly ahead. Her right hand lifts a loose strand of hair back behind her temple with the palm turned inward and four fingers readable; her left hand rests lightly on the front edge of the open coat at her waist. Calm faint smile, eyes on the lens. Full body from head to shoe soles, 35mm, camera at chest height, horizontal eye-level angle.
-
-[POSE 2 - 통창 쪽으로 걸어 나가며 뒤돌아보기]
-Pose: she has just paused on her way to the tall window and stands in a crossing stance, her left leg placed in front of and slightly across her right leg, both feet fully planted, both platform soles flat and level on the floor with visible floor between them, no lifted heel and no pointed toe. Her torso is turned about thirty degrees away from the camera and her head is turned back over her right shoulder so a bit more than half of her face is visible, a small easy smile. One hand lightly pinches the hem edge of the coat at her thigh with the other three fingers relaxed and apart; her other arm hangs free at her side with all five fingers visible below the cuff. Full body, 35mm, camera at chest height.
-
-[POSE 3 - 석재 받침대 손바닥 디테일]
-Pose: she stands turned about thirty degrees to the camera beside a low white stone plinth, body framed from the top of her head to just below her knee. Her right palm is laid flat on the smooth stone top, palm down, all five fingers straight and spread with clear gaps and visible knuckles, thumb on the near edge; her left hand rests lightly at the neckline of the pink turtleneck, the back of the fingers against the folded collar with clear narrow gaps between the fingertips and the thumb along the collar edge. Chin lifted a little toward the lens, lips softly closed with a faint calm smile. 50mm, camera at chin height.
-
-[POSE 4 - 걸어오는 로우앵글 히어로]
-Pose: low-angle hero frame, camera at knee height tilted up, front-on. She walks toward the camera down the middle of the lobby, one foot forward and one foot behind, both black platform loafers fully inside the frame, clearly separated with floor between them, both soles flat on the floor, no lifted heel and no pointed toe. Her right palm rests flat on the front panel of the coat at her waist with five spread fingers and a visible thumb; her left arm swings at her side with the whole hand visible below the cuff. Chin lightly lifted, mouth slightly open just before she speaks, eyes straight into the lens with a soft confident half-smile. Small head, eight-head-tall figure, long slim legs, 24mm.</pre>
-          <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 옷·같은 공간은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>코트가 단추로 닫혀 핑크 니트와 허리선이 가려지지 않았는지</b>, 손이 받침대·머리카락·코트 자락 같은 물건에 실제로 닿아 있는지, 걷는 컷에서 <b>뒤꿈치가 들리거나 발끝으로 서지 않았는지</b>(<code>the shoe kept level and parallel to the floor, no pointed toe</code>), 24mm에서 로퍼가 길쭉하게 늘어나지 않았는지 확대해 확인합니다.</p>
         </div>
+
+        <div class="block-head" style="margin-top:18px">
+          <div>
+            <p class="label">Pose Prompts</p>
+            <h2>포즈별 4줄 복사</h2>
+            <p class="sub">기본 블록 아래에 원하는 포즈 4줄을 붙여 컷별로 복사해 쓰세요.</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-poses-all">포즈 전체 복사</button>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 1</em>갤러리 로비 스탠딩</p>
+              <p class="m">컷 1</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-1">포즈 1 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-1">[POSE 1 - 갤러리 로비 스탠딩]
+Pose: she stands three-quarters to the camera beside the white plaster wall, weight on the left leg, feet a comfortable step apart, both black platform loafers planted flat on the pale limestone floor and fully inside the frame with clear space between them, the right loafer slightly ahead. Her right hand lifts a loose strand of hair back behind her temple with the palm turned inward and four fingers readable; her left hand rests lightly on the front edge of the open coat at her waist. Calm faint smile, eyes on the lens. Full body from head to shoe soles, 35mm, camera at chest height, horizontal eye-level angle.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 2</em>통창 쪽으로 걸어 나가며 뒤돌아보기</p>
+              <p class="m">컷 2</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-2">포즈 2 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-2">[POSE 2 - 통창 쪽으로 걸어 나가며 뒤돌아보기]
+Pose: she has just paused on her way to the tall window and stands in a crossing stance, her left leg placed in front of and slightly across her right leg, both feet fully planted, both platform soles flat and level on the floor with visible floor between them, no lifted heel and no pointed toe. Her torso is turned about thirty degrees away from the camera and her head is turned back over her right shoulder so a bit more than half of her face is visible, a small easy smile. One hand lightly pinches the hem edge of the coat at her thigh with the other three fingers relaxed and apart; her other arm hangs free at her side with all five fingers visible below the cuff. Full body, 35mm, camera at chest height.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 3</em>석재 받침대 손바닥 디테일</p>
+              <p class="m">컷 3</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-3">포즈 3 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-3">[POSE 3 - 석재 받침대 손바닥 디테일]
+Pose: she stands turned about thirty degrees to the camera beside a low white stone plinth, body framed from the top of her head to just below her knee. Her right palm is laid flat on the smooth stone top, palm down, all five fingers straight and spread with clear gaps and visible knuckles, thumb on the near edge; her left hand rests lightly at the neckline of the pink turtleneck, the back of the fingers against the folded collar with clear narrow gaps between the fingertips and the thumb along the collar edge. Chin lifted a little toward the lens, lips softly closed with a faint calm smile. 50mm, camera at chin height.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 4</em>걸어오는 로우앵글 히어로</p>
+              <p class="m">컷 4</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-4">포즈 4 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-4">[POSE 4 - 걸어오는 로우앵글 히어로]
+Pose: low-angle hero frame, camera at knee height tilted up, front-on. She walks toward the camera down the middle of the lobby, one foot forward and one foot behind, both black platform loafers fully inside the frame, clearly separated with floor between them, both soles flat on the floor, no lifted heel and no pointed toe. Her right palm rests flat on the front panel of the coat at her waist with five spread fingers and a visible thumb; her left arm swings at her side with the whole hand visible below the cuff. Chin lightly lifted, mouth slightly open just before she speaks, eyes straight into the lens with a soft confident half-smile. Small head, eight-head-tall figure, long slim legs, 24mm.</pre></div>
+        </div>
+
+        <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 옷·같은 공간은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>코트가 단추로 닫혀 핑크 니트와 허리선이 가려지지 않았는지</b>, 손이 받침대·머리카락·코트 자락 같은 물건에 실제로 닿아 있는지, 걷는 컷에서 <b>뒤꿈치가 들리거나 발끝으로 서지 않았는지</b>(<code>the shoe kept level and parallel to the floor, no pointed toe</code>), 24mm에서 로퍼가 길쭉하게 늘어나지 않았는지 확대해 확인합니다.</p>
       </section>
 
       <section class="block">
@@ -1003,19 +1042,16 @@ CUT2 통창 쪽 뒤돌아보기 사이드 트래킹 (3초) → CUT4 히어로 �
     btn.addEventListener('click', function () {
       var id = btn.getAttribute('data-copy');
       var text;
-      if (id === 'video-all') {
+      if (id === 'prompt-poses-all') {
+        text = [1, 2, 3, 4].map(function (n) {
+          var el = document.getElementById('prompt-pose-' + n);
+          return el ? (el.textContent || '').trim() : '';
+        }).join('\n\n');
+      } else if (id === 'video-all') {
         text = [1, 2, 3, 4].map(function (n) {
           var el = document.getElementById('video-' + n);
           return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
         }).join('\n\n' + '─'.repeat(40) + '\n\n');
-      } else if (/^prompt-pose-[1-4]$/.test(id)) {
-        var n = id.slice(-1);
-        var el = document.getElementById('prompt-poses');
-        if (!el) return;
-        var raw = (el.innerText || el.textContent || '').trim();
-        var m = raw.match(new RegExp('(\\[POSE\\s*' + n + '\\b[\\s\\S]*?)(?=\\n\\s*\\[POSE|$)'));
-        if (!m) return;
-        text = m[1].trim();
       } else {
         var el = document.getElementById(id);
         if (!el) return;

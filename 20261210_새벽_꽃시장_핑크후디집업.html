@@ -182,7 +182,6 @@
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
     font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
   }
-  .pose-actions{display:flex; flex-wrap:wrap; gap:6px; padding:12px 18px 0; border-top:1px dashed var(--line)}
 
   /* 영상 프롬프트 4종 */
   .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
@@ -606,26 +605,66 @@
         </div>
         <div class="prompt-box">
           <pre id="prompt-base">Vertical 9:16 candid iPhone behind-the-scenes photo, standing full-body shot on a 28mm lens held at waist height, horizon level, no downward tilt. A 20-year-old Korean woman with a small delicate V-line face, a small chin, a petite head on an eight-head-tall slender frame, long slim legs, bright almond eyes with clear double eyelids, a small straight nose and soft pink lips, her dark brown hair tied in a loose half-up bun on the crown with the forehead fully exposed and no bangs, wispy strands falling at her temples and nape, stands in a flower wholesale market at two in the morning. She rests her hip lightly against the edge of a stainless steel work table and lays both palms flat on the table top beside her, five fingers spread wide with a gap between every finger and the thumbs turned slightly inward. Behind her, white fluorescent tubes run in long rows across the ceiling, gray plastic buckets are packed with pink tulips and pink roses, gray and blue plastic crates and plain brown cardboard cartons stand on the floor, blank white paper tags hang with no writing, and the wet concrete floor throws long reflections of the lights, no signage and no lettering anywhere. She wears a plain pink cotton fleece zip-up hoodie with no stripe and no star graphic, worn completely open with its two front edges pushed back off the body, a fitted black ribbed racer-back cropped tank top ending just above the navel, black high-waist wide-leg cotton twill cargo trousers with side cargo pockets and the waistband sitting at the natural waist, and black canvas high-top sneakers with white flat laces, plain blank ankle patches and cream rubber soles, no logo, no star, no letters. Both hands and both sneakers stay fully inside the frame, her long legs clearly visible from hip to floor, hips level, both sneakers standing flat on the floor with heels down and clearly apart with correct proportions. Real skin texture with visible micro-pores, fine baby hairs and a natural slight shine on the nose, subsurface scattering, no wax or plastic smoothing, no amber or teal cast, cool white fluorescent light, light film grain, single standalone frame, no collage or grid, photorealistic.</pre>
-          <div class="pose-actions">
-            <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-1">1번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-2">2번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-3">3번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-4">4번 포즈</button>
-          </div>
-          <pre id="prompt-poses">[POSE 1 - 작업대에 손바닥을 펼친 3/4 전신]
-Pose: she stands three-quarters to the camera with her hip lightly against the edge of the stainless steel work table, both palms laid flat on the table top beside her, five fingers spread wide with a gap between every finger, thumbs turned slightly inward. Full body from head to sneaker soles, camera at waist height, 28mm, horizon level, no downward tilt, plain pink hoodie open so the black ribbed crop tank, the navel and the high black waistband stay visible.
-
-[POSE 2 - 튤립을 정리하는 허리 위 타이트]
-Pose: 35mm at chest height, a TIGHT waist-up frame from the top of her head down to just below her waist, her head, shoulders, chest, both arms and the flowers filling almost the whole frame with only a thin strip of softly blurred market behind her. She leans slightly forward over a gray bucket of pink tulips and gathers one bunch of tulips in front of her chest with both hands, straightening the stems, five fingers spread wide with a gap between every finger, the green stems and pink blooms clearly held between her fingers. Chin lifted a little toward the lens, eyes straight into the camera, calm faint closed-mouth glow.
-
-[POSE 3 - 꽃다발을 얼굴 옆에 든 가슴 위 클로즈업]
-Pose: 50mm at chin height, a TIGHT bust close-up frame from just above the top of her head down to her chest, her face and the bouquet filling the frame almost edge to edge. She lifts one bunch of pink tulips up to shoulder height right beside her face with the blooms level with her cheek and temple, her fingers curled around the green stems with all five fingers visible and clearly separated. Chin slightly tucked, eyes straight into the lens, lips softly closed, calm confident neutral expression, the background falling into soft bokeh with only a white fluorescent glow and the blurred rim of a gray bucket readable.
-
-[POSE 4 - 꽃 통로를 걸어오는 로우앵글 히어로]
-Pose: 24mm wide angle, camera at knee height tilted slightly upward for a dramatic full-body low angle, her head near the top of the frame, small head and long legs with eight-heads-tall proportions. She walks toward the camera down the aisle between two long rows of gray buckets packed with pink tulips and roses, one sneaker clearly ahead of the other in the middle of a step, both shoes fully exposed from ankle down, soles flat on the floor, no overlapping sole, no pointed or floating toe, the two feet clearly separate. She carries a plain wrapped bouquet of pink tulips in paper wrap with no text in her near hand at her side, the far arm swinging freely with the open hand relaxed and fingers apart. Chin slightly lowered, eyes straight into the lens with a cool confident half smile, lips slightly parted as if about to speak.</pre>
-          <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 옷·같은 공간은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>후디 지퍼가 올라가 크롭 탱크와 허리선이 가려지지 않았는지</b>, 손이 꽃줄기·작업대 상판 같은 물건에 실제로 닿아 있는지, 타이트 컷에서 <b>얼굴이 커 보이며 광각으로 왜곡되지 않았는지</b>, 걸음 자세에서 뒷발이 발끝으로 서지 않았는지 확대해 확인합니다.</p>
         </div>
+
+        <div class="block-head" style="margin-top:18px">
+          <div>
+            <p class="label">Pose Prompts</p>
+            <h2>포즈별 4줄 복사</h2>
+            <p class="sub">기본 블록 아래에 원하는 포즈 4줄을 붙여 컷별로 복사해 쓰세요.</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-poses-all">포즈 전체 복사</button>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 1</em>작업대에 손바닥을 펼친 3/4 전신</p>
+              <p class="m">컷 1</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-1">포즈 1 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-1">[POSE 1 - 작업대에 손바닥을 펼친 3/4 전신]
+Pose: she stands three-quarters to the camera with her hip lightly against the edge of the stainless steel work table, both palms laid flat on the table top beside her, five fingers spread wide with a gap between every finger, thumbs turned slightly inward. Full body from head to sneaker soles, camera at waist height, 28mm, horizon level, no downward tilt, plain pink hoodie open so the black ribbed crop tank, the navel and the high black waistband stay visible.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 2</em>튤립을 정리하는 허리 위 타이트</p>
+              <p class="m">컷 2</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-2">포즈 2 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-2">[POSE 2 - 튤립을 정리하는 허리 위 타이트]
+Pose: 35mm at chest height, a TIGHT waist-up frame from the top of her head down to just below her waist, her head, shoulders, chest, both arms and the flowers filling almost the whole frame with only a thin strip of softly blurred market behind her. She leans slightly forward over a gray bucket of pink tulips and gathers one bunch of tulips in front of her chest with both hands, straightening the stems, five fingers spread wide with a gap between every finger, the green stems and pink blooms clearly held between her fingers. Chin lifted a little toward the lens, eyes straight into the camera, calm faint closed-mouth glow.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 3</em>꽃다발을 얼굴 옆에 든 가슴 위 클로즈업</p>
+              <p class="m">컷 3</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-3">포즈 3 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-3">[POSE 3 - 꽃다발을 얼굴 옆에 든 가슴 위 클로즈업]
+Pose: 50mm at chin height, a TIGHT bust close-up frame from just above the top of her head down to her chest, her face and the bouquet filling the frame almost edge to edge. She lifts one bunch of pink tulips up to shoulder height right beside her face with the blooms level with her cheek and temple, her fingers curled around the green stems with all five fingers visible and clearly separated. Chin slightly tucked, eyes straight into the lens, lips softly closed, calm confident neutral expression, the background falling into soft bokeh with only a white fluorescent glow and the blurred rim of a gray bucket readable.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 4</em>꽃 통로를 걸어오는 로우앵글 히어로</p>
+              <p class="m">컷 4</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-4">포즈 4 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-4">[POSE 4 - 꽃 통로를 걸어오는 로우앵글 히어로]
+Pose: 24mm wide angle, camera at knee height tilted slightly upward for a dramatic full-body low angle, her head near the top of the frame, small head and long legs with eight-heads-tall proportions. She walks toward the camera down the aisle between two long rows of gray buckets packed with pink tulips and roses, one sneaker clearly ahead of the other in the middle of a step, both shoes fully exposed from ankle down, soles flat on the floor, no overlapping sole, no pointed or floating toe, the two feet clearly separate. She carries a plain wrapped bouquet of pink tulips in paper wrap with no text in her near hand at her side, the far arm swinging freely with the open hand relaxed and fingers apart. Chin slightly lowered, eyes straight into the lens with a cool confident half smile, lips slightly parted as if about to speak.</pre></div>
+        </div>
+
+        <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 옷·같은 공간은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>후디 지퍼가 올라가 크롭 탱크와 허리선이 가려지지 않았는지</b>, 손이 꽃줄기·작업대 상판 같은 물건에 실제로 닿아 있는지, 타이트 컷에서 <b>얼굴이 커 보이며 광각으로 왜곡되지 않았는지</b>, 걸음 자세에서 뒷발이 발끝으로 서지 않았는지 확대해 확인합니다.</p>
       </section>
 
       <section class="block">
@@ -1007,19 +1046,16 @@ CUT2 튤립 정리 타이트 푸시인 (3초) → CUT3 얼굴 옆 꽃다발 클�
     btn.addEventListener('click', function () {
       var id = btn.getAttribute('data-copy');
       var text;
-      if (id === 'video-all') {
+      if (id === 'prompt-poses-all') {
+        text = [1, 2, 3, 4].map(function (n) {
+          var el = document.getElementById('prompt-pose-' + n);
+          return el ? (el.textContent || '').trim() : '';
+        }).join('\n\n');
+      } else if (id === 'video-all') {
         text = [1, 2, 3, 4].map(function (n) {
           var el = document.getElementById('video-' + n);
           return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
         }).join('\n\n' + '─'.repeat(40) + '\n\n');
-      } else if (/^prompt-pose-[1-4]$/.test(id)) {
-        var n = id.slice(-1);
-        var el = document.getElementById('prompt-poses');
-        if (!el) return;
-        var raw = (el.innerText || el.textContent || '').trim();
-        var m = raw.match(new RegExp('(\\[POSE\\s*' + n + '\\b[\\s\\S]*?)(?=\\n\\s*\\[POSE|$)'));
-        if (!m) return;
-        text = m[1].trim();
       } else {
         var el = document.getElementById(id);
         if (!el) return;

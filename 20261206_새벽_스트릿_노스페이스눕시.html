@@ -182,7 +182,6 @@
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
     font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
   }
-  .pose-actions{display:flex; flex-wrap:wrap; gap:6px; padding:12px 18px 0; border-top:1px dashed var(--line)}
 
   /* 영상 프롬프트 4종 */
   .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
@@ -610,26 +609,66 @@ Setting: a 24-hour self-service coin laundry at three in the morning, a long row
 Light: available light only. Long fluorescent tubes overhead casting cool light on the quilting and canvas weave, stainless and chrome panels bouncing cold highlights, warm orange spill from the street light through the glass door on one shoulder. No flash, no studio light.
 
 Real photography only: natural skin texture with real micro-pores, fine peach fuzz, subtle 35mm film grain, slight handheld softness, realistic iPhone exposure, no 3D render gloss, no CGI, no beauty-filter skin, no brand logo, no text, no watermark.</pre>
-          <div class="pose-actions">
-            <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-1">1번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-2">2번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-3">3번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-4">4번 포즈</button>
-          </div>
-          <pre id="prompt-poses">[POSE 1 — 세탁기 앞 스탠딩, 정면 응시]
-Pose: she stands in front of washer number 3 with both sneakers planted side by side, weight even, one hand resting flat on the steel top panel of the machine, the other hand on her hip with the thumb hooked into the cargo waistband, chin level, a small closed-mouth smile straight into the lens; the fully open puffer hangs away from her body so the black turtleneck and the bare waist line read in one frame; full body from head to sneaker soles, camera at chest height, 28mm, two degrees of handheld tilt.
-
-[POSE 2 — 도어 열고 드럼 들여다보기]
-Pose: she turns half away from the camera at a diagonal, one hand gripping the chrome handle of the round washer door and pulling it half open, the other hand resting at her waist, upper body leaning forward a few centimeters, head tilted down as she looks inside the drum, eyes on the drum not the lens, lips closed and focused; framing from above her head to mid-thigh, camera at chest height with a slight diagonal from her left, 35mm, shallow depth of field with the machine fronts close in the foreground.
-
-[POSE 3 — 카트에 기대 어깨 너머 응시]
-Pose: she stands with her hip resting on the corner of the chrome laundry cart, body turned about forty degrees away from the camera, one hand lifting her high ponytail off her neck with the fingers threaded through the hair, the other hand resting on the cart's chrome rail, head brought back over her shoulder toward the lens, a faint closed-mouth smile with one corner lifted; the open puffer hanging behind her so the black turtleneck and waistband stay visible; chest-up to hip framing, camera at chin height, 50mm, shallow depth of field.
-
-[POSE 4 — 로우앵글 히어로]
-Pose: low-angle hero frame with the camera held at mid-thigh height and tilted up at her; she has stepped one sneaker forward toward the lens in a walking stride, weight on the front leg, one hand stretched out toward the camera with the open palm filling the lower left of the frame and five clean fingers, the other hand half raised beside her waist, chin lowered a touch, a confident faint smile straight into the lens, the open puffer lifting at the front, both sneakers correctly proportioned and clearly separate; wide 24mm look, the washer bank and fluorescent tubes receding above her.</pre>
-          <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 옷·같은 공간은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>눕시가 지퍼가 올라가 닫혀 검정 크롭·허리선이 가려지지 않았는지</b>, 손이 도어 손잡이·머리카락·카트 레일 같은 물건에 실제로 닿아 있는지, 로우앵글에서 스니커즈가 길쭉하게 늘어나지 않았는지 확대해 확인합니다.</p>
         </div>
+
+        <div class="block-head" style="margin-top:18px">
+          <div>
+            <p class="label">Pose Prompts</p>
+            <h2>포즈별 4줄 복사</h2>
+            <p class="sub">기본 블록 아래에 원하는 포즈 4줄을 붙여 컷별로 복사해 쓰세요.</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-poses-all">포즈 전체 복사</button>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 1</em>세탁기 앞 스탠딩, 정면 응시</p>
+              <p class="m">컷 1</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-1">포즈 1 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-1">[POSE 1 — 세탁기 앞 스탠딩, 정면 응시]
+Pose: she stands in front of washer number 3 with both sneakers planted side by side, weight even, one hand resting flat on the steel top panel of the machine, the other hand on her hip with the thumb hooked into the cargo waistband, chin level, a small closed-mouth smile straight into the lens; the fully open puffer hangs away from her body so the black turtleneck and the bare waist line read in one frame; full body from head to sneaker soles, camera at chest height, 28mm, two degrees of handheld tilt.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 2</em>도어 열고 드럼 들여다보기</p>
+              <p class="m">컷 2</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-2">포즈 2 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-2">[POSE 2 — 도어 열고 드럼 들여다보기]
+Pose: she turns half away from the camera at a diagonal, one hand gripping the chrome handle of the round washer door and pulling it half open, the other hand resting at her waist, upper body leaning forward a few centimeters, head tilted down as she looks inside the drum, eyes on the drum not the lens, lips closed and focused; framing from above her head to mid-thigh, camera at chest height with a slight diagonal from her left, 35mm, shallow depth of field with the machine fronts close in the foreground.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 3</em>카트에 기대 어깨 너머 응시</p>
+              <p class="m">컷 3</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-3">포즈 3 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-3">[POSE 3 — 카트에 기대 어깨 너머 응시]
+Pose: she stands with her hip resting on the corner of the chrome laundry cart, body turned about forty degrees away from the camera, one hand lifting her high ponytail off her neck with the fingers threaded through the hair, the other hand resting on the cart's chrome rail, head brought back over her shoulder toward the lens, a faint closed-mouth smile with one corner lifted; the open puffer hanging behind her so the black turtleneck and waistband stay visible; chest-up to hip framing, camera at chin height, 50mm, shallow depth of field.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 4</em>로우앵글 히어로</p>
+              <p class="m">컷 4</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-4">포즈 4 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-4">[POSE 4 — 로우앵글 히어로]
+Pose: low-angle hero frame with the camera held at mid-thigh height and tilted up at her; she has stepped one sneaker forward toward the lens in a walking stride, weight on the front leg, one hand stretched out toward the camera with the open palm filling the lower left of the frame and five clean fingers, the other hand half raised beside her waist, chin lowered a touch, a confident faint smile straight into the lens, the open puffer lifting at the front, both sneakers correctly proportioned and clearly separate; wide 24mm look, the washer bank and fluorescent tubes receding above her.</pre></div>
+        </div>
+
+        <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 옷·같은 공간은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>눕시가 지퍼가 올라가 닫혀 검정 크롭·허리선이 가려지지 않았는지</b>, 손이 도어 손잡이·머리카락·카트 레일 같은 물건에 실제로 닿아 있는지, 로우앵글에서 스니커즈가 길쭉하게 늘어나지 않았는지 확대해 확인합니다.</p>
       </section>
 
       <section class="block">
@@ -998,19 +1037,16 @@ CUT4 히어로 립싱크 첫 음절 (2초) → CUT1 스탠딩 푸시인 (3초) �
     btn.addEventListener('click', function () {
       var id = btn.getAttribute('data-copy');
       var text;
-      if (id === 'video-all') {
+      if (id === 'prompt-poses-all') {
+        text = [1, 2, 3, 4].map(function (n) {
+          var el = document.getElementById('prompt-pose-' + n);
+          return el ? (el.textContent || '').trim() : '';
+        }).join('\n\n');
+      } else if (id === 'video-all') {
         text = [1, 2, 3, 4].map(function (n) {
           var el = document.getElementById('video-' + n);
           return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
         }).join('\n\n' + '─'.repeat(40) + '\n\n');
-      } else if (/^prompt-pose-[1-4]$/.test(id)) {
-        var n = id.slice(-1);
-        var el = document.getElementById('prompt-poses');
-        if (!el) return;
-        var raw = (el.innerText || el.textContent || '').trim();
-        var m = raw.match(new RegExp('(\\[POSE\\s*' + n + '\\b[\\s\\S]*?)(?=\\n\\s*\\[POSE|$)'));
-        if (!m) return;
-        text = m[1].trim();
       } else {
         var el = document.getElementById(id);
         if (!el) return;

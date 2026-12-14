@@ -182,7 +182,6 @@
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
     font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
   }
-  .pose-actions{display:flex; flex-wrap:wrap; gap:6px; padding:12px 18px 0; border-top:1px dashed var(--line)}
 
   /* 영상 프롬프트 4종 */
   .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
@@ -672,26 +671,66 @@ Setting: an empty neighborhood indoor basketball court at 4am, polished wooden f
 Light: single warm sodium ceiling lamp from above, cold blue window bounce at the far end, floor reflections, gentle falloff into the dark, muted film tones.
 
 Real photography only: available light, slight overexposure near the ceiling lamp, fine film grain, natural skin texture with visible pores, no studio strobe, no softbox glow, no plastic skin, no 3D render, no CG, no airbrushing, no text, no watermark.</pre>
-          <div class="pose-actions">
-            <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-1">1번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-2">2번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-3">3번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-4">4번 포즈</button>
-          </div>
-          <pre id="prompt-poses">[POSE 1 — 코트를 걸어오기, 정면 응시]
-Pose: she walks across the court toward the camera mid-stride, hoodie open and swinging, body turned three-quarters, chin level, cool unaffected gaze straight into the lens, both hands pushed deep into the front patch pockets of the hoodie so no fingers are visible, only the wrists and the edge of the ribbed cuffs; full body from head to sneakers in frame, both sneakers clearly visible, camera at chest height, 26mm.
-
-[POSE 2 — 철제 계단에 앉아 올려다보기]
-Pose: she sits on the lowest step of the metal bleachers, leaning forward with both elbows on her knees, both hands inside the hoodie front pockets, shoulders relaxed, chin lifted, looking up into a slightly high camera with a faint closed-mouth smile, head tilted a very little to one side; her sneakers rest flat on the wooden floor at the bottom of the frame; knee-up framing from mid-thigh to above the head, camera at hip height looking slightly down, 35mm.
-
-[POSE 3 — 몸을 튼 채 무심한 응시]
-Pose: she stands on the court in front of the bleachers with her body angled forty-five degrees away from the camera, one shoulder toward the lens, both hands clasped behind her back and fully hidden behind her hips, shoulders relaxed and squared, chin lowered a little, eyes lifted straight into the camera, mouth closed, no smile; framing from the waist to the top of the head, camera at chin height, 50mm.
-
-[POSE 4 — 로우앵글 셀카]
-Pose: front-camera selfie taken from below, the phone held at chest height and tilted up at her face, her outstretched arm entirely outside the frame, framing from her chest to just above the top of the bun; she looks down into the lens with her chin tucked slightly, a confident half-smirk with one corner of the mouth raised, eyes narrowed, one brow lifted, hair falling loose across her forehead; slight wide-angle distortion, camera below her chin looking up, 24mm.</pre>
-          <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 옷·같은 공간은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, 주머니에 넣은 손은 소매만 보이는지 확대해 확인합니다.</p>
         </div>
+
+        <div class="block-head" style="margin-top:18px">
+          <div>
+            <p class="label">Pose Prompts</p>
+            <h2>포즈별 4줄 복사</h2>
+            <p class="sub">기본 블록 아래에 원하는 포즈 4줄을 붙여 컷별로 복사해 쓰세요.</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-poses-all">포즈 전체 복사</button>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 1</em>코트를 걸어오기, 정면 응시</p>
+              <p class="m">컷 1</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-1">포즈 1 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-1">[POSE 1 — 코트를 걸어오기, 정면 응시]
+Pose: she walks across the court toward the camera mid-stride, hoodie open and swinging, body turned three-quarters, chin level, cool unaffected gaze straight into the lens, both hands pushed deep into the front patch pockets of the hoodie so no fingers are visible, only the wrists and the edge of the ribbed cuffs; full body from head to sneakers in frame, both sneakers clearly visible, camera at chest height, 26mm.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 2</em>철제 계단에 앉아 올려다보기</p>
+              <p class="m">컷 2</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-2">포즈 2 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-2">[POSE 2 — 철제 계단에 앉아 올려다보기]
+Pose: she sits on the lowest step of the metal bleachers, leaning forward with both elbows on her knees, both hands inside the hoodie front pockets, shoulders relaxed, chin lifted, looking up into a slightly high camera with a faint closed-mouth smile, head tilted a very little to one side; her sneakers rest flat on the wooden floor at the bottom of the frame; knee-up framing from mid-thigh to above the head, camera at hip height looking slightly down, 35mm.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 3</em>몸을 튼 채 무심한 응시</p>
+              <p class="m">컷 3</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-3">포즈 3 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-3">[POSE 3 — 몸을 튼 채 무심한 응시]
+Pose: she stands on the court in front of the bleachers with her body angled forty-five degrees away from the camera, one shoulder toward the lens, both hands clasped behind her back and fully hidden behind her hips, shoulders relaxed and squared, chin lowered a little, eyes lifted straight into the camera, mouth closed, no smile; framing from the waist to the top of the head, camera at chin height, 50mm.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 4</em>로우앵글 셀카</p>
+              <p class="m">컷 4</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-4">포즈 4 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-4">[POSE 4 — 로우앵글 셀카]
+Pose: front-camera selfie taken from below, the phone held at chest height and tilted up at her face, her outstretched arm entirely outside the frame, framing from her chest to just above the top of the bun; she looks down into the lens with her chin tucked slightly, a confident half-smirk with one corner of the mouth raised, eyes narrowed, one brow lifted, hair falling loose across her forehead; slight wide-angle distortion, camera below her chin looking up, 24mm.</pre></div>
+        </div>
+
+        <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 옷·같은 공간은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, 주머니에 넣은 손은 소매만 보이는지 확대해 확인합니다.</p>
       </section>
 
       <section class="block">
@@ -1050,19 +1089,16 @@ Do not reduce, flatten, compress, or reshape the original body during movement.<
     btn.addEventListener('click', function () {
       var id = btn.getAttribute('data-copy');
       var text;
-      if (id === 'video-all') {
+      if (id === 'prompt-poses-all') {
+        text = [1, 2, 3, 4].map(function (n) {
+          var el = document.getElementById('prompt-pose-' + n);
+          return el ? (el.textContent || '').trim() : '';
+        }).join('\n\n');
+      } else if (id === 'video-all') {
         text = [1, 2, 3, 4].map(function (n) {
           var el = document.getElementById('video-' + n);
           return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
         }).join('\n\n' + '─'.repeat(40) + '\n\n');
-      } else if (/^prompt-pose-[1-4]$/.test(id)) {
-        var n = id.slice(-1);
-        var el = document.getElementById('prompt-poses');
-        if (!el) return;
-        var raw = (el.innerText || el.textContent || '').trim();
-        var m = raw.match(new RegExp('(\\[POSE\\s*' + n + '\\b[\\s\\S]*?)(?=\\n\\s*\\[POSE|$)'));
-        if (!m) return;
-        text = m[1].trim();
       } else {
         var el = document.getElementById(id);
         if (!el) return;

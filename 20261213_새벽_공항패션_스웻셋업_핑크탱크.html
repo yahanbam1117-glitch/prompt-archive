@@ -182,7 +182,6 @@
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
     font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
   }
-  .pose-actions{display:flex; flex-wrap:wrap; gap:6px; padding:12px 18px 0; border-top:1px dashed var(--line)}
 
   /* 영상 프롬프트 4종 */
   .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
@@ -570,26 +569,66 @@
         </div>
         <div class="prompt-box">
           <pre id="prompt-base">Raw candid iPhone photo, vertical 9:16 portrait, of a Korean woman in her early twenties (20 years old) in a pre-dawn departure hall at Incheon airport Terminal 2. Early-20s Korean face with a clear slim V-line jaw, small chin, straight slim nose, full soft lips, large clear almond eyes, smooth young cheeks, no round cheeks, no nasolabial folds, no under-eye shadows, no freckles, no age spots, no aged or tired look. A small face and petite head on an eight-head-tall slender frame, long slim legs, long neck, narrow waist, full natural bust, slim arms. No hat. Dark brown collarbone-length layered bob with soft C-curl ends, see-through wispy bangs and fine loose strands at the temples and nape. She wears a black cropped two-way zip sweat hoodie with sparse crystal micro-studding, worn open with both sleeves properly on and both cuffs at her wrists; underneath, a dusty pink fine-ribbed cropped tank whose neckline sits high and modest so the fabric fully covers her chest with no cleavage; black wide-leg sweat pants with a smooth plain elastic drawstring waistband sitting high at the natural waist and long wide legs; a small black studded leather duffel bag on a thin strap hanging crossbody at her left hip; white leather low-top sneakers with thin flat white rubber soles and white laces. The set is the departure hall of Incheon Terminal 2: white and silver glass curtain wall, pale blue dawn sky and distant runway lights beyond the glass, polished beige marble floor with soft reflections, no signage and no lettering anywhere. Bright pre-dawn interior light mixed with cool dawn daylight, 5400K neutral grade, exposure lifted slightly. Real skin texture with visible micro-pores, subsurface scattering in the highlights, no body oil, no wet sheen, fine rib texture of the tank and soft nubby texture of the sweat fabric readable, honest fabric creases, no studio flash, no glossy wax skin, no amber or yellow cast, no 3D render look. Single standalone frame, no collage, no grid, no split screen, no logo, no brand mark, no readable text, no watermark, no bare feet.</pre>
-          <div class="pose-actions">
-            <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-1">1번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-2">2번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-3">3번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-4">4번 포즈</button>
-          </div>
-          <pre id="prompt-poses">[POSE 1 - 캐리어 옆 3/4 전신, 집업 열고 착용]
-Pose: 28mm lens at her waist height, three-quarter full-body framing from just above the top of her head down past both sneakers with a strip of marble below them. She stands beside the black hard-shell suitcase, weight on her left leg, her right hand resting on the top of the extended handle, her left hand on the thin crossbody strap at her hip. Chin level, eyes straight into the lens, a faint closed-mouth smile. Both sneakers flat on the floor and clearly separated.
-
-[POSE 2 - 창틀에 두 손바닥을 얹은 허리 위 타이트]
-Pose: 35mm lens at her chest height, close to her, a tight waist-up frame from just below her navel to just above the top of her head. Her body is turned thirty degrees toward the tall white window frame, upper body leaning slightly toward it, both palms flat on the broad white sill one a little ahead of the other, arms lightly bent. Five flat relaxed fingers on each hand with small gaps of air between them, thumbs to the side, nothing gripped. Her face comes back to the lens with a soft semi-side angle, chin lowered a touch, small closed-mouth smile.
-
-[POSE 3 - 창밖을 보는 가슴 위 클로즈업]
-Pose: 50mm lens at her chin height, close to her, a close-up from the top of her head to just above her chest. Her head tilts a little toward her shoulder and her eyes go out toward the pale dawn sky beyond the glass, away from the lens. Both arms hang below the frame so no hand, no finger and no wrist is anywhere in the picture. Chin lightly lifted, long clean neck line, lips softly closed, the hoodie collar filling the lower frame.
-
-[POSE 4 - 대리석을 걸어오는 로우앵글 히어로]
-Pose: 24mm lens at her knee height looking slightly up, full body with a clear strip of marble below both sneakers. She walks toward the lens across the polished floor in mid-stride, left foot landing ahead and right leg stretched behind, torso leaning slightly into the step, the wide pant legs swinging in opposite directions. Her right hand holds the top of the extended suitcase handle, the case rolling behind her; her left arm swings down beside her hip with the hand open and relaxed. Lips softly parted as if she has just said one line, chin lightly lifted, eyes into the lens. Both white sneakers clearly separated, each kept level and parallel to the floor, no overlapping sole, no pointed toe, no lifted heel, both fully inside the frame.</pre>
-          <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 공간·같은 옷은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>탱크 스쿱이 깊어져 가슴선이 드러나지 않았는지</b>, 스웻 원단에 없는 무늬·엠보싱이 생기지 않았는지, 후드가 한쪽 어깨에서 흘러내리지 않았는지, 타이트 컷에서 <b>얼굴이 커 보이며 광각으로 왜곡되지 않았는지</b>, 로우앵글에서 <b>두 스니커즈가 바닥에 수평으로 닿아 있는지</b> 확대해 확인합니다.</p>
         </div>
+
+        <div class="block-head" style="margin-top:18px">
+          <div>
+            <p class="label">Pose Prompts</p>
+            <h2>포즈별 4줄 복사</h2>
+            <p class="sub">기본 블록 아래에 원하는 포즈 4줄을 붙여 컷별로 복사해 쓰세요.</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-poses-all">포즈 전체 복사</button>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 1</em>캐리어 옆 3/4 전신, 집업 열고 착용</p>
+              <p class="m">컷 1</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-1">포즈 1 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-1">[POSE 1 - 캐리어 옆 3/4 전신, 집업 열고 착용]
+Pose: 28mm lens at her waist height, three-quarter full-body framing from just above the top of her head down past both sneakers with a strip of marble below them. She stands beside the black hard-shell suitcase, weight on her left leg, her right hand resting on the top of the extended handle, her left hand on the thin crossbody strap at her hip. Chin level, eyes straight into the lens, a faint closed-mouth smile. Both sneakers flat on the floor and clearly separated.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 2</em>창틀에 두 손바닥을 얹은 허리 위 타이트</p>
+              <p class="m">컷 2</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-2">포즈 2 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-2">[POSE 2 - 창틀에 두 손바닥을 얹은 허리 위 타이트]
+Pose: 35mm lens at her chest height, close to her, a tight waist-up frame from just below her navel to just above the top of her head. Her body is turned thirty degrees toward the tall white window frame, upper body leaning slightly toward it, both palms flat on the broad white sill one a little ahead of the other, arms lightly bent. Five flat relaxed fingers on each hand with small gaps of air between them, thumbs to the side, nothing gripped. Her face comes back to the lens with a soft semi-side angle, chin lowered a touch, small closed-mouth smile.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 3</em>창밖을 보는 가슴 위 클로즈업</p>
+              <p class="m">컷 3</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-3">포즈 3 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-3">[POSE 3 - 창밖을 보는 가슴 위 클로즈업]
+Pose: 50mm lens at her chin height, close to her, a close-up from the top of her head to just above her chest. Her head tilts a little toward her shoulder and her eyes go out toward the pale dawn sky beyond the glass, away from the lens. Both arms hang below the frame so no hand, no finger and no wrist is anywhere in the picture. Chin lightly lifted, long clean neck line, lips softly closed, the hoodie collar filling the lower frame.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 4</em>대리석을 걸어오는 로우앵글 히어로</p>
+              <p class="m">컷 4</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-4">포즈 4 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-4">[POSE 4 - 대리석을 걸어오는 로우앵글 히어로]
+Pose: 24mm lens at her knee height looking slightly up, full body with a clear strip of marble below both sneakers. She walks toward the lens across the polished floor in mid-stride, left foot landing ahead and right leg stretched behind, torso leaning slightly into the step, the wide pant legs swinging in opposite directions. Her right hand holds the top of the extended suitcase handle, the case rolling behind her; her left arm swings down beside her hip with the hand open and relaxed. Lips softly parted as if she has just said one line, chin lightly lifted, eyes into the lens. Both white sneakers clearly separated, each kept level and parallel to the floor, no overlapping sole, no pointed toe, no lifted heel, both fully inside the frame.</pre></div>
+        </div>
+
+        <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 공간·같은 옷은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>탱크 스쿱이 깊어져 가슴선이 드러나지 않았는지</b>, 스웻 원단에 없는 무늬·엠보싱이 생기지 않았는지, 후드가 한쪽 어깨에서 흘러내리지 않았는지, 타이트 컷에서 <b>얼굴이 커 보이며 광각으로 왜곡되지 않았는지</b>, 로우앵글에서 <b>두 스니커즈가 바닥에 수평으로 닿아 있는지</b> 확대해 확인합니다.</p>
       </section>
 
       <section class="block">
@@ -940,19 +979,16 @@ CUT2 창틀에 두 손을 얹은 허리 위 타이트 푸시인 (3초) → CUT3 
     btn.addEventListener('click', function () {
       var id = btn.getAttribute('data-copy');
       var text;
-      if (id === 'video-all') {
+      if (id === 'prompt-poses-all') {
+        text = [1, 2, 3, 4].map(function (n) {
+          var el = document.getElementById('prompt-pose-' + n);
+          return el ? (el.textContent || '').trim() : '';
+        }).join('\n\n');
+      } else if (id === 'video-all') {
         text = [1, 2, 3, 4].map(function (n) {
           var el = document.getElementById('video-' + n);
           return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
         }).join('\n\n' + '─'.repeat(40) + '\n\n');
-      } else if (/^prompt-pose-[1-4]$/.test(id)) {
-        var n = id.slice(-1);
-        var el = document.getElementById('prompt-poses');
-        if (!el) return;
-        var raw = (el.innerText || el.textContent || '').trim();
-        var m = raw.match(new RegExp('(\\[POSE\\s*' + n + '\\b[\\s\\S]*?)(?=\\n\\s*\\[POSE|$)'));
-        if (!m) return;
-        text = m[1].trim();
       } else {
         var el = document.getElementById(id);
         if (!el) return;

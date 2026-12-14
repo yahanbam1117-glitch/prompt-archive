@@ -182,7 +182,6 @@
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
     font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
   }
-  .pose-actions{display:flex; flex-wrap:wrap; gap:6px; padding:12px 18px 0; border-top:1px dashed var(--line)}
 
   /* 영상 프롬프트 4종 */
   .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
@@ -570,26 +569,66 @@
         </div>
         <div class="prompt-box">
           <pre id="prompt-base">Raw candid iPhone behind-the-scenes photo, vertical 9:16 portrait, single standalone frame, no collage, no grid, no split screen, of a 20-21 year old Korean woman in the lounge of an independent bookstore on a bright December morning. Clean slim V-line face, K-pop visual-center tier clear defined features, small head with an eight-head ratio and long legs, long neck, narrow waist, full natural bust, slender arms and legs. Half-up wavy dark brown hair with a small tortoiseshell clip and soft face-framing wisps, no hat. She wears a pale sky-blue wool-alpaca double-breasted long coat falling to mid-calf, wide peaked collar turned up, two parallel rows of tonal fabric-covered buttons, a slim waist seam with a soft flare below it, flap pockets, and the coat hangs fully open at the front; a fitted ivory cashmere turtleneck that follows the curve of her bust and covers her chest all the way to the neck; a dusty rose cashmere scarf draped over her shoulders with both fringed ends falling down her front, dusty rose not neon, no pink tint on her skin; a black mini skirt and opaque black tights on slender legs; black suede ankle boots with a low block heel, both boots separate and resting flat on the floor, no bare feet. The room: a pale oak reading table, low wooden shelves of books with blank spines, a cream plaster wall, terrazzo floor, bare winter branches beyond the tall street-facing windows, softly out of focus, no logo, no readable text, no signage. Soft bright daylight floods in from the tall windows, cool neutral white balance around 5400K, exposure raised half a stop, pastel bright palette. Real skin texture with visible micro-pores and subsurface scattering, no amber or yellow AI cast, no plastic or wax skin smoothing, subtle film grain, slight handheld motion blur, no 3D render look.</pre>
-          <div class="pose-actions">
-            <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-1">1번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-2">2번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-3">3번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-4">4번 포즈</button>
-          </div>
-          <pre id="prompt-poses">[POSE 1 - 테이블 옆 3/4 전신, 코트 열고 착용]
-Pose: 28mm lens at her waist height, three-quarter full-body framing from just above the top of her head down past both boots with a strip of terrazzo below them. She stands at the edge of the pale oak table, weight on one leg, her right palm flat on the table edge, her left hand hanging loosely beside the coat. Chin level, eyes straight into the lens, a faint closed-mouth smile. Both boots separate and flat on the floor.
-
-[POSE 2 - 테이블에 두 손바닥을 얹은 허리 위 타이트]
-Pose: 35mm lens at her chest height, close to her, a tight waist-up frame from just below her waist to just above the top of her head. Both palms pressed flat on the oak table top side by side in front of her, one hand width of space between them, upper body leaning slightly toward the lens. The coat is worn fully open and pulled back at the front so the ivory turtleneck and the dusty rose scarf read clearly. Five separate fingers on each hand with visible gaps, natural knuckles and nails, no fused or merged fingers. Direct gaze, head level, faint closed-mouth smile.
-
-[POSE 3 - 창밖을 보는 가슴 위 클로즈업]
-Pose: 50mm lens at her chin height, close to her, a close-up from the top of her head to just above her chest. Her body turns about thirty degrees to the window, her head tilts gently toward the glass and her eyes rest on the bare winter branches outside, away from the lens. Both arms hang straight down at her sides and both hands are completely out of frame so no hand, no finger and no wrist is anywhere in the picture. Soft relaxed lips, serene expression, a few loose wisps across her cheek.
-
-[POSE 4 - 서가 사이를 걸어오는 로우앵글 히어로]
-Pose: 24mm lens at her knee height near the floor tilting up at her, full body from the top of her head down to the floor under both boots, the terrazzo filling the bottom of the frame. She walks toward the lens between the two rows of shelves in mid-stride, the front foot planted and the back leg trailing, the front hem of the coat swinging backwards away from her body. Her right hand holds the front lapel near her chest, her left hand hangs relaxed and open beside her hip, not in any pocket. Lips slightly parted in a warm smile, chin lifted, eyes into the lens. Both black suede boots separate, level and parallel to the floor with the block heels clearly visible, no pointed toe, no lifted heel, no bare feet.</pre>
-          <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 공간·같은 옷은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>코트 앞여밈이 닫혀 터틀넥 가슴 라인이 사라지지 않았는지</b>, 울-알파카 원단에 없는 주름·엠보싱이 생기지 않았는지, 머플러 술이 사라지지 않았는지, 타이트 컷에서 <b>얼굴이 커 보이며 광각으로 왜곡되지 않았는지</b>, 로우앵글에서 <b>두 부츠가 바닥에 수평으로 닿아 있는지</b> 확대해 확인합니다.</p>
         </div>
+
+        <div class="block-head" style="margin-top:18px">
+          <div>
+            <p class="label">Pose Prompts</p>
+            <h2>포즈별 4줄 복사</h2>
+            <p class="sub">기본 블록 아래에 원하는 포즈 4줄을 붙여 컷별로 복사해 쓰세요.</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-poses-all">포즈 전체 복사</button>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 1</em>테이블 옆 3/4 전신, 코트 열고 착용</p>
+              <p class="m">컷 1</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-1">포즈 1 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-1">[POSE 1 - 테이블 옆 3/4 전신, 코트 열고 착용]
+Pose: 28mm lens at her waist height, three-quarter full-body framing from just above the top of her head down past both boots with a strip of terrazzo below them. She stands at the edge of the pale oak table, weight on one leg, her right palm flat on the table edge, her left hand hanging loosely beside the coat. Chin level, eyes straight into the lens, a faint closed-mouth smile. Both boots separate and flat on the floor.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 2</em>테이블에 두 손바닥을 얹은 허리 위 타이트</p>
+              <p class="m">컷 2</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-2">포즈 2 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-2">[POSE 2 - 테이블에 두 손바닥을 얹은 허리 위 타이트]
+Pose: 35mm lens at her chest height, close to her, a tight waist-up frame from just below her waist to just above the top of her head. Both palms pressed flat on the oak table top side by side in front of her, one hand width of space between them, upper body leaning slightly toward the lens. The coat is worn fully open and pulled back at the front so the ivory turtleneck and the dusty rose scarf read clearly. Five separate fingers on each hand with visible gaps, natural knuckles and nails, no fused or merged fingers. Direct gaze, head level, faint closed-mouth smile.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 3</em>창밖을 보는 가슴 위 클로즈업</p>
+              <p class="m">컷 3</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-3">포즈 3 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-3">[POSE 3 - 창밖을 보는 가슴 위 클로즈업]
+Pose: 50mm lens at her chin height, close to her, a close-up from the top of her head to just above her chest. Her body turns about thirty degrees to the window, her head tilts gently toward the glass and her eyes rest on the bare winter branches outside, away from the lens. Both arms hang straight down at her sides and both hands are completely out of frame so no hand, no finger and no wrist is anywhere in the picture. Soft relaxed lips, serene expression, a few loose wisps across her cheek.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 4</em>서가 사이를 걸어오는 로우앵글 히어로</p>
+              <p class="m">컷 4</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-4">포즈 4 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-4">[POSE 4 - 서가 사이를 걸어오는 로우앵글 히어로]
+Pose: 24mm lens at her knee height near the floor tilting up at her, full body from the top of her head down to the floor under both boots, the terrazzo filling the bottom of the frame. She walks toward the lens between the two rows of shelves in mid-stride, the front foot planted and the back leg trailing, the front hem of the coat swinging backwards away from her body. Her right hand holds the front lapel near her chest, her left hand hangs relaxed and open beside her hip, not in any pocket. Lips slightly parted in a warm smile, chin lifted, eyes into the lens. Both black suede boots separate, level and parallel to the floor with the block heels clearly visible, no pointed toe, no lifted heel, no bare feet.</pre></div>
+        </div>
+
+        <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 공간·같은 옷은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>코트 앞여밈이 닫혀 터틀넥 가슴 라인이 사라지지 않았는지</b>, 울-알파카 원단에 없는 주름·엠보싱이 생기지 않았는지, 머플러 술이 사라지지 않았는지, 타이트 컷에서 <b>얼굴이 커 보이며 광각으로 왜곡되지 않았는지</b>, 로우앵글에서 <b>두 부츠가 바닥에 수평으로 닿아 있는지</b> 확대해 확인합니다.</p>
       </section>
 
       <section class="block">
@@ -940,19 +979,16 @@ CUT2 테이블에 두 손바닥을 얹은 허리 위 타이트 푸시인 (3초) 
     btn.addEventListener('click', function () {
       var id = btn.getAttribute('data-copy');
       var text;
-      if (id === 'video-all') {
+      if (id === 'prompt-poses-all') {
+        text = [1, 2, 3, 4].map(function (n) {
+          var el = document.getElementById('prompt-pose-' + n);
+          return el ? (el.textContent || '').trim() : '';
+        }).join('\n\n');
+      } else if (id === 'video-all') {
         text = [1, 2, 3, 4].map(function (n) {
           var el = document.getElementById('video-' + n);
           return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
         }).join('\n\n' + '─'.repeat(40) + '\n\n');
-      } else if (/^prompt-pose-[1-4]$/.test(id)) {
-        var n = id.slice(-1);
-        var el = document.getElementById('prompt-poses');
-        if (!el) return;
-        var raw = (el.innerText || el.textContent || '').trim();
-        var m = raw.match(new RegExp('(\\[POSE\\s*' + n + '\\b[\\s\\S]*?)(?=\\n\\s*\\[POSE|$)'));
-        if (!m) return;
-        text = m[1].trim();
       } else {
         var el = document.getElementById(id);
         if (!el) return;

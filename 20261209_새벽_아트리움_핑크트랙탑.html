@@ -182,7 +182,6 @@
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
     font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
   }
-  .pose-actions{display:flex; flex-wrap:wrap; gap:6px; padding:12px 18px 0; border-top:1px dashed var(--line)}
 
   /* 영상 프롬프트 4종 */
   .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
@@ -606,26 +605,66 @@
         </div>
         <div class="prompt-box">
           <pre id="prompt-base">Vertical 9:16 candid iPhone behind-the-scenes photo, standing full-body shot on a 24mm lens held at waist height, horizon level, no downward tilt. A 20-year-old Korean woman with a small delicate V-line face, a petite head on an eight-head-tall slender frame, long slim legs, bright almond eyes with clear double eyelids, a small straight nose and soft pink lips, long dark layered wavy hair worn loose with no hat and no accessories, smiles softly into the lens in a bright airy atrium walkway of a modern cultural complex. She stands in a relaxed three-quarter turn with her hip lightly resting against the tall glass balustrade, her left hand resting on the flat top edge of the balustrade beside her hip with four fingers over the edge and the thumb visible, and her right hand lightly gathering a few strands of hair that fall in front of her shoulder at chest height, the fingers clearly separated and fully visible. Behind her is a bright pale terrazzo floor, white ceiling lights giving a clean bright exposure, white columns and a softly blurred empty corridor, no signage and no text anywhere. She wears a plain soft rose-pink zip-up track jacket with thin deep-maroon piping at the collar and cuffs, unzipped and hanging open so a fitted light-grey cropped raglan tee hugs a full bust and a narrow bare midriff, high-waist wide-leg beige cargo trousers with flat side pockets falling in a clean straight line, the hem of each leg resting on the top of the shoe with no sock showing and both whole sneakers visible, and pale-pink and cream suede-and-mesh low-top trainers with rounded toes, plain flat laces and no tongue label, outer sides completely blank and unmarked, plain cream rubber soles, no logo, no stripes, no letters. Both hands and both sneakers stay fully inside the frame, her long legs clearly visible from hip to floor, hips level, both sneakers standing flat on the floor with heels down and clearly apart with correct proportions. Real skin texture with visible micro-pores, fine baby hairs and a natural slight shine on the nose, subsurface scattering, no wax or plastic smoothing, no amber or yellow cast, light film grain, single standalone frame, no collage or grid, photorealistic.</pre>
-          <div class="pose-actions">
-            <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-1">1번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-2">2번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-3">3번 포즈</button>
-            <button class="btn ghost" type="button" data-copy="prompt-pose-4">4번 포즈</button>
-          </div>
-          <pre id="prompt-poses">[POSE 1 - 난간에 기댄 3/4 비하인드]
-Pose: she stands in a relaxed three-quarter turn with her hip lightly against the tall glass balustrade, her left hand on the flat top edge of the balustrade with four fingers over the edge and the thumb visible, her right hand gathering a few strands of hair at chest height with the fingers clearly separated. Full body from head to sneaker soles, camera at waist height, 24mm, horizon level, no downward tilt, plain rose-pink track jacket open so the grey crop tee and the high beige waistband stay visible.
-
-[POSE 2 - 걸어 나오며 어깨 너머]
-Pose: full-body 35mm at chest height, level. Her back is to the glass balustrade and she walks away from it toward the white columns, caught mid-stride with the legs crossing, her right leg passing in front of the left, front sneaker planted flat and the back sneaker only slightly eased off the floor with the shoe kept level. Her head turns back over her right shoulder so her face reads in a clear three-quarter profile, eyes into the lens, lips closed. Her left hand holds the open hem of the track jacket at her hip; her right arm hangs relaxed slightly away from the body with the hand open and five separate fingers. Jacket open at her side so the grey tee and the beige waistband stay readable.
-
-[POSE 3 - 난간 캡에 손바닥을 얹은 디테일]
-Pose: 50mm at waist height, a vertical detail frame from just below the ribs to just below the knees, the glass balustrade and its flat metal cap running along the right side. Her upper body is turned about three-quarters toward the camera with her hip eased back against the balustrade. Her right hand is laid open and flat on the top metal cap, palm down, the four fingers extended straight and slightly separated with the thumb along the near edge; her left hand rests on the open edge of the pink jacket at her hip. The cropped grey tee, the bare midriff with the navel and the high beige waistband sit dead centre of the frame; a small chin tilt and a faint smile at the top of the frame.
-
-[POSE 4 - 걸어오는 로우앵글 히어로]
-Pose: ultra-low hero angle, camera almost on the floor at shin height and tilted up, 24mm, the white columns and ceiling lights towering above her. She walks toward the camera down the centre of the walkway, front sneaker planted flat with her weight coming onto it and the back sneaker level just easing off the floor, no pointed toe, both sneakers fully inside the frame and correctly proportioned. Her left hand holds the open front edge of the jacket at waist height, her right arm swings forward naturally with the hand open and five separate fingers. Chin lifted a fraction, a confident faint smile, lips parted slightly and the mouth clearly visible.</pre>
-          <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 옷·같은 공간은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>트랙 탑 지퍼가 올라가 크롭 티와 허리선이 가려지지 않았는지</b>, 손이 난간·재킷 밑단·머리카락 같은 물건에 실제로 닿아 있는지, 걸음 자세에서 뒷발이 발끝으로 서지 않았는지 확대해 확인합니다.</p>
         </div>
+
+        <div class="block-head" style="margin-top:18px">
+          <div>
+            <p class="label">Pose Prompts</p>
+            <h2>포즈별 4줄 복사</h2>
+            <p class="sub">기본 블록 아래에 원하는 포즈 4줄을 붙여 컷별로 복사해 쓰세요.</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-poses-all">포즈 전체 복사</button>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 1</em>난간에 기댄 3/4 비하인드</p>
+              <p class="m">컷 1</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-1">포즈 1 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-1">[POSE 1 - 난간에 기댄 3/4 비하인드]
+Pose: she stands in a relaxed three-quarter turn with her hip lightly against the tall glass balustrade, her left hand on the flat top edge of the balustrade with four fingers over the edge and the thumb visible, her right hand gathering a few strands of hair at chest height with the fingers clearly separated. Full body from head to sneaker soles, camera at waist height, 24mm, horizon level, no downward tilt, plain rose-pink track jacket open so the grey crop tee and the high beige waistband stay visible.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 2</em>걸어 나오며 어깨 너머</p>
+              <p class="m">컷 2</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-2">포즈 2 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-2">[POSE 2 - 걸어 나오며 어깨 너머]
+Pose: full-body 35mm at chest height, level. Her back is to the glass balustrade and she walks away from it toward the white columns, caught mid-stride with the legs crossing, her right leg passing in front of the left, front sneaker planted flat and the back sneaker only slightly eased off the floor with the shoe kept level. Her head turns back over her right shoulder so her face reads in a clear three-quarter profile, eyes into the lens, lips closed. Her left hand holds the open hem of the track jacket at her hip; her right arm hangs relaxed slightly away from the body with the hand open and five separate fingers. Jacket open at her side so the grey tee and the beige waistband stay readable.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 3</em>난간 캡에 손바닥을 얹은 디테일</p>
+              <p class="m">컷 3</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-3">포즈 3 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-3">[POSE 3 - 난간 캡에 손바닥을 얹은 디테일]
+Pose: 50mm at waist height, a vertical detail frame from just below the ribs to just below the knees, the glass balustrade and its flat metal cap running along the right side. Her upper body is turned about three-quarters toward the camera with her hip eased back against the balustrade. Her right hand is laid open and flat on the top metal cap, palm down, the four fingers extended straight and slightly separated with the thumb along the near edge; her left hand rests on the open edge of the pink jacket at her hip. The cropped grey tee, the bare midriff with the navel and the high beige waistband sit dead centre of the frame; a small chin tilt and a faint smile at the top of the frame.</pre></div>
+        </div>
+
+        <div class="vblock">
+          <div class="vblock-head">
+            <div>
+              <p class="t"><em>Pose 4</em>걸어오는 로우앵글 히어로</p>
+              <p class="m">컷 4</p>
+            </div>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-4">포즈 4 복사</button>
+          </div>
+          <div class="prompt-box"><pre id="prompt-pose-4">[POSE 4 - 걸어오는 로우앵글 히어로]
+Pose: ultra-low hero angle, camera almost on the floor at shin height and tilted up, 24mm, the white columns and ceiling lights towering above her. She walks toward the camera down the centre of the walkway, front sneaker planted flat with her weight coming onto it and the back sneaker level just easing off the floor, no pointed toe, both sneakers fully inside the frame and correctly proportioned. Her left hand holds the open front edge of the jacket at waist height, her right arm swings forward naturally with the hand open and five separate fingers. Chin lifted a fraction, a confident faint smile, lips parted slightly and the mouth clearly visible.</pre></div>
+        </div>
+
+        <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 옷·같은 공간은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>트랙 탑 지퍼가 올라가 크롭 티와 허리선이 가려지지 않았는지</b>, 손이 난간·재킷 밑단·머리카락 같은 물건에 실제로 닿아 있는지, 걸음 자세에서 뒷발이 발끝으로 서지 않았는지 확대해 확인합니다.</p>
       </section>
 
       <section class="block">
@@ -1000,19 +1039,16 @@ CUT1 난간에 기댄 푸시인 (3초) → CUT2 어깨 너머 걸어 나오기 (
     btn.addEventListener('click', function () {
       var id = btn.getAttribute('data-copy');
       var text;
-      if (id === 'video-all') {
+      if (id === 'prompt-poses-all') {
+        text = [1, 2, 3, 4].map(function (n) {
+          var el = document.getElementById('prompt-pose-' + n);
+          return el ? (el.textContent || '').trim() : '';
+        }).join('\n\n');
+      } else if (id === 'video-all') {
         text = [1, 2, 3, 4].map(function (n) {
           var el = document.getElementById('video-' + n);
           return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
         }).join('\n\n' + '─'.repeat(40) + '\n\n');
-      } else if (/^prompt-pose-[1-4]$/.test(id)) {
-        var n = id.slice(-1);
-        var el = document.getElementById('prompt-poses');
-        if (!el) return;
-        var raw = (el.innerText || el.textContent || '').trim();
-        var m = raw.match(new RegExp('(\\[POSE\\s*' + n + '\\b[\\s\\S]*?)(?=\\n\\s*\\[POSE|$)'));
-        if (!m) return;
-        text = m[1].trim();
       } else {
         var el = document.getElementById(id);
         if (!el) return;
