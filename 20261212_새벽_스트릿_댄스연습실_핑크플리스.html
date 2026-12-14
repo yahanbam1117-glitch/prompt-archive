@@ -182,6 +182,7 @@
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
     font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
   }
+  .pose-actions{display:flex; flex-wrap:wrap; gap:6px; padding:12px 18px 0; border-top:1px dashed var(--line)}
 
   /* 영상 프롬프트 4종 */
   .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
@@ -606,7 +607,13 @@
         </div>
         <div class="prompt-box">
           <pre id="prompt-base">Raw candid iPhone behind-the-scenes photo, vertical 9:16 portrait, of a Korean woman in her early twenties (20 years old) in a bright 24-hour dance practice studio at two in the morning. Early-20s Korean face with a clear slim V-line jaw, small chin, straight slim nose, full soft lips, large clear almond eyes, smooth young cheeks, no round cheeks, no nasolabial folds, no under-eye shadows, no freckles, no aged or tired look. A small face and petite head on an eight-head-tall slender frame, long slim legs, long neck, narrow waist, full natural bust, slim toned arms. No hat. Long dark brown hair in a soft side part falling in loose waves past her collarbone, one side tucked behind the ear, fine loose strands at the temples and nape. She wears a dusty-pink fleece zip jacket with a soft boa pile, a stand collar and a cropped body; in the first frame it is worn fully open with both sleeves properly on her arms and both cuffs at her wrists, only the front hanging open. Underneath, a white fine-ribbed cropped tank top with thin straps and a scoop neckline, close to the body, ending just above the navel so the bare midriff and a natural navel stay visible. Light indigo high-waisted wide-leg jeans in rigid cotton denim, a clean flat waistband at the natural waist, a straight wide leg falling to the top of the foot, plain tonal wash with no distressing, no rips, no whisker patterns. Plain white low-top leather sneakers with a smooth blank toe cap, a flat rubber sole, no stripe and no emblem. The set is a 24-hour dance practice studio at two in the morning: white plaster walls, a large mirror wall along the left with a long warm oak barre, a warm oak plank floor with a soft matte sheen, bright white LED ceiling panels overhead, a rolled pale pink yoga mat on the floor, a low plain wooden bench far back, and a glass door in the far wall with the night city lights of Seoul in soft bokeh. Empty and calm, no signage, no lettering, no labels anywhere. Real skin texture with visible micro-pores and fine peach fuzz, subsurface scattering in the highlights, no body oil and no wet sheen, fleece pile, knit ribs and denim twill readable, honest fabric creases, no studio flash, no glossy wax skin, no amber or cream colour cast, no grey-green cast, no 3D render look. Single standalone frame, no collage, no grid, no split screen, no logo, no brand mark, no printed tag, no readable text anywhere, no watermark, no bare feet.</pre>
-          <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+          <div class="pose-actions">
+            <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-1">1번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-2">2번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-3">3번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-4">4번 포즈</button>
+          </div>
           <pre id="prompt-poses">[POSE 1 - 바레에 기댄 3/4 전신, 자켓 착용]
 Pose: 28mm lens, camera at her waist height, three-quarter full-body framing from just above the top of her head down past her sneakers with a strip of oak floor below both feet. She stands with her hip lightly against the wooden barre in front of the mirror wall, weight on her left leg, shoulders relaxed. Her right hand rests flat on the top of the barre with the palm down and fingers relaxed; her left hand sits beside the open zip of the fleece at her waist. Her chin turns a little over her shoulder toward the lens, calm easy small closed-lip smile. Both sneakers flat on the floor and clearly separated, soles level, no pointed toe.
 
@@ -1012,6 +1019,14 @@ CUT2 바레에 두 손을 얹은 허리 위 타이트 푸시인 (3초) → CUT3 
           var el = document.getElementById('video-' + n);
           return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
         }).join('\n\n' + '─'.repeat(40) + '\n\n');
+      } else if (/^prompt-pose-[1-4]$/.test(id)) {
+        var n = id.slice(-1);
+        var el = document.getElementById('prompt-poses');
+        if (!el) return;
+        var raw = (el.innerText || el.textContent || '').trim();
+        var m = raw.match(new RegExp('(\\[POSE\\s*' + n + '\\b[\\s\\S]*?)(?=\\n\\s*\\[POSE|$)'));
+        if (!m) return;
+        text = m[1].trim();
       } else {
         var el = document.getElementById(id);
         if (!el) return;

@@ -182,6 +182,7 @@
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
     font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
   }
+  .pose-actions{display:flex; flex-wrap:wrap; gap:6px; padding:12px 18px 0; border-top:1px dashed var(--line)}
 
   /* 영상 프롬프트 4종 */
   .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
@@ -606,7 +607,13 @@
         </div>
         <div class="prompt-box">
           <pre id="prompt-base">Raw candid iPhone behind-the-scenes photo, vertical 9:16 portrait, of a Korean woman in her early twenties (20 years old) standing at the pale marble counter of a bright neighbourhood bakery on a winter morning around 9:30am. Early-20s Korean face with a clear slim V-line jaw, small chin, straight nose, full lips, large clear eyes, smooth young cheeks, no round cheeks, no nasolabial folds, no under-eye shadows, no aged or tired look. A small face and petite head on an eight-head-tall slender frame, long slim legs, long neck, narrow waist, full bust, slim arms and thighs, nothing boxy or puffy. No hat, no beanie. Dark brown hair in a soft shoulder-length wave with an off-centre side part, one side tucked behind her ear, wispy face-framing and nape strands. She wears a dusty-pink merino wool cropped blazer with a notch lapel, one visible button and a soft banded cropped hem, worn completely open with its two front edges pushed back off the body so the grey knit and the waistband stay visible; the blazer sits properly on both shoulders with both sleeves fully worn on her arms and both pink cuffs at her wrists, only the front hangs open. Underneath, a fitted medium-grey ribbed slim turtleneck knit tucked into the trousers. High-waist brown corduroy wide-leg trousers with a single deep front pleat and a clean vertical rib, the hem falling to her ankle bone without covering the shoes. Brown suede platform Mary-Jane flats with a thin strap across the instep, worn with no socks. The set is a bright modern bakery in the morning: cream plaster wall, one big window with bare winter branches outside, a low winter sun throwing a warm patch across the pale oak floor, a pale marble counter, and far behind her in soft blur woven baskets of plain bread and a matte ceramic jug in a dusty pink glaze, no signage, no menu board, no readable letters anywhere. Real skin texture with visible micro-pores and fine peach fuzz, corduroy ribs and knit ribs readable, honest fabric creases, no studio flash, no glossy wax skin, no amber or yellow AI colour cast, no teal grade, no 3D render look. Single standalone frame, no collage, no grid, no split screen, no logo, no brand mark, no printed tag, no readable text anywhere, no watermark, no bare feet.</pre>
-          <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+          <div class="pose-actions">
+            <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-1">1번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-2">2번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-3">3번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-4">4번 포즈</button>
+          </div>
           <pre id="prompt-poses">[POSE 1 - 카운터에 손바닥을 펼친 3/4 전신]
 Pose: 35mm lens, camera at her waist height, full-body framing with her head near the top of the frame and both shoes fully inside the frame. She stands three-quarters to the lens beside the counter, leaning in a little toward the camera with her weight on both feet. Both of her palms rest flat on the marble counter top, arms softly bent, both hands fully inside the frame with five flat fingers each, fingers together and relaxed, not curled under, not gripping. Chin slightly lifted, eyes into the lens, calm faint closed-mouth look. Both feet on the floor, slightly apart, both shoes fully exposed, soles flat on the floor, no overlapping sole, no pointed toe.
 
@@ -1008,6 +1015,14 @@ CUT2 상판에 손을 얹은 허리 위 타이트 푸시인 (3초) → CUT3 목�
           var el = document.getElementById('video-' + n);
           return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
         }).join('\n\n' + '─'.repeat(40) + '\n\n');
+      } else if (/^prompt-pose-[1-4]$/.test(id)) {
+        var n = id.slice(-1);
+        var el = document.getElementById('prompt-poses');
+        if (!el) return;
+        var raw = (el.innerText || el.textContent || '').trim();
+        var m = raw.match(new RegExp('(\\[POSE\\s*' + n + '\\b[\\s\\S]*?)(?=\\n\\s*\\[POSE|$)'));
+        if (!m) return;
+        text = m[1].trim();
       } else {
         var el = document.getElementById(id);
         if (!el) return;

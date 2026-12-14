@@ -182,6 +182,7 @@
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
     font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
   }
+  .pose-actions{display:flex; flex-wrap:wrap; gap:6px; padding:12px 18px 0; border-top:1px dashed var(--line)}
 
   /* 영상 프롬프트 4종 */
   .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
@@ -570,7 +571,13 @@
         </div>
         <div class="prompt-box">
           <pre id="prompt-base">Raw candid iPhone behind-the-scenes photo, vertical 9:16 portrait, single standalone frame, no collage, no grid, no split screen, of a 20-21 year old Korean woman in a brightly lit backstage corridor of a Korean TV music show at 2 a.m. Clean slim V-line face, K-pop visual-center tier clear defined features, small head with an eight-head ratio and long legs, long neck, narrow waist, full natural bust, slender arms and legs. Hair pulled up tightly from the face into a high ponytail at the crown with soft wispy strands at the temples and nape, no hat, no hair accessory. She wears a plain black synthetic-leather cropped biker jacket ending above the waist, notched lapels folded open, one clean silver zipper at the front worn fully open with both sleeves still on her arms, matte leather with no studs, no print, no embossed pattern, no logo; under it a mild dusty pink ribbed cropped long-sleeve top with a soft round neckline that fully covers her chest, slim fit, ending just above the navel; a black cargo midi skirt with a wide flat elastic waistband sitting high at the natural waist, flat side flap pockets, a straight fall to mid-calf; black leather chunky square-toe ankle boots with stacked block heels, both boots separate and resting flat on the floor, no bare feet. The space: a plain white-painted plaster wall, a polished grey concrete floor, black road cases with silver aluminum edges, a rolling garment rack of dark clothes, coiled cables on the floor, cool white fluorescent tubes overhead plus a soft pink neon strip washing the wall, direct frontal flash on the subject, no logo, no readable text, no signage. Real skin texture with visible micro-pores and subsurface scattering, no amber or yellow AI cast, no plastic or wax skin smoothing, subtle film grain, slight handheld motion blur, no 3D render look.</pre>
-          <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+          <div class="pose-actions">
+            <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-1">1번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-2">2번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-3">3번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-4">4번 포즈</button>
+          </div>
           <pre id="prompt-poses">[POSE 1 - 장비 케이스에 걸터앉은 3/4 전신, 자켓 열고 착용]
 Pose: 28mm lens at her waist height, three-quarter full-body framing from the top of her head down to the soles of both boots with a strip of concrete below them. She sits at a slight angle on a black wheeled flight case, her torso turned about thirty degrees toward the camera, her left leg extended forward with the boot heel flat on the floor, her right knee bent with that boot flat on the floor, her right palm lying flat and open on the smooth lid of the case beside her hip, her left hand resting loosely on her left thigh with relaxed fingers. Chin level, eyes straight into the lens, a faint closed-mouth smile. Both boots separate and flat on the floor.
 
@@ -938,6 +945,14 @@ CUT2 귀 뒤로 머리카락을 넘기는 허리 위 타이트 푸시인 (3초) 
           var el = document.getElementById('video-' + n);
           return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
         }).join('\n\n' + '─'.repeat(40) + '\n\n');
+      } else if (/^prompt-pose-[1-4]$/.test(id)) {
+        var n = id.slice(-1);
+        var el = document.getElementById('prompt-poses');
+        if (!el) return;
+        var raw = (el.innerText || el.textContent || '').trim();
+        var m = raw.match(new RegExp('(\\[POSE\\s*' + n + '\\b[\\s\\S]*?)(?=\\n\\s*\\[POSE|$)'));
+        if (!m) return;
+        text = m[1].trim();
       } else {
         var el = document.getElementById(id);
         if (!el) return;

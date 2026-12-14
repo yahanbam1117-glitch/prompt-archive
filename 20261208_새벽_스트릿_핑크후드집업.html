@@ -182,6 +182,7 @@
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
     font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
   }
+  .pose-actions{display:flex; flex-wrap:wrap; gap:6px; padding:12px 18px 0; border-top:1px dashed var(--line)}
 
   /* 영상 프롬프트 4종 */
   .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
@@ -617,7 +618,13 @@ Setting: an empty underground pedestrian corridor at 2 a.m., brightly lit and cl
 Light: bright white fluorescent ceiling light filling the corridor evenly, plus a soft direct on-camera flash fill. Clean neutral grade with a faint cool cast, no amber or yellow cast, no wax or plastic smoothing: real skin with micro-pores, subsurface scattering, visible cotton fleece loops and ribbed knit, fine film grain, subtle handheld motion blur in the background only.
 
 single standalone frame, no collage, no grid, no split screen, no text, no letters, no numbers, no logo, no emblem, no watermark.</pre>
-          <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+          <div class="pose-actions">
+            <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-1">1번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-2">2번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-3">3번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-4">4번 포즈</button>
+          </div>
           <pre id="prompt-poses">[POSE 1 - 타일 벽에 기댄 스탠딩]
 Pose: she stands with her shoulder lightly against the white tiled wall, turned about 25 degrees from the camera, weight on her back leg, chin lifted, looking straight into the lens. Her near palm rests flat on the tiled wall at shoulder height with all five fingers separated; her other hand holds the cream tote strap at her thigh with four fingers curled around the webbing and the thumb visible. Full body from head to sneaker soles, camera at chest height, 35mm, slightly off-axis, not symmetrical.
 
@@ -1013,6 +1020,14 @@ CUT4 히어로 립싱크 첫 음절 (2초) → CUT1 스탠딩 푸시인 (3초) �
           var el = document.getElementById('video-' + n);
           return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
         }).join('\n\n' + '─'.repeat(40) + '\n\n');
+      } else if (/^prompt-pose-[1-4]$/.test(id)) {
+        var n = id.slice(-1);
+        var el = document.getElementById('prompt-poses');
+        if (!el) return;
+        var raw = (el.innerText || el.textContent || '').trim();
+        var m = raw.match(new RegExp('(\\[POSE\\s*' + n + '\\b[\\s\\S]*?)(?=\\n\\s*\\[POSE|$)'));
+        if (!m) return;
+        text = m[1].trim();
       } else {
         var el = document.getElementById(id);
         if (!el) return;

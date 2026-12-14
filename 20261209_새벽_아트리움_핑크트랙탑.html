@@ -182,6 +182,7 @@
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
     font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
   }
+  .pose-actions{display:flex; flex-wrap:wrap; gap:6px; padding:12px 18px 0; border-top:1px dashed var(--line)}
 
   /* 영상 프롬프트 4종 */
   .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
@@ -605,7 +606,13 @@
         </div>
         <div class="prompt-box">
           <pre id="prompt-base">Vertical 9:16 candid iPhone behind-the-scenes photo, standing full-body shot on a 24mm lens held at waist height, horizon level, no downward tilt. A 20-year-old Korean woman with a small delicate V-line face, a petite head on an eight-head-tall slender frame, long slim legs, bright almond eyes with clear double eyelids, a small straight nose and soft pink lips, long dark layered wavy hair worn loose with no hat and no accessories, smiles softly into the lens in a bright airy atrium walkway of a modern cultural complex. She stands in a relaxed three-quarter turn with her hip lightly resting against the tall glass balustrade, her left hand resting on the flat top edge of the balustrade beside her hip with four fingers over the edge and the thumb visible, and her right hand lightly gathering a few strands of hair that fall in front of her shoulder at chest height, the fingers clearly separated and fully visible. Behind her is a bright pale terrazzo floor, white ceiling lights giving a clean bright exposure, white columns and a softly blurred empty corridor, no signage and no text anywhere. She wears a plain soft rose-pink zip-up track jacket with thin deep-maroon piping at the collar and cuffs, unzipped and hanging open so a fitted light-grey cropped raglan tee hugs a full bust and a narrow bare midriff, high-waist wide-leg beige cargo trousers with flat side pockets falling in a clean straight line, the hem of each leg resting on the top of the shoe with no sock showing and both whole sneakers visible, and pale-pink and cream suede-and-mesh low-top trainers with rounded toes, plain flat laces and no tongue label, outer sides completely blank and unmarked, plain cream rubber soles, no logo, no stripes, no letters. Both hands and both sneakers stay fully inside the frame, her long legs clearly visible from hip to floor, hips level, both sneakers standing flat on the floor with heels down and clearly apart with correct proportions. Real skin texture with visible micro-pores, fine baby hairs and a natural slight shine on the nose, subsurface scattering, no wax or plastic smoothing, no amber or yellow cast, light film grain, single standalone frame, no collage or grid, photorealistic.</pre>
-          <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+          <div class="pose-actions">
+            <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-1">1번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-2">2번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-3">3번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-4">4번 포즈</button>
+          </div>
           <pre id="prompt-poses">[POSE 1 - 난간에 기댄 3/4 비하인드]
 Pose: she stands in a relaxed three-quarter turn with her hip lightly against the tall glass balustrade, her left hand on the flat top edge of the balustrade with four fingers over the edge and the thumb visible, her right hand gathering a few strands of hair at chest height with the fingers clearly separated. Full body from head to sneaker soles, camera at waist height, 24mm, horizon level, no downward tilt, plain rose-pink track jacket open so the grey crop tee and the high beige waistband stay visible.
 
@@ -998,6 +1005,14 @@ CUT1 난간에 기댄 푸시인 (3초) → CUT2 어깨 너머 걸어 나오기 (
           var el = document.getElementById('video-' + n);
           return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
         }).join('\n\n' + '─'.repeat(40) + '\n\n');
+      } else if (/^prompt-pose-[1-4]$/.test(id)) {
+        var n = id.slice(-1);
+        var el = document.getElementById('prompt-poses');
+        if (!el) return;
+        var raw = (el.innerText || el.textContent || '').trim();
+        var m = raw.match(new RegExp('(\\[POSE\\s*' + n + '\\b[\\s\\S]*?)(?=\\n\\s*\\[POSE|$)'));
+        if (!m) return;
+        text = m[1].trim();
       } else {
         var el = document.getElementById(id);
         if (!el) return;

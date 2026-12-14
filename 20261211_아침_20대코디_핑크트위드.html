@@ -182,6 +182,7 @@
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
     font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
   }
+  .pose-actions{display:flex; flex-wrap:wrap; gap:6px; padding:12px 18px 0; border-top:1px dashed var(--line)}
 
   /* 영상 프롬프트 4종 */
   .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
@@ -606,7 +607,13 @@
         </div>
         <div class="prompt-box">
           <pre id="prompt-base">Raw candid iPhone behind-the-scenes photo, vertical 9:16 portrait, of a Korean woman in her early twenties (20 years old) standing in a bright ceramics and living-goods select-shop showroom at ten in the morning. Early-20s Korean face with a clear slim V-line jaw, small chin, straight slim nose, full soft lips, large clear almond eyes, smooth young cheeks, no round cheeks, no nasolabial folds, no under-eye shadows, no aged or tired look. A small face and petite head on an eight-head-tall slender frame, long slim legs, long neck, narrow waist, full natural bust, slim toned arms. No hat. Dark natural brown-black hair in an asymmetrical messy updo pulled entirely to one side, the gathered mass high on her left side above and behind the left ear, her right temple and right ear exposed, a soft see-through wispy fringe, long loose strands along the right cheek and jaw, fine flyaway hairs at the crown and nape. She wears a soft light-pink bouclé tweed collarless cropped jacket with pink, cream and pale grey flecks woven in, a clean round neckline with no collar and no lapels, a boxy cropped body ending at the natural waist, small plain buttons down the centre worn completely open with its two front edges pushed back off the body; the jacket sits properly on both shoulders with both sleeves fully worn on her arms and both pink cuffs at her wrists, only the front hangs open. Underneath, an ivory ribbed slim crew-neck knit with fine vertical ribbing, close to the body, tucked fully into the waistband of the trousers. Medium-grey wool flannel wide-leg trousers with a high waistband at the natural waist, soft double-pleat volume falling straight and full to the top of the foot, a clean pressed crease, no turn-ups, no belt. Ivory suede ballet flats with a soft rounded closed toe, a very low flat sole, a plain vamp with no strap, no buckle, no bow, no laces. The set is a bright ceramics and living-goods select shop showroom at ten in the morning: a cream plaster wall with fine hand-troweled texture, a tall window at the left with bare winter branches outside, a pale oak plank floor with a faint matte sheen and long soft light patches from the window, a low pale limestone display table with a plain unglazed oat-coloured ceramic vase and two stacked cream plates, and a shallow off-white oak shelf with plain matte ceramic objects far out of focus behind. Empty and calm, no signage, no price tags, no letters anywhere. Real skin texture with visible micro-pores and fine peach fuzz, subsurface scattering in the highlights, no body oil and no wet sheen, tweed flecks, knit ribs and flannel nap readable, honest fabric creases, no studio flash, no glossy wax skin, no amber or cream colour cast, no grey-green cast, no 3D render look. Single standalone frame, no collage, no grid, no split screen, no logo, no brand mark, no printed tag, no readable text anywhere, no watermark, no bare feet.</pre>
-          <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+          <div class="pose-actions">
+            <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-1">1번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-2">2번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-3">3번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-4">4번 포즈</button>
+          </div>
           <pre id="prompt-poses">[POSE 1 - 상판에 기댄 3/4 전신]
 Pose: 28mm lens, camera at her waist height, three-quarter full-body framing from just above the top of her head down past her shoes with a strip of pale oak floor below both feet. She stands with her hip lightly against the corner of the low limestone table, weight on her left leg, shoulders relaxed and slightly uneven. Her right hand rests flat on the pale stone top with the palm down and the fingers relaxed and slightly curled at the tips; her left hand holds a small plain unglazed stoneware cup at the height of her waist, fingers wrapped around it, exactly one thumb and four fingers, short unpainted nails. Chin slightly lowered, eyes into the lens, calm easy small closed-lip smile. Both feet flat on the floor, both ivory flats planted side by side, soles level, no pointed toe.
 
@@ -1009,6 +1016,14 @@ CUT2 상판에 두 손을 얹은 허리 위 타이트 푸시인 (3초) → CUT3 
           var el = document.getElementById('video-' + n);
           return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
         }).join('\n\n' + '─'.repeat(40) + '\n\n');
+      } else if (/^prompt-pose-[1-4]$/.test(id)) {
+        var n = id.slice(-1);
+        var el = document.getElementById('prompt-poses');
+        if (!el) return;
+        var raw = (el.innerText || el.textContent || '').trim();
+        var m = raw.match(new RegExp('(\\[POSE\\s*' + n + '\\b[\\s\\S]*?)(?=\\n\\s*\\[POSE|$)'));
+        if (!m) return;
+        text = m[1].trim();
       } else {
         var el = document.getElementById(id);
         if (!el) return;

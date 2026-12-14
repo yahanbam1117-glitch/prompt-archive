@@ -182,6 +182,7 @@
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
     font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
   }
+  .pose-actions{display:flex; flex-wrap:wrap; gap:6px; padding:12px 18px 0; border-top:1px dashed var(--line)}
 
   /* 영상 프롬프트 4종 */
   .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
@@ -571,7 +572,13 @@
         </div>
         <div class="prompt-box">
           <pre id="prompt-base">Raw candid iPhone behind-the-scenes photo, vertical 9:16 portrait, single standalone frame, no collage, no grid, no split screen, of a 20-21 year old Korean woman in a bright botanical lounge with floor-to-ceiling windows at ten in the morning. Clean slim V-line face, K-pop visual-center tier clear defined features, small head with an eight-head ratio and long legs, long neck, narrow waist, full natural bust, slender arms and legs. Side-parted natural long soft dark waves falling over her right shoulder and behind her left, no hat, no bangs, fine flyaway strands at the temples and nape. She wears a blush-pink fine merino knit crewneck cardigan, slim and fitted through the body, worn fully open at the front with both sleeves on, small muted burgundy flower embroidery in fine flat stitches only on the front panels and cuffs, smooth fine knit with no print, no text, no logo; under it an ivory ribbed slim boat-neck knit top that covers her chest completely up to the collarbone; a matching ash-pink fine-knit maxi pencil skirt that hugs the hip and falls as one single straight narrow column to her ankle with one short front slit, not wide-leg trousers, no pant legs, no inseam, no pleats; burgundy suede slingback heels with slim ankle straps, both shoes clearly separate with heels visible and resting flat on the floor, no bare feet. The space: floor-to-ceiling windows with pale sheer curtains, soft winter morning sunlight, cream plaster wall, warm terrazzo floor, large olive and monstera plants in rough stone planters, a dusty pink linen cushion on a low pale-oak bench, a small white ceramic mug on the bench, no signage, no readable text. Apparent age 20-21, no freckles, no age spots, no mature facial structure, no amber or yellow AI cast, no plastic or wax skin smoothing, real micro-pores, subsurface scattering, subtle film grain, slight handheld motion blur, bright airy exposure with highlights at eighty-five percent, neutral 5400K white balance, the pink is dusty rose not neon, no pink tint on her skin, no 3D render look.</pre>
-          <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+          <div class="pose-actions">
+            <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-1">1번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-2">2번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-3">3번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-4">4번 포즈</button>
+          </div>
           <pre id="prompt-poses">[POSE 1 - 벤치 앞전에 앉은 3/4 전신, 카디건 열고 착용]
 Pose: 28mm lens at her waist height, three-quarter full-body framing from the top of her head to the tips of both shoes with a little terrazzo floor visible below the feet. She sits on the very front edge of the low pale-oak bench, torso upright, body angled about thirty degrees to the camera, knees together and angled to her right. Her right palm lies flat and open on the bench seat beside her right hip, all five fingers extended flat and cleanly separated with visible nails; her left hand rests lightly on her left thigh with the fingers together and clearly visible. Both shoes flat on the floor. She looks straight into the lens with a faint closed-mouth smile.
 
@@ -940,6 +947,14 @@ CUT2 컵 너머로 눈을 드는 허리 위 타이트 푸시인 (3초) → CUT3 
           var el = document.getElementById('video-' + n);
           return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
         }).join('\n\n' + '─'.repeat(40) + '\n\n');
+      } else if (/^prompt-pose-[1-4]$/.test(id)) {
+        var n = id.slice(-1);
+        var el = document.getElementById('prompt-poses');
+        if (!el) return;
+        var raw = (el.innerText || el.textContent || '').trim();
+        var m = raw.match(new RegExp('(\\[POSE\\s*' + n + '\\b[\\s\\S]*?)(?=\\n\\s*\\[POSE|$)'));
+        if (!m) return;
+        text = m[1].trim();
       } else {
         var el = document.getElementById(id);
         if (!el) return;

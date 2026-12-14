@@ -182,6 +182,7 @@
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
     font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
   }
+  .pose-actions{display:flex; flex-wrap:wrap; gap:6px; padding:12px 18px 0; border-top:1px dashed var(--line)}
 
   /* 영상 프롬프트 4종 */
   .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
@@ -697,7 +698,13 @@ Setting: an old low-rise Seoul villa rooftop at seven in the morning in December
 Light: available light only. Warm low sun raking in from behind the parapet, rims her hair and jaw; a cool open-sky fill from the front lifts the shadow side; faint lens haze, no flash, no studio light.
 
 Real photography only: natural skin texture with real micro-pores, fine peach fuzz, subtle 35mm film grain, slight handheld softness, realistic iPhone exposure, no 3D render gloss, no CGI, no beauty-filter skin, no brand logo, no text, no watermark.</pre>
-          <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+          <div class="pose-actions">
+            <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-1">1번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-2">2번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-3">3번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-4">4번 포즈</button>
+          </div>
           <pre id="prompt-poses">[POSE 1 — 옥상 스탠딩, 정면 응시]
 Pose: she stands in the middle of the rooftop with both boots planted side by side, weight even, both hands pushed into the jacket pockets so only the ribbed cuffs show, chin level, lips closed, calm unsmiling gaze straight into the lens; the fully open quilted blouson hangs away from her body so the burgundy turtleneck, her chest line and the high beige waistband read in one frame; full body from head to boot soles, camera at chest height, 28mm, two degrees of handheld tilt, headroom and floor space left above and below her.
 
@@ -1087,6 +1094,14 @@ CUT4 히어로 립싱크 첫 음절 (2초) → CUT1 스탠딩 푸시인 (3초) �
           var el = document.getElementById('video-' + n);
           return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
         }).join('\n\n' + '─'.repeat(40) + '\n\n');
+      } else if (/^prompt-pose-[1-4]$/.test(id)) {
+        var n = id.slice(-1);
+        var el = document.getElementById('prompt-poses');
+        if (!el) return;
+        var raw = (el.innerText || el.textContent || '').trim();
+        var m = raw.match(new RegExp('(\\[POSE\\s*' + n + '\\b[\\s\\S]*?)(?=\\n\\s*\\[POSE|$)'));
+        if (!m) return;
+        text = m[1].trim();
       } else {
         var el = document.getElementById(id);
         if (!el) return;

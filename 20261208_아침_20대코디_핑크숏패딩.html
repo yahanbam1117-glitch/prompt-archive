@@ -182,6 +182,7 @@
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
     font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
   }
+  .pose-actions{display:flex; flex-wrap:wrap; gap:6px; padding:12px 18px 0; border-top:1px dashed var(--line)}
 
   /* 영상 프롬프트 4종 */
   .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
@@ -611,7 +612,13 @@ Outfit worn open so the body line stays visible: a glossy cropped short puffer j
 Setting: a quiet neighborhood book cafe at 8:30 on a winter morning. Tall oak bookshelves, cream plaster walls, a pale oak floor with soft light patches, a white marble side table with two stacked books, a tall window on the left showing bare winter branches. Book spines are plain, unlabelled and softly out of focus, no readable lettering or titles anywhere in the frame.
 
 Light: bright airy morning, warm low winter light raking across the shelves, bright exposure about half a stop above neutral, neutral white balance around 5200K, clean cool-neutral skin tone, no yellow or amber cast, no blown-out highlights, the pink jacket does not tint her skin. 35mm equivalent lens, natural handheld framing, flexible f-stop, fine film grain. Photorealistic, not 3D render, not CG, no collage, no grid, no text, no letters, no numbers, no logo, no emblem, no watermark.</pre>
-          <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+          <div class="pose-actions">
+            <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-1">1번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-2">2번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-3">3번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-4">4번 포즈</button>
+          </div>
           <pre id="prompt-poses">[POSE 1 - 책장에 기댄 스탠딩]
 Pose: she stands with her hip near the shelf, weight on the left leg, feet a comfortable step apart, both brown chelsea boots planted flat on the pale oak floor and fully inside the frame with clear space between them, the right boot slightly ahead. Her right hand rests low beside her hip on the flat edge of a shelf, palm relaxed with fingers lightly curled over the edge; her left hand holds the plain cream canvas tote strap at her thigh between thumb and fingers. Calm faint smile, eyes slightly off camera. Full body from head to boot soles, 35mm, camera at chest height, slightly low angle.
 
@@ -1007,6 +1014,14 @@ CUT4 히어로 립싱크 첫 음절 (2초) → CUT1 스탠딩 푸시인 (3초) �
           var el = document.getElementById('video-' + n);
           return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
         }).join('\n\n' + '─'.repeat(40) + '\n\n');
+      } else if (/^prompt-pose-[1-4]$/.test(id)) {
+        var n = id.slice(-1);
+        var el = document.getElementById('prompt-poses');
+        if (!el) return;
+        var raw = (el.innerText || el.textContent || '').trim();
+        var m = raw.match(new RegExp('(\\[POSE\\s*' + n + '\\b[\\s\\S]*?)(?=\\n\\s*\\[POSE|$)'));
+        if (!m) return;
+        text = m[1].trim();
       } else {
         var el = document.getElementById(id);
         if (!el) return;

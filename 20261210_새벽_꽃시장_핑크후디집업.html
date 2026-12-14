@@ -182,6 +182,7 @@
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
     font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
   }
+  .pose-actions{display:flex; flex-wrap:wrap; gap:6px; padding:12px 18px 0; border-top:1px dashed var(--line)}
 
   /* 영상 프롬프트 4종 */
   .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
@@ -605,7 +606,13 @@
         </div>
         <div class="prompt-box">
           <pre id="prompt-base">Vertical 9:16 candid iPhone behind-the-scenes photo, standing full-body shot on a 28mm lens held at waist height, horizon level, no downward tilt. A 20-year-old Korean woman with a small delicate V-line face, a small chin, a petite head on an eight-head-tall slender frame, long slim legs, bright almond eyes with clear double eyelids, a small straight nose and soft pink lips, her dark brown hair tied in a loose half-up bun on the crown with the forehead fully exposed and no bangs, wispy strands falling at her temples and nape, stands in a flower wholesale market at two in the morning. She rests her hip lightly against the edge of a stainless steel work table and lays both palms flat on the table top beside her, five fingers spread wide with a gap between every finger and the thumbs turned slightly inward. Behind her, white fluorescent tubes run in long rows across the ceiling, gray plastic buckets are packed with pink tulips and pink roses, gray and blue plastic crates and plain brown cardboard cartons stand on the floor, blank white paper tags hang with no writing, and the wet concrete floor throws long reflections of the lights, no signage and no lettering anywhere. She wears a plain pink cotton fleece zip-up hoodie with no stripe and no star graphic, worn completely open with its two front edges pushed back off the body, a fitted black ribbed racer-back cropped tank top ending just above the navel, black high-waist wide-leg cotton twill cargo trousers with side cargo pockets and the waistband sitting at the natural waist, and black canvas high-top sneakers with white flat laces, plain blank ankle patches and cream rubber soles, no logo, no star, no letters. Both hands and both sneakers stay fully inside the frame, her long legs clearly visible from hip to floor, hips level, both sneakers standing flat on the floor with heels down and clearly apart with correct proportions. Real skin texture with visible micro-pores, fine baby hairs and a natural slight shine on the nose, subsurface scattering, no wax or plastic smoothing, no amber or teal cast, cool white fluorescent light, light film grain, single standalone frame, no collage or grid, photorealistic.</pre>
-          <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+          <div class="pose-actions">
+            <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-1">1번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-2">2번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-3">3번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-4">4번 포즈</button>
+          </div>
           <pre id="prompt-poses">[POSE 1 - 작업대에 손바닥을 펼친 3/4 전신]
 Pose: she stands three-quarters to the camera with her hip lightly against the edge of the stainless steel work table, both palms laid flat on the table top beside her, five fingers spread wide with a gap between every finger, thumbs turned slightly inward. Full body from head to sneaker soles, camera at waist height, 28mm, horizon level, no downward tilt, plain pink hoodie open so the black ribbed crop tank, the navel and the high black waistband stay visible.
 
@@ -1005,6 +1012,14 @@ CUT2 튤립 정리 타이트 푸시인 (3초) → CUT3 얼굴 옆 꽃다발 클�
           var el = document.getElementById('video-' + n);
           return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
         }).join('\n\n' + '─'.repeat(40) + '\n\n');
+      } else if (/^prompt-pose-[1-4]$/.test(id)) {
+        var n = id.slice(-1);
+        var el = document.getElementById('prompt-poses');
+        if (!el) return;
+        var raw = (el.innerText || el.textContent || '').trim();
+        var m = raw.match(new RegExp('(\\[POSE\\s*' + n + '\\b[\\s\\S]*?)(?=\\n\\s*\\[POSE|$)'));
+        if (!m) return;
+        text = m[1].trim();
       } else {
         var el = document.getElementById(id);
         if (!el) return;

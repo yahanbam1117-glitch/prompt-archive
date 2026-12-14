@@ -182,6 +182,7 @@
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
     font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
   }
+  .pose-actions{display:flex; flex-wrap:wrap; gap:6px; padding:12px 18px 0; border-top:1px dashed var(--line)}
 
   /* 영상 프롬프트 4종 */
   .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
@@ -671,7 +672,13 @@ Setting: an empty neighborhood indoor basketball court at 4am, polished wooden f
 Light: single warm sodium ceiling lamp from above, cold blue window bounce at the far end, floor reflections, gentle falloff into the dark, muted film tones.
 
 Real photography only: available light, slight overexposure near the ceiling lamp, fine film grain, natural skin texture with visible pores, no studio strobe, no softbox glow, no plastic skin, no 3D render, no CG, no airbrushing, no text, no watermark.</pre>
-          <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+          <div class="pose-actions">
+            <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-1">1번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-2">2번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-3">3번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-4">4번 포즈</button>
+          </div>
           <pre id="prompt-poses">[POSE 1 — 코트를 걸어오기, 정면 응시]
 Pose: she walks across the court toward the camera mid-stride, hoodie open and swinging, body turned three-quarters, chin level, cool unaffected gaze straight into the lens, both hands pushed deep into the front patch pockets of the hoodie so no fingers are visible, only the wrists and the edge of the ribbed cuffs; full body from head to sneakers in frame, both sneakers clearly visible, camera at chest height, 26mm.
 
@@ -1048,6 +1055,14 @@ Do not reduce, flatten, compress, or reshape the original body during movement.<
           var el = document.getElementById('video-' + n);
           return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
         }).join('\n\n' + '─'.repeat(40) + '\n\n');
+      } else if (/^prompt-pose-[1-4]$/.test(id)) {
+        var n = id.slice(-1);
+        var el = document.getElementById('prompt-poses');
+        if (!el) return;
+        var raw = (el.innerText || el.textContent || '').trim();
+        var m = raw.match(new RegExp('(\\[POSE\\s*' + n + '\\b[\\s\\S]*?)(?=\\n\\s*\\[POSE|$)'));
+        if (!m) return;
+        text = m[1].trim();
       } else {
         var el = document.getElementById(id);
         if (!el) return;

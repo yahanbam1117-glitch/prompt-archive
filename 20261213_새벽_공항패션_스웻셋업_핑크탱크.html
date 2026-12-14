@@ -182,6 +182,7 @@
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
     font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
   }
+  .pose-actions{display:flex; flex-wrap:wrap; gap:6px; padding:12px 18px 0; border-top:1px dashed var(--line)}
 
   /* 영상 프롬프트 4종 */
   .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
@@ -569,7 +570,13 @@
         </div>
         <div class="prompt-box">
           <pre id="prompt-base">Raw candid iPhone photo, vertical 9:16 portrait, of a Korean woman in her early twenties (20 years old) in a pre-dawn departure hall at Incheon airport Terminal 2. Early-20s Korean face with a clear slim V-line jaw, small chin, straight slim nose, full soft lips, large clear almond eyes, smooth young cheeks, no round cheeks, no nasolabial folds, no under-eye shadows, no freckles, no age spots, no aged or tired look. A small face and petite head on an eight-head-tall slender frame, long slim legs, long neck, narrow waist, full natural bust, slim arms. No hat. Dark brown collarbone-length layered bob with soft C-curl ends, see-through wispy bangs and fine loose strands at the temples and nape. She wears a black cropped two-way zip sweat hoodie with sparse crystal micro-studding, worn open with both sleeves properly on and both cuffs at her wrists; underneath, a dusty pink fine-ribbed cropped tank whose neckline sits high and modest so the fabric fully covers her chest with no cleavage; black wide-leg sweat pants with a smooth plain elastic drawstring waistband sitting high at the natural waist and long wide legs; a small black studded leather duffel bag on a thin strap hanging crossbody at her left hip; white leather low-top sneakers with thin flat white rubber soles and white laces. The set is the departure hall of Incheon Terminal 2: white and silver glass curtain wall, pale blue dawn sky and distant runway lights beyond the glass, polished beige marble floor with soft reflections, no signage and no lettering anywhere. Bright pre-dawn interior light mixed with cool dawn daylight, 5400K neutral grade, exposure lifted slightly. Real skin texture with visible micro-pores, subsurface scattering in the highlights, no body oil, no wet sheen, fine rib texture of the tank and soft nubby texture of the sweat fabric readable, honest fabric creases, no studio flash, no glossy wax skin, no amber or yellow cast, no 3D render look. Single standalone frame, no collage, no grid, no split screen, no logo, no brand mark, no readable text, no watermark, no bare feet.</pre>
-          <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+          <div class="pose-actions">
+            <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-1">1번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-2">2번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-3">3번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-4">4번 포즈</button>
+          </div>
           <pre id="prompt-poses">[POSE 1 - 캐리어 옆 3/4 전신, 집업 열고 착용]
 Pose: 28mm lens at her waist height, three-quarter full-body framing from just above the top of her head down past both sneakers with a strip of marble below them. She stands beside the black hard-shell suitcase, weight on her left leg, her right hand resting on the top of the extended handle, her left hand on the thin crossbody strap at her hip. Chin level, eyes straight into the lens, a faint closed-mouth smile. Both sneakers flat on the floor and clearly separated.
 
@@ -938,6 +945,14 @@ CUT2 창틀에 두 손을 얹은 허리 위 타이트 푸시인 (3초) → CUT3 
           var el = document.getElementById('video-' + n);
           return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
         }).join('\n\n' + '─'.repeat(40) + '\n\n');
+      } else if (/^prompt-pose-[1-4]$/.test(id)) {
+        var n = id.slice(-1);
+        var el = document.getElementById('prompt-poses');
+        if (!el) return;
+        var raw = (el.innerText || el.textContent || '').trim();
+        var m = raw.match(new RegExp('(\\[POSE\\s*' + n + '\\b[\\s\\S]*?)(?=\\n\\s*\\[POSE|$)'));
+        if (!m) return;
+        text = m[1].trim();
       } else {
         var el = document.getElementById(id);
         if (!el) return;

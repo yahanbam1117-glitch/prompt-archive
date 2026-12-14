@@ -182,6 +182,7 @@
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
     font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
   }
+  .pose-actions{display:flex; flex-wrap:wrap; gap:6px; padding:12px 18px 0; border-top:1px dashed var(--line)}
 
   /* 영상 프롬프트 4종 */
   .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
@@ -697,7 +698,13 @@ Setting: an empty underground parking garage at 5am, bare concrete pillars with 
 Light: cool fluorescent ambient from above with a gentle direct frontal flash filling her face, shadow separation on the pillars, faint bloom around the tubes, damp floor reflections.
 
 Real photography only: natural skin texture with real micro-pores, subtle 35mm film grain, slight handheld softness, realistic iPhone exposure, no 3D render gloss, no CGI, no beauty-filter skin, no brand logo, no text, no watermark.</pre>
-          <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+          <div class="pose-actions">
+            <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-1">1번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-2">2번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-3">3번 포즈</button>
+            <button class="btn ghost" type="button" data-copy="prompt-pose-4">4번 포즈</button>
+          </div>
           <pre id="prompt-poses">[POSE 1 — 주차장을 걸어오기, 정면 응시]
 Pose: she walks toward the camera along the yellow lane line mid-stride, the open varsity jacket slipped off both shoulders and swinging from her arms, body turned slightly three-quarters, chin lowered a touch, calm unsmiling gaze straight into the lens, both hands pushed into her parachute pants pockets so only the ribbed jacket cuffs are visible; full body from head to sneakers in frame, both sneakers clearly visible, camera at chest height, 26mm.
 
@@ -1086,6 +1093,14 @@ CUT1 (걸어오기, 2초) → CUT4 히어로 립싱크 (4초) → CUT2 기둥 3/
           var el = document.getElementById('video-' + n);
           return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
         }).join('\n\n' + '─'.repeat(40) + '\n\n');
+      } else if (/^prompt-pose-[1-4]$/.test(id)) {
+        var n = id.slice(-1);
+        var el = document.getElementById('prompt-poses');
+        if (!el) return;
+        var raw = (el.innerText || el.textContent || '').trim();
+        var m = raw.match(new RegExp('(\\[POSE\\s*' + n + '\\b[\\s\\S]*?)(?=\\n\\s*\\[POSE|$)'));
+        if (!m) return;
+        text = m[1].trim();
       } else {
         var el = document.getElementById(id);
         if (!el) return;

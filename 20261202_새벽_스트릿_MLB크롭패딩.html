@@ -182,6 +182,7 @@
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
     font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
   }
+  .pose-actions{display:flex; flex-wrap:wrap; gap:6px; padding:12px 18px 0; border-top:1px dashed var(--line)}
 
   /* 영상 프롬프트 4종 */
   .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
@@ -704,9 +705,15 @@ Pose: sitting sideways on a low metal guardrail at the mouth of the alley, hip p
 [POSE 4 — 팔 뻗은 셀카]
 Pose: front-camera selfie at arm length, her right arm extended toward the lens so the puffer sleeve enters the lower right corner (phone out of frame), framed from the middle of her chest up, head tilted about 20 degrees toward her raised shoulder, playful teasing look with one eyebrow slightly raised and lips just apart, mild 24mm front-camera perspective.</pre>
         </div>
+        <div class="pose-actions">
+          <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
+          <button class="btn ghost" type="button" data-copy="prompt-pose-1">1번 포즈</button>
+          <button class="btn ghost" type="button" data-copy="prompt-pose-2">2번 포즈</button>
+          <button class="btn ghost" type="button" data-copy="prompt-pose-3">3번 포즈</button>
+          <button class="btn ghost" type="button" data-copy="prompt-pose-4">4번 포즈</button>
+        </div>
         <div class="block-head" style="margin-top:10px">
           <div><p class="sub" style="margin:0">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 신발·손이 프레임에 들어오는 컷은 발끝·손가락을 한 번 더 확인하고, 뭉개지면 그 컷만 다시 뽑는 편이 안전합니다.</p></div>
-          <button class="btn ghost" type="button" data-copy="prompt-poses">포즈 4줄 복사</button>
         </div>
       </section>
 
@@ -1095,6 +1102,14 @@ Identity preservation and body proportion consistency take priority over dramati
           var el = document.getElementById('video-' + n);
           return 'VIDEO ' + n + '\n\n' + (el ? (el.textContent || '').trim() : '');
         }).join('\n\n' + '─'.repeat(40) + '\n\n');
+      } else if (/^prompt-pose-[1-4]$/.test(id)) {
+        var n = id.slice(-1);
+        var el = document.getElementById('prompt-poses');
+        if (!el) return;
+        var raw = (el.innerText || el.textContent || '').trim();
+        var m = raw.match(new RegExp('(\\[POSE\\s*' + n + '\\b[\\s\\S]*?)(?=\\n\\s*\\[POSE|$)'));
+        if (!m) return;
+        text = m[1].trim();
       } else {
         var el = document.getElementById(id);
         if (!el) return;
