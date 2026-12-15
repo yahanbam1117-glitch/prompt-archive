@@ -4806,7 +4806,7 @@ Common: one move only, no cuts inside the clip, no speed change, no slow push-in
       <div class="chapter-no">05</div>
       <div>
         <h3>1x 실시간 · 클린 소스 — 그리고 다섯 줄 일관성 잠금</h3>
-        <p>영상에서 AI 티가 나는 가장 흔한 이유는 <strong>슬로모션</strong>입니다. 슬로모로 늘리면 프레임 사이를 모델이 상상해서 채우는데, 얼굴과 손에서 그 상상이 어긋납니다. 그래서 모든 클립은 <strong>1x 실시간</strong>으로 뽑고, 느리게 보여 주고 싶은 구간은 편집에서 <strong>0.8배로 0.2초 이내만</strong> 늘립니다. 편집 속도 조절은 프레임을 복제하므로 얼굴이 흔들리지 않습니다. 생성 단계에서는 <strong>정적 홀드</strong>도 같은 문제를 냅니다 — 한 포즈로 10초를 버티면 배경만 흐르는 “사진 영상”이 됩니다.</p>
+        <p>영상에서 AI 티가 나는 가장 흔한 이유는 <strong>슬로모션</strong>입니다. 슬로모션으로 늘리면 프레임 사이를 모델이 상상해서 채우는데, 얼굴과 손에서 그 상상이 어긋납니다. 그래서 모든 클립은 <strong>1x 실시간</strong>으로 뽑고, 느리게 보여 주고 싶은 구간은 편집에서 <strong>0.8배로 0.2초 이내만</strong> 늘립니다. 편집 속도 조절은 프레임을 복제하므로 얼굴이 흔들리지 않습니다. 생성 단계에서는 <strong>정적 홀드</strong>도 같은 문제를 냅니다 — 한 포즈로 10초를 버티면 배경만 흐르는 “사진 영상”이 됩니다.</p>
         <p><strong>클린 소스</strong>는 “소리와 글자를 빼고 받는다”는 뜻입니다. 클립에 음악·자막·로고가 이미 들어 있으면 컷을 바꿀 때마다 그것도 같이 잘려 나갑니다. 영상은 <strong>무음·무자막</strong>으로 만들고, 음악·자막·로고는 편집에서 얹습니다. 클립 프롬프트에 <code>no music, no captions, no on-screen text, no logo</code>를 넣는 이유입니다.</p>
         <p>마지막은 <strong>다섯 줄 잠금</strong>입니다. 클립마다 “이건 그대로”를 다섯 항목으로 적어 둡니다 — <strong>① 얼굴 ② 헤어 ③ 의상 ④ 소품 ⑤ 배경</strong>. 이 다섯 줄이 없으면 2번 컷에서 옷 색이 한 단계 밝아지고, 4번에서 배경 간판이 생깁니다.</p>
         <div class="table-wrap">
@@ -4847,7 +4847,7 @@ The same background: the same wall, the same table, the same chair, no new signs
         <div class="tl-head"><span>구간</span><span>화면 · 할 일</span><span>길이</span></div>
         <ul class="timeline">
           <li><span class="t">0.0–2.0s</span><span>훅 — 가장 강한 동작의 <em>중간</em>에서 시작(손이 유리에서 떨어지는 순간, 머리카락이 넘어가는 순간). 정지 프레임 + 1.05배 줌으로 0.3초 벌충</span><span class="i">2.0s</span></li>
-          <li><span class="t">2.0–5.0s</span><span>메인(1번) — 푸시인 클립의 2.5~6.0초 구간. 옷 전체와 공간이 한 번에 보이게</span><span class="i">3.0s</span></li>
+          <li><span class="t">2.0–5.0s</span><span>메인(1번) — 푸시인 클립의 2.6~5.4초 구간. 옷 전체와 공간이 한 번에 보이게</span><span class="i">3.0s</span></li>
           <li><span class="t">5.0–8.0s</span><span>비하인드(2번) — 손과 소품. 하드컷 대신 <em>손 위치가 같은 지점</em>에서 매치컷</span><span class="i">3.0s</span></li>
           <li><span class="t">8.0–11.0s</span><span>디테일(3번) — 얼굴·소재 결. 업워드 스윕 또는 스틸 + 1.05배 줌, 자막 없음</span><span class="i">3.0s</span></li>
           <li><span class="t">11.0–12.0s</span><span>엔딩 — 히어로의 마지막 프레임 1초 정지, 타이틀 한 줄만 남김</span><span class="i">1.0s</span></li>
@@ -4862,7 +4862,7 @@ The same background: the same wall, the same table, the same chair, no new signs
           </div>
           <pre id="sn-g15-edit15-kr">[15초 릴스 편집 — 12초 기본형 + 3초 루프]
 0.0~2.0s  훅: 가장 강한 동작의 중간에서 시작. 정지 프레임 + 1.05배 줌으로 0.3초 벌충. 자막 없음, 소리는 첫 박만.
-2.0~5.0s  메인(1번): 푸시인 2.5~6.0초 구간. 하드컷으로 들어오고, 컷 앞 0.2초는 1.0배 유지.
+2.0~5.0s  메인(1번): 푸시인 2.6~5.4초 구간. 하드컷으로 들어오고, 컷 앞 0.2초는 1.0배 유지.
 5.0~8.0s  비하인드(2번): 손 위치가 같은 지점에서 매치컷. 자막은 동작 설명 한 줄(선택).
 8.0~11.0s 디테일(3번): 업워드 스윕 또는 스틸 + 1.05배 줌. 첫 0.2초만 0.8배로 늘려 호흡.
 11.0~12.0s 엔딩: 히어로 마지막 프레임 1초 정지. 타이틀 한 줄은 화면 아래 12% 안쪽.
@@ -4919,7 +4919,7 @@ The same background: the same wall, the same table, the same chair, no new signs
       <div class="chapter-no">08</div>
       <div>
         <h3>조립 체크리스트 12</h3>
-        <p>순서는 <strong>컷 역할 → 타임라인 → 대사 → 무빙 → 클립 생성 → 편집 → 라벨</strong>입니다. 이 순서를 바꾸면 대개 “예쁜 클립을 먼저 뽑고 나서 이야기를 맞추는” 일이 되고, 그때는 컷을 다시 뽑아야 합니다.</p>
+        <p>순서는 <strong>컷 역할 → 타임라인 → 셔터 박자 → 무빙 → 클립 생성 → 편집 → 라벨</strong>입니다. 이 순서를 바꾸면 대개 “예쁜 클립을 먼저 뽑고 나서 이야기를 맞추는” 일이 되고, 그때는 컷을 다시 뽑아야 합니다.</p>
         <div class="quote">
           <b>①</b> 4컷 역할 배분(01장) → <b>②</b> 히어로 컷 지정 → <b>③</b> 10초 클립 타임라인(02장) → <b>④</b> 셔터 박자·실수 지점 확정(03장) → <b>⑤</b> 무빙 하나 고르기(04장) → <b>⑥</b> 5줄 잠금 + 클린 소스(05장) → <b>⑦</b> 클립 2~3개 생성 → <b>⑧</b> 12초 편집 → <b>⑨</b> 3초 루프로 15초 → <b>⑩</b> 색·안전 영역 검수(07장) → <b>⑪</b> AI 라벨 → <b>⑫</b> 업로드 후 첫 3초 재생 확인
         </div>
