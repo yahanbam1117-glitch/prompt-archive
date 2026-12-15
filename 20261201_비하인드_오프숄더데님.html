@@ -588,7 +588,7 @@ Pose: front-camera selfie, her arm extended toward the lens holding the phone ju
           <div>
             <p class="label">Meta AI · 10s Video</p>
             <h2>Meta AI 10초 영상 프롬프트 4종</h2>
-            <p class="sub">9:16 · 10초 · 한 편 = 한 장면 연속(컷 전환 없음) · 무대사 · 각 컷 이미지를 <b>첫 프레임으로 업로드</b>한 뒤 그대로 붙여넣기 · 맨 끝 <b>v5.0 §10 일관성 잠금 문구는 지우지 않습니다</b></p>
+            <p class="sub">9:16 · 10초 · <b>1x 실시간 속도 · 클린 소스(BGM·자막 없음)</b> · 한 편 = 한 장면 연속(컷 전환 없음) · <b>1~3번은 셔터 박자 비하인드 포즈 전환(대사 없음)</b> · <b>4번 히어로 컷은 무대사 리액션·카메라 무빙</b> · 슬로우 모션 없음 · 각 컷 이미지를 첫 프레임으로 업로드한 뒤 그대로 붙여넣기 · 맨 끝 일관성 잠금 문구는 지우지 않습니다</p>
           </div>
           <button class="btn" type="button" data-copy="video-all">4종 전체 복사</button>
         </div>
@@ -596,20 +596,24 @@ Pose: front-camera selfie, her arm extended toward the lens holding the phone ju
         <div class="vblock">
           <div class="vblock-head">
             <div>
-              <p class="t"><em>Video 1</em>MAIN — 벽에 기대어 카메라 발견</p>
-              <p class="m">첫 프레임 `_1.png` · 0-2초 정지 / 2-7초 반 걸음 / 7-10초 미소로 마무리</p>
+              <p class="t"><em>Video 1</em>MAIN — 벽에 기대어 셔터 박자로 포즈 3번 갈아 끼우기, 중간에 발이 미끄러져 웃음</p>
+              <p class="m">첫 프레임 <code>_1.png</code> · 0.0~1.0초 첫 프레임 그대로 / 1.0~4.2초 셔터① 벽에서 반 걸음·셔터② 어깨 너머 / 4.2~6.8초 셔터③ 머리 넘기다 발이 미끄러짐 / 6.8~10.0초 웃고 미안한 척 → 수줍은 미소로 정지</p>
             </div>
             <button class="btn ghost" type="button" data-copy="video-1">복사</button>
           </div>
-          <div class="prompt-box"><pre id="video-1">Use the uploaded image as the first frame. Vertical 9:16, 10 seconds, one continuous shot, no cuts, no text.
+          <div class="prompt-box"><pre id="video-1">Use the uploaded image as the first frame. Vertical 9:16, 10 seconds, one continuous shot, no cuts, no text, real-time 1x speed, clean source with no music and no subtitles.
 
 A small photo studio waiting room in soft indoor daylight. A young Korean woman in a slim ivory ribbed off-shoulder knit top and a high-waist dark indigo denim mini skirt stands with one shoulder resting against the pale plaster wall beside a rolling clothing rack, her weight on one leg.
 
-0-2s: she stays leaning against the wall, chin turned a few degrees toward the lens, breathing softly, a loose strand of long dark brown hair moving slightly.
-2-7s: she pushes off the wall by a half step, both arms staying open and relaxed at her sides away from her chest, her shoulders settle and her hair shifts with the small movement, her gaze stays on the lens.
-7-10s: she comes to a soft stop, weight back on one leg, a small closed-mouth smile lifts the corners of her mouth and stays.
+0.0s~1.0s: click - she holds the opening still exactly: one shoulder on the pale plaster wall, weight on the back leg, both arms open at her sides, chin level.
+1.0s~2.6s: click - she pushes off the wall with a half step, drops both shoulders and squares her hips to the lens.
+2.6s~4.2s: click - she rolls her weight onto the front leg, turns her chin a quarter to her right and looks back into the lens over the near shoulder, one eyebrow lifting.
+4.2s~5.6s: click - she lifts an open hand to sweep the hair off her face, elbow high, a laugh already starting at the corners of her mouth.
+5.6s~6.8s: the slip - her heel skids on the grey rug, her balance goes for a beat and the hair falls back across one eye; both arms lift to catch herself and her shoulders hitch up.
+6.8s~8.6s: she laughs out loud, shakes her head once, shows an open palm toward the lens as if to say one more time, then presses her lips together to swallow the laugh.
+8.6s~10.0s: click - she leans back onto the wall and holds the last beat with a shy closed-mouth smile, eyes dropping to the floor and coming back up.
 
-Keep both arms open and never crossed over the front of her chest, so the bust volume and narrow waist stay clearly visible in every frame. Stable chest-height handheld framing with only natural breathing sway, no zoom, no orbit, no torso twist, no spinning. Honest indoor daylight, realistic fabric folds, real skin texture, subtle film grain, candid iPhone behind-the-scenes look, no CG or 3D gloss, no beauty filter, no text overlay.
+Camera: one steady frame from a phone set on a small stand at chest height, 28mm look, no cut, no zoom, no orbit, no push-in, no slow motion - the rhythm comes from her, not from the lens. Keep both arms open and never crossed over the front of her chest, so the bust volume and narrow waist stay clearly visible in every frame. Stable chest-height handheld framing with only natural breathing sway, no zoom, no orbit, no torso twist, no spinning. Honest indoor daylight, realistic fabric folds, real skin texture, subtle film grain, candid iPhone behind-the-scenes look, no CG or 3D gloss, no beauty filter, no text overlay.
 
 The uploaded reference image is the definitive source for the character&#x27;s identity and appearance.
 Preserve the exact same recognizable face, original adult age appearance, facial proportions, body silhouette, original body volume, bust-to-waist relationship, and outfit fit throughout the entire video.
@@ -625,20 +629,24 @@ Identity preservation and body proportion consistency take priority over dramati
         <div class="vblock">
           <div class="vblock-head">
             <div>
-              <p class="t"><em>Video 2</em>BEHIND THE SCENES — 의자에서 머리 넘기기</p>
-              <p class="m">첫 프레임 `_2.png` · 다리 꼰 자세 유지 / 손 하나만 움직임</p>
+              <p class="t"><em>Video 2</em>BEHIND THE SCENES — 의자에 앉아 셔터마다 팔꿈치·턱·어깨 바꾸기, 의자가 밀려 깜짝</p>
+              <p class="m">첫 프레임 <code>_2.png</code> · 0.0~1.2초 그대로 / 1.2~4.4초 셔터① 팔꿈치 무릎에·셔터② 턱 어깨 너머 / 4.4~6.4초 셔터③ 머리 넘기다 의자가 밀림 / 6.4~10.0초 균형 잡고 웃으며 사과 표정</p>
             </div>
             <button class="btn ghost" type="button" data-copy="video-2">복사</button>
           </div>
-          <div class="prompt-box"><pre id="video-2">Use the uploaded image as the first frame. Vertical 9:16, 10 seconds, one continuous shot, no cuts, no text.
+          <div class="prompt-box"><pre id="video-2">Use the uploaded image as the first frame. Vertical 9:16, 10 seconds, one continuous shot, no cuts, no text, real-time 1x speed, clean source with no music and no subtitles.
 
 The same small studio waiting room. The young Korean woman in the same ivory ribbed off-shoulder knit top and dark denim mini skirt sits sideways on the white folding chair beside the clothing rack, one leg crossed over the other knee, her back lightly against the wall, resting between takes.
 
-0-2s: she sits still, one hand resting on her crossed knee, her eyes on the lens, a relaxed half-tired but warm expression.
-2-7s: her other hand rises and sweeps a loose strand of hair back behind her ear, then stays there for a moment while her chin turns a few degrees and her small closed-mouth smile grows.
-7-10s: her hand comes down to rest again on the chair beside her hip, her shoulders drop, and she holds the soft smile toward the lens.
+0.0s~1.2s: click - the exact still: sideways on the white folding chair, one leg crossed over the other knee, back lightly against the wall.
+1.2s~2.8s: click - she leans forward and plants one elbow on the raised knee, chin dropping onto the back of her hand, eyes up into the lens.
+2.8s~4.4s: click - she rolls her shoulders back, tips her chin over the far shoulder and looks at the lens from under her brow with a small smirk.
+4.4s~5.6s: click - her free hand rises and sweeps a loose strand of hair behind her ear, the elbow swinging up in a wide arc.
+5.6s~6.8s: the slip - the chair scrapes a few centimetres across the floor, her back slides off the wall and she grabs the edge of the clothing rack with a startled open mouth.
+6.8s~8.4s: she straightens up and laughs at herself, one hand flat on her chest, then tilts her head and pulls an exaggerated sorry face at the lens.
+8.4s~10.0s: click - she settles back into the crossed-leg pose and holds a warm closed-mouth smile, shoulders still shaking once with the leftover laugh.
 
-Keep the torso facing the camera with no twisting, both hands anatomically correct with five natural fingers, and the bust volume and waistline clearly visible and never hidden by an arm. Stable medium shot from mid-thigh up at seated chest height, only natural handheld sway, no zoom, no orbit, no sudden posture change. Soft window daylight plus dim ceiling light, realistic knit texture, real skin pores, subtle film grain, candid iPhone look, no CG or 3D gloss, no beauty filter, no text overlay.
+Camera: one locked frame at her eye height, 35mm look, no cut, no zoom, no orbit, no push-in, no slow motion. Keep the torso facing the camera with no twisting, both hands anatomically correct with five natural fingers, and the bust volume and waistline clearly visible and never hidden by an arm. Stable medium shot from mid-thigh up at seated chest height, only natural handheld sway, no zoom, no orbit, no sudden posture change. Soft window daylight plus dim ceiling light, realistic knit texture, real skin pores, subtle film grain, candid iPhone look, no CG or 3D gloss, no beauty filter, no text overlay.
 
 The uploaded reference image is the definitive source for the character&#x27;s identity and appearance.
 Preserve the exact same recognizable face, original adult age appearance, facial proportions, body silhouette, original body volume, bust-to-waist relationship, and outfit fit throughout the entire video.
@@ -654,20 +662,24 @@ Identity preservation and body proportion consistency take priority over dramati
         <div class="vblock">
           <div class="vblock-head">
             <div>
-              <p class="t"><em>Video 3</em>PERSONAL MOMENT — 바닥에서 올려다보기</p>
-              <p class="m">첫 프레임 `_3.png` · 움직임 최소 / 눈만 천천히 렌즈로</p>
+              <p class="t"><em>Video 3</em>PERSONAL MOMENT — 바닥에 앉아 고개·시선·입술만으로 셔터마다 표정 바꾸기</p>
+              <p class="m">첫 프레임 <code>_3.png</code> · 0.0~1.2초 그대로 / 1.2~4.0초 눈이 렌즈로·고개 기울임 / 4.0~6.0초 시선을 떼며 입술을 깨물었다 놓음 / 6.0~10.0초 수줍은 웃음 → 미안한 눈빛으로 정지</p>
             </div>
             <button class="btn ghost" type="button" data-copy="video-3">복사</button>
           </div>
-          <div class="prompt-box"><pre id="video-3">Use the uploaded image as the first frame. Vertical 9:16, 10 seconds, one continuous shot, no cuts, no text.
+          <div class="prompt-box"><pre id="video-3">Use the uploaded image as the first frame. Vertical 9:16, 10 seconds, one continuous shot, no cuts, no text, real-time 1x speed, clean source with no music and no subtitles.
 
 The same waiting room, seen from slightly above. The young Korean woman in the same ivory off-shoulder knit top and dark denim mini skirt sits on the grey rug with her back against the plaster wall, legs folded to one side, taking a quiet break.
 
-0-2s: she rests against the wall, breathing slowly, her gaze lowered and calm.
-2-7s: her chin lifts, her eyes travel up until they find the camera above her, and the corners of her mouth soften into a faint closed-mouth smile, one loose strand of hair sliding off her shoulder.
-7-10s: she tilts her head a few degrees to one side, blinks once, and lets her gaze hold on the lens.
+0.0s~1.2s: click - the exact still: sitting on the grey rug with her back to the plaster wall, legs folded to one side, chin low.
+1.2s~2.6s: click - her chin lifts and her eyes travel up until they find the camera above her, a loose strand sliding off her shoulder.
+2.6s~4.0s: click - her head tilts eight degrees to one side, one eyebrow lifts and the corners of her mouth soften into a faint closed-mouth smile.
+4.0s~5.2s: click - she breaks the gaze to the side, bites her lower lip and lets it go, her shoulders lifting with a quiet breath.
+5.2s~6.4s: the slip - her back slides a little down the wall and she catches herself with her shoulders, chin dipping, then peeks back up at the lens with a guilty half-smile.
+6.4s~8.2s: she laughs silently, eyes narrowing, and shakes her head once with her shoulders, still not moving her arms.
+8.2s~10.0s: click - she lifts her eyes back to the lens and holds a shy, slightly apologetic look, head still tilted.
 
-Keep the movement small and quiet: no standing up, no leaning forward, no torso twist, no hand gestures. The camera stays slightly above her eye line pointing down with only tiny natural handheld drift, no zoom. Keep her chest volume, narrow waist and shoulder width unchanged in every frame. Soft daylight from the window, dim ceiling light, real skin texture with fine pores, subtle film grain, candid iPhone look, no CG or 3D gloss, no beauty filter, no text overlay.
+Camera: one locked high angle frame from above her, 50mm look, no cut, no zoom, no orbit, no push-in, no slow motion. Keep the movement small and quiet: no standing up, no leaning forward, no torso twist, no hand gestures. The camera stays slightly above her eye line pointing down with only tiny natural handheld drift, no zoom. Keep her chest volume, narrow waist and shoulder width unchanged in every frame. Soft daylight from the window, dim ceiling light, real skin texture with fine pores, subtle film grain, candid iPhone look, no CG or 3D gloss, no beauty filter, no text overlay.
 
 The uploaded reference image is the definitive source for the character&#x27;s identity and appearance.
 Preserve the exact same recognizable face, original adult age appearance, facial proportions, body silhouette, original body volume, bust-to-waist relationship, and outfit fit throughout the entire video.
@@ -683,20 +695,22 @@ Identity preservation and body proportion consistency take priority over dramati
         <div class="vblock">
           <div class="vblock-head">
             <div>
-              <p class="t"><em>Video 4</em>SPECIAL CUT — 상반신 셀카</p>
-              <p class="m">첫 프레임 `_4.png` · 셀피 고정 / 팔 길이·핸드폰 높이 변화 없음</p>
+              <p class="t"><em>Video 4</em>SPECIAL CUT — 셀카로 다가와 손하트·볼하트·삐진 표정 후 웃음 (무대사 리액션)</p>
+              <p class="m">첫 프레임 <code>_4.png</code> · 0.0~1.2초 셀피 그대로 / 1.2~3.4초 손하트 / 3.4~5.4초 볼하트·윙크 / 5.4~7.4초 입술 내밀어 삐진 표정 후 터지는 웃음 / 7.4~10.0초 다시 렌즈로 미소</p>
             </div>
             <button class="btn ghost" type="button" data-copy="video-4">복사</button>
           </div>
-          <div class="prompt-box"><pre id="video-4">Use the uploaded image as the first frame. Vertical 9:16, 10 seconds, one continuous shot, no cuts, no text.
+          <div class="prompt-box"><pre id="video-4">Use the uploaded image as the first frame. Vertical 9:16, 10 seconds, one continuous shot, no cuts, no text, real-time 1x speed, clean source with no music and no subtitles.
 
 A front-camera selfie in the same waiting room. The young Korean woman in the same ivory off-shoulder knit top holds her phone at arm length just in front of her face, slightly above eye level, framed from the middle of her chest up, her upper arm extending toward the lens.
 
-0-2s: she looks straight into the front camera, shoulders slightly raised, a relaxed break-time stillness.
-2-7s: she tilts her head about eight degrees to one side, a strand of hair slides across her cheek, her closed-mouth smile warms a little, the phone height stays constant with only tiny natural sway.
-7-10s: she blinks once and holds the gaze and the small smile, her breathing visible in her shoulders.
+0.0s~1.2s: the exact selfie still - phone held at arm length just above eye level, framed from mid-chest up, small closed-mouth smile.
+1.2s~3.4s: she lifts her free hand and snaps a finger heart right beside her cheek, chin tucking in, eyes creasing.
+3.4s~5.4s: she swaps it for a ball heart - both hands cupping the air near her jaw, then one quick wink into the lens.
+5.4s~7.4s: she pushes her lips into an exaggerated pout, brows drawn, holds it for a beat too long, then breaks and laughs, head tipping back so the frame nearly loses her chin.
+7.4s~10.0s: she brings her face back into the frame, still grinning, presses her lips together and holds a warm look straight into the lens with the phone swaying only a little in her hand.
 
-Keep this a stable selfie: no zoom, no sudden push-in, no rotating phone, no changing arm length, no head shake. Keep her real face shape and the same bust volume and narrow waist, do not flatten her chest or narrow her shoulders under the selfie perspective. Front-camera look with mild 24mm perspective, indoor daylight, real skin texture with small natural imperfections, subtle film grain, no beauty filter, no glossy skin, no CG or 3D gloss, no text overlay.
+Keep this a handheld front-camera selfie: the phone stays in her own hand at arm length, no zoom, no orbit, no cut, and the small natural sway of her wrist is welcome while her face moves. Keep both arms away from the front of her chest so the bust volume and narrow waist stay clearly visible whenever the frame widens, and keep every hand anatomically correct with five natural fingers, nails visible, no extra fingers, no melted hand against the cheek. Keep the same ivory off-shoulder neckline sitting on her shoulders and the same dark indigo denim mini inside the frame. Real skin texture with visible pores, soft-matte finish, neutral white balance, no amber cast, subtle grain, candid iPhone look, no CG or 3D gloss, no beauty filter, no text overlay.
 
 The uploaded reference image is the definitive source for the character&#x27;s identity and appearance.
 Preserve the exact same recognizable face, original adult age appearance, facial proportions, body silhouette, original body volume, bust-to-waist relationship, and outfit fit throughout the entire video.
@@ -718,11 +732,30 @@ Identity preservation and body proportion consistency take priority over dramati
           <button class="btn ghost" type="button" data-copy="video-notes">메모 복사</button>
         </div>
         <div class="prompt-box">
-          <pre id="video-notes">- 크레딧 아끼는 순서: 4번(셀카·움직임 최소) → 3번(바닥·움직임 최소) → 1번 → 2번 순으로 짧게 테스트해서 얼굴·체형 유지가 통과하는 것만 확장하는 게 안전합니다(v5.0 STEP 6).
-- Meta AI가 상체를 뭉개면 프롬프트 맨 앞에 `Keep the same bust volume and narrow waist as the first frame.` 한 줄을 추가로 붙이세요.
-- 팔 동작은 가슴 앞을 지나지 않게 설계했습니다(VIDEO 1·2). 영상에서 팔이 몸통 앞으로 오면 그 자체로 볼륨이 가려지므로, 어긋나면 `Keep both arms away from the front of her chest.`를 추가하세요.
-- 대사는 4편 모두 무대사입니다. 말할 때의 얼굴 근육 변화가 노화·인물 교체 리스크를 키우기 때문입니다. 소리는 현장 룸톤(에어컨, 먼 스태프 소리) 정도만 상정하고, 음원은 릴스 편집 단계에서 얹는 편이 안전합니다.
-- 4편 모두 컷 전환·줌·회전 없음으로 설계했습니다. Meta AI가 중간에 다른 인물을 만들어내는 주요 원인이 큰 동작과 급격한 카메라 변화라서, 이번 테스트는 &quot;얼굴·체형이 버티는가&quot;만 확인하는 용도입니다.</pre>
+          <pre id="video-notes">[릴스 구성 — 15초]
+CUT4 손하트로 다가오는 셀카 (3초) → CUT2 의자에서 의자가 밀리며 웃는 순간 (3초) → CUT1 벽에 기대다 머리를 넘기는 셔터 (3초) → CUT4 삐진 표정이 터지는 웃음 (4초) → CUT3 아래에서 올려다보는 수줍은 정지 (2초)
+첫 3초 훅은 손하트로 카메라 앞까지 다가오는 얼굴. 무대사 클립이므로 릴스에는 현장 룸톤(스탠드 소리, 먼 대화)에 가벼운 비트를 얹고, 화면 텍스트는 마지막 1.5초의 대기실 로케이션 한 줄만 남긴다.
+
+[셔터 박자]
+1~3번은 카메라를 세워 두고 촬영장 셔터 소리에 맞춰 포즈를 두세 번 갈아 끼우는 비하인드로 뽑는다. 같은 자리에서 무게중심·턱 방향·어깨만 바꿔도 컷이 바뀐 것처럼 읽히므로 카메라는 움직이지 않는다.
+슬로우 모션 지시는 넣지 않는다. 정지가 필요한 구간은 'stands still for a beat'처럼 짧게 쓰고, 표정은 웃음·깜짝·미안함으로 계속 바뀌게 둔다.
+
+[4번 — 셀카 리액션]
+4번은 셀카 구도라 카메라 앞 리액션(A)으로 간다. 손하트 → 볼하트·윙크 → 삐진 표정 → 터지는 웃음 네 동작을 10초에 나눠 넣고, 얼굴이 프레임 밖으로 나가도 다시 들어오면 그대로 쓴다.
+
+[옷 고정]
+오프숄더 니트가 팔을 올릴 때 스스로 올라가 목선이 사라지는 실패가 잦다. 'the off-shoulder neckline stays on her shoulders', 'both arms never cross the front of her chest'를 계속 넣는다. 손하트·볼하트는 가슴 앞이 아니라 턱 옆에서 만든다.
+
+[음원·자막]
+대사가 없으므로 자막은 대사용이 아니라 마지막 타이틀 한 줄만. 음원은 스튜디오 대기실 무드의 낮은 로파이 비트. 자막은 하단 1/3, 두 줄 이내. 인스타그램 AI 생성물 라벨을 함께 표기한다.
+
+[체크]
+- 셔터 구간에서 포즈가 매번 같은 각도로 돌아오지 않는지
+- 머리를 넘기는 손가락이 붙거나 얼굴에 녹아들지 않는지
+- 의자가 밀리는 순간 다리가 꼬인 채로 기형이 되지 않는지
+- 오프숄더 목선이 어깨 위에 그대로 있는지
+- 4번에서 손이 턱에 닿을 때 손가락 다섯 개가 살아 있는지
+- 웃는 구간에서 얼굴이 늙거나 다른 사람으로 바뀌지 않는지</pre>
         </div>
       </section>
 
@@ -789,7 +822,7 @@ a small photo-studio waiting room — rough white plaster wall, rolling clothing
           <li><b>포즈는 축으로 고른다</b> — 서기 / 앉기 / 바닥 / 셀카는 높이와 거리가 모두 달라서, 네 컷을 이어 붙이면 저절로 리듬이 생깁니다. 같은 높이의 포즈를 네 장 모으면 아무리 잘 나와도 한 장처럼 보입니다.</li>
           <li><b>셀카 컷은 원근을 이해해야 한다</b> — 팔을 뻗은 24mm 셀피는 코와 어깨가 커지고 얼굴이 길어집니다. <code>mild 24mm perspective</code>와 <code>do not flatten her chest or narrow her shoulders</code>를 넣어 원근은 살리고 비율은 지켰습니다.</li>
           <li><b>이미지와 영상을 같은 문장으로 묶는다</b> — 이미지 프롬프트의 의상·공간 문장을 영상 프롬프트 첫 문단에 그대로 옮기면, Meta AI가 첫 프레임과 다른 옷을 그릴 확률이 줄어듭니다(GUIDE 02 · 04단계).</li>
-          <li><b>무대사·무컷 전환이 초보자에게 안전하다</b> — 말을 하면 입 모양이 변하며 얼굴이 다시 그려지고, 컷이 바뀌면 인물이 교체됩니다. 이 4편은 전부 <b>한 장면 · 무대사</b>로 설계했습니다.</li>
+          <li><b>무대사·무컷 전환이 초보자에게 안전하다</b> — 말을 하면 입 모양이 변하며 얼굴이 다시 그려지고, 컷이 바뀌면 인물이 교체됩니다. 이 4편은 전부 <b>한 장면 · 무대사</b>로 설계하고, 생동감은 셔터 박자의 포즈 전환과 카메라 앞 리액션으로 냅니다.</li>
           <li><b>크레딧은 짧은 컷부터</b> — 움직임이 적은 4번(셀카) → 3번(바닥) → 1번 → 2번 순으로 테스트하면, 얼굴·체형이 버티는지 최소 비용으로 확인할 수 있습니다.</li>
           <li><b>실제 상품 없이 만든 세트는 캡션이 다르다</b> — 특정 상품이 아니라 스타일 조합이므로 캡션도 가격·링크 대신 <b>색·소재·핏·공간</b>으로 씁니다. 나중에 같은 스타일의 실제 옷을 찾으면 표만 추가하면 됩니다.</li>
         </ol>
