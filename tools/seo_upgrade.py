@@ -31,6 +31,7 @@ HEAD_END = "<!-- SEO:END -->"
 FOOT_NAV = """
     <nav class="foot-nav" aria-label="사이트 안내">
       <a href="./index.html"{here_index}>프롬프트</a>
+      <a href="./trendy-shorts.html"{here_shorts}>Trendy Shorts</a>
       <a href="./guides.html"{here_guides}>가이드북</a>
       <a href="./about.html"{here_about}>소개</a>
       <a href="./privacy.html"{here_privacy}>개인정보처리방침</a>
@@ -269,7 +270,7 @@ def apply_footnav(fname, page_type):
         "개인정보처리방침": ' class="is-here" aria-current="page"' if page_type == "privacy" else "",
         "사이트맵": ' class="is-here" aria-current="page"' if page_type == "sitemap" else "",
     }
-    nav = FOOT_NAV.format(here_index=here["프롬프트"], here_guides=here["가이드북"],
+    nav = FOOT_NAV.format(here_index=here["프롬프트"], here_shorts="", here_guides=here["가이드북"],
                           here_about=here["소개"], here_privacy=here["개인정보처리방침"],
                           here_sitemap=here["사이트맵"])
     if page_type == "prm":
@@ -324,6 +325,12 @@ def build_sitemap():
         lastmod = "%s-%s-%s" % (m.group(1), m.group(2), m.group(3)) if m else "2026-12-03"
         m2 = re.search(r'<img id="heroImage"[^>]*>', s)
         entries.append((url_for(f), lastmod, "0.8"))
+    for f in sorted(os.listdir(SITE)):
+        if f == "trendy-shorts.html" or re.match(r"^trendy-short-.*\.html$", f):
+            s = read(f)
+            m = re.search(r"(\d{4})\.(\d{2})\.(\d{2})", s)
+            lastmod = "%s-%s-%s" % m.groups() if m else "2026-12-24"
+            entries.append((url_for(f), lastmod, "0.9" if f == "trendy-shorts.html" else "0.7"))
     body = "\n".join(
         "  <url>\n    <loc>%s</loc>\n    <lastmod>%s</lastmod>\n    <priority>%s</priority>\n  </url>"
         % (u, d, p) for u, d, p in entries)

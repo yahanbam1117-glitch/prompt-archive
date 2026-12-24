@@ -57,7 +57,32 @@ def collect():
     return items, guides
 
 
-def build_html(items, guides):
+def collect_shorts():
+    """trendy-shorts.html 카드에서 Trendy Shorts 항목을 모은다."""
+    if not os.path.exists(os.path.join(SITE, "trendy-shorts.html")):
+        return []
+    s = read("trendy-shorts.html")
+    items = []
+    for href, tsid, inner in re.findall(
+            r'<a class="card" href="\./(trendy-short-[^"]+)"[^>]*data-id="(TS-[0-9A-Za-z]+)"[^>]*>(.*?)</a>',
+            s, re.S):
+        date = re.search(r'<p class="card-date">(.*?)</p>', inner, re.S)
+        title = re.search(r'<h2 class="card-title">(.*?)</h2>', inner, re.S)
+        rose = re.search(r'<span class="chip rose">(.*?)</span>', inner, re.S)
+        d = text(date.group(1)) if date else ""
+        if "·" in d:
+            d = d.split("·")[-1].strip()
+        items.append({
+            "href": H.unescape(href),
+            "id": tsid,
+            "date": d,
+            "title": text(title.group(1)) if title else "",
+            "tag": text(rose.group(1)) if rose else "",
+        })
+    return items
+
+
+def build_html(items, guides, shorts=()):
     cats = {}
     for it in items:
         cats.setdefault(it["cat"], []).append(it)
@@ -90,6 +115,21 @@ def build_html(items, guides):
             '          <span class="rmeta">%s</span>\n'
             '        </li>' % (gu["n"], gu["n"], gu["title"], sub))
 
+    short_rows = []
+    for sh in shorts:
+        meta = " · ".join(x for x in [sh["date"], sh["tag"]] if x)
+        short_rows.append(
+            '        <li class="row">\n'
+            '          <span class="rid">%s</span>\n'
+            '          <a class="rtitle" href="./%s">%s</a>\n'
+            '          <span class="rmeta">%s</span>\n'
+            '        </li>' % (sh["id"], sh["href"], sh["title"], meta))
+    shorts_section = (
+        '    <section class="cat" id="cat-shorts">\n'
+        '      <h3><span>Trendy Shorts</span><em>%d편</em></h3>\n'
+        '      <ul class="rows">\n%s\n      </ul>\n    </section>'
+        % (len(shorts), "\n".join(short_rows))) if shorts else ""
+
     last = items[-1]["prm"].split("-")[1] if items else "000"
     tpl = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "sitemap_template.html"),
                encoding="utf-8").read()
@@ -97,12 +137,14 @@ def build_html(items, guides):
            .replace("{{COUNT}}", str(len(items)))
            .replace("{{LAST}}", last)
            .replace("{{GUIDES}}", str(len(guides)))
+           .replace("{{SHORTS}}", str(len(shorts)))
            .replace("{{SECTIONS}}", "\n".join(sections))
+           .replace("{{SHORTS_SECTION}}", shorts_section)
            .replace("{{GUIDES_ROWS}}", "\n".join(guide_rows)))
     open(os.path.join(SITE, "sitemap.html"), "w", encoding="utf-8").write(out)
 
 
-def build_xml(items, guides):
+def build_xml(items, guides, shorts=()):
     entries = []
     for f in ["index.html", "guides.html", "about.html", "privacy.html", "sitemap.html"]:
         s = read(f)
@@ -115,6 +157,13 @@ def build_xml(items, guides):
         m = re.search(r"(\d{4})\.(\d{2})\.(\d{2}) 등록", s) or re.search(r"(\d{4})\.(\d{2})\.(\d{2})", s)
         lastmod = "%s-%s-%s" % m.groups() if m else "2026-12-03"
         entries.append((url_for(it["href"]), lastmod, "0.8"))
+    for sh in shorts:
+        s = read(sh["href"])
+        m = re.search(r"(\d{4})\.(\d{2})\.(\d{2})", s)
+        lastmod = "%s-%s-%s" % m.groups() if m else "2026-12-24"
+        entries.append((url_for(sh["href"]), lastmod, "0.7"))
+    if shorts:
+        entries.append((url_for("trendy-shorts.html"), "2026-12-24", "0.9"))
     body = "\n".join(
         "  <url>\n    <loc>%s</loc>\n    <lastmod>%s</lastmod>\n    <priority>%s</priority>\n  </url>"
         % e for e in entries)
@@ -125,9 +174,10 @@ def build_xml(items, guides):
 
 def main():
     items, guides = collect()
-    build_html(items, guides)
-    build_xml(items, guides)
-    print("sitemap: %d prompts, %d guides" % (len(items), len(guides)))
+    shorts = collect_shorts()
+    build_html(items, guides, shorts)
+    build_xml(items, guides, shorts)
+    print("sitemap: %d prompts, %d shorts, %d guides" % (len(items), len(shorts), len(guides)))
 
 
 if __name__ == "__main__":
