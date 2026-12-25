@@ -403,6 +403,11 @@
      [SLOT:adsense-unit-bottom]       본문 하단 광고 단위 (ins.adsbygoogle)
      ───────────────────────────────────────────────────────── -->
 <!-- SEO:END -->
+<!-- relook-v2:head -->
+<link rel="stylesheet" href="./assets/relook-v2.css">
+<script defer src="./assets/site-config.js"></script>
+<script defer src="./assets/video-modules.js"></script>
+<!-- /relook-v2:head -->
 </head>
 <body>
 
@@ -465,6 +470,9 @@
 
     <!-- ─────────── 우: 정보 + 프롬프트 + 영상 프롬프트 ─────────── -->
     <section class="detail">
+      <!-- relook-v2:ad-after-gallery -->
+<div class="ad-slot" data-slot="detail-after-gallery"></div>
+<!-- /relook-v2:ad-after-gallery -->
       <p class="eyebrow">
         <span class="chip">PRM-046</span>
         <span>2026.12.12</span>
@@ -608,6 +616,10 @@
           <pre id="prompt-base">Raw candid iPhone photo, vertical 9:16 portrait, of a Korean woman in her early twenties (20 years old) in a winter flower-cafe sunroom at ten in the morning. Early-20s Korean face with a clear slim V-line jaw, small chin, straight slim nose, full soft lips, large clear almond eyes, smooth young cheeks, no round cheeks, no nasolabial folds, no under-eye shadows, no freckles, no age spots, no aged or tired look. A small face and petite head on an eight-head-tall slender frame, long slim legs, long neck, narrow waist, full natural bust, slim arms. No hat. Dark brown hair pulled into a low ponytail at the nape with see-through bangs and fine loose strands at the temples and jaw. She wears an ivory soft fur cropped jacket with a rounded oversized collar, worn open with both sleeves properly on and both cuffs at her wrists; underneath, a light pink 100% cashmere round-neck cardigan buttoned all the way up to the neckline so no bare chest shows; a high-waisted ivory wool-blend knit midi skirt with a clean flat waistband and a soft straight fall to mid-calf; chocolate brown suede ankle boots with a low stacked block heel and a plain rounded toe. The set is a winter flower-cafe sunroom: white plaster walls, a glass greenhouse roof and full-height glass walls with dry bare winter branches outside, pale oak tables, a low oak shelf holding zinc buckets of white flowers and blush pink ranunculus, muted terrazzo concrete floor, no signage and no lettering anywhere. Bright ten a.m. winter sunlight streaming through the glass roof, long soft shadows on the floor, gentle rim light on her hair, 5600K neutral daylight. Real skin texture with visible micro-pores and fine peach fuzz, subsurface scattering in the highlights, no body oil, no wet sheen, fur pile, cashmere knit and wool skirt textures readable, honest fabric creases, no studio flash, no glossy wax skin, no amber or yellow cast, no grey-green cast, no 3D render look. Single standalone frame, no collage, no grid, no split screen, no logo, no brand mark, no readable text, no watermark, no bare feet.</pre>
         </div>
 
+<!-- relook-v2:ad-after-copy -->
+        <div class="ad-slot" data-slot="detail-after-copy"></div>
+        <!-- /relook-v2:ad-after-copy -->
+
         <div class="block-head" style="margin-top:18px">
           <div>
             <p class="label">Pose Prompts</p>
@@ -668,7 +680,23 @@ Pose: 24mm lens at her knee height looking slightly up, full body with a clear s
         <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 공간·같은 옷은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>가디건이 벌어져 가슴이 드러나지 않았는지</b>, 스커트에 없는 무늬가 생기지 않았는지, 타이트 컷에서 <b>얼굴이 커 보이며 광각으로 왜곡되지 않았는지</b>, 로우앵글에서 <b>두 부츠의 블록힐이 바닥에 닿아 있는지</b> 확대해 확인합니다.</p>
       </section>
 
-      <section class="block">
+      <!-- relook-v2:video-modules -->
+      <section class="block relook-video-modules" id="video-modules" data-video-vars='{"outfit": "An ivory soft fur cropped jacket with a rounded oversized collar, worn open with both sleeves properly on and both cuffs at her wrists; underneath, a light pink 100% cashmere round-neck cardigan buttoned all the way up to the neckline so no bare chest shows;", "setting": "a winter flower-cafe sunroom: white plaster walls, a glass greenhouse roof and full-height glass walls with dry bare winter branches outside, pale oak tables, a low oak shelf holding zinc buckets of white flowers and blush pink ranunculus", "prop": "no extra handheld prop — only the pieces she is already wearing in the reference image", "mood": "fresh girlfriend-next-door warmth — bright eyes, gentle smile, bright morning freshness"}' data-vars='{"outfit": "An ivory soft fur cropped jacket with a rounded oversized collar, worn open with both sleeves properly on and both cuffs at her wrists; underneath, a light pink 100% cashmere round-neck cardigan buttoned all the way up to the neckline so no bare chest shows;", "setting": "a winter flower-cafe sunroom: white plaster walls, a glass greenhouse roof and full-height glass walls with dry bare winter branches outside, pale oak tables, a low oak shelf holding zinc buckets of white flowers and blush pink ranunculus", "prop": "no extra handheld prop — only the pieces she is already wearing in the reference image", "mood": "fresh girlfriend-next-door warmth — bright eyes, gentle smile, bright morning freshness"}'>
+        <div class="block-head">
+          <div>
+            <p class="label">Video Prompt Modules</p>
+            <h2>공통 영상 프롬프트 2모듈 — 15초 공통 랜덤 점프샷 · 10초 원테이크 여친짤</h2>
+            <p class="sub">의상·배경·소품·분위기 <b>변수 4줄</b>만 이 페이지 전용입니다 · 공통 본문은 <code>assets/video-modules.js</code> 한 곳에서 관리해 템플릿을 고치면 전 페이지에 동시에 반영됩니다 · 각 모듈의 <b>프롬프트 복사</b> 버튼으로 바로 붙여넣고, <b>다른 변주 뽑기</b>로 컷 변주를 다시 뽑을 수 있습니다.</p>
+          </div>
+        </div>
+        <noscript><p class="rvm-error">영상 프롬프트 모듈은 JavaScript를 켜면 표시됩니다.</p></noscript>
+      </section>
+      <!-- /relook-v2:video-modules -->
+
+      <!-- relook-v2:legacy-videos -->
+      <details class="legacy-videos">
+        <summary>기존 컷별 영상 프롬프트 보기 (참고용) — Meta AI 10초 영상 프롬프트 4종</summary>
+<section class="block">
         <div class="block-head">
           <div>
             <p class="label">Meta AI · 10s Video</p>
@@ -792,6 +820,8 @@ Do not make the character appear older or younger.
 Do not reduce, flatten, compress, or reshape the original body during movement.</pre></div>
         </div>
       </section>
+      </details>
+      <!-- /relook-v2:legacy-videos -->
 
       <section class="block">
         <div class="block-head">
@@ -934,7 +964,11 @@ CUT4 화분 곁에 쪼그려 앉아 꽃을 들여다보는 순간 (3초) → CUT
     </section>
   </main>
 
-  <footer>
+    <!-- relook-v2:ad-bottom -->
+  <div class="ad-slot" data-slot="detail-bottom"></div>
+  <!-- /relook-v2:ad-bottom -->
+
+<footer>
     <nav class="foot-nav" aria-label="사이트 안내">
       <a href="./index.html">프롬프트</a>
       <a href="./trendy-shorts.html">Trendy Shorts</a>

@@ -403,6 +403,11 @@
      [SLOT:adsense-unit-bottom]       본문 하단 광고 단위 (ins.adsbygoogle)
      ───────────────────────────────────────────────────────── -->
 <!-- SEO:END -->
+<!-- relook-v2:head -->
+<link rel="stylesheet" href="./assets/relook-v2.css">
+<script defer src="./assets/site-config.js"></script>
+<script defer src="./assets/video-modules.js"></script>
+<!-- /relook-v2:head -->
 </head>
 <body>
 <div class="page">
@@ -464,6 +469,9 @@
 
     <!-- ─────────── 우: 정보 + 프롬프트 + 영상 프롬프트 ─────────── -->
     <section class="detail">
+      <!-- relook-v2:ad-after-gallery -->
+<div class="ad-slot" data-slot="detail-after-gallery"></div>
+<!-- /relook-v2:ad-after-gallery -->
       <p class="eyebrow">
         <span class="chip">PRM-068</span>
         <span>2026.12.24</span>
@@ -587,6 +595,10 @@ SETTING: quiet Seongsu-dong alley in Seoul on a winter night, red brick and dark
 LIGHT: soft diffused ambient lighting from the warm cafe windows mixed with faint cool streetlamp, balanced night exposure, no direct frontal flash, no amber or yellow cast, no neon, no chalky cast.</pre>
         </div>
 
+<!-- relook-v2:ad-after-copy -->
+        <div class="ad-slot" data-slot="detail-after-copy"></div>
+        <!-- /relook-v2:ad-after-copy -->
+
         <div class="block-head" style="margin-top:18px">
           <div>
             <p class="label">Cut Prompts</p>
@@ -688,7 +700,23 @@ LIGHT: soft diffused ambient light from the warm cafe windows along the right mi
         <p class="sub" style="margin-top:10px">컷 1은 <code>기본 블록 + Cut 1 블록</code>을 이어 붙여 순수 프롬프트로 새로 생성합니다(합쳐서 약 3,500자). 컷 2~4는 컷 1 이미지를 <code>--edit</code> 레퍼런스로 업로드하고 <b>Cut 2~4 블록만 그대로</b> 붙여 확장합니다 — 기본 블록과 컷별 블록의 카메라·포즈 지시가 서로 충돌하지 않게, 기본 블록에는 컷 1 전용 LAYOUT·CAMERA·POSE를 넣지 않았습니다. 확장 후에는 <b>버건디 스웨이드 블루종의 셔츠 칼라·실버 지퍼·가슴 요크 시접·무벨트 크롭 허리선이 유지되는지</b>, <b>아이보리 파인리브 골지 니트가 다른 이너로 바뀌지 않는지</b>, <b>워시드 인디고 부츠컷 데님의 워싱과 밑단 퍼짐이 유지되는지</b>, <b>블랙 미니 호보백이 큰 박시 플랩백으로 변하거나 다리 사이에 끼지 않는지</b>, <b>제트 블랙 롱 내추럴 웨이브와 작은 실버 스터드가 유지되는지</b>, <b>블랙 앵클부츠 두 짝이 분리돼 바닥에 밀착·5~6cm 블록힐이 보이는지</b> 확대해 확인합니다.</p>
       </section>
 
-      <section class="block">
+      <!-- relook-v2:video-modules -->
+      <section class="block relook-video-modules" id="video-modules" data-video-vars='{"outfit": "Dark burgundy deep-wine cropped suede-wool blouson jacket, shirt collar, worn open at the front with the silver front zipper, matte suede finish with a horizontal chest yoke seam, cropped at the natural waist, no belt, no logo.", "setting": "quiet Seongsu-dong alley in Seoul on a winter night, red brick and dark steel-frame gallery cafe storefront with tall warm glowing windows, a weathered wood slat bench in front of the brick wall", "prop": "Small black leather mini hobo shoulder bag", "mood": "cool and chic — cool street attitude — direct gaze, relaxed swagger, late-night hush"}' data-vars='{"outfit": "Dark burgundy deep-wine cropped suede-wool blouson jacket, shirt collar, worn open at the front with the silver front zipper, matte suede finish with a horizontal chest yoke seam, cropped at the natural waist, no belt, no logo.", "setting": "quiet Seongsu-dong alley in Seoul on a winter night, red brick and dark steel-frame gallery cafe storefront with tall warm glowing windows, a weathered wood slat bench in front of the brick wall", "prop": "Small black leather mini hobo shoulder bag", "mood": "cool and chic — cool street attitude — direct gaze, relaxed swagger, late-night hush"}'>
+        <div class="block-head">
+          <div>
+            <p class="label">Video Prompt Modules</p>
+            <h2>공통 영상 프롬프트 2모듈 — 15초 공통 랜덤 점프샷 · 10초 원테이크 여친짤</h2>
+            <p class="sub">의상·배경·소품·분위기 <b>변수 4줄</b>만 이 페이지 전용입니다 · 공통 본문은 <code>assets/video-modules.js</code> 한 곳에서 관리해 템플릿을 고치면 전 페이지에 동시에 반영됩니다 · 각 모듈의 <b>프롬프트 복사</b> 버튼으로 바로 붙여넣고, <b>다른 변주 뽑기</b>로 컷 변주를 다시 뽑을 수 있습니다.</p>
+          </div>
+        </div>
+        <noscript><p class="rvm-error">영상 프롬프트 모듈은 JavaScript를 켜면 표시됩니다.</p></noscript>
+      </section>
+      <!-- /relook-v2:video-modules -->
+
+      <!-- relook-v2:legacy-videos -->
+      <details class="legacy-videos">
+        <summary>기존 컷별 영상 프롬프트 보기 (참고용) — Meta AI 10초 영상 프롬프트 4종</summary>
+<section class="block">
         <div class="block-head">
           <div>
             <p class="label">Meta AI · 10s Video</p>
@@ -743,6 +771,8 @@ LIGHT: soft diffused ambient light from the warm cafe windows along the right mi
         </div>
 
       </section>
+      </details>
+      <!-- /relook-v2:legacy-videos -->
 
       <section class="block">
         <div class="block-head">
@@ -856,7 +886,11 @@ CUT1 벤치에 비스듬히 앉은 24mm 전신 기준 컷 (3초) → CUT4 벽돌
     </section>
   </main>
 
-  <footer>
+    <!-- relook-v2:ad-bottom -->
+  <div class="ad-slot" data-slot="detail-bottom"></div>
+  <!-- /relook-v2:ad-bottom -->
+
+<footer>
     <nav class="foot-nav" aria-label="사이트 안내">
       <a href="./index.html">프롬프트</a>
       <a href="./trendy-shorts.html">Trendy Shorts</a>

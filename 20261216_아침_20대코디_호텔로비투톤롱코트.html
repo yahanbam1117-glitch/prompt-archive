@@ -403,6 +403,11 @@
      [SLOT:adsense-unit-bottom]       본문 하단 광고 단위 (ins.adsbygoogle)
      ───────────────────────────────────────────────────────── -->
 <!-- SEO:END -->
+<!-- relook-v2:head -->
+<link rel="stylesheet" href="./assets/relook-v2.css">
+<script defer src="./assets/site-config.js"></script>
+<script defer src="./assets/video-modules.js"></script>
+<!-- /relook-v2:head -->
 </head>
 <body>
 <div class="page">
@@ -464,6 +469,9 @@
 
     <!-- ─────────── 우: 정보 + 프롬프트 + 영상 프롬프트 ─────────── -->
     <section class="detail">
+      <!-- relook-v2:ad-after-gallery -->
+<div class="ad-slot" data-slot="detail-after-gallery"></div>
+<!-- /relook-v2:ad-after-gallery -->
       <p class="eyebrow">
         <span class="chip">PRM-054</span>
         <span>2026.12.16</span>
@@ -572,6 +580,10 @@ KBS2 드라마 〈욕망의 덫〉 75회에 나온 카멜×아이보리 투톤 �
           <pre id="prompt-base">Raw candid iPhone behind-the-scenes photo, vertical 9:16 portrait, single standalone frame, no collage, no grid, no split screen, of a 20-21 year old Korean woman on the top landing of a marble staircase in a bright hotel lobby at nine in the morning in December, handheld 1x main camera look. Clean slim V-line face, K-pop visual-center tier clear defined features, small head with an eight-head ratio and long legs, long neck, narrow waist, full natural bust, slender arms and legs. Her hair is a sleek low ponytail tied at the nape with a few loose face-framing strands and one side tucked behind the ear, no hat and no hair accessory. Clean base makeup, soft brows, rose-coral lips. She wears an ankle-length A-line camel-beige wool-cashmere maxi coat with a wide double collar, turn-up cuffs and the hem band all color-blocked in soft ivory, closed with a self-fabric string tied at her natural waist while the front falls open below the tie, both sleeves worn down to her wrists, smooth fine wool-cashmere with no printed pattern, no embossing and no logo; underneath, a soft rose pink fine-ribbed turtleneck that covers her chest completely up to the neckline, the ribbed cuff showing a thin line past the coat sleeve; below, dark chocolate brown straight wool slacks with one front pleat, ankle length, falling as a straight column and not wide-leg; on her feet, cream leather square-toe ankle boots with low block heels, plain leather with no ornament, both boots separate and resting flat on the marble; in her right hand, a small cream leather top-handle bag with no logo. The space: a grand hotel lobby in winter, a pale marble staircase with a warm brass handrail, tall arched windows behind it letting in low morning sunlight, a dusty-pink floral arrangement far out of focus, polished marble floor with soft reflections, plain surfaces only with no signs and no readable letters anywhere. Soft directional winter-morning window light, no harsh direct frontal flash. Apparent age 20-21, no freckles, no age spots, no mature facial structure, no amber or yellow AI cast, no plastic or wax skin smoothing, real micro-pores, natural soft-matte skin finish, healthy warm-neutral undertone, balanced exposure with rich midtone contrast, no washed-out or pale chalky cast, no oily shine, tack-sharp focus on her eyes and eyelashes, crisp 1x iPhone main camera lens clarity, no motion blur, no soft focus, fine natural film grain, no logos, no readable text, no signage anywhere.</pre>
         </div>
 
+<!-- relook-v2:ad-after-copy -->
+        <div class="ad-slot" data-slot="detail-after-copy"></div>
+        <!-- /relook-v2:ad-after-copy -->
+
         <div class="block-head" style="margin-top:18px">
           <div>
             <p class="label">Pose Prompts</p>
@@ -632,7 +644,23 @@ Pose: 24mm wide lens held only about forty centimetres above the marble floor at
         <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 공간·같은 옷은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>코트 앞여밈이 스스로 닫히지 않았는지</b>, 아이보리 배색 세 곳(칼라·커프·밑단)이 남아 있는지, 핑크 터틀넥이 목선 아래로 내려가 가슴이 드러나지 않았는지, 무지 울-캐시미어에 프린트·엠보싱이 생기지 않았는지, 타이트 컷에서 <b>프레임이 어디서 끊겼는지</b>, 히어로 컷에서 <b>두 부츠가 한 짝으로 합쳐지지 않았는지</b> 확대해 확인합니다.</p>
       </section>
 
-      <section class="block">
+      <!-- relook-v2:video-modules -->
+      <section class="block relook-video-modules" id="video-modules" data-video-vars='{"outfit": "An ankle-length A-line camel-beige wool-cashmere maxi coat with a wide double collar, turn-up cuffs and the hem band all color-blocked in soft ivory, closed with a self-fabric string tied at her natural waist while the front falls open below the tie, both sleeves worn down to her wrists", "setting": "a grand hotel lobby in winter, a pale marble staircase with a warm brass handrail, tall arched windows behind it letting in low morning sunlight, a dusty-pink floral arrangement far out of focus", "prop": "a small cream leather top-handle bag with no logo", "mood": "fresh girlfriend-next-door warmth — bright eyes, gentle smile, bright morning freshness"}' data-vars='{"outfit": "An ankle-length A-line camel-beige wool-cashmere maxi coat with a wide double collar, turn-up cuffs and the hem band all color-blocked in soft ivory, closed with a self-fabric string tied at her natural waist while the front falls open below the tie, both sleeves worn down to her wrists", "setting": "a grand hotel lobby in winter, a pale marble staircase with a warm brass handrail, tall arched windows behind it letting in low morning sunlight, a dusty-pink floral arrangement far out of focus", "prop": "a small cream leather top-handle bag with no logo", "mood": "fresh girlfriend-next-door warmth — bright eyes, gentle smile, bright morning freshness"}'>
+        <div class="block-head">
+          <div>
+            <p class="label">Video Prompt Modules</p>
+            <h2>공통 영상 프롬프트 2모듈 — 15초 공통 랜덤 점프샷 · 10초 원테이크 여친짤</h2>
+            <p class="sub">의상·배경·소품·분위기 <b>변수 4줄</b>만 이 페이지 전용입니다 · 공통 본문은 <code>assets/video-modules.js</code> 한 곳에서 관리해 템플릿을 고치면 전 페이지에 동시에 반영됩니다 · 각 모듈의 <b>프롬프트 복사</b> 버튼으로 바로 붙여넣고, <b>다른 변주 뽑기</b>로 컷 변주를 다시 뽑을 수 있습니다.</p>
+          </div>
+        </div>
+        <noscript><p class="rvm-error">영상 프롬프트 모듈은 JavaScript를 켜면 표시됩니다.</p></noscript>
+      </section>
+      <!-- /relook-v2:video-modules -->
+
+      <!-- relook-v2:legacy-videos -->
+      <details class="legacy-videos">
+        <summary>기존 컷별 영상 프롬프트 보기 (참고용) — Meta AI 10초 영상 프롬프트 4종</summary>
+<section class="block">
         <div class="block-head">
           <div>
             <p class="label">Meta AI · 10s Video</p>
@@ -762,6 +790,8 @@ Do not make the character appear older or younger.
 Do not reduce, flatten, compress, or reshape the original body during movement.</pre></div>
         </div>
       </section>
+      </details>
+      <!-- /relook-v2:legacy-videos -->
 
       <section class="block">
         <div class="block-head">
@@ -879,7 +909,11 @@ CUT3 고개를 기울여 렌즈로 들어오는 눈 (3초) → CUT2 난간에 �
     </section>
   </main>
 
-  <footer>
+    <!-- relook-v2:ad-bottom -->
+  <div class="ad-slot" data-slot="detail-bottom"></div>
+  <!-- /relook-v2:ad-bottom -->
+
+<footer>
     <nav class="foot-nav" aria-label="사이트 안내">
       <a href="./index.html">프롬프트</a>
       <a href="./trendy-shorts.html">Trendy Shorts</a>

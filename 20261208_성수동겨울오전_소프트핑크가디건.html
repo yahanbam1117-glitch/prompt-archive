@@ -331,6 +331,11 @@
      [SLOT:adsense-unit-bottom]       본문 하단 광고 단위 (ins.adsbygoogle)
      ───────────────────────────────────────────────────────── -->
 <!-- SEO:END -->
+<!-- relook-v2:head -->
+<link rel="stylesheet" href="./assets/relook-v2.css">
+<script defer src="./assets/site-config.js"></script>
+<script defer src="./assets/video-modules.js"></script>
+<!-- /relook-v2:head -->
 </head>
 
 <body>
@@ -373,6 +378,9 @@
 
     <!-- ─────────── 우: 정보 + 프롬프트 + 가이드 ─────────── -->
     <section class="detail">
+      <!-- relook-v2:ad-after-gallery -->
+<div class="ad-slot" data-slot="detail-after-gallery"></div>
+<!-- /relook-v2:ad-after-gallery -->
       <p class="eyebrow">
         <span class="chip">PRM-036</span>
         <span>2026.12.08</span>
@@ -439,6 +447,10 @@ Light: soft low winter morning sun from the left at about 45 degrees through the
 
 No CGI, no 3D render, no wax skin, no digital gloss, no plastic smoothing, no airbrushed skin, no amber cast, no yellow cast, no tan cast, no oversaturated pink, no neon pink, no magenta, no blown highlights, no long spidery fingers, no elongated fingers, no extra fingers, no merged fingers, no webbed fingers, no missing thumb, no hidden pinky, no floating hands, no text, no signage, no readable letters, no logos, no brand marks, no watermark, no bare feet, no cropped boots, no duplicated limbs, no fisheye distortion. Vertical 9:16 portrait.</pre>
         </div>
+
+<!-- relook-v2:ad-after-copy -->
+        <div class="ad-slot" data-slot="detail-after-copy"></div>
+        <!-- /relook-v2:ad-after-copy -->
       </section>
 
       <section class="block">
@@ -643,6 +655,19 @@ AI 라벨: Meta AI 워터마크가 남아 있으면 자르지 말고 화면 안�
         </div>
       </section>
 
+      <!-- relook-v2:video-modules -->
+      <section class="block relook-video-modules" id="video-modules" data-video-vars='{"outfit": "A soft pink cashmere wrap cardigan with a wide shawl collar and long sleeves, wrapped and tied with its matching self-tie ribbon knotted at the narrowest part of her waist so the waistline is clearly cinched, the knit following the bust closely;", "setting": "a white and cream smooth stone cafe facade in Seongsu-dong, Seoul, on a bright winter morning at ten thirty. Floor-to-ceiling glass windows in thin brass frames with no lettering, a white stone terrace floor", "prop": "a small cream leather shoulder bag on a thin strap", "mood": "soft editorial calm — easy elegance, gentle expression"}' data-vars='{"outfit": "A soft pink cashmere wrap cardigan with a wide shawl collar and long sleeves, wrapped and tied with its matching self-tie ribbon knotted at the narrowest part of her waist so the waistline is clearly cinched, the knit following the bust closely;", "setting": "a white and cream smooth stone cafe facade in Seongsu-dong, Seoul, on a bright winter morning at ten thirty. Floor-to-ceiling glass windows in thin brass frames with no lettering, a white stone terrace floor", "prop": "a small cream leather shoulder bag on a thin strap", "mood": "soft editorial calm — easy elegance, gentle expression"}'>
+        <div class="block-head">
+          <div>
+            <p class="label">Video Prompt Modules</p>
+            <h2>공통 영상 프롬프트 2모듈 — 15초 공통 랜덤 점프샷 · 10초 원테이크 여친짤</h2>
+            <p class="sub">의상·배경·소품·분위기 <b>변수 4줄</b>만 이 페이지 전용입니다 · 공통 본문은 <code>assets/video-modules.js</code> 한 곳에서 관리해 템플릿을 고치면 전 페이지에 동시에 반영됩니다 · 각 모듈의 <b>프롬프트 복사</b> 버튼으로 바로 붙여넣고, <b>다른 변주 뽑기</b>로 컷 변주를 다시 뽑을 수 있습니다.</p>
+          </div>
+        </div>
+        <noscript><p class="rvm-error">영상 프롬프트 모듈은 JavaScript를 켜면 표시됩니다.</p></noscript>
+      </section>
+      <!-- /relook-v2:video-modules -->
+
       <section class="block">
         <div class="block-head">
           <div>
@@ -665,7 +690,11 @@ AI 라벨: Meta AI 워터마크가 남아 있으면 자르지 말고 화면 안�
     </section>
   </main>
 
-  <footer>
+    <!-- relook-v2:ad-bottom -->
+  <div class="ad-slot" data-slot="detail-bottom"></div>
+  <!-- /relook-v2:ad-bottom -->
+
+<footer>
     <nav class="foot-nav" aria-label="사이트 안내">
       <a href="./index.html">프롬프트</a>
       <a href="./trendy-shorts.html">Trendy Shorts</a>

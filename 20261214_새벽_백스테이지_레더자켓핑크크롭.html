@@ -405,6 +405,11 @@
      [SLOT:adsense-unit-bottom]       본문 하단 광고 단위 (ins.adsbygoogle)
      ───────────────────────────────────────────────────────── -->
 <!-- SEO:END -->
+<!-- relook-v2:head -->
+<link rel="stylesheet" href="./assets/relook-v2.css">
+<script defer src="./assets/site-config.js"></script>
+<script defer src="./assets/video-modules.js"></script>
+<!-- /relook-v2:head -->
 </head>
 <body>
 
@@ -467,6 +472,9 @@
 
     <!-- ─────────── 우: 정보 + 프롬프트 + 영상 프롬프트 ─────────── -->
     <section class="detail">
+      <!-- relook-v2:ad-after-gallery -->
+<div class="ad-slot" data-slot="detail-after-gallery"></div>
+<!-- /relook-v2:ad-after-gallery -->
       <p class="eyebrow">
         <span class="chip">PRM-049</span>
         <span>2026.12.14</span>
@@ -572,6 +580,10 @@
           <pre id="prompt-base">Raw candid iPhone behind-the-scenes photo, vertical 9:16 portrait, single standalone frame, no collage, no grid, no split screen, of a 20-21 year old Korean woman in a brightly lit backstage corridor of a Korean TV music show at 2 a.m. Clean slim V-line face, K-pop visual-center tier clear defined features, small head with an eight-head ratio and long legs, long neck, narrow waist, full natural bust, slender arms and legs. Hair pulled up tightly from the face into a high ponytail at the crown with soft wispy strands at the temples and nape, no hat, no hair accessory. She wears a plain black synthetic-leather cropped biker jacket ending above the waist, notched lapels folded open, one clean silver zipper at the front worn fully open with both sleeves still on her arms, matte leather with no studs, no print, no embossed pattern, no logo; under it a mild dusty pink ribbed cropped long-sleeve top with a soft round neckline that fully covers her chest, slim fit, ending just above the navel; a black cargo midi skirt with a wide flat elastic waistband sitting high at the natural waist, flat side flap pockets, a straight fall to mid-calf; black leather chunky square-toe ankle boots with stacked block heels, both boots separate and resting flat on the floor, no bare feet. The space: a plain white-painted plaster wall, a polished grey concrete floor, black road cases with silver aluminum edges, a rolling garment rack of dark clothes, coiled cables on the floor, cool white fluorescent tubes overhead plus a soft pink neon strip washing the wall, direct frontal flash on the subject, no logo, no readable text, no signage. Real skin texture with visible micro-pores and subsurface scattering, no amber or yellow AI cast, no plastic or wax skin smoothing, subtle film grain, slight handheld motion blur, no 3D render look.</pre>
         </div>
 
+<!-- relook-v2:ad-after-copy -->
+        <div class="ad-slot" data-slot="detail-after-copy"></div>
+        <!-- /relook-v2:ad-after-copy -->
+
         <div class="block-head" style="margin-top:18px">
           <div>
             <p class="label">Pose Prompts</p>
@@ -632,7 +644,23 @@ Pose: 24mm lens at her knee height near the floor tilting up at her, full body f
         <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 공간·같은 옷은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>자켓 지퍼가 닫혀 핑크 상의 가슴 라인이 사라지지 않았는지</b>, 레더에 없던 스터드·엠보싱이 생기지 않았는지, 카고 스커트의 밴딩·포켓이 유지되는지, 타이트 컷에서 <b>얼굴이 커 보이며 광각으로 왜곡되지 않았는지</b>, 로우앵글에서 <b>두 부츠가 바닥에 수평으로 닿아 있는지</b> 확대해 확인합니다.</p>
       </section>
 
-      <section class="block">
+      <!-- relook-v2:video-modules -->
+      <section class="block relook-video-modules" id="video-modules" data-video-vars='{"outfit": "A plain black synthetic-leather cropped biker jacket ending above the waist, notched lapels folded open, one clean silver zipper at the front worn fully open with both sleeves still on her arms, matte leather with no studs, no print, no embossed pattern, no logo;", "setting": "a plain white-painted plaster wall, a polished grey concrete floor, black road cases with silver aluminum edges, a rolling garment rack of dark clothes, coiled cables on the floor", "prop": "no extra handheld prop — only the pieces she is already wearing in the reference image", "mood": "cool street attitude — direct gaze, relaxed swagger, late-night hush"}' data-vars='{"outfit": "A plain black synthetic-leather cropped biker jacket ending above the waist, notched lapels folded open, one clean silver zipper at the front worn fully open with both sleeves still on her arms, matte leather with no studs, no print, no embossed pattern, no logo;", "setting": "a plain white-painted plaster wall, a polished grey concrete floor, black road cases with silver aluminum edges, a rolling garment rack of dark clothes, coiled cables on the floor", "prop": "no extra handheld prop — only the pieces she is already wearing in the reference image", "mood": "cool street attitude — direct gaze, relaxed swagger, late-night hush"}'>
+        <div class="block-head">
+          <div>
+            <p class="label">Video Prompt Modules</p>
+            <h2>공통 영상 프롬프트 2모듈 — 15초 공통 랜덤 점프샷 · 10초 원테이크 여친짤</h2>
+            <p class="sub">의상·배경·소품·분위기 <b>변수 4줄</b>만 이 페이지 전용입니다 · 공통 본문은 <code>assets/video-modules.js</code> 한 곳에서 관리해 템플릿을 고치면 전 페이지에 동시에 반영됩니다 · 각 모듈의 <b>프롬프트 복사</b> 버튼으로 바로 붙여넣고, <b>다른 변주 뽑기</b>로 컷 변주를 다시 뽑을 수 있습니다.</p>
+          </div>
+        </div>
+        <noscript><p class="rvm-error">영상 프롬프트 모듈은 JavaScript를 켜면 표시됩니다.</p></noscript>
+      </section>
+      <!-- /relook-v2:video-modules -->
+
+      <!-- relook-v2:legacy-videos -->
+      <details class="legacy-videos">
+        <summary>기존 컷별 영상 프롬프트 보기 (참고용) — Meta AI 10초 영상 프롬프트 4종</summary>
+<section class="block">
         <div class="block-head">
           <div>
             <p class="label">Meta AI · 10s Video</p>
@@ -755,6 +783,8 @@ Do not make the character appear older or younger.
 Do not reduce, flatten, compress, or reshape the original body during movement.</pre></div>
         </div>
       </section>
+      </details>
+      <!-- /relook-v2:legacy-videos -->
 
       <section class="block">
         <div class="block-head">
@@ -860,7 +890,11 @@ CUT4 케이스 사이를 걸어오는 순간 (3초) → CUT3 뒤로 케이스가
     </section>
   </main>
 
-  <footer>
+    <!-- relook-v2:ad-bottom -->
+  <div class="ad-slot" data-slot="detail-bottom"></div>
+  <!-- /relook-v2:ad-bottom -->
+
+<footer>
     <nav class="foot-nav" aria-label="사이트 안내">
       <a href="./index.html">프롬프트</a>
       <a href="./trendy-shorts.html">Trendy Shorts</a>

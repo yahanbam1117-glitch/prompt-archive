@@ -403,6 +403,11 @@
      [SLOT:adsense-unit-bottom]       본문 하단 광고 단위 (ins.adsbygoogle)
      ───────────────────────────────────────────────────────── -->
 <!-- SEO:END -->
+<!-- relook-v2:head -->
+<link rel="stylesheet" href="./assets/relook-v2.css">
+<script defer src="./assets/site-config.js"></script>
+<script defer src="./assets/video-modules.js"></script>
+<!-- /relook-v2:head -->
 </head>
 <body>
 
@@ -465,6 +470,9 @@
 
     <!-- ─────────── 우: 정보 + 프롬프트 + 영상 프롬프트 ─────────── -->
     <section class="detail">
+      <!-- relook-v2:ad-after-gallery -->
+<div class="ad-slot" data-slot="detail-after-gallery"></div>
+<!-- /relook-v2:ad-after-gallery -->
       <p class="eyebrow">
         <span class="chip">PRM-045</span>
         <span>2026.12.12</span>
@@ -591,7 +599,7 @@
           <pre id="product-note">이미지에는 브랜드 로고·레터링을 넣지 않았습니다.
 실제 플리스 자켓에는 지퍼 손잡이 각인과 안감 라벨, 탱크·데님에는 케어 라벨, 스니커즈에는 사이드 폼스트립의 PUMA 워드마크와 인솔 각인이 있지만 생성 모델이 작은 글자를 흉내 내면 뭉개지므로 옷의 구조만 따랐습니다(PRM-015~044와 같은 원칙).
 따라서 이미지의 자켓은 '더스티 핑크 보아 플리스 · 스탠드 칼라 · 크롭 · 지퍼 완전 열림 · 양 소매 착용(1번) / 벗어서 바레에 걸침(2·4번)', 이너는 '화이트 세로 골지 크롭 탱크 · 얇은 스트랩 · 배꼽 위에서 끝남', 데님은 '라이트 인디고 · 하이웨스트 · 와이드 스트레이트 · 밑단이 신발 위에서 끝남', 스니커즈는 '화이트 가죽 로우톱 · 평평한 러버 솔 · 무지 토캡'으로 읽히면 충분합니다.
-1번 컷은 기준 컷(픽스)으로 확정했고, 2~4번은 그 기준 컷을 --edit 베이스로 확장했습니다. 확장 프롬프트에는 자켓을 벗는 문장을 KEEP IDENTICAL 블록 다음, NEW CAMERA 블록 앞에 두었습니다. 2번은 1차 채택, 3번은 2차(1차는 화면 우측에 흐릿한 손 덩어리가 끼고 얼굴이 25세 이상으로 성숙해 폐기), 4번은 3차에 왼손만 국소 보정한 fix2 채택(1차 바지 허리춘 손가락 뭉개짐, 2차 늘어진 양손 뭉개짐, 4차 정지 자세·자켓 흘러내림, 5차 뒷발 소실로 폐기).</pre>
+1번 컷은 기준 컷으로 확정했고, 2~4번은 그 기준 컷을 --edit 베이스로 확장했습니다. 확장 프롬프트에는 자켓을 벗는 문장을 KEEP IDENTICAL 블록 다음, NEW CAMERA 블록 앞에 두었습니다. 2번은 1차 채택, 3번은 2차(1차는 화면 우측에 흐릿한 손 덩어리가 끼고 얼굴이 25세 이상으로 성숙해 폐기), 4번은 3차에 왼손만 국소 보정한 fix2 채택(1차 바지 허리춘 손가락 뭉개짐, 2차 늘어진 양손 뭉개짐, 4차 정지 자세·자켓 흘러내림, 5차 뒷발 소실로 폐기).</pre>
         </div>
       </section>
 
@@ -607,6 +615,10 @@
         <div class="prompt-box">
           <pre id="prompt-base">Raw candid iPhone behind-the-scenes photo, vertical 9:16 portrait, of a Korean woman in her early twenties (20 years old) in a bright 24-hour dance practice studio at two in the morning. Early-20s Korean face with a clear slim V-line jaw, small chin, straight slim nose, full soft lips, large clear almond eyes, smooth young cheeks, no round cheeks, no nasolabial folds, no under-eye shadows, no freckles, no aged or tired look. A small face and petite head on an eight-head-tall slender frame, long slim legs, long neck, narrow waist, full natural bust, slim toned arms. No hat. Long dark brown hair in a soft side part falling in loose waves past her collarbone, one side tucked behind the ear, fine loose strands at the temples and nape. She wears a dusty-pink fleece zip jacket with a soft boa pile, a stand collar and a cropped body; in the first frame it is worn fully open with both sleeves properly on her arms and both cuffs at her wrists, only the front hanging open. Underneath, a white fine-ribbed cropped tank top with thin straps and a scoop neckline, close to the body, ending just above the navel so the bare midriff and a natural navel stay visible. Light indigo high-waisted wide-leg jeans in rigid cotton denim, a clean flat waistband at the natural waist, a straight wide leg falling to the top of the foot, plain tonal wash with no distressing, no rips, no whisker patterns. Plain white low-top leather sneakers with a smooth blank toe cap, a flat rubber sole, no stripe and no emblem. The set is a 24-hour dance practice studio at two in the morning: white plaster walls, a large mirror wall along the left with a long warm oak barre, a warm oak plank floor with a soft matte sheen, bright white LED ceiling panels overhead, a rolled pale pink yoga mat on the floor, a low plain wooden bench far back, and a glass door in the far wall with the night city lights of Seoul in soft bokeh. Empty and calm, no signage, no lettering, no labels anywhere. Real skin texture with visible micro-pores and fine peach fuzz, subsurface scattering in the highlights, no body oil and no wet sheen, fleece pile, knit ribs and denim twill readable, honest fabric creases, no studio flash, no glossy wax skin, no amber or cream colour cast, no grey-green cast, no 3D render look. Single standalone frame, no collage, no grid, no split screen, no logo, no brand mark, no printed tag, no readable text anywhere, no watermark, no bare feet.</pre>
         </div>
+
+<!-- relook-v2:ad-after-copy -->
+        <div class="ad-slot" data-slot="detail-after-copy"></div>
+        <!-- /relook-v2:ad-after-copy -->
 
         <div class="block-head" style="margin-top:18px">
           <div>
@@ -668,7 +680,23 @@ Pose: 24mm lens at her knee height looking slightly up, full body with a clear s
         <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 공간은 그대로 두고 자켓을 벗고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>자켓이 어깨에 되살아나지 않았는지</b>, 두 손이 바레 같은 물건에 실제로 닿아 있는지, 타이트 컷에서 <b>얼굴이 커 보이며 광각으로 왜곡되지 않았는지</b>, 걸음 자세에서 두 스니커즈가 프레임 안에서 분리돼 있는지 확대해 확인합니다.</p>
       </section>
 
-      <section class="block">
+      <!-- relook-v2:video-modules -->
+      <section class="block relook-video-modules" id="video-modules" data-video-vars='{"outfit": "A dusty-pink fleece zip jacket with a soft boa pile, a stand collar and a cropped body; in the first frame it is worn fully open with both sleeves properly on her arms and both cuffs at her wrists, only the front hanging open.", "setting": "a 24-hour dance practice studio at two in the morning: white plaster walls, a large mirror wall along the left with a long warm oak barre, a warm oak plank floor with a soft matte sheen, bright white LED ceiling panels overhead", "prop": "no extra handheld prop — only the pieces she is already wearing in the reference image", "mood": "cool street attitude — direct gaze, relaxed swagger, late-night hush"}' data-vars='{"outfit": "A dusty-pink fleece zip jacket with a soft boa pile, a stand collar and a cropped body; in the first frame it is worn fully open with both sleeves properly on her arms and both cuffs at her wrists, only the front hanging open.", "setting": "a 24-hour dance practice studio at two in the morning: white plaster walls, a large mirror wall along the left with a long warm oak barre, a warm oak plank floor with a soft matte sheen, bright white LED ceiling panels overhead", "prop": "no extra handheld prop — only the pieces she is already wearing in the reference image", "mood": "cool street attitude — direct gaze, relaxed swagger, late-night hush"}'>
+        <div class="block-head">
+          <div>
+            <p class="label">Video Prompt Modules</p>
+            <h2>공통 영상 프롬프트 2모듈 — 15초 공통 랜덤 점프샷 · 10초 원테이크 여친짤</h2>
+            <p class="sub">의상·배경·소품·분위기 <b>변수 4줄</b>만 이 페이지 전용입니다 · 공통 본문은 <code>assets/video-modules.js</code> 한 곳에서 관리해 템플릿을 고치면 전 페이지에 동시에 반영됩니다 · 각 모듈의 <b>프롬프트 복사</b> 버튼으로 바로 붙여넣고, <b>다른 변주 뽑기</b>로 컷 변주를 다시 뽑을 수 있습니다.</p>
+          </div>
+        </div>
+        <noscript><p class="rvm-error">영상 프롬프트 모듈은 JavaScript를 켜면 표시됩니다.</p></noscript>
+      </section>
+      <!-- /relook-v2:video-modules -->
+
+      <!-- relook-v2:legacy-videos -->
+      <details class="legacy-videos">
+        <summary>기존 컷별 영상 프롬프트 보기 (참고용) — Meta AI 10초 영상 프롬프트 4종</summary>
+<section class="block">
         <div class="block-head">
           <div>
             <p class="label">Meta AI · 10s Video</p>
@@ -792,6 +820,8 @@ Do not make the character appear older or younger.
 Do not reduce, flatten, compress, or reshape the original body during movement.</pre></div>
         </div>
       </section>
+      </details>
+      <!-- /relook-v2:legacy-videos -->
 
       <section class="block">
         <div class="block-head">
@@ -934,7 +964,11 @@ CUT4 두 팔로 벽을 밀고 나오는 순간 (3초) → CUT2 바레가 삐걱 
     </section>
   </main>
 
-  <footer>
+    <!-- relook-v2:ad-bottom -->
+  <div class="ad-slot" data-slot="detail-bottom"></div>
+  <!-- /relook-v2:ad-bottom -->
+
+<footer>
     <nav class="foot-nav" aria-label="사이트 안내">
       <a href="./index.html">프롬프트</a>
       <a href="./trendy-shorts.html">Trendy Shorts</a>

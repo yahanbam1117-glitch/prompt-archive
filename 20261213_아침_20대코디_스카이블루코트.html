@@ -403,6 +403,11 @@
      [SLOT:adsense-unit-bottom]       본문 하단 광고 단위 (ins.adsbygoogle)
      ───────────────────────────────────────────────────────── -->
 <!-- SEO:END -->
+<!-- relook-v2:head -->
+<link rel="stylesheet" href="./assets/relook-v2.css">
+<script defer src="./assets/site-config.js"></script>
+<script defer src="./assets/video-modules.js"></script>
+<!-- /relook-v2:head -->
 </head>
 <body>
 
@@ -465,6 +470,9 @@
 
     <!-- ─────────── 우: 정보 + 프롬프트 + 영상 프롬프트 ─────────── -->
     <section class="detail">
+      <!-- relook-v2:ad-after-gallery -->
+<div class="ad-slot" data-slot="detail-after-gallery"></div>
+<!-- /relook-v2:ad-after-gallery -->
       <p class="eyebrow">
         <span class="chip">PRM-048</span>
         <span>2026.12.13</span>
@@ -571,6 +579,10 @@
           <pre id="prompt-base">Raw candid iPhone behind-the-scenes photo, vertical 9:16 portrait, single standalone frame, no collage, no grid, no split screen, of a 20-21 year old Korean woman in the lounge of an independent bookstore on a bright December morning. Clean slim V-line face, K-pop visual-center tier clear defined features, small head with an eight-head ratio and long legs, long neck, narrow waist, full natural bust, slender arms and legs. Half-up wavy dark brown hair with a small tortoiseshell clip and soft face-framing wisps, no hat. She wears a pale sky-blue wool-alpaca double-breasted long coat falling to mid-calf, wide peaked collar turned up, two parallel rows of tonal fabric-covered buttons, a slim waist seam with a soft flare below it, flap pockets, and the coat hangs fully open at the front; a fitted ivory cashmere turtleneck that follows the curve of her bust and covers her chest all the way to the neck; a dusty rose cashmere scarf draped over her shoulders with both fringed ends falling down her front, dusty rose not neon, no pink tint on her skin; a black mini skirt and opaque black tights on slender legs; black suede ankle boots with a low block heel, both boots separate and resting flat on the floor, no bare feet. The room: a pale oak reading table, low wooden shelves of books with blank spines, a cream plaster wall, terrazzo floor, bare winter branches beyond the tall street-facing windows, softly out of focus, no logo, no readable text, no signage. Soft bright daylight floods in from the tall windows, cool neutral white balance around 5400K, exposure raised half a stop, pastel bright palette. Real skin texture with visible micro-pores and subsurface scattering, no amber or yellow AI cast, no plastic or wax skin smoothing, subtle film grain, slight handheld motion blur, no 3D render look.</pre>
         </div>
 
+<!-- relook-v2:ad-after-copy -->
+        <div class="ad-slot" data-slot="detail-after-copy"></div>
+        <!-- /relook-v2:ad-after-copy -->
+
         <div class="block-head" style="margin-top:18px">
           <div>
             <p class="label">Pose Prompts</p>
@@ -631,7 +643,23 @@ Pose: 24mm lens at her knee height near the floor tilting up at her, full body f
         <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 공간·같은 옷은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>코트 앞여밈이 닫혀 터틀넥 가슴 라인이 사라지지 않았는지</b>, 울-알파카 원단에 없는 주름·엠보싱이 생기지 않았는지, 머플러 술이 사라지지 않았는지, 타이트 컷에서 <b>얼굴이 커 보이며 광각으로 왜곡되지 않았는지</b>, 로우앵글에서 <b>두 부츠가 바닥에 수평으로 닿아 있는지</b> 확대해 확인합니다.</p>
       </section>
 
-      <section class="block">
+      <!-- relook-v2:video-modules -->
+      <section class="block relook-video-modules" id="video-modules" data-video-vars='{"outfit": "A pale sky-blue wool-alpaca double-breasted long coat falling to mid-calf, wide peaked collar turned up, two parallel rows of tonal fabric-covered buttons, a slim waist seam with a soft flare below it, flap pockets, and the coat hangs fully open at the front;", "setting": "a quiet independent-bookstore lounge corner — a pale oak reading table, low wooden shelves of books, a cream plaster wall, terrazzo floor and bare winter branches beyond tall street-facing windows", "prop": "no extra handheld prop — only the pieces she is already wearing in the reference image", "mood": "fresh girlfriend-next-door warmth — bright eyes, gentle smile, bright morning freshness"}' data-vars='{"outfit": "A pale sky-blue wool-alpaca double-breasted long coat falling to mid-calf, wide peaked collar turned up, two parallel rows of tonal fabric-covered buttons, a slim waist seam with a soft flare below it, flap pockets, and the coat hangs fully open at the front;", "setting": "a quiet independent-bookstore lounge corner — a pale oak reading table, low wooden shelves of books, a cream plaster wall, terrazzo floor and bare winter branches beyond tall street-facing windows", "prop": "no extra handheld prop — only the pieces she is already wearing in the reference image", "mood": "fresh girlfriend-next-door warmth — bright eyes, gentle smile, bright morning freshness"}'>
+        <div class="block-head">
+          <div>
+            <p class="label">Video Prompt Modules</p>
+            <h2>공통 영상 프롬프트 2모듈 — 15초 공통 랜덤 점프샷 · 10초 원테이크 여친짤</h2>
+            <p class="sub">의상·배경·소품·분위기 <b>변수 4줄</b>만 이 페이지 전용입니다 · 공통 본문은 <code>assets/video-modules.js</code> 한 곳에서 관리해 템플릿을 고치면 전 페이지에 동시에 반영됩니다 · 각 모듈의 <b>프롬프트 복사</b> 버튼으로 바로 붙여넣고, <b>다른 변주 뽑기</b>로 컷 변주를 다시 뽑을 수 있습니다.</p>
+          </div>
+        </div>
+        <noscript><p class="rvm-error">영상 프롬프트 모듈은 JavaScript를 켜면 표시됩니다.</p></noscript>
+      </section>
+      <!-- /relook-v2:video-modules -->
+
+      <!-- relook-v2:legacy-videos -->
+      <details class="legacy-videos">
+        <summary>기존 컷별 영상 프롬프트 보기 (참고용) — Meta AI 10초 영상 프롬프트 4종</summary>
+<section class="block">
         <div class="block-head">
           <div>
             <p class="label">Meta AI · 10s Video</p>
@@ -755,6 +783,8 @@ Do not make the character appear older or younger.
 Do not reduce, flatten, compress, or reshape the original body during movement.</pre></div>
         </div>
       </section>
+      </details>
+      <!-- /relook-v2:legacy-videos -->
 
       <section class="block">
         <div class="block-head">
@@ -860,7 +890,11 @@ CUT4 코트 자락을 펼쳐 빙글 도는 순간 (3초) → CUT1 머플러가 �
     </section>
   </main>
 
-  <footer>
+    <!-- relook-v2:ad-bottom -->
+  <div class="ad-slot" data-slot="detail-bottom"></div>
+  <!-- /relook-v2:ad-bottom -->
+
+<footer>
     <nav class="foot-nav" aria-label="사이트 안내">
       <a href="./index.html">프롬프트</a>
       <a href="./trendy-shorts.html">Trendy Shorts</a>

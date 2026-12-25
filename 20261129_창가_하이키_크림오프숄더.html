@@ -336,6 +336,11 @@
      [SLOT:adsense-unit-bottom]       본문 하단 광고 단위 (ins.adsbygoogle)
      ───────────────────────────────────────────────────────── -->
 <!-- SEO:END -->
+<!-- relook-v2:head -->
+<link rel="stylesheet" href="./assets/relook-v2.css">
+<script defer src="./assets/site-config.js"></script>
+<script defer src="./assets/video-modules.js"></script>
+<!-- /relook-v2:head -->
 </head>
 <body>
 <div class="page">
@@ -377,6 +382,9 @@
 
     <!-- ─────────── 우: 정보 + 프롬프트 + 가이드 ─────────── -->
     <section class="detail">
+      <!-- relook-v2:ad-after-gallery -->
+<div class="ad-slot" data-slot="detail-after-gallery"></div>
+<!-- /relook-v2:ad-after-gallery -->
       <p class="eyebrow">
         <span class="chip">PRM-012</span>
         <span>2026.11.29</span>
@@ -426,6 +434,10 @@
         <div class="prompt-box">
           <pre id="prompt-base">A 22-year-old Korean woman with a clear youthful K-pop idol-like face, sleek long jet-black hair with soft wispy strands, delicate eyelashes, and soft dusty-rose lips, wearing a fitted cream ribbed off-shoulder knit top showing subtle collarbones and natural feminine silhouette. Photorealistic 2:3 vertical close-up portrait, shot from slightly above eye level at an intimate distance with 50-85mm natural compression. Diagonal three-quarter profile facing right, head occupying upper-left to upper-center, one hand gently resting near chin, the other forearm crossing diagonally across the bottom third, knees tucked compactly toward the right with part of crown, arms, and legs boldly cropped out. Shallow depth of field focused sharply on eyes and face, smoothly blurring foreground arm and background. Very bright, large diffused natural window light from front-right through sheer white curtains, +1 to +1.5 stop high-key exposure. Milky-white luminous highlights on window-side skin just short of clipping, gentle light falloff with warm translucent peach-ivory midtones, no harsh shadows. Low-saturation muted blue-gray to teal background creating clean color-temperature contrast against warm luminous skin. Lifted blacks, low contrast, soft highlight roll-off, natural skin pores and fine eyelash details preserved without plastic smoothing. Anatomically accurate 5-finger hand. No text, no watermark. Vertical 2:3 portrait.</pre>
         </div>
+
+<!-- relook-v2:ad-after-copy -->
+        <div class="ad-slot" data-slot="detail-after-copy"></div>
+        <!-- /relook-v2:ad-after-copy -->
       </section>
 
       <section class="block">
@@ -521,6 +533,19 @@ Low-saturation muted blue-gray to teal background creating clean color-temperatu
         </div>
       </section>
 
+      <!-- relook-v2:video-modules -->
+      <section class="block relook-video-modules" id="video-modules" data-video-vars='{"outfit": "A fitted cream ribbed off-shoulder knit top showing subtle collarbones and natural feminine silhouette.", "setting": "a bright window-side corner with sheer white curtains and a soft muted blue-gray backdrop, large diffused window light from the front-right", "prop": "no extra handheld prop — only the pieces she is already wearing in the reference image", "mood": "relaxed cozy warmth — soft eyes, easy smile"}' data-vars='{"outfit": "A fitted cream ribbed off-shoulder knit top showing subtle collarbones and natural feminine silhouette.", "setting": "a bright window-side corner with sheer white curtains and a soft muted blue-gray backdrop, large diffused window light from the front-right", "prop": "no extra handheld prop — only the pieces she is already wearing in the reference image", "mood": "relaxed cozy warmth — soft eyes, easy smile"}'>
+        <div class="block-head">
+          <div>
+            <p class="label">Video Prompt Modules</p>
+            <h2>공통 영상 프롬프트 2모듈 — 15초 공통 랜덤 점프샷 · 10초 원테이크 여친짤</h2>
+            <p class="sub">의상·배경·소품·분위기 <b>변수 4줄</b>만 이 페이지 전용입니다 · 공통 본문은 <code>assets/video-modules.js</code> 한 곳에서 관리해 템플릿을 고치면 전 페이지에 동시에 반영됩니다 · 각 모듈의 <b>프롬프트 복사</b> 버튼으로 바로 붙여넣고, <b>다른 변주 뽑기</b>로 컷 변주를 다시 뽑을 수 있습니다.</p>
+          </div>
+        </div>
+        <noscript><p class="rvm-error">영상 프롬프트 모듈은 JavaScript를 켜면 표시됩니다.</p></noscript>
+      </section>
+      <!-- /relook-v2:video-modules -->
+
       <section class="block">
         <div class="block-head">
           <div>
@@ -543,7 +568,11 @@ Low-saturation muted blue-gray to teal background creating clean color-temperatu
     </section>
   </main>
 
-  <footer>
+    <!-- relook-v2:ad-bottom -->
+  <div class="ad-slot" data-slot="detail-bottom"></div>
+  <!-- /relook-v2:ad-bottom -->
+
+<footer>
     <nav class="foot-nav" aria-label="사이트 안내">
       <a href="./index.html">프롬프트</a>
       <a href="./trendy-shorts.html">Trendy Shorts</a>

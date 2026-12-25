@@ -360,6 +360,11 @@
      [SLOT:adsense-unit-bottom]       본문 하단 광고 단위 (ins.adsbygoogle)
      ───────────────────────────────────────────────────────── -->
 <!-- SEO:END -->
+<!-- relook-v2:head -->
+<link rel="stylesheet" href="./assets/relook-v2.css">
+<script defer src="./assets/site-config.js"></script>
+<script defer src="./assets/video-modules.js"></script>
+<!-- /relook-v2:head -->
 </head>
 <body>
 <div class="page">
@@ -389,6 +394,9 @@
 
     <!-- ─────────── 우: 정보 + 프롬프트 + 커리큘럼 ─────────── -->
     <section class="detail">
+      <!-- relook-v2:ad-after-gallery -->
+<div class="ad-slot" data-slot="detail-after-gallery"></div>
+<!-- /relook-v2:ad-after-gallery -->
       <p class="eyebrow">
         <span class="chip">PRM-002</span>
         <span>2026.11.26</span>
@@ -428,6 +436,10 @@
         <div class="prompt-box">
           <pre id="prompt-base">Vertical 9:16 casual outdoor smartphone selfie portrait from waist up of a young adult Korean woman standing on a sunlit Seoul tree-lined cafe street. She has a small oval face, expressive dark brown eyes, rose-pink glossy lips slightly pursed in a playful calm expression, warm natural ivory skin with subtle pink cheeks and realistic fine pores, and long chestnut brown hair with curtain bangs tied in a low side ponytail draped over one shoulder. She has a curvy feminine upper body with a narrow waist, wearing a fitted warm beige ribbed-knit short-sleeve top with a wide deep U-scoop neckline, a delicate silver chain necklace with a small floral pendant, a black shoulder bag with a thin metal chain strap, and a red beaded bracelet. Bright natural sunlight filtering through green tree leaves, cafe facade with red awning and dark metal fence softly blurred in background, authentic high-resolution smartphone photography, natural perspective and lighting.</pre>
         </div>
+
+<!-- relook-v2:ad-after-copy -->
+        <div class="ad-slot" data-slot="detail-after-copy"></div>
+        <!-- /relook-v2:ad-after-copy -->
       </section>
       <section class="block">
         <div class="block-head">
@@ -449,6 +461,19 @@
 [햇살 비치는 서울 가로수 카페거리(빨간 천 차양·검은 철제 울타리)], 허리 위 9:16 스마트폰 야외 셀카, 자연광.</pre>
         </div>
       </section>
+      <!-- relook-v2:video-modules -->
+      <section class="block relook-video-modules" id="video-modules" data-video-vars='{"outfit": "A fitted warm beige ribbed-knit short-sleeve top with a wide deep U-scoop neckline, a delicate silver chain necklace with a small floral pendant, a black shoulder bag with a thin metal chain strap, and a red beaded bracelet.", "setting": "standing on a sunlit Seoul tree-lined cafe street", "prop": "a black shoulder bag with a thin metal chain strap", "mood": "playful everyday charm — lively eyes, candid smile"}' data-vars='{"outfit": "A fitted warm beige ribbed-knit short-sleeve top with a wide deep U-scoop neckline, a delicate silver chain necklace with a small floral pendant, a black shoulder bag with a thin metal chain strap, and a red beaded bracelet.", "setting": "standing on a sunlit Seoul tree-lined cafe street", "prop": "a black shoulder bag with a thin metal chain strap", "mood": "playful everyday charm — lively eyes, candid smile"}'>
+        <div class="block-head">
+          <div>
+            <p class="label">Video Prompt Modules</p>
+            <h2>공통 영상 프롬프트 2모듈 — 15초 공통 랜덤 점프샷 · 10초 원테이크 여친짤</h2>
+            <p class="sub">의상·배경·소품·분위기 <b>변수 4줄</b>만 이 페이지 전용입니다 · 공통 본문은 <code>assets/video-modules.js</code> 한 곳에서 관리해 템플릿을 고치면 전 페이지에 동시에 반영됩니다 · 각 모듈의 <b>프롬프트 복사</b> 버튼으로 바로 붙여넣고, <b>다른 변주 뽑기</b>로 컷 변주를 다시 뽑을 수 있습니다.</p>
+          </div>
+        </div>
+        <noscript><p class="rvm-error">영상 프롬프트 모듈은 JavaScript를 켜면 표시됩니다.</p></noscript>
+      </section>
+      <!-- /relook-v2:video-modules -->
+
       <section class="block">
         <div class="block-head">
           <div>
@@ -470,7 +495,11 @@
     </section>
   </main>
 
-  <footer>
+    <!-- relook-v2:ad-bottom -->
+  <div class="ad-slot" data-slot="detail-bottom"></div>
+  <!-- /relook-v2:ad-bottom -->
+
+<footer>
     <nav class="foot-nav" aria-label="사이트 안내">
       <a href="./index.html">프롬프트</a>
       <a href="./trendy-shorts.html">Trendy Shorts</a>

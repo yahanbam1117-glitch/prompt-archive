@@ -362,6 +362,11 @@
      [SLOT:adsense-unit-bottom]       본문 하단 광고 단위 (ins.adsbygoogle)
      ───────────────────────────────────────────────────────── -->
 <!-- SEO:END -->
+<!-- relook-v2:head -->
+<link rel="stylesheet" href="./assets/relook-v2.css">
+<script defer src="./assets/site-config.js"></script>
+<script defer src="./assets/video-modules.js"></script>
+<!-- /relook-v2:head -->
 </head>
 <body>
 <div class="page">
@@ -431,6 +436,9 @@
 
     <!-- ─────────── 우: 정보 + 프롬프트 + 가이드 ─────────── -->
     <section class="detail">
+      <!-- relook-v2:ad-after-gallery -->
+<div class="ad-slot" data-slot="detail-after-gallery"></div>
+<!-- /relook-v2:ad-after-gallery -->
       <p class="eyebrow">
         <span class="chip">PRM-010</span>
         <span>2026.11.29</span>
@@ -501,6 +509,10 @@
         <div class="prompt-box">
           <pre id="prompt-base">Raw candid smartphone photo taken on iPhone, vertical 9:16, 26mm equivalent lens at f/1.8, ISO 200, handheld, framed from the knees up and slightly off-centre, of a strikingly beautiful 22-year-old Korean woman with the clean, clear, photogenic features of a K-pop girl group idol, walking toward the camera along a business-district sidewalk in Seoul early in the morning. She has a refined oval face, clean luminous skin with fine natural texture and an even tone, no freckles and no emphasised blemishes, bright dark brown eyes with small natural catchlights, softly defined straight brows, a slender nose and full natural lips, one eye a touch smaller than the other. Long dark brown hair with a soft side part, thick natural waves falling over one shoulder and behind the other, a few loose strands lifted by the morning air, natural volume, not stiff or sprayed. Mouth closed in a calm half-smile, jaw relaxed, no teeth showing; her chin is turned about 20 degrees to her left while her eyes come back to the lens, head turned within five degrees of the eyes, neck relaxed. Her body is angled three-quarters to the camera mid-step, weight on her front leg so one hip lifts. She wears a cream-beige no-collar tailored jacket with a soft matte suiting surface and small gold buttons, worn open with the lapels falling in a narrow line; underneath a fitted black silk camisole with a faint sheen and a modest V neckline sits close to the body and tucks into the waistband of a high-waist cream-beige H-line midi skirt in the same matte fabric, the waistband snug and the straight front panel falling to mid-calf with a slim front slit at the hem; sheer black tights and pointed black leather pumps; a thin gold necklace, small gold hoop earrings, a black leather shoulder bag hanging from her left shoulder. Her right hand holds a white paper coffee cup near her waist, and her left hand rests flat against the front edge of her open jacket at the waist, fingers together and relaxed over the fabric, four fingers and the thumb clearly visible. Early winter morning light: low warm sun from the left behind the buildings, soft directional light across her cheek and a gentle rim on her hair, long soft shadows on the pavement, no flash, no ring light, no second lamp. A quiet Seoul business district sidewalk with glass office towers, a low granite planter, blurred commuters far behind, faint city haze. Natural white balance without a colour cast, muted tones, gently lifted blacks, mild lens vignette, real sensor grain in the shadows, unretouched realistic skin and fabric texture, photorealistic, realistic anatomy, five correct fingers, no CGI, no 3D render, no digital painting, no plastic skin, no beauty filter, no digital gloss, no HDR glow, no studio strobe, no perfect symmetry, no text, no logos.</pre>
         </div>
+
+<!-- relook-v2:ad-after-copy -->
+        <div class="ad-slot" data-slot="detail-after-copy"></div>
+        <!-- /relook-v2:ad-after-copy -->
       </section>
 
       <section class="block">
@@ -605,6 +617,19 @@ No CGI, no 3D render, no digital painting, no plastic skin, no beauty filter, no
         </div>
       </section>
 
+      <!-- relook-v2:video-modules -->
+      <section class="block relook-video-modules" id="video-modules" data-video-vars='{"outfit": "A cream-beige no-collar tailored jacket with a soft matte suiting surface and small gold buttons, worn open with the lapels falling in a narrow line; underneath a fitted black silk camisole with a faint sheen and a modest V neckline sits close to the body and tucks into the waistband of a…", "setting": "a business-district sidewalk in Seoul early in the morning", "prop": "a black leather shoulder bag hanging from her left shoulder", "mood": "polished office chic — composed gaze, quiet confidence, bright morning freshness"}' data-vars='{"outfit": "A cream-beige no-collar tailored jacket with a soft matte suiting surface and small gold buttons, worn open with the lapels falling in a narrow line; underneath a fitted black silk camisole with a faint sheen and a modest V neckline sits close to the body and tucks into the waistband of a…", "setting": "a business-district sidewalk in Seoul early in the morning", "prop": "a black leather shoulder bag hanging from her left shoulder", "mood": "polished office chic — composed gaze, quiet confidence, bright morning freshness"}'>
+        <div class="block-head">
+          <div>
+            <p class="label">Video Prompt Modules</p>
+            <h2>공통 영상 프롬프트 2모듈 — 15초 공통 랜덤 점프샷 · 10초 원테이크 여친짤</h2>
+            <p class="sub">의상·배경·소품·분위기 <b>변수 4줄</b>만 이 페이지 전용입니다 · 공통 본문은 <code>assets/video-modules.js</code> 한 곳에서 관리해 템플릿을 고치면 전 페이지에 동시에 반영됩니다 · 각 모듈의 <b>프롬프트 복사</b> 버튼으로 바로 붙여넣고, <b>다른 변주 뽑기</b>로 컷 변주를 다시 뽑을 수 있습니다.</p>
+          </div>
+        </div>
+        <noscript><p class="rvm-error">영상 프롬프트 모듈은 JavaScript를 켜면 표시됩니다.</p></noscript>
+      </section>
+      <!-- /relook-v2:video-modules -->
+
       <section class="block">
         <div class="block-head">
           <div>
@@ -628,7 +653,11 @@ No CGI, no 3D render, no digital painting, no plastic skin, no beauty filter, no
     </section>
   </main>
 
-  <footer>
+    <!-- relook-v2:ad-bottom -->
+  <div class="ad-slot" data-slot="detail-bottom"></div>
+  <!-- /relook-v2:ad-bottom -->
+
+<footer>
     <nav class="foot-nav" aria-label="사이트 안내">
       <a href="./index.html">프롬프트</a>
       <a href="./trendy-shorts.html">Trendy Shorts</a>

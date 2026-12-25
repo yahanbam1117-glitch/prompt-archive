@@ -403,6 +403,11 @@
      [SLOT:adsense-unit-bottom]       본문 하단 광고 단위 (ins.adsbygoogle)
      ───────────────────────────────────────────────────────── -->
 <!-- SEO:END -->
+<!-- relook-v2:head -->
+<link rel="stylesheet" href="./assets/relook-v2.css">
+<script defer src="./assets/site-config.js"></script>
+<script defer src="./assets/video-modules.js"></script>
+<!-- /relook-v2:head -->
 </head>
 <body>
 <div class="page">
@@ -464,6 +469,9 @@
 
     <!-- ─────────── 우: 정보 + 프롬프트 + 영상 프롬프트 ─────────── -->
     <section class="detail">
+      <!-- relook-v2:ad-after-gallery -->
+<div class="ad-slot" data-slot="detail-after-gallery"></div>
+<!-- /relook-v2:ad-after-gallery -->
       <p class="eyebrow">
         <span class="chip">PRM-055</span>
         <span>2026.12.17</span>
@@ -574,6 +582,10 @@
           <pre id="prompt-base">Raw candid iPhone behind-the-scenes photo, vertical 9:16 portrait, single standalone frame, no collage, no grid, no split screen, of a 20-21 year old Korean woman in front of a closed vintage record shop on a quiet side street at two in the morning in December, handheld 1x main camera look, subtle fine film grain. Clean slim V-line face, K-pop visual-center tier clear defined features, no round puffy or aged impression, small head with an eight-head ratio and long legs, long slender neck, narrow waist, voluminous upper body, slender arms and legs, never boxy or bulky. Her hair is waist-length sleek straight black hair worn down with thick full bangs covering her eyebrows and a few loose strands at her temples and nape, no hat and no hair accessory. Clean base makeup, soft brows, rose-coral lips. She wears an oversized khaki olive-brown nylon MA-1 bomber jacket with a soft glossy sheen and light padding, worn unzipped and completely open with both sleeves on, the cream-ivory faux-fur trimmed hood resting down behind her shoulders like a collar with the fluffy fur trim visible around her neckline, ribbed knit cuffs and a short ribbed hem ending at her natural waist, plain smooth nylon with no patches, no print, no logo and no readable text; underneath, a fitted soft pastel strawberry-pink fine-ribbed mock-neck knit top, slim through the torso, covering her chest completely up to the neckline and ending right at her natural waist; below, black high-waisted wide-leg denim pants falling in a straight wide drape from hip to ankle, full length, plain black denim with no wash fade, no rips and no cargo pockets; on her feet, all-black retro chunky sneakers with thick sculpted platform soles, both sneakers fully inside the picture, separate, level and resting flat on the wet pavement; in her right hand, a plain matte black 12-inch vinyl record sleeve with no artwork, no text and no logo. The space: a quiet city side street at two in the morning in front of a closed vintage record shop, a dark brick storefront, a large display window glowing with warm tungsten light, rows of vinyl record sleeves standing face-out behind the glass turned into soft colourful bokeh, no readable titles or signs, a small worn wooden bench beside the window, damp pavement reflecting the warm window glow, deep blue night sky above and a single distant street lamp as a soft bokeh orb, no signage with readable letters anywhere, no logos. Soft diffused ambient lighting mixing the warm window glow from one side with cool blue night ambience, controlled highlights with no harsh reflections, no harsh direct frontal flash, real skin and fabric texture. Apparent age 20-21, no freckles, no age spots, no mature facial structure, no amber or yellow AI cast, no plastic or wax skin smoothing, real micro-pores, natural soft-matte skin finish, healthy warm-neutral undertone, balanced exposure with rich midtone contrast, no washed-out or pale chalky cast, no oily shine, tack-sharp focus on her eyes and eyelashes, crisp 1x iPhone main camera lens clarity, no motion blur, no soft focus, fine natural film grain, no logos, no readable text, no signage anywhere.</pre>
         </div>
 
+<!-- relook-v2:ad-after-copy -->
+        <div class="ad-slot" data-slot="detail-after-copy"></div>
+        <!-- /relook-v2:ad-after-copy -->
+
         <div class="block-head" style="margin-top:18px">
           <div>
             <p class="label">Pose Prompts</p>
@@ -634,7 +646,23 @@ Pose: 24mm wide lens held only about forty centimetres above the wet pavement an
         <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 공간·같은 옷은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>재킷 앞여밈이 스스로 닫히지 않았는지</b>, <b>퍼 후드가 어깨 뒤에 남아 있는지</b>, 핑크 모크넥이 목선 아래로 내려가 가슴이 드러나지 않았는지, 무지 나일론에 패치·프린트가 생기지 않았는지, 타이트 컷에서 <b>프레임이 어디서 끊겼는지</b>, 히어로 컷에서 <b>두 스니커즈가 한 짝으로 합쳐지지 않았는지</b> 확대해 확인합니다.</p>
       </section>
 
-      <section class="block">
+      <!-- relook-v2:video-modules -->
+      <section class="block relook-video-modules" id="video-modules" data-video-vars='{"outfit": "An oversized khaki olive-brown nylon MA-1 bomber jacket with a soft glossy sheen and light padding, worn unzipped and completely open with both sleeves on, the cream-ivory faux-fur trimmed hood resting down behind her shoulders like a collar with the fluffy fur trim visible around her neckline", "setting": "a quiet city side street at two in the morning in front of a closed vintage record shop, a dark brick storefront, a large display window glowing with warm tungsten light", "prop": "no extra handheld prop — only the pieces she is already wearing in the reference image", "mood": "cool street attitude — direct gaze, relaxed swagger, late-night hush"}' data-vars='{"outfit": "An oversized khaki olive-brown nylon MA-1 bomber jacket with a soft glossy sheen and light padding, worn unzipped and completely open with both sleeves on, the cream-ivory faux-fur trimmed hood resting down behind her shoulders like a collar with the fluffy fur trim visible around her neckline", "setting": "a quiet city side street at two in the morning in front of a closed vintage record shop, a dark brick storefront, a large display window glowing with warm tungsten light", "prop": "no extra handheld prop — only the pieces she is already wearing in the reference image", "mood": "cool street attitude — direct gaze, relaxed swagger, late-night hush"}'>
+        <div class="block-head">
+          <div>
+            <p class="label">Video Prompt Modules</p>
+            <h2>공통 영상 프롬프트 2모듈 — 15초 공통 랜덤 점프샷 · 10초 원테이크 여친짤</h2>
+            <p class="sub">의상·배경·소품·분위기 <b>변수 4줄</b>만 이 페이지 전용입니다 · 공통 본문은 <code>assets/video-modules.js</code> 한 곳에서 관리해 템플릿을 고치면 전 페이지에 동시에 반영됩니다 · 각 모듈의 <b>프롬프트 복사</b> 버튼으로 바로 붙여넣고, <b>다른 변주 뽑기</b>로 컷 변주를 다시 뽑을 수 있습니다.</p>
+          </div>
+        </div>
+        <noscript><p class="rvm-error">영상 프롬프트 모듈은 JavaScript를 켜면 표시됩니다.</p></noscript>
+      </section>
+      <!-- /relook-v2:video-modules -->
+
+      <!-- relook-v2:legacy-videos -->
+      <details class="legacy-videos">
+        <summary>기존 컷별 영상 프롬프트 보기 (참고용) — Meta AI 10초 영상 프롬프트 4종</summary>
+<section class="block">
         <div class="block-head">
           <div>
             <p class="label">Meta AI · 10s Video</p>
@@ -753,6 +781,8 @@ Do not make the character appear older or younger.
 Do not reduce, flatten, compress, or reshape the original body during movement.</pre></div>
         </div>
       </section>
+      </details>
+      <!-- /relook-v2:legacy-videos -->
 
       <section class="block">
         <div class="block-head">
@@ -877,7 +907,11 @@ CUT3 소프트 포커스에서 눈동자에 초점이 맞는 랙 포커스 클�
     </section>
   </main>
 
-  <footer>
+    <!-- relook-v2:ad-bottom -->
+  <div class="ad-slot" data-slot="detail-bottom"></div>
+  <!-- /relook-v2:ad-bottom -->
+
+<footer>
     <nav class="foot-nav" aria-label="사이트 안내">
       <a href="./index.html">프롬프트</a>
       <a href="./trendy-shorts.html">Trendy Shorts</a>

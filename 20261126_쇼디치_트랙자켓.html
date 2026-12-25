@@ -394,6 +394,11 @@
      [SLOT:adsense-unit-bottom]       본문 하단 광고 단위 (ins.adsbygoogle)
      ───────────────────────────────────────────────────────── -->
 <!-- SEO:END -->
+<!-- relook-v2:head -->
+<link rel="stylesheet" href="./assets/relook-v2.css">
+<script defer src="./assets/site-config.js"></script>
+<script defer src="./assets/video-modules.js"></script>
+<!-- /relook-v2:head -->
 </head>
 <body>
 <div class="page">
@@ -481,6 +486,9 @@
 
     <!-- ─────────── 우: 정보 + 프롬프트 + 커리큘럼 ─────────── -->
     <section class="detail">
+      <!-- relook-v2:ad-after-gallery -->
+<div class="ad-slot" data-slot="detail-after-gallery"></div>
+<!-- /relook-v2:ad-after-gallery -->
       <p class="eyebrow">
         <span class="chip">PRM-004</span>
         <span class="chip line">Series · 동일 얼굴 4포즈</span>
@@ -531,6 +539,10 @@
         <div class="prompt-box">
           <pre id="prompt-base">Vertical 9:16 photorealistic editorial portrait of a 20-year-old adult Korean woman with a refined small idol face, long lightly wind-swept wavy natural black hair, smile-squinted eyes, lifted cheeks, and a natural smile showing upper teeth. She has a curvy hourglass silhouette and stands with one shoulder resting against a Shoreditch red-brick graffiti wall with layered posters, making a finger heart with one hand, chin slightly lowered facing the camera. She wears a white oversized zip-front athletic track jacket with a stand-up collar and three parallel contrast stripes on both sleeves, fully zipped closed, paired with low-rise dolphin shorts and black over-knee stockings. Head-dominant close portrait with shoulders and upper torso visible, hard upward key light, inspired by Rinko Kawauchi airy high-key photography, pale softly overexposed daylight glow, cool pastel tones, f/2.0 shallow depth of field, soft Japanese portrait color grade.</pre>
         </div>
+
+<!-- relook-v2:ad-after-copy -->
+        <div class="ad-slot" data-slot="detail-after-copy"></div>
+        <!-- /relook-v2:ad-after-copy -->
       </section>
 
       <!-- 동일 얼굴 4포즈 변주 가이드 -->
@@ -602,6 +614,19 @@
       </section>
 
       <!-- 강의 · 활용 포인트 -->
+      <!-- relook-v2:video-modules -->
+      <section class="block relook-video-modules" id="video-modules" data-video-vars='{"outfit": "A white oversized zip-front athletic track jacket with a stand-up collar and three parallel contrast stripes on both sleeves, fully zipped closed, paired with low-rise dolphin shorts and black over-knee stockings.", "setting": "a Shoreditch red-brick graffiti wall with layered posters", "prop": "no extra handheld prop — only the pieces she is already wearing in the reference image", "mood": "cool street attitude — direct gaze, relaxed swagger"}' data-vars='{"outfit": "A white oversized zip-front athletic track jacket with a stand-up collar and three parallel contrast stripes on both sleeves, fully zipped closed, paired with low-rise dolphin shorts and black over-knee stockings.", "setting": "a Shoreditch red-brick graffiti wall with layered posters", "prop": "no extra handheld prop — only the pieces she is already wearing in the reference image", "mood": "cool street attitude — direct gaze, relaxed swagger"}'>
+        <div class="block-head">
+          <div>
+            <p class="label">Video Prompt Modules</p>
+            <h2>공통 영상 프롬프트 2모듈 — 15초 공통 랜덤 점프샷 · 10초 원테이크 여친짤</h2>
+            <p class="sub">의상·배경·소품·분위기 <b>변수 4줄</b>만 이 페이지 전용입니다 · 공통 본문은 <code>assets/video-modules.js</code> 한 곳에서 관리해 템플릿을 고치면 전 페이지에 동시에 반영됩니다 · 각 모듈의 <b>프롬프트 복사</b> 버튼으로 바로 붙여넣고, <b>다른 변주 뽑기</b>로 컷 변주를 다시 뽑을 수 있습니다.</p>
+          </div>
+        </div>
+        <noscript><p class="rvm-error">영상 프롬프트 모듈은 JavaScript를 켜면 표시됩니다.</p></noscript>
+      </section>
+      <!-- /relook-v2:video-modules -->
+
       <section class="block">
         <div class="block-head">
           <div>
@@ -625,7 +650,11 @@
     </section>
   </main>
 
-  <footer>
+    <!-- relook-v2:ad-bottom -->
+  <div class="ad-slot" data-slot="detail-bottom"></div>
+  <!-- /relook-v2:ad-bottom -->
+
+<footer>
     <nav class="foot-nav" aria-label="사이트 안내">
       <a href="./index.html">프롬프트</a>
       <a href="./trendy-shorts.html">Trendy Shorts</a>

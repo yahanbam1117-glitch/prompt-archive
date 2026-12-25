@@ -403,6 +403,11 @@
      [SLOT:adsense-unit-bottom]       본문 하단 광고 단위 (ins.adsbygoogle)
      ───────────────────────────────────────────────────────── -->
 <!-- SEO:END -->
+<!-- relook-v2:head -->
+<link rel="stylesheet" href="./assets/relook-v2.css">
+<script defer src="./assets/site-config.js"></script>
+<script defer src="./assets/video-modules.js"></script>
+<!-- /relook-v2:head -->
 </head>
 <body>
 <div class="page">
@@ -464,6 +469,9 @@
 
     <!-- ─────────── 우: 정보 + 프롬프트 + 영상 프롬프트 ─────────── -->
     <section class="detail">
+      <!-- relook-v2:ad-after-gallery -->
+<div class="ad-slot" data-slot="detail-after-gallery"></div>
+<!-- /relook-v2:ad-after-gallery -->
       <p class="eyebrow">
         <span class="chip">PRM-030</span>
         <span>2026.12.06</span>
@@ -532,7 +540,7 @@
 
       <div class="linkbox">
         <p><b>이 세트는 GUIDE 09(동일 인물 고정·릴스 스타트컷), GUIDE 07(포즈·손 처리), GUIDE 08(화각·앵글)을 그대로 씁니다</b>
-          픽스한 1번 컷을 <code>--edit</code> 베이스로 2~4번을 확장하는 순서, 도어 손잡이·머리카락·카트 레일처럼 <b>손이 자연스럽게 닿을 물건을 정해 주는 법</b>, 28·35·50·24mm를 네 컷에 하나씩 나눠 복붙을 피하는 법이 각각 GUIDE 09·07·08에 있습니다.</p>
+          확정한 1번 컷을 <code>--edit</code> 베이스로 2~4번을 확장하는 순서, 도어 손잡이·머리카락·카트 레일처럼 <b>손이 자연스럽게 닿을 물건을 정해 주는 법</b>, 28·35·50·24mm를 네 컷에 하나씩 나눠 복붙을 피하는 법이 각각 GUIDE 09·07·08에 있습니다.</p>
         <a class="go-link" href="./guides.html#guide-09">GUIDE 09 · 동일 인물 고정 →</a>
       </div>
 
@@ -591,7 +599,7 @@
           <div>
             <p class="label">Image Prompt</p>
             <h2>이미지 프롬프트 — 장면 기본 블록 + 포즈 한 줄</h2>
-            <p class="sub">1번 컷은 <b>레퍼런스·편집 없이 프롬프트만으로</b> 새로 뽑아 픽스받고, 2~4번은 그 1번 컷을 <code>--edit</code> 베이스로 확장했습니다 · 아래는 그때의 기본 블록 하나 + 컷별 포즈 한 줄 구조 그대로</p>
+            <p class="sub">1번 컷은 <b>레퍼런스·편집 없이 프롬프트만으로</b> 새로 뽑아 확정받고, 2~4번은 그 1번 컷을 <code>--edit</code> 베이스로 확장했습니다 · 아래는 그때의 기본 블록 하나 + 컷별 포즈 한 줄 구조 그대로</p>
           </div>
           <button class="btn" type="button" data-copy="prompt-base">기본 블록 복사</button>
         </div>
@@ -610,6 +618,10 @@ Light: available light only. Long fluorescent tubes overhead casting cool light 
 
 Real photography only: natural skin texture with real micro-pores, fine peach fuzz, subtle 35mm film grain, slight handheld softness, realistic iPhone exposure, no 3D render gloss, no CGI, no beauty-filter skin, no brand logo, no text, no watermark.</pre>
         </div>
+
+<!-- relook-v2:ad-after-copy -->
+        <div class="ad-slot" data-slot="detail-after-copy"></div>
+        <!-- /relook-v2:ad-after-copy -->
 
         <div class="block-head" style="margin-top:18px">
           <div>
@@ -671,7 +683,23 @@ Pose: low-angle hero frame with the camera held at mid-thigh height and tilted u
         <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 옷·같은 공간은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>눕시가 지퍼가 올라가 닫혀 검정 크롭·허리선이 가려지지 않았는지</b>, 손이 도어 손잡이·머리카락·카트 레일 같은 물건에 실제로 닿아 있는지, 로우앵글에서 스니커즈가 길쭉하게 늘어나지 않았는지 확대해 확인합니다.</p>
       </section>
 
-      <section class="block">
+      <!-- relook-v2:video-modules -->
+      <section class="block relook-video-modules" id="video-modules" data-video-vars='{"outfit": "A cropped greyish-taupe brown down puffer jacket with horizontal quilting, 700-fill look, stand collar, front zip unzipped fully open so both quilted front panels hang away from the body, ribbed cuffs, no logo, no patch.", "setting": "a 24-hour self-service coin laundry at three in the morning, a long row of stainless steel front-load washer-dryers with round doors tinted green, card-and-coin control panels with small green and red LEDs and number stickers", "prop": "no extra handheld prop — only the pieces she is already wearing in the reference image", "mood": "cool street attitude — direct gaze, relaxed swagger, late-night hush"}' data-vars='{"outfit": "A cropped greyish-taupe brown down puffer jacket with horizontal quilting, 700-fill look, stand collar, front zip unzipped fully open so both quilted front panels hang away from the body, ribbed cuffs, no logo, no patch.", "setting": "a 24-hour self-service coin laundry at three in the morning, a long row of stainless steel front-load washer-dryers with round doors tinted green, card-and-coin control panels with small green and red LEDs and number stickers", "prop": "no extra handheld prop — only the pieces she is already wearing in the reference image", "mood": "cool street attitude — direct gaze, relaxed swagger, late-night hush"}'>
+        <div class="block-head">
+          <div>
+            <p class="label">Video Prompt Modules</p>
+            <h2>공통 영상 프롬프트 2모듈 — 15초 공통 랜덤 점프샷 · 10초 원테이크 여친짤</h2>
+            <p class="sub">의상·배경·소품·분위기 <b>변수 4줄</b>만 이 페이지 전용입니다 · 공통 본문은 <code>assets/video-modules.js</code> 한 곳에서 관리해 템플릿을 고치면 전 페이지에 동시에 반영됩니다 · 각 모듈의 <b>프롬프트 복사</b> 버튼으로 바로 붙여넣고, <b>다른 변주 뽑기</b>로 컷 변주를 다시 뽑을 수 있습니다.</p>
+          </div>
+        </div>
+        <noscript><p class="rvm-error">영상 프롬프트 모듈은 JavaScript를 켜면 표시됩니다.</p></noscript>
+      </section>
+      <!-- /relook-v2:video-modules -->
+
+      <!-- relook-v2:legacy-videos -->
+      <details class="legacy-videos">
+        <summary>기존 컷별 영상 프롬프트 보기 (참고용) — Meta AI 10초 영상 프롬프트 4종</summary>
+<section class="block">
         <div class="block-head">
           <div>
             <p class="label">Meta AI · 10s Video</p>
@@ -795,6 +823,8 @@ Do not make the character appear older or younger.
 Do not reduce, flatten, compress, or reshape the original body during movement.</pre></div>
         </div>
       </section>
+      </details>
+      <!-- /relook-v2:legacy-videos -->
 
       <section class="block">
         <div class="block-head">
@@ -884,7 +914,7 @@ CUT4 코앞으로 다가와 쉿 하는 얼굴 (3초) → CUT1 탈수 시작에 �
           </div>
         </div>
         <ol class="points">
-          <li><b>1번 픽스 → 확장</b> — 기준 컷을 먼저 보여 주고 승인을 받은 뒤 2~4번을 확장하면, 네 장이 같은 사람이라는 전제가 흔들리지 않는다. 픽스 전에는 배포하지 않는다.</li>
+          <li><b>1번 확정 → 확장</b> — 기준 컷을 먼저 보여 주고 승인을 받은 뒤 2~4번을 확장하면, 네 장이 같은 사람이라는 전제가 흔들리지 않는다. 확정 전에는 배포하지 않는다.</li>
           <li><b>손은 물건에 붙인다</b> — 주머니로 숨기는 대신 드럼 도어 손잡이, 카트의 크롬 레일, 머리카락. 손가락이 실제로 무언가를 감싸 쥐면 관절 위치가 물체에서 정해져 다섯 개가 자연스럽게 그려진다(GUIDE 07).</li>
           <li><b>두꺼운 다운은 '열어 입기'로 실루엣을 만든다</b> — <code>front zip unzipped fully open so both panels hang away from the body</code> 한 줄이 허리와 크롭 터틀넥을 되살린다.</li>
           <li><b>생활 공간의 냉색 광을 쓴다</b> — 세탁방 형광등·스테인리스 반사·드럼의 초록빛은 스튜디오에서 만들기 어려운 색이다. 여기에 유리문 밖 주황 가로등 하나를 더하면 같은 브라운 옷이 한층 입체적으로 읽힌다.</li>
@@ -925,7 +955,11 @@ CUT4 코앞으로 다가와 쉿 하는 얼굴 (3초) → CUT1 탈수 시작에 �
       <!-- SHOP-BOTTOM:END -->
     </section>
   </main>
-  <footer>
+    <!-- relook-v2:ad-bottom -->
+  <div class="ad-slot" data-slot="detail-bottom"></div>
+  <!-- /relook-v2:ad-bottom -->
+
+<footer>
     <nav class="foot-nav" aria-label="사이트 안내">
       <a href="./index.html">프롬프트</a>
       <a href="./trendy-shorts.html">Trendy Shorts</a>

@@ -326,6 +326,11 @@
      [SLOT:adsense-unit-bottom]       본문 하단 광고 단위 (ins.adsbygoogle)
      ───────────────────────────────────────────────────────── -->
 <!-- SEO:END -->
+<!-- relook-v2:head -->
+<link rel="stylesheet" href="./assets/relook-v2.css">
+<script defer src="./assets/site-config.js"></script>
+<script defer src="./assets/video-modules.js"></script>
+<!-- /relook-v2:head -->
 </head>
 <body>
 <div class="page">
@@ -393,6 +398,10 @@
       </div>
     </section>
 
+    <!-- relook-v2:ad-after-gallery -->
+<div class="ad-slot" data-slot="detail-after-gallery"></div>
+<!-- /relook-v2:ad-after-gallery -->
+
     <!-- ═══════════ 2. 강의 포인트 ═══════════ -->
     <section class="block" id="lecture-points" aria-label="강의 포인트">
       <div class="block-head">
@@ -440,6 +449,10 @@ PROPORTIONS: editorial 8.5-head model proportions, noticeably small head about 9
 SETTING: upscale Cheongdam-dong showroom arcade on a winter night, modern dark gray concrete, black steel frames and tall glass storefront facades, pale gray stone sidewalk, warm-white showroom light; no other people, no signs, no logos, no readable text.
 
 LIGHT: soft diffused light from the showroom windows mixed with gentle streetlamp glow, balanced night exposure, rich midtone contrast, no direct frontal flash, no amber cast, no neon.</pre></div>
+
+<!-- relook-v2:ad-after-copy -->
+        <div class="ad-slot" data-slot="detail-after-copy"></div>
+        <!-- /relook-v2:ad-after-copy -->
       </div>
 
       <div class="pcard">
@@ -522,7 +535,23 @@ LIGHT: warm-white showroom light spilling from the right across her side and che
     </section>
 
     <!-- ═══════════ 4. 영상 프롬프트 4종 ═══════════ -->
-    <section class="block" id="video-prompts" aria-label="영상 프롬프트">
+    <!-- relook-v2:video-modules -->
+      <section class="block relook-video-modules" id="video-modules" data-video-vars='{"outfit": "Matte black cropped leather biker jacket worn open with no belt, charcoal gray square-neck cropped fine-rib knit top, black high-waisted tailored mini shorts, black suede knee-high boots with 5-6cm block heels", "setting": "upscale Cheongdam-dong showroom arcade on a winter night, modern dark gray concrete, black steel frames and tall glass storefront facades, pale gray stone sidewalk, warm-white showroom light", "prop": "minimal black leather mini shoulder bag with a silver chain strap", "mood": "cool street attitude — direct gaze, relaxed swagger, late-night hush"}' data-vars='{"outfit": "Matte black cropped leather biker jacket worn open with no belt, charcoal gray square-neck cropped fine-rib knit top, black high-waisted tailored mini shorts, black suede knee-high boots with 5-6cm block heels", "setting": "upscale Cheongdam-dong showroom arcade on a winter night, modern dark gray concrete, black steel frames and tall glass storefront facades, pale gray stone sidewalk, warm-white showroom light", "prop": "minimal black leather mini shoulder bag with a silver chain strap", "mood": "cool street attitude — direct gaze, relaxed swagger, late-night hush"}'>
+        <div class="block-head">
+          <div>
+            <p class="label">Video Prompt Modules</p>
+            <h2>공통 영상 프롬프트 2모듈 — 15초 공통 랜덤 점프샷 · 10초 원테이크 여친짤</h2>
+            <p class="sub">의상·배경·소품·분위기 <b>변수 4줄</b>만 이 페이지 전용입니다 · 공통 본문은 <code>assets/video-modules.js</code> 한 곳에서 관리해 템플릿을 고치면 전 페이지에 동시에 반영됩니다 · 각 모듈의 <b>프롬프트 복사</b> 버튼으로 바로 붙여넣고, <b>다른 변주 뽑기</b>로 컷 변주를 다시 뽑을 수 있습니다.</p>
+          </div>
+        </div>
+        <noscript><p class="rvm-error">영상 프롬프트 모듈은 JavaScript를 켜면 표시됩니다.</p></noscript>
+      </section>
+      <!-- /relook-v2:video-modules -->
+
+      <!-- relook-v2:legacy-videos -->
+      <details class="legacy-videos">
+        <summary>기존 컷별 영상 프롬프트 보기 (참고용) — 영상 프롬프트 4종</summary>
+<section class="block" id="video-prompts" aria-label="영상 프롬프트">
       <div class="block-head">
         <div>
           <p class="label">Meta AI · 10s Video</p>
@@ -564,6 +593,8 @@ LIGHT: warm-white showroom light spilling from the right across her side and che
         <div class="prompt-box"><pre id="video-4">9:16, 10.00s, 30fps, 1x real-time, silent, no text/music, no flash/strobe/flicker; keep face, hair, outfit, setting from first frame. Handheld multi-angle jump cuts at 1.6, 3.2, 4.8, 6.4s; crisp shutter click each cut, sound only; film grain, brief AF breathing. 0.0-1.6s: 24mm low-angle full body; she walks toward the lens, left hand tucking hair at her temple; camera tracks back low. 1.6-3.2s: floor-level track: black suede knee-high boots, block heels on pale stone. 3.2-4.8s: side follow at waist height: she passes the glass showroom in profile, jacket and bag swinging; a glance back into the lens. 4.8-6.4s: 180-degree pivot; jacket hem and ponytail swing out; reactive zoom-in. 6.4-10.0s: 35mm front three-quarter; she stops, lifts her chin, clear eyes to lens, faint smile; hold 2.0s, final 0.4s still. LOCK: showroom windows right, stone columns left; zero background drift. NEGATIVE: face drift, outfit change, warped fingers, plastic skin, slow motion, flash, strobe, subtitles, logo.</pre></div>
       </div>
     </section>
+      </details>
+      <!-- /relook-v2:legacy-videos -->
 
     <!-- ═══════════ 접힌 상세 — 착장 요약 & 참고 가이드 ═══════════ -->
     <details class="more" id="more">
@@ -587,7 +618,11 @@ LIGHT: warm-white showroom light spilling from the right across her side and che
 
   </main>
 
-  <footer>
+    <!-- relook-v2:ad-bottom -->
+  <div class="ad-slot" data-slot="detail-bottom"></div>
+  <!-- /relook-v2:ad-bottom -->
+
+<footer>
     <nav class="foot-nav" aria-label="사이트 안내">
       <a href="./index.html">프롬프트</a>
       <a href="./trendy-shorts.html">Trendy Shorts</a>
