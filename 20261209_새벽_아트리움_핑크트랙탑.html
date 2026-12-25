@@ -8,17 +8,9 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f7f5f1'/%3E%3Ctext x='50' y='68' font-size='54' font-family='Helvetica,Arial' font-weight='bold' text-anchor='middle' fill='%232f6f63'%3EP%3C/text%3E%3C/svg%3E">
 <style>
   :root{
-    --paper:#f7f5f1;
-    --card:#fffefb;
-    --ink:#191a1c;
-    --ink-soft:#5c5f66;
-    --ink-faint:#8d8f95;
-    --line:#e2ddd4;
-    --line-strong:#cec7bb;
-    --accent:#2f6f63;
-    --accent-soft:#e9f2ef;
-    --code-bg:#fbf8f3;
-    --radius:4px;
+    --paper:#f7f5f1; --card:#fffefb; --ink:#191a1c; --ink-soft:#5c5f66; --ink-faint:#8d8f95;
+    --line:#e2ddd4; --line-strong:#cec7bb; --accent:#2f6f63; --accent-soft:#e9f2ef;
+    --code-bg:#fbf8f3; --head-bg:#faf7f2; --radius:8px;
   }
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
@@ -31,66 +23,67 @@
   img{display:block; max-width:100%}
   button{font-family:inherit}
   a{color:inherit}
+  .page{max-width:1000px; margin:0 auto; padding:0 clamp(14px,4vw,36px) 44px}
 
-  .page{max-width:1240px; margin:0 auto; padding:0 clamp(16px,4vw,40px) 72px}
-
-  /* ── 마스트헤드 ─────────────────────────────────── */
+  /* ── 마스트헤드 (기존 유지) ─────────────────────────── */
   .masthead{
-    display:flex; align-items:baseline; justify-content:space-between; gap:16px;
-    padding:22px 0 16px; border-bottom:1px solid var(--line-strong);
-    margin-bottom:clamp(24px,4vw,44px); flex-wrap:wrap;
+    display:flex; align-items:baseline; justify-content:space-between; gap:12px;
+    padding:18px 0 12px; border-bottom:1px solid var(--line-strong);
+    margin-bottom:clamp(18px,3vw,30px); flex-wrap:wrap;
   }
   .brand{font-size:12px; letter-spacing:.28em; text-transform:uppercase; font-weight:700; color:var(--ink)}
   .brand a{text-decoration:none; color:inherit}
   .brand span{color:var(--accent)}
-  .mast-note{font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint)}
-  .mast-links{display:flex; align-items:center; gap:18px; flex-wrap:wrap}
-  .mast-nav{display:flex; align-items:center; gap:4px}
+  .mast-note{font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint)}
+  .mast-links{display:flex; align-items:center; gap:14px; flex-wrap:wrap}
+  .mast-nav{display:flex; align-items:center; gap:3px; flex-wrap:wrap}
   .mast-nav a{
-    font-size:12px; letter-spacing:.06em; text-decoration:none; color:var(--ink-soft);
-    padding:5px 11px; border-radius:2px; transition:.16s ease;
+    font-size:12px; letter-spacing:.05em; text-decoration:none; color:var(--ink-soft);
+    padding:5px 10px; border-radius:4px; transition:.16s ease; white-space:nowrap;
   }
   .mast-nav a:hover{color:var(--accent); background:var(--accent-soft)}
   .mast-nav a.is-active{background:var(--ink); color:#fff}
 
-  /* ── 2단 레이아웃 ───────────────────────────────── */
-  .layout{display:grid; grid-template-columns:minmax(0,390px) minmax(0,1fr); gap:clamp(26px,4.5vw,60px); align-items:start}
+  /* ── 공통 블록 ──────────────────────────────────────── */
+  .block{margin-bottom:clamp(26px,4vw,40px)}
+  .block-head{display:flex; align-items:flex-end; justify-content:space-between; gap:10px 14px; flex-wrap:wrap; margin-bottom:12px}
+  .label{margin:0 0 3px; font-size:11px; letter-spacing:.2em; text-transform:uppercase; font-weight:700; color:var(--accent)}
+  .block-head h2{margin:0; font-size:clamp(19px,2.4vw,22px); letter-spacing:-.02em; line-height:1.3}
+  .sub{margin:5px 0 0; font-size:12.6px; color:var(--ink-soft); line-height:1.55}
+  .sub code, .pcard code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:11.5px; background:#f1ece3; padding:1px 4px; border-radius:2px}
+  .sub code{white-space:nowrap}
 
-  /* ── 좌: 비주얼 ─────────────────────────────────── */
-  .visual{min-width:0}
+  .btn{
+    appearance:none; border:1px solid var(--ink); background:var(--ink); color:#fff;
+    font-size:12px; font-weight:600; letter-spacing:.02em; padding:7px 12px; border-radius:4px;
+    cursor:pointer; transition:background .18s, color .18s, border-color .18s; white-space:nowrap; line-height:1.3;
+  }
+  .btn:hover{background:#000}
+  .btn.is-done{background:var(--accent); border-color:var(--accent)}
+  .btn.ghost{background:transparent; color:var(--ink); border-color:var(--line-strong)}
+  .btn.ghost:hover{background:#fff; border-color:var(--ink)}
+
+  /* ── 1. 히어로 ─────────────────────────────────────── */
+  .hero-block{margin-bottom:clamp(26px,4vw,40px)}
+  .hero-grid{display:grid; grid-template-columns:minmax(0,350px) minmax(0,1fr); gap:clamp(22px,4vw,46px); align-items:start}
+  .hero-media{min-width:0}
   .hero{margin:0}
   .hero-frame{
     position:relative; display:block; width:100%; padding:0; border:1px solid var(--line-strong);
-    background:#ece9e2; border-radius:var(--radius); overflow:hidden; cursor:zoom-in;
-    aspect-ratio:9/16;
+    background:#ece9e2; border-radius:var(--radius); overflow:hidden; cursor:zoom-in; aspect-ratio:9/16;
   }
   .hero-frame img{width:100%; height:100%; object-fit:cover; transition:transform .5s ease}
   .hero-frame:hover img{transform:scale(1.015)}
-  .hero-frame::after{
-    content:"크게 보기"; position:absolute; right:10px; bottom:10px;
-    background:rgba(25,26,28,.72); color:#fff; font-size:11px; letter-spacing:.04em;
-    padding:4px 9px; border-radius:999px; opacity:0; transition:opacity .25s;
-  }
-  .hero-frame:hover::after{opacity:1}
   .hero-count{
     position:absolute; left:10px; top:10px; z-index:2;
     background:rgba(25,26,28,.78); color:#fff; font-size:11px; letter-spacing:.12em;
-    padding:3px 8px; border-radius:2px;
+    padding:3px 8px; border-radius:3px;
   }
-  .hero-cap{
-    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
-    padding:10px 2px 0; font-size:12.5px; color:var(--ink-soft);
-  }
-  .hero-cap b{font-weight:600; color:var(--ink)}
-
-  .cutstrip{
-    display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px;
-    margin:14px 0 0;
-  }
+  .cutstrip{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:6px; margin:8px 0 0}
   .cut{
     position:relative; display:block; padding:0; border:1px solid var(--line);
-    background:#ece9e2; border-radius:2px; overflow:hidden; cursor:pointer; aspect-ratio:9/16;
-    transition:border-color .16s ease, transform .16s ease;
+    background:#ece9e2; border-radius:4px; overflow:hidden; cursor:pointer; aspect-ratio:9/16;
+    transition:border-color .16s ease;
   }
   .cut img{width:100%; height:100%; object-fit:cover}
   .cut span{
@@ -99,140 +92,93 @@
   }
   .cut:hover{border-color:var(--ink-soft)}
   .cut.is-on{border-color:var(--accent); box-shadow:0 0 0 2px var(--accent-soft)}
+  .hero-cap{margin:8px 0 0; font-size:12.5px; color:var(--ink-soft); line-height:1.5}
+  .hero-cap b{font-weight:600; color:var(--ink)}
+  .hero-hint{margin:2px 0 0; font-size:11px; color:var(--ink-faint); line-height:1.5}
 
-  .label{
-    margin:0; font-size:11px; letter-spacing:.22em; text-transform:uppercase;
-    font-weight:700; color:var(--accent);
+  .hero-info{min-width:0}
+  .badge{
+    display:flex; flex-wrap:wrap; align-items:center; gap:7px; margin:0 0 10px;
+    font-size:11.5px; letter-spacing:.08em; color:var(--ink-soft); text-transform:uppercase;
   }
-  .light-card{
-    margin:24px 0 0; padding:14px 16px; border:1px solid var(--line);
-    background:var(--card); border-radius:var(--radius);
-  }
-  .light-card p{margin:0 0 8px; font-size:12.5px; color:var(--ink-soft); line-height:1.65}
-  .light-card p:last-child{margin:0}
-  .light-card b{color:var(--ink)}
-  .visual-note{margin:12px 0 0; font-size:11.5px; color:var(--ink-faint); line-height:1.5}
+  .badge .chip{background:var(--ink); color:#fff; font-size:11px; letter-spacing:.12em; padding:3px 8px; border-radius:3px; font-weight:700}
+  h1{font-size:clamp(22px,2.8vw,32px); line-height:1.28; letter-spacing:-.03em; margin:0 0 10px; font-weight:700}
+  .concept{margin:0 0 12px; font-size:15px; line-height:1.65; color:var(--ink-soft)}
+  .tags{display:flex; flex-wrap:wrap; gap:6px; margin:0 0 14px; padding:0; list-style:none}
+  .tags li{font-size:11.5px; color:var(--ink-soft); border:1px solid var(--line-strong); padding:2px 9px; border-radius:999px; line-height:1.5}
+  .specchips{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; margin:0}
+  .specchips div{border:1px solid var(--line); background:var(--card); border-radius:6px; padding:8px 9px; min-width:0}
+  .specchips dt{font-size:10px; letter-spacing:.14em; color:var(--accent); font-weight:700; margin-bottom:1px}
+  .specchips dd{margin:0; font-size:12.2px; line-height:1.45; color:var(--ink)}
 
-  /* ── 우: 본문 ───────────────────────────────────── */
-  .detail{min-width:0}
-  .eyebrow{
-    display:flex; flex-wrap:wrap; align-items:center; gap:9px;
-    margin:0 0 14px; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);
-  }
-  .eyebrow .chip{
-    background:var(--ink); color:#fff; font-size:11px; letter-spacing:.12em;
-    padding:4px 9px; border-radius:2px; font-weight:700;
-  }
-  h1{
-    font-size:clamp(25px,2.6vw,36px); line-height:1.28; letter-spacing:-.03em;
-    margin:0 0 16px; font-weight:700;
-  }
-  .lede{margin:0 0 20px; font-size:15.5px; line-height:1.75; color:var(--ink-soft); font-weight:400}
-  .lede b{color:var(--ink); font-weight:600}
-
-  .tags{display:flex; flex-wrap:wrap; gap:7px; margin:0 0 22px; padding:0; list-style:none}
-  .tags li{
-    font-size:12px; color:var(--ink-soft); border:1px solid var(--line-strong);
-    padding:3px 10px; border-radius:999px; background:transparent;
-  }
-
-  .specs{margin:0 0 26px; padding:16px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
-  .specs dl{margin:0; display:grid; grid-template-columns:88px 1fr; gap:7px 14px; font-size:13.5px}
-  .specs dt{color:var(--ink-faint); font-size:12px; letter-spacing:.06em; text-transform:uppercase; padding-top:3px}
-  .specs dd{margin:0; color:var(--ink)}
-
-  .linkbox{
-    display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;
-    margin:0 0 30px; padding:14px 16px; border:1px solid var(--line-strong);
-    border-left:2px solid var(--accent); background:var(--card); border-radius:var(--radius);
-  }
-  .linkbox p{margin:0; font-size:12.8px; color:var(--ink-soft); line-height:1.6}
-  .linkbox b{display:block; color:var(--ink); font-size:13.5px; margin-bottom:3px; letter-spacing:-.01em}
-  .linkbox a.go-link{
-    font-size:12.5px; color:var(--accent); text-decoration:none; white-space:nowrap;
-    border-bottom:1px solid var(--line-strong); padding-bottom:1px;
-  }
-  .linkbox a.go-link:hover{border-color:var(--accent)}
-
-  .block{margin-bottom:34px}
-  .block-head{
-    display:flex; align-items:flex-start; justify-content:space-between; gap:14px;
-    flex-wrap:wrap; margin-bottom:12px;
-  }
-  .block-head h2{margin:4px 0 0; font-size:17.5px; letter-spacing:-.02em}
-  .block-head h2 small{display:block; font-size:12px; font-weight:600; letter-spacing:.1em; color:var(--ink-faint); text-transform:uppercase; margin-bottom:4px}
-  .block-head .sub{margin:5px 0 0; font-size:12.5px; color:var(--ink-faint); line-height:1.55}
-
-  .btn{
-    appearance:none; border:1px solid var(--ink); background:var(--ink); color:#fff;
-    font-size:12px; font-weight:600; letter-spacing:.02em; padding:7px 13px; border-radius:2px;
-    cursor:pointer; transition:background .18s, color .18s, border-color .18s; white-space:nowrap;
-  }
-  .btn:hover{background:#000}
-  .btn.is-done{background:var(--accent); border-color:var(--accent)}
-  .btn.ghost{background:transparent; color:var(--ink); border-color:var(--line-strong)}
-  .btn.ghost:hover{background:#fff; border-color:var(--ink)}
-
-  .prompt-box{
-    border:1px solid var(--line); border-left:2px solid var(--accent);
-    background:var(--code-bg); border-radius:var(--radius);
-  }
-  .prompt-box pre{
-    margin:0; padding:16px 18px; background:transparent;
-    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
-    font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
-  }
-
-  /* 영상 프롬프트 4종 */
-  .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
-  .vblock-head{
-    display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
-    padding:11px 14px; border-bottom:1px solid var(--line); background:#faf7f2;
-    border-radius:var(--radius) var(--radius) 0 0;
-  }
-  .vblock-head .t{margin:0; font-size:13.5px; font-weight:700; letter-spacing:-.01em}
-  .vblock-head .t em{font-style:normal; color:var(--accent); letter-spacing:.08em; font-size:11px; margin-right:8px; text-transform:uppercase}
-  .vblock-head .m{margin:2px 0 0; font-size:11.5px; color:var(--ink-faint)}
-  .vblock .prompt-box{border:0; border-left:0; background:transparent; border-radius:0}
-  .vblock .prompt-box pre{font-size:12.2px; line-height:1.8; max-height:320px; overflow:auto}
-
-  .table-wrap{margin:0; overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
-  .vtable{width:100%; border-collapse:collapse; font-size:12.8px; min-width:560px}
-  .vtable caption{caption-side:top; text-align:left; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint); padding:10px 12px 8px}
-  .vtable th,.vtable td{padding:8px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; line-height:1.6}
-  .vtable thead th{font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint); background:#faf7f2; font-weight:700}
-  .vtable tbody tr:last-child td, .vtable tbody tr:last-child th{border-bottom:none}
-  .vtable tbody th{font-weight:700; color:var(--ink); white-space:nowrap}
-  .vtable code{
-    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:11.8px;
-    background:#f1ece3; padding:1px 4px; border-radius:2px;
-  }
-  .vtable a{color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line-strong)}
-
+  /* ── 2. 강의 포인트 카드 ───────────────────────────── */
+  .card{border:1px solid var(--line); background:var(--card); border-radius:var(--radius); box-shadow:0 1px 0 rgba(25,26,28,.02)}
+  .points-card{padding:14px 14px 2px}
   .points{margin:0; padding:0; list-style:none; counter-reset:p}
-  .points li{
-    position:relative; padding:0 0 16px 34px; font-size:14px; line-height:1.75; color:#2c2e33;
-  }
+  .points li{position:relative; padding:0 0 13px 32px; font-size:14.2px; line-height:1.66; color:#2c2e33}
   .points li::before{
     counter-increment:p; content:counter(p,decimal-leading-zero);
-    position:absolute; left:0; top:2px; font-size:11px; font-weight:700;
-    letter-spacing:.06em; color:var(--accent);
+    position:absolute; left:0; top:0; width:22px; height:22px; border-radius:999px;
+    display:flex; align-items:center; justify-content:center;
+    font-size:10px; font-weight:700; letter-spacing:.02em; color:var(--accent);
+    background:var(--accent-soft); border:1px solid #cfe0db;
   }
-  .points li b{font-weight:700; color:var(--ink)}
-  .points code{
-    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12.2px;
-    background:#f1ece3; padding:1px 5px; border-radius:2px;
+  .points li b{color:var(--ink); font-weight:700}
+
+  /* ── 3·4. 프롬프트 카드 ────────────────────────────── */
+  .pcard{border:1px solid var(--line); background:var(--card); border-radius:var(--radius); overflow:hidden; margin:0 0 9px}
+  .pcard-head{
+    display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:2px 10px;
+    padding:8px 12px; background:var(--head-bg); border-bottom:1px solid var(--line);
+  }
+  .pcard-head .ttl{min-width:0}
+  .pcard-head .meta{display:flex; flex-wrap:wrap; align-items:center; gap:3px 6px; margin:0 0 1px; font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; font-weight:700; color:var(--accent); line-height:1.5}
+  .pcard-head .meta em{font-style:normal}
+  .pcard-head .t{margin:0; font-size:13.4px; font-weight:700; letter-spacing:-.01em; line-height:1.4; min-width:0}
+  .kchip{display:inline-block; font-size:10px; font-weight:700; letter-spacing:.04em; color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:1px 7px; white-space:nowrap; text-transform:none}
+  .len{display:inline-block; font-size:10px; color:var(--ink-soft); letter-spacing:.02em; white-space:nowrap; background:#f1ece3; border-radius:999px; padding:1px 7px; font-weight:500; text-transform:none}
+  .prompt-box{background:var(--code-bg)}
+  .prompt-box pre{
+    margin:0; padding:11px 13px; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
+    font-size:11.8px; line-height:1.72; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
+    max-height:296px; overflow:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
   }
 
+  /* ── 접힌 상세 ─────────────────────────────────────── */
+  .more{margin:4px 0 0; border:1px solid var(--line); background:var(--card); border-radius:var(--radius); overflow:hidden}
+  .more summary{
+    list-style:none; cursor:pointer; display:flex; align-items:center; justify-content:space-between; gap:10px;
+    padding:12px 14px; font-size:13.5px; font-weight:600; letter-spacing:-.01em;
+  }
+  .more summary::-webkit-details-marker{display:none}
+  .more summary .plus{color:var(--accent); font-weight:700; font-size:15px; line-height:1; transition:transform .2s}
+  .more[open] summary .plus{transform:rotate(45deg)}
+  .more-body{padding:12px 14px 14px; border-top:1px dashed var(--line)}
+  .outfit-grid{display:grid; grid-template-columns:1fr 1fr; gap:7px; margin:0 0 12px; padding:0}
+  .outfit-grid div{border:1px solid var(--line); border-radius:6px; padding:7px 9px; background:#fff; min-width:0}
+  .outfit-grid dt{font-size:10px; letter-spacing:.12em; color:var(--accent); font-weight:700; margin-bottom:1px}
+  .outfit-grid dd{margin:0; font-size:12.2px; line-height:1.5; color:var(--ink-soft)}
+  .guide-row{display:flex; flex-wrap:wrap; gap:6px; margin:0}
+  .guide-row a{
+    display:inline-block; font-size:11.8px; text-decoration:none; color:var(--accent);
+    border:1px solid var(--line-strong); background:#fff; padding:5px 10px; border-radius:999px; line-height:1.4;
+  }
+  .guide-row a:hover{border-color:var(--accent); background:var(--accent-soft)}
+
+  /* ── 푸터 (기존 유지) ──────────────────────────────── */
   footer{
-    margin-top:52px; padding-top:18px; border-top:1px solid var(--line-strong);
-    display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
-    font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint);
+    margin-top:40px; padding-top:16px; border-top:1px solid var(--line-strong);
+    display:flex; justify-content:space-between; gap:10px 12px; flex-wrap:wrap;
+    font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint);
   }
   footer a{text-decoration:none; border-bottom:1px solid var(--line-strong)}
   footer a:hover{color:var(--accent); border-color:var(--accent)}
+  .foot-nav{display:flex; flex-wrap:wrap; gap:6px 14px; width:100%; padding-bottom:10px; margin-bottom:0; border-bottom:1px dashed var(--line)}
+  .foot-nav a{text-decoration:none; border-bottom:0; color:var(--ink-soft); letter-spacing:.04em}
+  .foot-nav a:hover{color:var(--accent)}
+  .foot-nav a.is-here{color:var(--ink); font-weight:600}
 
-  /* ── 라이트박스 ─────────────────────────────────── */
+  /* ── 라이트박스 ─────────────────────────────────────── */
   .lightbox{position:fixed; inset:0; z-index:50; background:rgba(14,14,16,.95); display:flex; flex-direction:column; padding:18px}
   .lightbox[hidden]{display:none}
   .lb-imgwrap{flex:1; display:flex; align-items:center; justify-content:center; min-height:0; position:relative}
@@ -245,64 +191,41 @@
   }
   .lb-btn:hover{background:rgba(255,255,255,.12)}
   .lb-close{position:absolute; right:14px; top:12px; z-index:3}
-  .lb-nav{
-    position:absolute; top:50%; transform:translateY(-50%); z-index:2;
-    width:44px; height:44px; font-size:20px; background:rgba(14,14,16,.55);
-  }
+  .lb-nav{position:absolute; top:50%; transform:translateY(-50%); z-index:2; width:44px; height:44px; font-size:20px; background:rgba(14,14,16,.55)}
   .lb-prev{left:10px}
   .lb-next{right:10px}
   .lb-cap{color:#cfcac2}
   .lb-tools{display:flex; align-items:center; gap:12px}
 
-  @media (max-width:900px){
-    .layout{grid-template-columns:1fr; gap:30px}
-    h1{font-size:26px}
+  /* ── 반응형 ───────────────────────────────────────── */
+  @media (max-width:860px){
+    .hero-grid{grid-template-columns:1fr; gap:14px}
+  }
+  @media (min-width:861px){
+    .hero-media{position:sticky; top:14px}
   }
   @media (max-width:520px){
     body{font-size:14.5px}
-    .specs dl{grid-template-columns:74px 1fr}
-    .prompt-box pre{font-size:12px; padding:14px}
-    .cutstrip{gap:6px}
+    .masthead{padding:14px 0 10px}
+    .mast-links{gap:8px}
+    .mast-nav a{padding:4px 9px}
+    .specchips{grid-template-columns:1fr; gap:5px}
+    .specchips div{display:flex; align-items:baseline; gap:10px; padding:6px 10px}
+    .specchips dt{width:30px; flex:none; margin:0; letter-spacing:.08em}
+    .specchips dd{font-size:12.5px}
+    .pcard-head{padding:8px 11px}
+    .pcard-head .t{font-size:12.8px}
+    .prompt-box pre{padding:10px 11px; font-size:11.3px; max-height:272px}
+    .points-card{padding:12px 12px 1px}
+    .points li{font-size:13.6px; padding-left:30px}
+    .outfit-grid{grid-template-columns:1fr 1fr; gap:6px}
     .lb-nav{width:38px; height:38px; font-size:17px}
   }
   @media print{
     body{background:#fff}
     .lightbox,.btn{display:none !important}
-    .layout{grid-template-columns:1fr}
   }
-  /* FOOTNAV:START */
-  .foot-nav{display:flex; flex-wrap:wrap; gap:6px 16px; width:100%; padding-bottom:10px; margin-bottom:0; border-bottom:1px dashed var(--line)}
-  .foot-nav a{text-decoration:none; border-bottom:0; color:var(--ink-soft); letter-spacing:.04em}
-  .foot-nav a:hover{color:var(--accent)}
-  .foot-nav a.is-here{color:var(--ink); font-weight:600}
-  /* FOOTNAV:END */
-  /* SHOP:START */
-  .shop{margin:24px 0 0; padding:16px 18px 18px; border:1px solid var(--line-strong); background:var(--card); border-radius:var(--radius)}
-  .shop-label{margin:0 0 4px; font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; font-weight:700; color:var(--accent)}
-  .shop h2{margin:0 0 12px; font-size:16px; letter-spacing:-.015em; line-height:1.4}
-  .shop-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(238px,1fr)); gap:10px; margin:0; padding:0; list-style:none}
-  .shop-card{display:flex; flex-direction:column; gap:5px; padding:12px 13px 13px; border:1px solid var(--line); border-radius:2px; background:#fff}
-  .shop-part{align-self:flex-start; font-size:10px; letter-spacing:.1em; font-weight:700; text-transform:uppercase; color:var(--accent); background:var(--accent-soft); padding:2px 7px; border-radius:2px}
-  .shop-name{font-size:13.5px; line-height:1.45; font-weight:600; text-decoration:none; color:var(--ink)}
-  .shop-name:hover{color:var(--accent); text-decoration:underline; text-underline-offset:2px}
-  .shop-mall{font-size:11.5px; color:var(--ink-faint); line-height:1.5}
-  .shop-price{font-size:13px; color:var(--ink-soft); margin-top:auto; padding-top:5px}
-  .shop-price s{color:var(--ink-faint); margin-right:6px; font-size:12px}
-  .shop-price b{color:var(--ink); font-size:15px; letter-spacing:-.01em}
-  .shop-cta{display:block; margin-top:7px; text-align:center; font-size:12.5px; letter-spacing:.02em; text-decoration:none; color:#fff; background:var(--ink); padding:8px 10px; border-radius:2px; transition:.16s ease}
-  .shop-cta:hover{background:var(--accent)}
-  .shop-note{margin:12px 0 0; font-size:11px; line-height:1.6; color:var(--ink-faint)}
-  @media (max-width:720px){
-    .shop{padding:14px 14px 16px}
-    .shop-grid{grid-template-columns:1fr 1fr; gap:8px}
-    .shop-card{padding:10px 11px 11px}
-    .shop-name{font-size:12.5px}
-    .shop-price b{font-size:14px}
-  }
-  @media (max-width:520px){
-    .shop-grid{grid-template-columns:1fr}
-  }
-  /* SHOP:END */</style>
+</style>
 <!-- SEO:START (자동 생성 · tools/seo_upgrade.py) -->
 <link rel="canonical" href="https://yahanbam1117-glitch.github.io/prompt-archive/20261209_%EC%83%88%EB%B2%BD_%EC%95%84%ED%8A%B8%EB%A6%AC%EC%9B%80_%ED%95%91%ED%81%AC%ED%8A%B8%EB%9E%99%ED%83%91.html">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
@@ -420,11 +343,14 @@
     </div>
   </header>
 
-  <main class="layout">
+  <main>
+    <!-- relook-v2:uniform-v1 — PRM-070 마스터 구조 -->
 
-    <!-- ─────────── 좌: 4컷 갤러리 ─────────── -->
-    <section class="visual" aria-label="4컷 갤러리">
-      <figure class="hero">
+    <!-- ═══════════ 1. 히어로 — 사진 + 한눈에 요약 ═══════════ -->
+    <section class="hero-block" aria-label="히어로">
+      <div class="hero-grid">
+        <div class="hero-media">
+<figure class="hero">
         <a class="hero-frame" id="heroLink" href="./images/20261209_새벽_아트리움_핑크트랙탑_1.png" target="_blank" rel="noopener"
            data-local="./images/20261209_새벽_아트리움_핑크트랙탑_1.png">
           <span class="hero-count" id="heroCount">1 / 4</span>
@@ -437,8 +363,7 @@
           <span>9:16</span>
         </figcaption>
       </figure>
-
-      <div class="cutstrip" id="cutstrip" role="group" aria-label="4컷 선택">
+<div class="cutstrip" id="cutstrip" role="group" aria-label="4컷 선택">
         <button class="cut is-on" type="button" data-i="0" aria-label="컷 1 · 난간에 기댄 3/4 비하인드 보기">
           <img src="./images/thumbs/20261209_새벽_아트리움_핑크트랙탑_1_480.jpg" alt="컷 1 썸네일 · 난간에 기댄 3/4 비하인드" loading="lazy">
           <span>01</span>
@@ -456,32 +381,14 @@
           <span>04</span>
         </button>
       </div>
+<p class="visual-note">썸네일을 누르면 그 컷으로 바뀌고, 이미지를 누르면 원본 크기 라이트박스가 열립니다(‹ › · ←/→ 로 컷 이동).</p>
+        </div>
 
-      <div class="light-card">
-        <p class="label" style="margin-bottom:8px">Light Note</p>
-        <p><b>주광</b> 천장의 쿨 화이트 다운라이트 — 복도 전체에 고르게 떨어져 얼굴에 하드 섀도가 지지 않고, 흰 기둥과 페일 테라조 바닥이 빛을 한 번 더 밀어 올려 노출이 밝게 뜬다</p>
-        <p><b>보조</b> 유리 난간의 상단 금속 캡과 유리면이 좌우에서 얇은 하이라이트를 만들어 옷의 경계를 살린다. 뒤쪽 복도는 심도 밖으로 흐려 공간의 깊이만 남긴다</p>
-        <p><b>노출</b> 생활광 그대로, 하이라이트가 살짝 눌린 정도. 쿨 화이트 조명 아래에서 핑크가 연분홍으로 빠지지 않게 중성으로 정리하고, 베이지 카고는 흰 바닥에 붙지 않도록 옅은 그림자로 경계를 남긴다</p>
-      </div>
-
-      <p class="visual-note">썸네일을 누르면 그 컷으로 바뀌고, 이미지를 누르면 원본 크기 라이트박스가 열립니다(‹ › · ←/→ 로 컷 이동).</p>
-    </section>
-
-    <!-- ─────────── 우: 정보 + 프롬프트 + 영상 프롬프트 ─────────── -->
-    <section class="detail">
-      <!-- relook-v2:ad-after-gallery -->
-<div class="ad-slot" data-slot="detail-after-gallery"></div>
-<!-- /relook-v2:ad-after-gallery -->
-      <p class="eyebrow">
-        <span class="chip">PRM-038</span>
-        <span>2026.12.09</span>
-        <span>·</span>
-        <span>스트릿·힙합 / 새벽</span>
-      </p>
-      <h1>새벽 유리 아트리움 4컷 · 아디다스 핑크 트랙 탑 &amp; LMC 와이드 카고</h1>
-      <p class="lede">12월 새벽 두 시, <b>복합문화공간의 유리 아트리움 복도</b>에서 스태프가 아이폰으로 한 장씩 찍어 준 것 같은 <b>스트릿·힙합 4컷</b>입니다. 이번 회차도 실제 판매 중인 네 상품을 그대로 입혔습니다 — <b>아디다스 클래식 트랙 탑(KX4264, Distilled Pink/Maroon)</b>, <b>나이스고스트클럽 3STAR DOT 래글런 크롭 티(GREY)</b>, <b>LMC 와이드 카고 팬츠(beige)</b>, <b>뉴발란스 530 K(핑크)</b>입니다. 트랙 탑은 <b>지퍼를 끝까지 열어</b> 앞자락이 몸에서 떨어지게 두어 그레이 크롭 티와 배꼽 라인, 하이웨스트 카고 밴드가 네 컷 모두 드러나고, 카고는 <b>허리 밴드를 자연허리에</b> 올려 통은 넓게 허리는 잘록하게 잡았습니다. ① 난간에 기댄 3/4 비하인드 ② 걸어 나오며 어깨 너머 ③ 난간 캡에 손바닥을 얹은 디테일 ④ 걸어오는 로우앵글 히어로 — 같은 얼굴·같은 옷·같은 공간으로 네 컷을 찍었습니다. 1번 컷은 <b>기준 컷</b>으로 확정했고, 2~4번은 그 컷을 <code>--edit</code> 베이스로 확장했습니다. 직전 새벽(지하보도·MLB 핑크 후드집업 / 이슬비 버스정류장·데님 워크 자켓)에서 <b>의상·색·공간·헤어</b>를 모두 바꿨습니다.</p>
-
-      <ul class="tags">
+        <div class="hero-info">
+          <p class="badge"><span class="chip">PRM-038</span> <span>2026.12.09</span> <span>·</span> <span>스트릿·힙합 / 새벽</span></p>
+          <h1>새벽 유리 아트리움 4컷 · 아디다스 핑크 트랙 탑 &amp; LMC 와이드 카고</h1>
+          <p class="concept">12월 새벽 두 시, 복합문화공간의 유리 아트리움 복도에서 스태프가 아이폰으로 한 장씩 찍어 준 것 같은 스트릿·힙합 4컷입니다.</p>
+<ul class="tags">
         <li>#트랙탑</li>
         <li>#아디다스트랙탑</li>
         <li>#크롭티</li>
@@ -492,143 +399,54 @@
         <li>#릴스스타트컷</li>
         <li>#MetaAI영상</li>
       </ul>
-
-      <div class="specs">
-        <dl>
-          <dt>비율</dt><dd>9:16 세로 · 941 × 1672 px · 4컷</dd>
-          <dt>구성</dt><dd>4컷 세트 — 난간에 기댄 3/4 비하인드(전신) · 걸어 나오며 어깨 너머(전신) · 난간 캡에 손바닥을 얹은 디테일(허리~무릎) · 걸어오는 로우앵글 히어로(전신)</dd>
-          <dt>촬영</dt><dd>아이폰 후면 24mm·35mm·50mm·24mm 상당 · 1인 핸드헬드 · 생활광 (히어로는 24mm, 신높이에서 위로)</dd>
-          <dt>조명</dt><dd>천장 쿨 화이트 다운라이트 + 유리 난간·페일 테라조 반사 · 화보 스트로브 없음</dd>
-          <dt>질감</dt><dd>미세 필름 그레인 · 자연 모공 유지(왁스 광택 없음) · 코튼 저지의 부드러운 표면, 골지 티의 세로 골, 카고의 코튼 트윌 결, 테라조 바닥의 반점 그대로</dd>
-          <dt>손 처리</dt><dd>컷 1은 난간 캡에 건 손 + 머리카락을 집은 손 · 컷 2는 재킷 밑단을 쥔 손 + 몸 옆에 늘어뜬 손 · 컷 3은 난간 캡에 펼쳐 얹은 손바닥(네 손가락·엄지) · 컷 4는 재킷 앞단을 쥔 손 + 자연스러운 스윙 · 전 컷 스니커즈 착용, 맨발 없음(GUIDE 07)</dd>
-          <dt>의상 참고</dt><dd>아디다스 「클래식 트랙 탑」 Distilled Pink/Maroon <b>105,000원</b> / 나이스고스트클럽 「3STAR DOT 래글런 크롭 티」 그레이 49,000 → <b>31,760원</b>(35%) / LMC 「와이드 카고 팬츠」 베이지 129,000 → <b>38,700원</b>(70%) / 뉴발란스 「530 K」 핑크 146,000 → <b>86,000원</b>(41%) — 상세 표는 아래</dd>
-          <dt>영상 활용</dt><dd>각 컷을 Meta AI 첫 프레임으로 → 9:16 · 10초 · 1x 실시간 · 컷 전환 없는 한 장면 (1~3번은 셔터 박자 비하인드 포즈 전환, 4번은 무대사 리액션·무빙)</dd>
-          <dt>연령대</dt><dd>20대 초반 인상 · 프롬프트 20세</dd>
-        </dl>
+          <dl class="specchips">
+            <div><dt>비율</dt><dd>9:16 (941×1672) · 4컷</dd></div>
+            <div><dt>렌즈</dt><dd>24 / 35 / 50 / 24mm</dd></div>
+            <div><dt>조명</dt><dd>천장 쿨 화이트 다운라이트 + 유리 난간·페일 테라조 반사 · 화보 스트로브 없음</dd></div>
+          </dl>
+        </div>
       </div>
+    </section>
 
-<!-- SHOP-TOP:START (data-affiliate: 제휴 링크 교체 지점) -->
-      <section class="shop" id="shop-top" aria-label="착용 아이템">
-        <p class="shop-label">Shop the look · PRM-038</p>
-        <h2>🛍️ 착용 아이템 바로 보기</h2>
-        <ul class="shop-grid">
-          <li class="shop-card">
-            <span class="shop-part">아우터</span>
-            <a class="shop-name" href="https://www.adidas.co.kr/%ED%81%B4%EB%9E%98%EC%8B%9D-%ED%8A%B8%EB%9E%99-%ED%83%91/KX4264.html" target="_blank" rel="noopener sponsored nofollow" data-affiliate="direct">아디다스 클래식 트랙 탑 (Distilled Pink / Maroon)</a>
-            <span class="shop-mall">아디다스 공식 스토어</span>
-            <span class="shop-price"><b>105,000원</b></span>
-            <a class="shop-cta" href="https://www.adidas.co.kr/%ED%81%B4%EB%9E%98%EC%8B%9D-%ED%8A%B8%EB%9E%99-%ED%83%91/KX4264.html" target="_blank" rel="noopener sponsored nofollow" data-affiliate="direct">상품 보기 &rarr;</a>
-          </li>
-          <li class="shop-card">
-            <span class="shop-part">이너</span>
-            <a class="shop-name" href="https://www.musinsa.com/products/6065404" target="_blank" rel="noopener sponsored nofollow" data-affiliate="direct">나이스고스트클럽 3STAR DOT 래글런 크롭 티 (GREY)</a>
-            <span class="shop-mall">무신사</span>
-            <span class="shop-price"><s>49,000원</s> <b>31,760원</b></span>
-            <a class="shop-cta" href="https://www.musinsa.com/products/6065404" target="_blank" rel="noopener sponsored nofollow" data-affiliate="direct">상품 보기 &rarr;</a>
-          </li>
-          <li class="shop-card">
-            <span class="shop-part">하의</span>
-            <a class="shop-name" href="https://www.musinsa.com/products/4672915" target="_blank" rel="noopener sponsored nofollow" data-affiliate="direct">LMC 와이드 카고 팬츠 (beige)</a>
-            <span class="shop-mall">무신사</span>
-            <span class="shop-price"><s>129,000원</s> <b>38,700원</b></span>
-            <a class="shop-cta" href="https://www.musinsa.com/products/4672915" target="_blank" rel="noopener sponsored nofollow" data-affiliate="direct">상품 보기 &rarr;</a>
-          </li>
-          <li class="shop-card">
-            <span class="shop-part">신발</span>
-            <a class="shop-name" href="https://www.wconcept.co.kr/Product/305859330" target="_blank" rel="noopener sponsored nofollow" data-affiliate="direct">뉴발란스 530 K (핑크)</a>
-            <span class="shop-mall">W컨셉</span>
-            <span class="shop-price"><s>146,000원</s> <b>86,000원</b></span>
-            <a class="shop-cta" href="https://www.wconcept.co.kr/Product/305859330" target="_blank" rel="noopener sponsored nofollow" data-affiliate="direct">상품 보기 &rarr;</a>
-          </li>
-        </ul>
-        <p class="shop-note">가격·재고는 2026-12-09 02시 확인 시점의 판매처 화면 기준이며 쿠폰·행사로 달라질 수 있습니다. 현재 링크는 판매처의 일반 상품 페이지이며, 향후 쿠팡 파트너스 등 제휴 프로그램 링크로 전환되면 이 자리에 제휴 사실과 수수료 지급 여부를 표시합니다.</p>
-      </section>
-      <!-- SHOP-TOP:END -->
+    <!-- relook-v2:ad-after-gallery -->
+<div class="ad-slot" data-slot="detail-after-gallery"></div>
+<!-- /relook-v2:ad-after-gallery -->
 
-      <div class="linkbox">
-        <p><b>이 세트는 GUIDE 09(동일 인물 고정·릴스 스타트컷), GUIDE 07(포즈·손 처리), GUIDE 08(화각·앵글)을 그대로 씁니다</b>
-          확정한 1번 컷을 <code>--edit</code> 베이스로 2~4번을 확장하는 순서, 난간·재킷 밑단·머리카락처럼 <b>손이 자연스럽게 닿을 물건을 정해 주는 법</b>, 24·35·50mm를 컷마다 하나씩 나눠 복붙을 피하는 법이 각각 GUIDE 09·07·08에 있습니다.</p>
-        <a class="go-link" href="./guides.html#guide-09">GUIDE 09 · 동일 인물 고정 →</a>
+    <!-- ═══════════ 2. 강의 포인트 ═══════════ -->
+    <section class="block" id="lecture-points" aria-label="강의 포인트">
+      <div class="block-head">
+        <div>
+          <p class="label">Key Points</p>
+          <h2>강의 포인트</h2>
+        </div>
       </div>
+      <div class="card points-card">
+        <ol class="points">
+          <li><b>1번 확정 → 확장</b> — 기준 컷을 먼저 확정한 뒤 2~4번을 확장하면, 네 장이 같은 사람이라는 전제가 흔들리지 않는다. 확정 전에는 배포하지 않는다.</li>
+          <li><b>손은 물건에 붙인다</b> — 주머니로 숨기는 대신 난간 캡, 재킷 밑단, 머리카락. 손가락이 실제로 무언가에 닿으면 접점이 물체에서 정해져 다섯 개가 자연스럽게 그려진다(GUIDE 07). 이번 세트는 평평한 금속 캡에 손바닥을 펼쳐 얹는 구도가 손이 가장 깨끗하게 나왔다.</li>
+          <li><b>집업은 '열어 입기'로 실루엣을 만든다</b> — <code>front zip left completely op…</code> 한 줄이 허리와 크롭 티를 되살린다.</li>
+        </ol>
+      </div>
+    </section>
 
-      <section class="block">
-        <div class="block-head">
-          <div>
-            <p class="label">4 Cuts</p>
-            <h2>4컷 구성과 영상 역할</h2>
-            <p class="sub">자세·화각·카메라 높이·시선을 네 축으로 분리 · 같은 공간·같은 옷·같은 얼굴이 전제</p>
-          </div>
-        </div>
-        <div class="table-wrap">
-          <table class="vtable">
-            <caption>컷별 포즈 · 프레이밍 · 영상 역할</caption>
-            <thead><tr><th>컷</th><th>포즈</th><th>프레이밍</th><th>영상 역할</th></tr></thead>
-            <tbody>
-              <tr><th>1</th><td>유리 난간에 골반을 가볍게 기대고, 왼손 네 손가락을 난간 상단 캡에 걸치고 엄지는 앞면에 · 오른손은 어깨 앞으로 흘러내린 머리카락 몇 가닥을 가슴 높이에서 집음 · 소품 없음 · 옅은 미소로 정면 응시</td><td>머리끝 ~ 스니커즈 밑창 · 허리 높이 24mm</td><td>VIDEO 1 — MAIN</td></tr>
-              <tr><th>2</th><td>유리 난간을 등지고 기둥 쪽으로 걸어 나오다 어깨 너머로 뒤돌아봄 · 한 손은 재킷 밑단을 쥐고 다른 손은 몸 옆에 자연스럽게 · 다리를 교차한 보행 자세 · 어깨에 턱을 붙인 3/4 뒤돌아보기, 무표정</td><td>전신 · 가슴 높이 35mm</td><td>VIDEO 2 — BEHIND THE SCENES</td></tr>
-              <tr><th>3</th><td>난간 상단 금속 캡에 오른 손바닥을 펼쳐 얹고(네 손가락을 곧게 펴고 엄지는 가까운 모서리에) 상체를 3/4로 튼 채 서 있음 · 왼손은 재킷 앞단에 가볍게 · 턱을 살짝 들고 옅은 미소</td><td>허리 ~ 무릎 · 허리 높이 50mm</td><td>VIDEO 3 — DETAIL</td></tr>
-              <tr><th>4</th><td>복도 중앙을 세 걸음 걸어오며 정면 응시 · 한 손은 재킷 앞단을 쥐고 다른 팔은 자연스럽게 스윙 · 턱을 살짝 들고 입을 조금 벌린 발화 직전 표정 · 재킷은 열린 채</td><td>정수리 ~ 스니커즈 · 신높이 24mm 로우앵글</td><td>VIDEO 4 — HERO CUT</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      <section class="block">
-        <div class="block-head">
-          <div>
-            <p class="label">Products</p>
-            <h2>이 컷의 실제 판매 상품</h2>
-            <p class="sub">아디다스 공식 스토어 · 무신사 · W컨셉 2026-12-09 02시 확인 · 가격·재고는 화면 표기 기준</p>
-          </div>
-        </div>
-        <div class="table-wrap">
-          <table class="vtable">
-            <caption>상품 · 판매처 · 가격 · 배송</caption>
-            <thead><tr><th>부위</th><th>상품 / 옵션</th><th>판매처 · 가격</th><th>배송 · 재고</th></tr></thead>
-            <tbody>
-              <tr><th>아우터</th><td>아디다스 클래식 트랙 탑 · <code>KX4264</code> · <b>Distilled Pink / Maroon</b> · 칼라·커프·밑단 maroon 파이핑 · 프론트 풀집업 · 레귤러 핏</td><td>아디다스 공식 스토어 · <b>105,000원</b><br><a href="https://www.adidas.co.kr/%ED%81%B4%EB%9E%98%EC%8B%9D-%ED%8A%B8%EB%9E%99-%ED%83%91/KX4264.html" target="_blank" rel="noopener">상품 페이지</a></td><td>XS·S·M·L 구매 가능 · 5만원 이상 무료배송 · 영업일 3~5일 내 발송</td></tr>
-              <tr><th>이너</th><td>나이스고스트클럽 3STAR DOT RAGLAN CROP TEE · <code>NG2GMFT533A</code> · <b>GREY</b> · 래글런 소매 · 크롭 기장 · 보디스키밍</td><td>무신사 · 49,000원 → <b>31,760원</b> (35% 쿠폰적용가)<br><a href="https://www.musinsa.com/products/6065404" target="_blank" rel="noopener">상품 페이지</a></td><td>무신사 단독 · 오늘 22시 전 결제 시 익일(12/10) 도착보장</td></tr>
-              <tr><th>하의</th><td>LMC WIDE CARGO PANTS beige · <code>0LM45SPT404BEG</code> · <b>beige</b> · 하이웨스트 · 와이드 핏 · 플랫 사이드 포켓 · 풀 렝스</td><td>무신사 · 129,000원 → <b>38,700원</b> (70%↓)<br><a href="https://www.musinsa.com/products/4672915" target="_blank" rel="noopener">상품 페이지</a></td><td>S/M/L · 회원 무료배송 · 10시 이전 주문 당일 발송(로젠택배) · 12/11 도착 예정</td></tr>
-              <tr><th>신발</th><td>뉴발란스 530 K · <code>GR530AK</code> · <b>핑크</b> · 스웨이드+메시 어퍼 · 크림 러버 솔</td><td>W컨셉 · 146,000원 → <b>86,000원</b> (41%↓)<br><a href="https://www.wconcept.co.kr/Product/305859330" target="_blank" rel="noopener">상품 페이지</a></td><td>220·225·235·245 · 무료배송(제주·도서산간 3,000원 추가) · 결제 후 평균 2일 내 출발</td></tr>
-              <tr><th>합계</th><td colspan="3">네 상품 정가 합계 <b>429,000원</b> · 적용가 <b>261,460원</b> (39.2% 할인, 2026-12-09 02시 표기 기준)</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="prompt-box" style="margin-top:10px">
-          <pre id="product-note">이미지에는 브랜드 로고·레터링을 넣지 않았습니다.
-실제 상품에는 트랙 탑 소매에 삼선, 530 스니커즈 옆면에 N 로고가 있으나, 생성 모델이 로고를 흉내 내면 글자가 뭉개지므로 옷의 구조만 따랐습니다(PRM-015~037과 같은 원칙).
-따라서 이미지의 트랙 탑은 '로즈 핑크 코튼 저지 집업 · 칼라와 커프의 마룬 파이핑 · 앞지퍼 완전히 열림', 크롭 티는 '라이트 그레이 래글런 크롭 티', 카고는 '베이지 코튼 트윌 와이드 카고 · 하이웨스트', 스니커즈는 '페일 핑크·크림 스웨이드 메시 로우탑'으로 읽히면 충분합니다.
-1번 컷은 레퍼런스·--edit 없이 프롬프트만으로 새로 뽑아 기준 컷으로 확정했고, 2~4번은 그 기준 컷을 --edit 베이스로 확장했습니다. 2번은 뒷발이 발끝으로 세워져 신발이 떠 보인 2차·3차를 폐기하고 다시 뽑았으며(그중 한 번은 오른손 새끼손가락이 겹쳐 보여 함께 폐기), 4번은 로우앵글이 약해 1번과 화각이 겹친 1차를 폐기하고 신높이에서 올려다보는 2차로 교체했습니다.</pre>
-        </div>
-      </section>
-
-      <section class="block">
-        <div class="block-head">
+    <!-- ═══════════ 3. 이미지 프롬프트 복사 ═══════════ -->
+<section class="block"><div class="block-head">
           <div>
             <p class="label">Image Prompt</p>
             <h2>이미지 프롬프트 — 장면 기본 블록 + 포즈 한 줄</h2>
             <p class="sub">1번 컷은 <b>레퍼런스·편집 없이 프롬프트만으로</b> 새로 뽑아 확정하고, 2~4번은 그 1번 컷을 <code>--edit</code> 베이스로 확장했습니다 · 아래는 그때의 기본 블록 하나 + 컷별 포즈 한 줄 구조 그대로</p>
           </div>
           <button class="btn" type="button" data-copy="prompt-base">기본 블록 복사</button>
-        </div>
-        <div class="prompt-box">
+        </div><div class="prompt-box">
           <pre id="prompt-base">Vertical 9:16 candid iPhone behind-the-scenes photo, standing full-body shot on a 24mm lens held at waist height, horizon level, no downward tilt. A 20-year-old Korean woman with a small delicate V-line face, a petite head on an eight-head-tall slender frame, long slim legs, bright almond eyes with clear double eyelids, a small straight nose and soft pink lips, long dark layered wavy hair worn loose with no hat and no accessories, smiles softly into the lens in a bright airy atrium walkway of a modern cultural complex. She stands in a relaxed three-quarter turn with her hip lightly resting against the tall glass balustrade, her left hand resting on the flat top edge of the balustrade beside her hip with four fingers over the edge and the thumb visible, and her right hand lightly gathering a few strands of hair that fall in front of her shoulder at chest height, the fingers clearly separated and fully visible. Behind her is a bright pale terrazzo floor, white ceiling lights giving a clean bright exposure, white columns and a softly blurred empty corridor, no signage and no text anywhere. She wears a plain soft rose-pink zip-up track jacket with thin deep-maroon piping at the collar and cuffs, unzipped and hanging open so a fitted light-grey cropped raglan tee hugs a full bust and a narrow bare midriff, high-waist wide-leg beige cargo trousers with flat side pockets falling in a clean straight line, the hem of each leg resting on the top of the shoe with no sock showing and both whole sneakers visible, and pale-pink and cream suede-and-mesh low-top trainers with rounded toes, plain flat laces and no tongue label, outer sides completely blank and unmarked, plain cream rubber soles, no logo, no stripes, no letters. Both hands and both sneakers stay fully inside the frame, her long legs clearly visible from hip to floor, hips level, both sneakers standing flat on the floor with heels down and clearly apart with correct proportions. Real skin texture with visible micro-pores, fine baby hairs and a natural slight shine on the nose, subsurface scattering, no wax or plastic smoothing, no amber or yellow cast, light film grain, single standalone frame, no collage or grid, photorealistic.</pre>
-        </div>
-
-<!-- relook-v2:ad-after-copy -->
-        <div class="ad-slot" data-slot="detail-after-copy"></div>
-        <!-- /relook-v2:ad-after-copy -->
-
-        <div class="block-head" style="margin-top:18px">
+        </div><!-- relook-v2:ad-after-copy --><div class="ad-slot" data-slot="detail-after-copy"></div><!-- /relook-v2:ad-after-copy --><div class="block-head" style="margin-top:18px">
           <div>
             <p class="label">Pose Prompts</p>
             <h2>포즈별 4줄 복사</h2>
             <p class="sub">기본 블록 아래에 원하는 포즈 4줄을 붙여 컷별로 복사해 쓰세요.</p>
           </div>
           <button class="btn ghost" type="button" data-copy="prompt-poses-all">포즈 전체 복사</button>
-        </div>
-
-        <div class="vblock">
+        </div><div class="vblock">
           <div class="vblock-head">
             <div>
               <p class="t"><em>Pose 1</em>난간에 기댄 3/4 비하인드</p>
@@ -638,9 +456,7 @@
           </div>
           <div class="prompt-box"><pre id="prompt-pose-1">[POSE 1 - 난간에 기댄 3/4 비하인드]
 Pose: she stands in a relaxed three-quarter turn with her hip lightly against the tall glass balustrade, her left hand on the flat top edge of the balustrade with four fingers over the edge and the thumb visible, her right hand gathering a few strands of hair at chest height with the fingers clearly separated. Full body from head to sneaker soles, camera at waist height, 24mm, horizon level, no downward tilt, plain rose-pink track jacket open so the grey crop tee and the high beige waistband stay visible.</pre></div>
-        </div>
-
-        <div class="vblock">
+        </div><div class="vblock">
           <div class="vblock-head">
             <div>
               <p class="t"><em>Pose 2</em>걸어 나오며 어깨 너머</p>
@@ -650,9 +466,7 @@ Pose: she stands in a relaxed three-quarter turn with her hip lightly against th
           </div>
           <div class="prompt-box"><pre id="prompt-pose-2">[POSE 2 - 걸어 나오며 어깨 너머]
 Pose: full-body 35mm at chest height, level. Her back is to the glass balustrade and she walks away from it toward the white columns, caught mid-stride with the legs crossing, her right leg passing in front of the left, front sneaker planted flat and the back sneaker only slightly eased off the floor with the shoe kept level. Her head turns back over her right shoulder so her face reads in a clear three-quarter profile, eyes into the lens, lips closed. Her left hand holds the open hem of the track jacket at her hip; her right arm hangs relaxed slightly away from the body with the hand open and five separate fingers. Jacket open at her side so the grey tee and the beige waistband stay readable.</pre></div>
-        </div>
-
-        <div class="vblock">
+        </div><div class="vblock">
           <div class="vblock-head">
             <div>
               <p class="t"><em>Pose 3</em>난간 캡에 손바닥을 얹은 디테일</p>
@@ -662,9 +476,7 @@ Pose: full-body 35mm at chest height, level. Her back is to the glass balustrade
           </div>
           <div class="prompt-box"><pre id="prompt-pose-3">[POSE 3 - 난간 캡에 손바닥을 얹은 디테일]
 Pose: 50mm at waist height, a vertical detail frame from just below the ribs to just below the knees, the glass balustrade and its flat metal cap running along the right side. Her upper body is turned about three-quarters toward the camera with her hip eased back against the balustrade. Her right hand is laid open and flat on the top metal cap, palm down, the four fingers extended straight and slightly separated with the thumb along the near edge; her left hand rests on the open edge of the pink jacket at her hip. The cropped grey tee, the bare midriff with the navel and the high beige waistband sit dead centre of the frame; a small chin tilt and a faint smile at the top of the frame.</pre></div>
-        </div>
-
-        <div class="vblock">
+        </div><div class="vblock">
           <div class="vblock-head">
             <div>
               <p class="t"><em>Pose 4</em>걸어오는 로우앵글 히어로</p>
@@ -674,13 +486,11 @@ Pose: 50mm at waist height, a vertical detail frame from just below the ribs to 
           </div>
           <div class="prompt-box"><pre id="prompt-pose-4">[POSE 4 - 걸어오는 로우앵글 히어로]
 Pose: ultra-low hero angle, camera almost on the floor at shin height and tilted up, 24mm, the white columns and ceiling lights towering above her. She walks toward the camera down the centre of the walkway, front sneaker planted flat with her weight coming onto it and the back sneaker level just easing off the floor, no pointed toe, both sneakers fully inside the frame and correctly proportioned. Her left hand holds the open front edge of the jacket at waist height, her right arm swings forward naturally with the hand open and five separate fingers. Chin lifted a fraction, a confident faint smile, lips parted slightly and the mouth clearly visible.</pre></div>
-        </div>
+        </div><p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 옷·같은 공간은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>트랙 탑 지퍼가 올라가 크롭 티와 허리선이 가려지지 않았는지</b>, 손이 난간·재킷 밑단·머리카락 같은 물건에 실제로 닿아 있는지, 걸음 자세에서 뒷발이 발끝으로 서지 않았는지 확대해 확인합니다.</p></section>
 
-        <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 옷·같은 공간은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>트랙 탑 지퍼가 올라가 크롭 티와 허리선이 가려지지 않았는지</b>, 손이 난간·재킷 밑단·머리카락 같은 물건에 실제로 닿아 있는지, 걸음 자세에서 뒷발이 발끝으로 서지 않았는지 확대해 확인합니다.</p>
-      </section>
-
-      <!-- relook-v2:video-modules -->
-      <section class="block relook-video-modules" id="video-modules" data-video-vars='{"outfit": "A plain soft rose-pink zip-up track jacket with thin deep-maroon piping at the collar and cuffs, unzipped and hanging open so a fitted light-grey cropped raglan tee hugs a full bust and a narrow bare midriff", "setting": "a bright airy atrium walkway of a modern cultural complex", "prop": "no extra handheld prop — only the pieces she is already wearing in the reference image", "mood": "cool street attitude — direct gaze, relaxed swagger, late-night hush"}' data-vars='{"outfit": "A plain soft rose-pink zip-up track jacket with thin deep-maroon piping at the collar and cuffs, unzipped and hanging open so a fitted light-grey cropped raglan tee hugs a full bust and a narrow bare midriff", "setting": "a bright airy atrium walkway of a modern cultural complex", "prop": "no extra handheld prop — only the pieces she is already wearing in the reference image", "mood": "cool street attitude — direct gaze, relaxed swagger, late-night hush"}'>
+    <!-- ═══════════ 4. 공통 영상 프롬프트 2모듈 ═══════════ -->
+<!-- relook-v2:video-modules -->
+<section class="block relook-video-modules" id="video-modules" data-video-vars='{"outfit": "A plain soft rose-pink zip-up track jacket with thin deep-maroon piping at the collar and cuffs, unzipped and hanging open so a fitted light-grey cropped raglan tee hugs a full bust and a narrow bare midriff", "setting": "a bright airy atrium walkway of a modern cultural complex", "prop": "no extra handheld prop — only the pieces she is already wearing in the reference image", "mood": "cool street attitude — direct gaze, relaxed swagger, late-night hush"}' data-vars='{"outfit": "A plain soft rose-pink zip-up track jacket with thin deep-maroon piping at the collar and cuffs, unzipped and hanging open so a fitted light-grey cropped raglan tee hugs a full bust and a narrow bare midriff", "setting": "a bright airy atrium walkway of a modern cultural complex", "prop": "no extra handheld prop — only the pieces she is already wearing in the reference image", "mood": "cool street attitude — direct gaze, relaxed swagger, late-night hush"}'>
         <div class="block-head">
           <div>
             <p class="label">Video Prompt Modules</p>
@@ -690,10 +500,10 @@ Pose: ultra-low hero angle, camera almost on the floor at shin height and tilted
         </div>
         <noscript><p class="rvm-error">영상 프롬프트 모듈은 JavaScript를 켜면 표시됩니다.</p></noscript>
       </section>
-      <!-- /relook-v2:video-modules -->
-
-      <!-- relook-v2:legacy-videos -->
-      <details class="legacy-videos">
+<!-- /relook-v2:video-modules -->
+    <!-- ═══════════ 5. 기존 컷별 영상 프롬프트 (참고용 접이식) ═══════════ -->
+<!-- relook-v2:legacy-videos -->
+<details class="legacy-videos">
         <summary>기존 컷별 영상 프롬프트 보기 (참고용) — Meta AI 10초 영상 프롬프트 4종</summary>
 <section class="block">
         <div class="block-head">
@@ -820,9 +630,131 @@ Do not reduce, flatten, compress, or reshape the original body during movement.<
         </div>
       </section>
       </details>
-      <!-- /relook-v2:legacy-videos -->
+<!-- /relook-v2:legacy-videos -->
 
-      <section class="block">
+    <!-- ═══════════ 6. 상세 메모 · 조명 노트 (참고용 접이식) ═══════════ -->
+    <details class="legacy-notes" id="legacy-notes">
+      <summary>상세 메모·조명 노트 보기 (참고용)</summary>
+      <div class="notes-body">
+<div class="light-card">
+        <p class="label" style="margin-bottom:8px">Light Note</p>
+        <p><b>주광</b> 천장의 쿨 화이트 다운라이트 — 복도 전체에 고르게 떨어져 얼굴에 하드 섀도가 지지 않고, 흰 기둥과 페일 테라조 바닥이 빛을 한 번 더 밀어 올려 노출이 밝게 뜬다</p>
+        <p><b>보조</b> 유리 난간의 상단 금속 캡과 유리면이 좌우에서 얇은 하이라이트를 만들어 옷의 경계를 살린다. 뒤쪽 복도는 심도 밖으로 흐려 공간의 깊이만 남긴다</p>
+        <p><b>노출</b> 생활광 그대로, 하이라이트가 살짝 눌린 정도. 쿨 화이트 조명 아래에서 핑크가 연분홍으로 빠지지 않게 중성으로 정리하고, 베이지 카고는 흰 바닥에 붙지 않도록 옅은 그림자로 경계를 남긴다</p>
+      </div>
+
+<p class="lede">12월 새벽 두 시, <b>복합문화공간의 유리 아트리움 복도</b>에서 스태프가 아이폰으로 한 장씩 찍어 준 것 같은 <b>스트릿·힙합 4컷</b>입니다. 이번 회차도 실제 판매 중인 네 상품을 그대로 입혔습니다 — <b>아디다스 클래식 트랙 탑(KX4264, Distilled Pink/Maroon)</b>, <b>나이스고스트클럽 3STAR DOT 래글런 크롭 티(GREY)</b>, <b>LMC 와이드 카고 팬츠(beige)</b>, <b>뉴발란스 530 K(핑크)</b>입니다. 트랙 탑은 <b>지퍼를 끝까지 열어</b> 앞자락이 몸에서 떨어지게 두어 그레이 크롭 티와 배꼽 라인, 하이웨스트 카고 밴드가 네 컷 모두 드러나고, 카고는 <b>허리 밴드를 자연허리에</b> 올려 통은 넓게 허리는 잘록하게 잡았습니다. ① 난간에 기댄 3/4 비하인드 ② 걸어 나오며 어깨 너머 ③ 난간 캡에 손바닥을 얹은 디테일 ④ 걸어오는 로우앵글 히어로 — 같은 얼굴·같은 옷·같은 공간으로 네 컷을 찍었습니다. 1번 컷은 <b>기준 컷</b>으로 확정했고, 2~4번은 그 컷을 <code>--edit</code> 베이스로 확장했습니다. 직전 새벽(지하보도·MLB 핑크 후드집업 / 이슬비 버스정류장·데님 워크 자켓)에서 <b>의상·색·공간·헤어</b>를 모두 바꿨습니다.</p>
+
+<div class="specs">
+        <dl>
+          <dt>비율</dt><dd>9:16 세로 · 941 × 1672 px · 4컷</dd>
+          <dt>구성</dt><dd>4컷 세트 — 난간에 기댄 3/4 비하인드(전신) · 걸어 나오며 어깨 너머(전신) · 난간 캡에 손바닥을 얹은 디테일(허리~무릎) · 걸어오는 로우앵글 히어로(전신)</dd>
+          <dt>촬영</dt><dd>아이폰 후면 24mm·35mm·50mm·24mm 상당 · 1인 핸드헬드 · 생활광 (히어로는 24mm, 신높이에서 위로)</dd>
+          <dt>조명</dt><dd>천장 쿨 화이트 다운라이트 + 유리 난간·페일 테라조 반사 · 화보 스트로브 없음</dd>
+          <dt>질감</dt><dd>미세 필름 그레인 · 자연 모공 유지(왁스 광택 없음) · 코튼 저지의 부드러운 표면, 골지 티의 세로 골, 카고의 코튼 트윌 결, 테라조 바닥의 반점 그대로</dd>
+          <dt>손 처리</dt><dd>컷 1은 난간 캡에 건 손 + 머리카락을 집은 손 · 컷 2는 재킷 밑단을 쥔 손 + 몸 옆에 늘어뜬 손 · 컷 3은 난간 캡에 펼쳐 얹은 손바닥(네 손가락·엄지) · 컷 4는 재킷 앞단을 쥔 손 + 자연스러운 스윙 · 전 컷 스니커즈 착용, 맨발 없음(GUIDE 07)</dd>
+          <dt>의상 참고</dt><dd>아디다스 「클래식 트랙 탑」 Distilled Pink/Maroon <b>105,000원</b> / 나이스고스트클럽 「3STAR DOT 래글런 크롭 티」 그레이 49,000 → <b>31,760원</b>(35%) / LMC 「와이드 카고 팬츠」 베이지 129,000 → <b>38,700원</b>(70%) / 뉴발란스 「530 K」 핑크 146,000 → <b>86,000원</b>(41%) — 상세 표는 아래</dd>
+          <dt>영상 활용</dt><dd>각 컷을 Meta AI 첫 프레임으로 → 9:16 · 10초 · 1x 실시간 · 컷 전환 없는 한 장면 (1~3번은 셔터 박자 비하인드 포즈 전환, 4번은 무대사 리액션·무빙)</dd>
+          <dt>연령대</dt><dd>20대 초반 인상 · 프롬프트 20세</dd>
+        </dl>
+      </div>
+
+<!-- SHOP-TOP:START (data-affiliate: 제휴 링크 교체 지점) -->
+<section class="shop" id="shop-top" aria-label="착용 아이템">
+        <p class="shop-label">Shop the look · PRM-038</p>
+        <h2>🛍️ 착용 아이템 바로 보기</h2>
+        <ul class="shop-grid">
+          <li class="shop-card">
+            <span class="shop-part">아우터</span>
+            <a class="shop-name" href="https://www.adidas.co.kr/%ED%81%B4%EB%9E%98%EC%8B%9D-%ED%8A%B8%EB%9E%99-%ED%83%91/KX4264.html" target="_blank" rel="noopener sponsored nofollow" data-affiliate="direct">아디다스 클래식 트랙 탑 (Distilled Pink / Maroon)</a>
+            <span class="shop-mall">아디다스 공식 스토어</span>
+            <span class="shop-price"><b>105,000원</b></span>
+            <a class="shop-cta" href="https://www.adidas.co.kr/%ED%81%B4%EB%9E%98%EC%8B%9D-%ED%8A%B8%EB%9E%99-%ED%83%91/KX4264.html" target="_blank" rel="noopener sponsored nofollow" data-affiliate="direct">상품 보기 &rarr;</a>
+          </li>
+          <li class="shop-card">
+            <span class="shop-part">이너</span>
+            <a class="shop-name" href="https://www.musinsa.com/products/6065404" target="_blank" rel="noopener sponsored nofollow" data-affiliate="direct">나이스고스트클럽 3STAR DOT 래글런 크롭 티 (GREY)</a>
+            <span class="shop-mall">무신사</span>
+            <span class="shop-price"><s>49,000원</s> <b>31,760원</b></span>
+            <a class="shop-cta" href="https://www.musinsa.com/products/6065404" target="_blank" rel="noopener sponsored nofollow" data-affiliate="direct">상품 보기 &rarr;</a>
+          </li>
+          <li class="shop-card">
+            <span class="shop-part">하의</span>
+            <a class="shop-name" href="https://www.musinsa.com/products/4672915" target="_blank" rel="noopener sponsored nofollow" data-affiliate="direct">LMC 와이드 카고 팬츠 (beige)</a>
+            <span class="shop-mall">무신사</span>
+            <span class="shop-price"><s>129,000원</s> <b>38,700원</b></span>
+            <a class="shop-cta" href="https://www.musinsa.com/products/4672915" target="_blank" rel="noopener sponsored nofollow" data-affiliate="direct">상품 보기 &rarr;</a>
+          </li>
+          <li class="shop-card">
+            <span class="shop-part">신발</span>
+            <a class="shop-name" href="https://www.wconcept.co.kr/Product/305859330" target="_blank" rel="noopener sponsored nofollow" data-affiliate="direct">뉴발란스 530 K (핑크)</a>
+            <span class="shop-mall">W컨셉</span>
+            <span class="shop-price"><s>146,000원</s> <b>86,000원</b></span>
+            <a class="shop-cta" href="https://www.wconcept.co.kr/Product/305859330" target="_blank" rel="noopener sponsored nofollow" data-affiliate="direct">상품 보기 &rarr;</a>
+          </li>
+        </ul>
+        <p class="shop-note">가격·재고는 2026-12-09 02시 확인 시점의 판매처 화면 기준이며 쿠폰·행사로 달라질 수 있습니다. 현재 링크는 판매처의 일반 상품 페이지이며, 향후 쿠팡 파트너스 등 제휴 프로그램 링크로 전환되면 이 자리에 제휴 사실과 수수료 지급 여부를 표시합니다.</p>
+      </section>
+
+<!-- SHOP-TOP:END -->
+<div class="linkbox">
+        <p><b>이 세트는 GUIDE 09(동일 인물 고정·릴스 스타트컷), GUIDE 07(포즈·손 처리), GUIDE 08(화각·앵글)을 그대로 씁니다</b>
+          확정한 1번 컷을 <code>--edit</code> 베이스로 2~4번을 확장하는 순서, 난간·재킷 밑단·머리카락처럼 <b>손이 자연스럽게 닿을 물건을 정해 주는 법</b>, 24·35·50mm를 컷마다 하나씩 나눠 복붙을 피하는 법이 각각 GUIDE 09·07·08에 있습니다.</p>
+        <a class="go-link" href="./guides.html#guide-09">GUIDE 09 · 동일 인물 고정 →</a>
+      </div>
+
+<section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">4 Cuts</p>
+            <h2>4컷 구성과 영상 역할</h2>
+            <p class="sub">자세·화각·카메라 높이·시선을 네 축으로 분리 · 같은 공간·같은 옷·같은 얼굴이 전제</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="vtable">
+            <caption>컷별 포즈 · 프레이밍 · 영상 역할</caption>
+            <thead><tr><th>컷</th><th>포즈</th><th>프레이밍</th><th>영상 역할</th></tr></thead>
+            <tbody>
+              <tr><th>1</th><td>유리 난간에 골반을 가볍게 기대고, 왼손 네 손가락을 난간 상단 캡에 걸치고 엄지는 앞면에 · 오른손은 어깨 앞으로 흘러내린 머리카락 몇 가닥을 가슴 높이에서 집음 · 소품 없음 · 옅은 미소로 정면 응시</td><td>머리끝 ~ 스니커즈 밑창 · 허리 높이 24mm</td><td>VIDEO 1 — MAIN</td></tr>
+              <tr><th>2</th><td>유리 난간을 등지고 기둥 쪽으로 걸어 나오다 어깨 너머로 뒤돌아봄 · 한 손은 재킷 밑단을 쥐고 다른 손은 몸 옆에 자연스럽게 · 다리를 교차한 보행 자세 · 어깨에 턱을 붙인 3/4 뒤돌아보기, 무표정</td><td>전신 · 가슴 높이 35mm</td><td>VIDEO 2 — BEHIND THE SCENES</td></tr>
+              <tr><th>3</th><td>난간 상단 금속 캡에 오른 손바닥을 펼쳐 얹고(네 손가락을 곧게 펴고 엄지는 가까운 모서리에) 상체를 3/4로 튼 채 서 있음 · 왼손은 재킷 앞단에 가볍게 · 턱을 살짝 들고 옅은 미소</td><td>허리 ~ 무릎 · 허리 높이 50mm</td><td>VIDEO 3 — DETAIL</td></tr>
+              <tr><th>4</th><td>복도 중앙을 세 걸음 걸어오며 정면 응시 · 한 손은 재킷 앞단을 쥐고 다른 팔은 자연스럽게 스윙 · 턱을 살짝 들고 입을 조금 벌린 발화 직전 표정 · 재킷은 열린 채</td><td>정수리 ~ 스니커즈 · 신높이 24mm 로우앵글</td><td>VIDEO 4 — HERO CUT</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+<section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Products</p>
+            <h2>이 컷의 실제 판매 상품</h2>
+            <p class="sub">아디다스 공식 스토어 · 무신사 · W컨셉 2026-12-09 02시 확인 · 가격·재고는 화면 표기 기준</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="vtable">
+            <caption>상품 · 판매처 · 가격 · 배송</caption>
+            <thead><tr><th>부위</th><th>상품 / 옵션</th><th>판매처 · 가격</th><th>배송 · 재고</th></tr></thead>
+            <tbody>
+              <tr><th>아우터</th><td>아디다스 클래식 트랙 탑 · <code>KX4264</code> · <b>Distilled Pink / Maroon</b> · 칼라·커프·밑단 maroon 파이핑 · 프론트 풀집업 · 레귤러 핏</td><td>아디다스 공식 스토어 · <b>105,000원</b><br><a href="https://www.adidas.co.kr/%ED%81%B4%EB%9E%98%EC%8B%9D-%ED%8A%B8%EB%9E%99-%ED%83%91/KX4264.html" target="_blank" rel="noopener">상품 페이지</a></td><td>XS·S·M·L 구매 가능 · 5만원 이상 무료배송 · 영업일 3~5일 내 발송</td></tr>
+              <tr><th>이너</th><td>나이스고스트클럽 3STAR DOT RAGLAN CROP TEE · <code>NG2GMFT533A</code> · <b>GREY</b> · 래글런 소매 · 크롭 기장 · 보디스키밍</td><td>무신사 · 49,000원 → <b>31,760원</b> (35% 쿠폰적용가)<br><a href="https://www.musinsa.com/products/6065404" target="_blank" rel="noopener">상품 페이지</a></td><td>무신사 단독 · 오늘 22시 전 결제 시 익일(12/10) 도착보장</td></tr>
+              <tr><th>하의</th><td>LMC WIDE CARGO PANTS beige · <code>0LM45SPT404BEG</code> · <b>beige</b> · 하이웨스트 · 와이드 핏 · 플랫 사이드 포켓 · 풀 렝스</td><td>무신사 · 129,000원 → <b>38,700원</b> (70%↓)<br><a href="https://www.musinsa.com/products/4672915" target="_blank" rel="noopener">상품 페이지</a></td><td>S/M/L · 회원 무료배송 · 10시 이전 주문 당일 발송(로젠택배) · 12/11 도착 예정</td></tr>
+              <tr><th>신발</th><td>뉴발란스 530 K · <code>GR530AK</code> · <b>핑크</b> · 스웨이드+메시 어퍼 · 크림 러버 솔</td><td>W컨셉 · 146,000원 → <b>86,000원</b> (41%↓)<br><a href="https://www.wconcept.co.kr/Product/305859330" target="_blank" rel="noopener">상품 페이지</a></td><td>220·225·235·245 · 무료배송(제주·도서산간 3,000원 추가) · 결제 후 평균 2일 내 출발</td></tr>
+              <tr><th>합계</th><td colspan="3">네 상품 정가 합계 <b>429,000원</b> · 적용가 <b>261,460원</b> (39.2% 할인, 2026-12-09 02시 표기 기준)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="prompt-box" style="margin-top:10px">
+          <pre id="product-note">이미지에는 브랜드 로고·레터링을 넣지 않았습니다.
+실제 상품에는 트랙 탑 소매에 삼선, 530 스니커즈 옆면에 N 로고가 있으나, 생성 모델이 로고를 흉내 내면 글자가 뭉개지므로 옷의 구조만 따랐습니다(PRM-015~037과 같은 원칙).
+따라서 이미지의 트랙 탑은 '로즈 핑크 코튼 저지 집업 · 칼라와 커프의 마룬 파이핑 · 앞지퍼 완전히 열림', 크롭 티는 '라이트 그레이 래글런 크롭 티', 카고는 '베이지 코튼 트윌 와이드 카고 · 하이웨스트', 스니커즈는 '페일 핑크·크림 스웨이드 메시 로우탑'으로 읽히면 충분합니다.
+1번 컷은 레퍼런스·--edit 없이 프롬프트만으로 새로 뽑아 기준 컷으로 확정했고, 2~4번은 그 기준 컷을 --edit 베이스로 확장했습니다. 2번은 뒷발이 발끝으로 세워져 신발이 떠 보인 2차·3차를 폐기하고 다시 뽑았으며(그중 한 번은 오른손 새끼손가락이 겹쳐 보여 함께 폐기), 4번은 로우앵글이 약해 1번과 화각이 겹친 1차를 폐기하고 신높이에서 올려다보는 2차로 교체했습니다.</pre>
+        </div>
+      </section>
+
+<section class="block">
         <div class="block-head">
           <div>
             <p class="label">Operation Memo</p>
@@ -859,7 +791,7 @@ CUT4 초저앵글로 걸어오다 빙글 도는 순간 (3초) → CUT2 유리벽
         </div>
       </section>
 
-      <section class="block">
+<section class="block">
         <div class="block-head">
           <div>
             <p class="label">Key Points</p>
@@ -876,7 +808,7 @@ CUT4 초저앵글로 걸어오다 빙글 도는 순간 (3초) → CUT2 유리벽
         </div>
       </section>
 
-      <section class="block">
+<section class="block">
         <div class="block-head">
           <div>
             <p class="label">Variables</p>
@@ -901,7 +833,7 @@ CUT4 초저앵글로 걸어오다 빙글 도는 순간 (3초) → CUT2 유리벽
         </div>
       </section>
 
-      <section class="block">
+<section class="block">
         <div class="block-head">
           <div>
             <p class="label">Lecture</p>
@@ -919,8 +851,9 @@ CUT4 초저앵글로 걸어오다 빙글 도는 순간 (3초) → CUT2 유리벽
           <li><b>영상은 4편이 한 세트</b> — 1~3번은 셔터 박자에 맞춰 포즈를 갈아 끼우는 비하인드, 4번은 카메라 앞 리액션이나 빠른 무빙으로 감정을 터뜨린다. 네 편을 이어 붙이면 15초 릴스의 리듬이 산다. 1x 실시간·클린 소스로 뽑아야 편집에서 속도와 소리를 자유롭게 다룰 수 있다.</li>
         </ol>
       </section>
+
 <!-- SHOP-BOTTOM:START (data-affiliate: 제휴 링크 교체 지점) -->
-      <section class="shop" id="shop-bottom" aria-label="착용 아이템">
+<section class="shop" id="shop-bottom" aria-label="착용 아이템">
         <p class="shop-label">Shop the look · PRM-038</p>
         <h2>🛍️ 이 컷의 착용 아이템</h2>
         <ul class="shop-grid">
@@ -955,10 +888,14 @@ CUT4 초저앵글로 걸어오다 빙글 도는 순간 (3초) → CUT2 유리벽
         </ul>
         <p class="shop-note">가격·재고는 2026-12-09 02시 확인 시점의 판매처 화면 기준이며 쿠폰·행사로 달라질 수 있습니다. 현재 링크는 판매처의 일반 상품 페이지이며, 향후 쿠팡 파트너스 등 제휴 프로그램 링크로 전환되면 이 자리에 제휴 사실과 수수료 지급 여부를 표시합니다.</p>
       </section>
-      <!-- SHOP-BOTTOM:END -->
-    </section>
+
+<!-- SHOP-BOTTOM:END -->
+
+      </div>
+    </details>
   </main>
-    <!-- relook-v2:ad-bottom -->
+
+<!-- relook-v2:ad-bottom -->
   <div class="ad-slot" data-slot="detail-bottom"></div>
   <!-- /relook-v2:ad-bottom -->
 

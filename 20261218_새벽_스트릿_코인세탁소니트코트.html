@@ -8,17 +8,9 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f7f5f1'/%3E%3Ctext x='50' y='68' font-size='54' font-family='Helvetica,Arial' font-weight='bold' text-anchor='middle' fill='%232f6f63'%3EP%3C/text%3E%3C/svg%3E">
 <style>
   :root{
-    --paper:#f7f5f1;
-    --card:#fffefb;
-    --ink:#191a1c;
-    --ink-soft:#5c5f66;
-    --ink-faint:#8d8f95;
-    --line:#e2ddd4;
-    --line-strong:#cec7bb;
-    --accent:#2f6f63;
-    --accent-soft:#e9f2ef;
-    --code-bg:#fbf8f3;
-    --radius:4px;
+    --paper:#f7f5f1; --card:#fffefb; --ink:#191a1c; --ink-soft:#5c5f66; --ink-faint:#8d8f95;
+    --line:#e2ddd4; --line-strong:#cec7bb; --accent:#2f6f63; --accent-soft:#e9f2ef;
+    --code-bg:#fbf8f3; --head-bg:#faf7f2; --radius:8px;
   }
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
@@ -31,66 +23,67 @@
   img{display:block; max-width:100%}
   button{font-family:inherit}
   a{color:inherit}
+  .page{max-width:1000px; margin:0 auto; padding:0 clamp(14px,4vw,36px) 44px}
 
-  .page{max-width:1240px; margin:0 auto; padding:0 clamp(16px,4vw,40px) 72px}
-
-  /* ── 마스트헤드 ─────────────────────────────────── */
+  /* ── 마스트헤드 (기존 유지) ─────────────────────────── */
   .masthead{
-    display:flex; align-items:baseline; justify-content:space-between; gap:16px;
-    padding:22px 0 16px; border-bottom:1px solid var(--line-strong);
-    margin-bottom:clamp(24px,4vw,44px); flex-wrap:wrap;
+    display:flex; align-items:baseline; justify-content:space-between; gap:12px;
+    padding:18px 0 12px; border-bottom:1px solid var(--line-strong);
+    margin-bottom:clamp(18px,3vw,30px); flex-wrap:wrap;
   }
   .brand{font-size:12px; letter-spacing:.28em; text-transform:uppercase; font-weight:700; color:var(--ink)}
   .brand a{text-decoration:none; color:inherit}
   .brand span{color:var(--accent)}
-  .mast-note{font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint)}
-  .mast-links{display:flex; align-items:center; gap:18px; flex-wrap:wrap}
-  .mast-nav{display:flex; align-items:center; gap:4px}
+  .mast-note{font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint)}
+  .mast-links{display:flex; align-items:center; gap:14px; flex-wrap:wrap}
+  .mast-nav{display:flex; align-items:center; gap:3px; flex-wrap:wrap}
   .mast-nav a{
-    font-size:12px; letter-spacing:.06em; text-decoration:none; color:var(--ink-soft);
-    padding:5px 11px; border-radius:2px; transition:.16s ease;
+    font-size:12px; letter-spacing:.05em; text-decoration:none; color:var(--ink-soft);
+    padding:5px 10px; border-radius:4px; transition:.16s ease; white-space:nowrap;
   }
   .mast-nav a:hover{color:var(--accent); background:var(--accent-soft)}
   .mast-nav a.is-active{background:var(--ink); color:#fff}
 
-  /* ── 2단 레이아웃 ───────────────────────────────── */
-  .layout{display:grid; grid-template-columns:minmax(0,390px) minmax(0,1fr); gap:clamp(26px,4.5vw,60px); align-items:start}
+  /* ── 공통 블록 ──────────────────────────────────────── */
+  .block{margin-bottom:clamp(26px,4vw,40px)}
+  .block-head{display:flex; align-items:flex-end; justify-content:space-between; gap:10px 14px; flex-wrap:wrap; margin-bottom:12px}
+  .label{margin:0 0 3px; font-size:11px; letter-spacing:.2em; text-transform:uppercase; font-weight:700; color:var(--accent)}
+  .block-head h2{margin:0; font-size:clamp(19px,2.4vw,22px); letter-spacing:-.02em; line-height:1.3}
+  .sub{margin:5px 0 0; font-size:12.6px; color:var(--ink-soft); line-height:1.55}
+  .sub code, .pcard code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:11.5px; background:#f1ece3; padding:1px 4px; border-radius:2px}
+  .sub code{white-space:nowrap}
 
-  /* ── 좌: 비주얼 ─────────────────────────────────── */
-  .visual{min-width:0}
+  .btn{
+    appearance:none; border:1px solid var(--ink); background:var(--ink); color:#fff;
+    font-size:12px; font-weight:600; letter-spacing:.02em; padding:7px 12px; border-radius:4px;
+    cursor:pointer; transition:background .18s, color .18s, border-color .18s; white-space:nowrap; line-height:1.3;
+  }
+  .btn:hover{background:#000}
+  .btn.is-done{background:var(--accent); border-color:var(--accent)}
+  .btn.ghost{background:transparent; color:var(--ink); border-color:var(--line-strong)}
+  .btn.ghost:hover{background:#fff; border-color:var(--ink)}
+
+  /* ── 1. 히어로 ─────────────────────────────────────── */
+  .hero-block{margin-bottom:clamp(26px,4vw,40px)}
+  .hero-grid{display:grid; grid-template-columns:minmax(0,350px) minmax(0,1fr); gap:clamp(22px,4vw,46px); align-items:start}
+  .hero-media{min-width:0}
   .hero{margin:0}
   .hero-frame{
     position:relative; display:block; width:100%; padding:0; border:1px solid var(--line-strong);
-    background:#ece9e2; border-radius:var(--radius); overflow:hidden; cursor:zoom-in;
-    aspect-ratio:9/16;
+    background:#ece9e2; border-radius:var(--radius); overflow:hidden; cursor:zoom-in; aspect-ratio:9/16;
   }
   .hero-frame img{width:100%; height:100%; object-fit:cover; transition:transform .5s ease}
   .hero-frame:hover img{transform:scale(1.015)}
-  .hero-frame::after{
-    content:"크게 보기"; position:absolute; right:10px; bottom:10px;
-    background:rgba(25,26,28,.72); color:#fff; font-size:11px; letter-spacing:.04em;
-    padding:4px 9px; border-radius:999px; opacity:0; transition:opacity .25s;
-  }
-  .hero-frame:hover::after{opacity:1}
   .hero-count{
     position:absolute; left:10px; top:10px; z-index:2;
     background:rgba(25,26,28,.78); color:#fff; font-size:11px; letter-spacing:.12em;
-    padding:3px 8px; border-radius:2px;
+    padding:3px 8px; border-radius:3px;
   }
-  .hero-cap{
-    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
-    padding:10px 2px 0; font-size:12.5px; color:var(--ink-soft);
-  }
-  .hero-cap b{font-weight:600; color:var(--ink)}
-
-  .cutstrip{
-    display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px;
-    margin:14px 0 0;
-  }
+  .cutstrip{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:6px; margin:8px 0 0}
   .cut{
     position:relative; display:block; padding:0; border:1px solid var(--line);
-    background:#ece9e2; border-radius:2px; overflow:hidden; cursor:pointer; aspect-ratio:9/16;
-    transition:border-color .16s ease, transform .16s ease;
+    background:#ece9e2; border-radius:4px; overflow:hidden; cursor:pointer; aspect-ratio:9/16;
+    transition:border-color .16s ease;
   }
   .cut img{width:100%; height:100%; object-fit:cover}
   .cut span{
@@ -99,140 +92,93 @@
   }
   .cut:hover{border-color:var(--ink-soft)}
   .cut.is-on{border-color:var(--accent); box-shadow:0 0 0 2px var(--accent-soft)}
+  .hero-cap{margin:8px 0 0; font-size:12.5px; color:var(--ink-soft); line-height:1.5}
+  .hero-cap b{font-weight:600; color:var(--ink)}
+  .hero-hint{margin:2px 0 0; font-size:11px; color:var(--ink-faint); line-height:1.5}
 
-  .label{
-    margin:0; font-size:11px; letter-spacing:.22em; text-transform:uppercase;
-    font-weight:700; color:var(--accent);
+  .hero-info{min-width:0}
+  .badge{
+    display:flex; flex-wrap:wrap; align-items:center; gap:7px; margin:0 0 10px;
+    font-size:11.5px; letter-spacing:.08em; color:var(--ink-soft); text-transform:uppercase;
   }
-  .light-card{
-    margin:24px 0 0; padding:14px 16px; border:1px solid var(--line);
-    background:var(--card); border-radius:var(--radius);
-  }
-  .light-card p{margin:0 0 8px; font-size:12.5px; color:var(--ink-soft); line-height:1.65}
-  .light-card p:last-child{margin:0}
-  .light-card b{color:var(--ink)}
-  .visual-note{margin:12px 0 0; font-size:11.5px; color:var(--ink-faint); line-height:1.5}
+  .badge .chip{background:var(--ink); color:#fff; font-size:11px; letter-spacing:.12em; padding:3px 8px; border-radius:3px; font-weight:700}
+  h1{font-size:clamp(22px,2.8vw,32px); line-height:1.28; letter-spacing:-.03em; margin:0 0 10px; font-weight:700}
+  .concept{margin:0 0 12px; font-size:15px; line-height:1.65; color:var(--ink-soft)}
+  .tags{display:flex; flex-wrap:wrap; gap:6px; margin:0 0 14px; padding:0; list-style:none}
+  .tags li{font-size:11.5px; color:var(--ink-soft); border:1px solid var(--line-strong); padding:2px 9px; border-radius:999px; line-height:1.5}
+  .specchips{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; margin:0}
+  .specchips div{border:1px solid var(--line); background:var(--card); border-radius:6px; padding:8px 9px; min-width:0}
+  .specchips dt{font-size:10px; letter-spacing:.14em; color:var(--accent); font-weight:700; margin-bottom:1px}
+  .specchips dd{margin:0; font-size:12.2px; line-height:1.45; color:var(--ink)}
 
-  /* ── 우: 본문 ───────────────────────────────────── */
-  .detail{min-width:0}
-  .eyebrow{
-    display:flex; flex-wrap:wrap; align-items:center; gap:9px;
-    margin:0 0 14px; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);
-  }
-  .eyebrow .chip{
-    background:var(--ink); color:#fff; font-size:11px; letter-spacing:.12em;
-    padding:4px 9px; border-radius:2px; font-weight:700;
-  }
-  h1{
-    font-size:clamp(25px,2.6vw,36px); line-height:1.28; letter-spacing:-.03em;
-    margin:0 0 16px; font-weight:700;
-  }
-  .lede{margin:0 0 20px; font-size:15.5px; line-height:1.75; color:var(--ink-soft); font-weight:400}
-  .lede b{color:var(--ink); font-weight:600}
-
-  .tags{display:flex; flex-wrap:wrap; gap:7px; margin:0 0 22px; padding:0; list-style:none}
-  .tags li{
-    font-size:12px; color:var(--ink-soft); border:1px solid var(--line-strong);
-    padding:3px 10px; border-radius:999px; background:transparent;
-  }
-
-  .specs{margin:0 0 26px; padding:16px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
-  .specs dl{margin:0; display:grid; grid-template-columns:88px 1fr; gap:7px 14px; font-size:13.5px}
-  .specs dt{color:var(--ink-faint); font-size:12px; letter-spacing:.06em; text-transform:uppercase; padding-top:3px}
-  .specs dd{margin:0; color:var(--ink)}
-
-  .linkbox{
-    display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;
-    margin:0 0 30px; padding:14px 16px; border:1px solid var(--line-strong);
-    border-left:2px solid var(--accent); background:var(--card); border-radius:var(--radius);
-  }
-  .linkbox p{margin:0; font-size:12.8px; color:var(--ink-soft); line-height:1.6}
-  .linkbox b{display:block; color:var(--ink); font-size:13.5px; margin-bottom:3px; letter-spacing:-.01em}
-  .linkbox a.go-link{
-    font-size:12.5px; color:var(--accent); text-decoration:none; white-space:nowrap;
-    border-bottom:1px solid var(--line-strong); padding-bottom:1px;
-  }
-  .linkbox a.go-link:hover{border-color:var(--accent)}
-
-  .block{margin-bottom:34px}
-  .block-head{
-    display:flex; align-items:flex-start; justify-content:space-between; gap:14px;
-    flex-wrap:wrap; margin-bottom:12px;
-  }
-  .block-head h2{margin:4px 0 0; font-size:17.5px; letter-spacing:-.02em}
-  .block-head h2 small{display:block; font-size:12px; font-weight:600; letter-spacing:.1em; color:var(--ink-faint); text-transform:uppercase; margin-bottom:4px}
-  .block-head .sub{margin:5px 0 0; font-size:12.5px; color:var(--ink-faint); line-height:1.55}
-
-  .btn{
-    appearance:none; border:1px solid var(--ink); background:var(--ink); color:#fff;
-    font-size:12px; font-weight:600; letter-spacing:.02em; padding:7px 13px; border-radius:2px;
-    cursor:pointer; transition:background .18s, color .18s, border-color .18s; white-space:nowrap;
-  }
-  .btn:hover{background:#000}
-  .btn.is-done{background:var(--accent); border-color:var(--accent)}
-  .btn.ghost{background:transparent; color:var(--ink); border-color:var(--line-strong)}
-  .btn.ghost:hover{background:#fff; border-color:var(--ink)}
-
-  .prompt-box{
-    border:1px solid var(--line); border-left:2px solid var(--accent);
-    background:var(--code-bg); border-radius:var(--radius);
-  }
-  .prompt-box pre{
-    margin:0; padding:16px 18px; background:transparent;
-    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
-    font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
-  }
-
-  /* 영상 프롬프트 4종 */
-  .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
-  .vblock-head{
-    display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
-    padding:11px 14px; border-bottom:1px solid var(--line); background:#faf7f2;
-    border-radius:var(--radius) var(--radius) 0 0;
-  }
-  .vblock-head .t{margin:0; font-size:13.5px; font-weight:700; letter-spacing:-.01em}
-  .vblock-head .t em{font-style:normal; color:var(--accent); letter-spacing:.08em; font-size:11px; margin-right:8px; text-transform:uppercase}
-  .vblock-head .m{margin:2px 0 0; font-size:11.5px; color:var(--ink-faint)}
-  .vblock .prompt-box{border:0; border-left:0; background:transparent; border-radius:0}
-  .vblock .prompt-box pre{font-size:12.2px; line-height:1.8; max-height:320px; overflow:auto}
-
-  .table-wrap{margin:0; overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
-  .vtable{width:100%; border-collapse:collapse; font-size:12.8px; min-width:560px}
-  .vtable caption{caption-side:top; text-align:left; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint); padding:10px 12px 8px}
-  .vtable th,.vtable td{padding:8px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; line-height:1.6}
-  .vtable thead th{font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint); background:#faf7f2; font-weight:700}
-  .vtable tbody tr:last-child td, .vtable tbody tr:last-child th{border-bottom:none}
-  .vtable tbody th{font-weight:700; color:var(--ink); white-space:nowrap}
-  .vtable code{
-    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:11.8px;
-    background:#f1ece3; padding:1px 4px; border-radius:2px;
-  }
-  .vtable a{color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line-strong)}
-
+  /* ── 2. 강의 포인트 카드 ───────────────────────────── */
+  .card{border:1px solid var(--line); background:var(--card); border-radius:var(--radius); box-shadow:0 1px 0 rgba(25,26,28,.02)}
+  .points-card{padding:14px 14px 2px}
   .points{margin:0; padding:0; list-style:none; counter-reset:p}
-  .points li{
-    position:relative; padding:0 0 16px 34px; font-size:14px; line-height:1.75; color:#2c2e33;
-  }
+  .points li{position:relative; padding:0 0 13px 32px; font-size:14.2px; line-height:1.66; color:#2c2e33}
   .points li::before{
     counter-increment:p; content:counter(p,decimal-leading-zero);
-    position:absolute; left:0; top:2px; font-size:11px; font-weight:700;
-    letter-spacing:.06em; color:var(--accent);
+    position:absolute; left:0; top:0; width:22px; height:22px; border-radius:999px;
+    display:flex; align-items:center; justify-content:center;
+    font-size:10px; font-weight:700; letter-spacing:.02em; color:var(--accent);
+    background:var(--accent-soft); border:1px solid #cfe0db;
   }
-  .points li b{font-weight:700; color:var(--ink)}
-  .points code{
-    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12.2px;
-    background:#f1ece3; padding:1px 5px; border-radius:2px;
+  .points li b{color:var(--ink); font-weight:700}
+
+  /* ── 3·4. 프롬프트 카드 ────────────────────────────── */
+  .pcard{border:1px solid var(--line); background:var(--card); border-radius:var(--radius); overflow:hidden; margin:0 0 9px}
+  .pcard-head{
+    display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:2px 10px;
+    padding:8px 12px; background:var(--head-bg); border-bottom:1px solid var(--line);
+  }
+  .pcard-head .ttl{min-width:0}
+  .pcard-head .meta{display:flex; flex-wrap:wrap; align-items:center; gap:3px 6px; margin:0 0 1px; font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; font-weight:700; color:var(--accent); line-height:1.5}
+  .pcard-head .meta em{font-style:normal}
+  .pcard-head .t{margin:0; font-size:13.4px; font-weight:700; letter-spacing:-.01em; line-height:1.4; min-width:0}
+  .kchip{display:inline-block; font-size:10px; font-weight:700; letter-spacing:.04em; color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:1px 7px; white-space:nowrap; text-transform:none}
+  .len{display:inline-block; font-size:10px; color:var(--ink-soft); letter-spacing:.02em; white-space:nowrap; background:#f1ece3; border-radius:999px; padding:1px 7px; font-weight:500; text-transform:none}
+  .prompt-box{background:var(--code-bg)}
+  .prompt-box pre{
+    margin:0; padding:11px 13px; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
+    font-size:11.8px; line-height:1.72; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
+    max-height:296px; overflow:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
   }
 
+  /* ── 접힌 상세 ─────────────────────────────────────── */
+  .more{margin:4px 0 0; border:1px solid var(--line); background:var(--card); border-radius:var(--radius); overflow:hidden}
+  .more summary{
+    list-style:none; cursor:pointer; display:flex; align-items:center; justify-content:space-between; gap:10px;
+    padding:12px 14px; font-size:13.5px; font-weight:600; letter-spacing:-.01em;
+  }
+  .more summary::-webkit-details-marker{display:none}
+  .more summary .plus{color:var(--accent); font-weight:700; font-size:15px; line-height:1; transition:transform .2s}
+  .more[open] summary .plus{transform:rotate(45deg)}
+  .more-body{padding:12px 14px 14px; border-top:1px dashed var(--line)}
+  .outfit-grid{display:grid; grid-template-columns:1fr 1fr; gap:7px; margin:0 0 12px; padding:0}
+  .outfit-grid div{border:1px solid var(--line); border-radius:6px; padding:7px 9px; background:#fff; min-width:0}
+  .outfit-grid dt{font-size:10px; letter-spacing:.12em; color:var(--accent); font-weight:700; margin-bottom:1px}
+  .outfit-grid dd{margin:0; font-size:12.2px; line-height:1.5; color:var(--ink-soft)}
+  .guide-row{display:flex; flex-wrap:wrap; gap:6px; margin:0}
+  .guide-row a{
+    display:inline-block; font-size:11.8px; text-decoration:none; color:var(--accent);
+    border:1px solid var(--line-strong); background:#fff; padding:5px 10px; border-radius:999px; line-height:1.4;
+  }
+  .guide-row a:hover{border-color:var(--accent); background:var(--accent-soft)}
+
+  /* ── 푸터 (기존 유지) ──────────────────────────────── */
   footer{
-    margin-top:52px; padding-top:18px; border-top:1px solid var(--line-strong);
-    display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
-    font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint);
+    margin-top:40px; padding-top:16px; border-top:1px solid var(--line-strong);
+    display:flex; justify-content:space-between; gap:10px 12px; flex-wrap:wrap;
+    font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint);
   }
   footer a{text-decoration:none; border-bottom:1px solid var(--line-strong)}
   footer a:hover{color:var(--accent); border-color:var(--accent)}
+  .foot-nav{display:flex; flex-wrap:wrap; gap:6px 14px; width:100%; padding-bottom:10px; margin-bottom:0; border-bottom:1px dashed var(--line)}
+  .foot-nav a{text-decoration:none; border-bottom:0; color:var(--ink-soft); letter-spacing:.04em}
+  .foot-nav a:hover{color:var(--accent)}
+  .foot-nav a.is-here{color:var(--ink); font-weight:600}
 
-  /* ── 라이트박스 ─────────────────────────────────── */
+  /* ── 라이트박스 ─────────────────────────────────────── */
   .lightbox{position:fixed; inset:0; z-index:50; background:rgba(14,14,16,.95); display:flex; flex-direction:column; padding:18px}
   .lightbox[hidden]{display:none}
   .lb-imgwrap{flex:1; display:flex; align-items:center; justify-content:center; min-height:0; position:relative}
@@ -245,64 +191,41 @@
   }
   .lb-btn:hover{background:rgba(255,255,255,.12)}
   .lb-close{position:absolute; right:14px; top:12px; z-index:3}
-  .lb-nav{
-    position:absolute; top:50%; transform:translateY(-50%); z-index:2;
-    width:44px; height:44px; font-size:20px; background:rgba(14,14,16,.55);
-  }
+  .lb-nav{position:absolute; top:50%; transform:translateY(-50%); z-index:2; width:44px; height:44px; font-size:20px; background:rgba(14,14,16,.55)}
   .lb-prev{left:10px}
   .lb-next{right:10px}
   .lb-cap{color:#cfcac2}
   .lb-tools{display:flex; align-items:center; gap:12px}
 
-  @media (max-width:900px){
-    .layout{grid-template-columns:1fr; gap:30px}
-    h1{font-size:26px}
+  /* ── 반응형 ───────────────────────────────────────── */
+  @media (max-width:860px){
+    .hero-grid{grid-template-columns:1fr; gap:14px}
+  }
+  @media (min-width:861px){
+    .hero-media{position:sticky; top:14px}
   }
   @media (max-width:520px){
     body{font-size:14.5px}
-    .specs dl{grid-template-columns:74px 1fr}
-    .prompt-box pre{font-size:12px; padding:14px}
-    .cutstrip{gap:6px}
+    .masthead{padding:14px 0 10px}
+    .mast-links{gap:8px}
+    .mast-nav a{padding:4px 9px}
+    .specchips{grid-template-columns:1fr; gap:5px}
+    .specchips div{display:flex; align-items:baseline; gap:10px; padding:6px 10px}
+    .specchips dt{width:30px; flex:none; margin:0; letter-spacing:.08em}
+    .specchips dd{font-size:12.5px}
+    .pcard-head{padding:8px 11px}
+    .pcard-head .t{font-size:12.8px}
+    .prompt-box pre{padding:10px 11px; font-size:11.3px; max-height:272px}
+    .points-card{padding:12px 12px 1px}
+    .points li{font-size:13.6px; padding-left:30px}
+    .outfit-grid{grid-template-columns:1fr 1fr; gap:6px}
     .lb-nav{width:38px; height:38px; font-size:17px}
   }
   @media print{
     body{background:#fff}
     .lightbox,.btn{display:none !important}
-    .layout{grid-template-columns:1fr}
   }
-  /* FOOTNAV:START */
-  .foot-nav{display:flex; flex-wrap:wrap; gap:6px 16px; width:100%; padding-bottom:10px; margin-bottom:0; border-bottom:1px dashed var(--line)}
-  .foot-nav a{text-decoration:none; border-bottom:0; color:var(--ink-soft); letter-spacing:.04em}
-  .foot-nav a:hover{color:var(--accent)}
-  .foot-nav a.is-here{color:var(--ink); font-weight:600}
-  /* FOOTNAV:END */
-  /* SHOP:START */
-  .shop{margin:24px 0 0; padding:16px 18px 18px; border:1px solid var(--line-strong); background:var(--card); border-radius:var(--radius)}
-  .shop-label{margin:0 0 4px; font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; font-weight:700; color:var(--accent)}
-  .shop h2{margin:0 0 12px; font-size:16px; letter-spacing:-.015em; line-height:1.4}
-  .shop-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(238px,1fr)); gap:10px; margin:0; padding:0; list-style:none}
-  .shop-card{display:flex; flex-direction:column; gap:5px; padding:12px 13px 13px; border:1px solid var(--line); border-radius:2px; background:#fff}
-  .shop-part{align-self:flex-start; font-size:10px; letter-spacing:.1em; font-weight:700; text-transform:uppercase; color:var(--accent); background:var(--accent-soft); padding:2px 7px; border-radius:2px}
-  .shop-name{font-size:13.5px; line-height:1.45; font-weight:600; text-decoration:none; color:var(--ink)}
-  .shop-name:hover{color:var(--accent); text-decoration:underline; text-underline-offset:2px}
-  .shop-mall{font-size:11.5px; color:var(--ink-faint); line-height:1.5}
-  .shop-price{font-size:13px; color:var(--ink-soft); margin-top:auto; padding-top:5px}
-  .shop-price s{color:var(--ink-faint); margin-right:6px; font-size:12px}
-  .shop-price b{color:var(--ink); font-size:15px; letter-spacing:-.01em}
-  .shop-cta{display:block; margin-top:7px; text-align:center; font-size:12.5px; letter-spacing:.02em; text-decoration:none; color:#fff; background:var(--ink); padding:8px 10px; border-radius:2px; transition:.16s ease}
-  .shop-cta:hover{background:var(--accent)}
-  .shop-note{margin:12px 0 0; font-size:11px; line-height:1.6; color:var(--ink-faint)}
-  @media (max-width:720px){
-    .shop{padding:14px 14px 16px}
-    .shop-grid{grid-template-columns:1fr 1fr; gap:8px}
-    .shop-card{padding:10px 11px 11px}
-    .shop-name{font-size:12.5px}
-    .shop-price b{font-size:14px}
-  }
-  @media (max-width:520px){
-    .shop-grid{grid-template-columns:1fr}
-  }
-  /* SHOP:END */</style>
+</style>
 <!-- SEO:START (자동 생성 · tools/seo_upgrade.py) -->
 <link rel="canonical" href="https://yahanbam1117-glitch.github.io/prompt-archive/20261218_%EC%83%88%EB%B2%BD_%EC%8A%A4%ED%8A%B8%EB%A6%BF_%EC%BD%94%EC%9D%B8%EC%84%B8%ED%83%81%EC%86%8C%EB%8B%88%ED%8A%B8%EC%BD%94%ED%8A%B8.html">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
@@ -420,11 +343,14 @@
     </div>
   </header>
 
-  <main class="layout">
+  <main>
+    <!-- relook-v2:uniform-v1 — PRM-070 마스터 구조 -->
 
-    <!-- ─────────── 좌: 4컷 갤러리 ─────────── -->
-    <section class="visual" aria-label="4컷 갤러리">
-      <figure class="hero">
+    <!-- ═══════════ 1. 히어로 — 사진 + 한눈에 요약 ═══════════ -->
+    <section class="hero-block" aria-label="히어로">
+      <div class="hero-grid">
+        <div class="hero-media">
+<figure class="hero">
         <a class="hero-frame" id="heroLink" href="./images/20261218_새벽_코인세탁소_니트코트_1.png" target="_blank" rel="noopener"
            data-local="./images/20261218_새벽_코인세탁소_니트코트_1.png">
           <span class="hero-count" id="heroCount">1 / 4</span>
@@ -437,8 +363,7 @@
           <span>9:16</span>
         </figcaption>
       </figure>
-
-      <div class="cutstrip" id="cutstrip" role="group" aria-label="4컷 선택">
+<div class="cutstrip" id="cutstrip" role="group" aria-label="4컷 선택">
         <button class="cut is-on" type="button" data-i="0" aria-label="컷 1 · 코인세탁소 앞 3/4 전신 보기">
           <img src="./images/thumbs/20261218_새벽_코인세탁소_니트코트_1_480.jpg" alt="컷 1 썸네일 · 3/4 전신" loading="lazy">
           <span>01</span>
@@ -456,32 +381,14 @@
           <span>04</span>
         </button>
       </div>
+<p class="visual-note">썸네일을 누르면 그 컷으로 바뀌고, 이미지를 누르면 원본 크기 라이트박스가 열립니다(‹ › · ←/→ 로 컷 이동).</p>
+        </div>
 
-      <div class="light-card">
-        <p class="label" style="margin-bottom:8px">Light Note</p>
-        <p><b>주광</b> 12월 새벽 두 시, <b>24시간 코인세탁소 유리창</b> 너머 드럼 세탁기들의 따뜻한 백색 형광이 얼굴 쪽 주광이 된다. 스트로브가 아니라 유리를 지난 확산광이라 이목구비에는 부드러운 방향광만 남는다</p>
-        <p><b>반사</b> 젖은 검은 아스팔트가 세탁기 불빛을 길게 되쏘아 다리 쪽 암부를 채운다 — 덕분에 차콜 앙고라 니트의 결이 검게 죽지 않고, 브라운 스웨이드 크로스백의 플랩 가장자리가 가장 밝게 산다</p>
-        <p><b>노출</b> 야간 형광 회차는 얼굴이 파랗게 죽거나 노랗게 뜨기 쉬우므로 <code>balanced exposure with rich midtone contrast</code>·<code>healthy warm-neutral undertone</code>를 넣고, 앰버 톤과 밀랍 광택을 막기 위해 <code>no amber or yellow AI cast</code>·<code>no plastic or wax skin smoothing</code>·<code>no oily shine</code>를 함께 적는다. 이너 핑크는 <code>dusty rose as a muted grey rose, not neon</code>으로 낮추고 <code>no pink tint on her skin</code>으로 살에는 번지지 않게 한다</p>
-      </div>
-
-      <p class="visual-note">썸네일을 누르면 그 컷으로 바뀌고, 이미지를 누르면 원본 크기 라이트박스가 열립니다(‹ › · ←/→ 로 컷 이동).</p>
-    </section>
-
-    <!-- ─────────── 우: 정보 + 프롬프트 + 영상 프롬프트 ─────────── -->
-    <section class="detail">
-      <!-- relook-v2:ad-after-gallery -->
-<div class="ad-slot" data-slot="detail-after-gallery"></div>
-<!-- /relook-v2:ad-after-gallery -->
-      <p class="eyebrow">
-        <span class="chip">PRM-057</span>
-        <span>2026.12.18</span>
-        <span>·</span>
-        <span>스트릿·힙합 / 겨울 새벽</span>
-      </p>
-      <h1>새벽 두 시의 코인세탁소 앞 — 차콜 앙고라 니트 코트 4컷</h1>
-      <p class="lede">12월 새벽 두 시, <b>24시간 셀프 코인세탁소 유리창 앞 좁은 골목</b>에서 아이폰으로 한 장씩 찍은 것 같은 <b>비하인드 4컷</b>입니다. 코디는 <b>ITZY 류진</b>의 <b>2026-12-12 김포국제공항 출국</b> 공항패션 — 다크 그레이 앙고라 니트 재킷에 편안한 청바지, 브라운 스웨이드 크로스백 — 에서 <b>무드와 코디 구조만</b> 가져와 <b>가상인물로 재해석</b>한 것입니다. <b>차콜 그레이 앙고라 블렌드 니트 코트 재킷</b>은 드롭 숄더로 어깨가 자연스럽게 떨어지고 허벅지 중간까지 오는 기장에, 넓은 골지 카라를 열어 앞섶이 곧게 내려갑니다. 큰 매트 톤온톤 버튼과 패치 포켓 두 개, 무지 니트. 안에는 <b>더스티 로즈 핑크 파인리브 크롭 니트</b>를 붙여 입어 허리선과 볼륨의 대비를 살렸고, 아래는 <b>미디엄 워시 블루 하이웨스트 와이드 스트레이트 데님</b>, 힙에는 <b>브라운 스웨이드 크로스백</b>, 발에는 <b>오프화이트 레더 로우톱 스니커즈</b>입니다. 원본의 마스크와 모자로 가려진 부분 대신 <b>센터 파트로 가른 두 갈래 로우 브레이드</b>로 헤어를 식별하게 했고, 공항 대신 <b>형광 생활광과 젖은 아스팔트 반사가 있는 새벽 골목</b>으로 공간을 옮겼습니다. 실제 인물의 얼굴을 복제하지 않았고 <b>동일 상품이 아니라</b> <b>비슷한 코디 · 무드 재현</b>입니다. 이번 회차의 축은 <b>“코인세탁소 앞 네 거리”</b>입니다. ① 유리창 앞에 선 <b>3/4 전신</b> ② 브레이드 끝을 손끝으로 집고 어깨 너머를 보는 <b>허리 위 타이트</b> ③ 손을 모두 빼고 눈을 맞추는 <b>가슴 위 클로즈업</b> ④ 젖은 골목을 걸어 나오는 <b>전신 히어로</b> — 같은 자리에서 거리와 카메라 높이, 손이 하는 일만 바꾼 네 장면입니다. 세 컷 중 두 컷(2·3번)은 <b>인물이 화면을 꽉 채우는 타이트 프레이밍</b>이고, 네 컷 모두 <b>열린 앞섶</b>과 <b>무지 앙고라 니트</b>, <b>두 갈래 브레이드</b>를 문장으로 고정해 확장에서 구조가 무너지지 않게 했습니다.</p>
-
-      <ul class="tags">
+        <div class="hero-info">
+          <p class="badge"><span class="chip">PRM-057</span> <span>2026.12.18</span> <span>·</span> <span>스트릿·힙합 / 겨울 새벽</span></p>
+          <h1>새벽 두 시의 코인세탁소 앞 — 차콜 앙고라 니트 코트 4컷</h1>
+          <p class="concept">12월 새벽 두 시, 24시간 셀프 코인세탁소 유리창 앞 좁은 골목에서 아이폰으로 한 장씩 찍은 것 같은 비하인드 4컷입니다.</p>
+<ul class="tags">
         <li>#새벽코인세탁소</li>
         <li>#차콜니트코트</li>
         <li>#더스티로즈니트</li>
@@ -493,93 +400,45 @@
         <li>#4컷</li>
         <li>#릴스스타트컷</li>
       </ul>
-
-      <div class="specs">
-        <dl>
-          <dt>비율</dt><dd>9:16 세로 · 941 × 1672 px · 4컷</dd>
-          <dt>구성</dt><dd>4컷 세트 — 유리창 앞 3/4 전신 · 브레이드 끝을 집고 어깨 너머 보는 허리 위 타이트 · 손을 뺀 가슴 위 클로즈업 · 젖은 골목 전신 히어로</dd>
-          <dt>촬영</dt><dd>아이폰 후면 28mm·35mm·50mm·24mm 상당 · 1인 핸드헬드 · 12월 새벽 두 시 코인세탁소 앞 골목 (타이트 35mm 가슴 높이 · 클로즈업 50mm 턱 높이, 히어로는 바닥 40cm 낮은 앵글)</dd>
-          <dt>조명</dt><dd>유리창 너머 드럼 세탁기의 따뜻한 백색 형광 + 차가운 새벽 가로등 주변광 + 젖은 아스팔트 반사 · 화보 스트로브 없음 · 직광 플래시 없음</dd>
-          <dt>질감</dt><dd>미세 필름 그레인 · 자연 모공 유지(왁스 광택 없음) · 앙고라 니트의 보송한 표면과 골지 카라, 파인리브의 세로 골, 데님의 워싱 결, 스웨이드 플랩의 무광, 젖은 아스팔트의 물기</dd>
-          <dt>손 처리</dt><dd>컷 1은 코트 앞자락에 살짝 닿는 오른손 + 가방 플랩 위 왼손 · 컷 2는 브레이드 끝을 집는 손가락 + 가방 플랩 위 손 · 컷 3은 양팔을 내려 <b>손이 프레임에 없음</b> · 컷 4는 가방 플랩 위 손 + 코트 앞자락 옆 손 · 전 컷 스니커즈 착용, 맨발 없음</dd>
-          <dt>코디</dt><dd>차콜 앙고라 블렌드 니트 코트 재킷(앞섶 열림·큰 매트 버튼·패치 포켓 2개) · 더스티 로즈 파인리브 크롭 니트 · 미디엄 워시 하이웨스트 스트레이트 데님 · 브라운 스웨이드 크로스백 · 오프화이트 레더 로우톱 스니커즈 — 상세는 아래 코디 구성</dd>
-          <dt>영상 활용</dt><dd>각 컷을 Meta AI 첫 프레임으로 → 9:16 · 10초(300프레임) · 1x 실시간 · 무대사 (1번은 셔터 박자 시선·고개·어깨 전환, 2번은 0.2~0.8초 마이크로 리액션·브레이드 터치, 3번은 원테이크 랙포커스 감성형, 4번은 스냅 오빗 + 어깨 너머 회고)</dd>
-          <dt>연령대</dt><dd>20대 초반 인상 · 프롬프트 20~21세</dd>
-        </dl>
+          <dl class="specchips">
+            <div><dt>비율</dt><dd>9:16 (941×1672) · 4컷</dd></div>
+            <div><dt>렌즈</dt><dd>28 / 35 / 50 / 24mm</dd></div>
+            <div><dt>조명</dt><dd>유리창 너머 드럼 세탁기의 따뜻한 백색 형광 + 차가운 새벽 가로등 주변광 + 젖은…</dd></div>
+          </dl>
+        </div>
       </div>
+    </section>
 
-      <div class="linkbox">
-        <p><b>이 세트는 GUIDE 09(동일 인물 고정·릴스 스타트컷), GUIDE 07(포즈·손 처리), GUIDE 08(화각·앵글·배경), GUIDE 14(밝은 톤·핑크 포인트)를 그대로 씁니다</b>
-          기준 컷을 <code>--edit</code> 베이스로 확장하는 순서는 GUIDE 09, <b>브레이드 끝을 손끝으로 집는 손</b>처럼 가는 물체를 잡는 각도는 GUIDE 07, <b>가슴 높이 타이트와 바닥 40cm 로우앵글</b>은 GUIDE 08, <b>야간 형광 아래에서 살이 파랗게 죽지 않게 하는 문장</b>은 GUIDE 14에 있습니다.</p>
-        <a class="go-link" href="./guides.html#guide-09">GUIDE 09 · 동일 인물 고정·릴스 스타트컷 →</a>
+    <!-- relook-v2:ad-after-gallery -->
+<div class="ad-slot" data-slot="detail-after-gallery"></div>
+<!-- /relook-v2:ad-after-gallery -->
+
+    <!-- ═══════════ 2. 강의 포인트 ═══════════ -->
+    <section class="block" id="lecture-points" aria-label="강의 포인트">
+      <div class="block-head">
+        <div>
+          <p class="label">Key Points</p>
+          <h2>강의 포인트</h2>
+        </div>
       </div>
+      <div class="card points-card">
+        <ol class="points">
+          <li><b>오버사이즈 니트는 열림을 문장으로 적는다</b> — '오버핏 코트'만 적으면 앞섶이 닫혀 허리선이 사라지고 실루엣이 박시해진다. 볼륨과 잘록한 허리의 대비는 옷이 벌어져 있을 때만 보인다.</li>
+          <li><b>크롭 니트는 데님 허리밴드로 경계를 만든다</b> — 니트와 데님 색이 비슷해도 이 한 줄이 있으면 허리 위치가 매 컷 같은 자리에 남는다.</li>
+          <li><b>헤어는 회차 식별 장치다</b> — 마스크·모자로 가린 원본 대신 <code>two loose low braids falling over the front of both shoulders</code>를 넣고 <code>never unravel</code>로 고정한다. 확장에서 브레이드가 풀리면 네 컷이 다른 사람이 된다.</li>
+        </ol>
+      </div>
+    </section>
 
-      <section class="block">
-        <div class="block-head">
-          <div>
-            <p class="label">4 Cuts</p>
-            <h2>4컷 구성과 영상 역할</h2>
-            <p class="sub">자세·화각·카메라 높이·시선을 네 축으로 분리 · 2·3번은 인물이 화면을 꽉 채우는 타이트 프레이밍 · 코트는 네 컷 모두 앞섶 열림과 무지 앙고라 유지</p>
-          </div>
-        </div>
-        <div class="table-wrap">
-          <table class="vtable">
-            <caption>컷별 포즈 · 프레이밍 · 영상 역할</caption>
-            <thead><tr><th>컷</th><th>포즈</th><th>프레이밍</th><th>영상 역할</th></tr></thead>
-            <tbody>
-              <tr><th>1</th><td>몸을 10도 튼 3/4로 서서 <b>오른손을 코트 앞자락 옆에 느슨하게 두고 왼손은 가방 플랩 위에</b> · 정면 응시 · 옅은 미소 · <b>두 스니커즈 분리·젖은 바닥 밀착</b></td><td>정수리 ~ 신발끝 · 허리 높이 28mm · 3/4 전신</td><td>VIDEO 1 — MAIN · SHUTTER-BEAT TRANSITION</td></tr>
-              <tr><th>2</th><td>몸을 30도 튼 반측면에서 어깨 너머로 렌즈를 봄 · <b>가까운 손으로 어깨 앞 로우 브레이드 끝을 손끝으로 가볍게 집고</b> 반대 손은 가방 플랩 위 · 턱은 살짝 아래</td><td><b>허리 위 타이트</b> · 35mm · 가슴 높이 (하단이 데님 허리밴드에서 끊김)</td><td>VIDEO 2 — TIGHT · MICRO REACTION</td></tr>
-              <tr><th>3</th><td>고개를 살짝 기울여 <b>카메라와 가까이 눈을 맞춤</b> · <b>양팔을 내려 손이 프레임에 없음</b> · 입꼬리에 아주 작은 미소 · 맑은 눈동자와 속눈썹 초점</td><td><b>가슴 위 클로즈업</b> · 턱 높이 50mm (하단은 이너 니트 가슴선 위에서 끊김)</td><td>VIDEO 3 — CLOSE-UP · RACK-FOCUS ONE TAKE</td></tr>
-              <tr><th>4</th><td>유리창 앞에서 <b>젖은 골목으로 걸어 나오는 동세</b> · 가방 플랩 위 손 + 코트 앞자락 옆 손 · 입을 살짝 벌린 미소 · <b>두 스니커즈가 서로 다른 디딤에서 분리</b></td><td>정수리 ~ 신발끝 · <b>바닥 40cm 로우앵글</b> 24mm</td><td>VIDEO 4 — HERO CUT · SNAP ORBIT</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      <section class="block">
-        <div class="block-head">
-          <div>
-            <p class="label">Coordination</p>
-            <h2>코디 구성 — 차콜 한 겹 위에 더스티 로즈 한 겹, 아래는 데님과 화이트</h2>
-            <p class="sub">○○○ 스타일 가상인물 재해석 · 비슷한 코디 · 특정 상품의 동일 제품이 아닙니다</p>
-          </div>
-        </div>
-        <div class="table-wrap">
-          <table class="vtable">
-            <caption>부위 · 표현 · 이미지에서 읽히는 조건</caption>
-            <thead><tr><th>부위</th><th>표현</th><th>이미지에서 읽히는 조건</th></tr></thead>
-            <tbody>
-              <tr><th>아우터</th><td>차콜 그레이 앙고라 블렌드 니트 코트 재킷</td><td><b>드롭 숄더</b>로 어깨가 자연스럽게 떨어짐 · <b>허벅지 중간 기장</b> · <b>넓은 골지 카라를 열어 앞섶이 곧게</b> 내려감 · <b>큰 매트 톤온톤 버튼</b> · <b>패치 포켓 2개</b> · <b>무지 니트</b>(무늬·엠보싱·로고 없음) · 보송한 앙고라 표면</td></tr>
-              <tr><th>이너</th><td>더스티 로즈 파인리브 크롭 니트</td><td>크루넥으로 <b>쇄골까지 가슴을 덮음</b> · 몸에 붙는 핏 · <b>골지 밑단이 자연 허리선에서 끝남</b> · 뮤트 그레이 로즈(형광 핑크 아님) · 무지</td></tr>
-              <tr><th>하의</th><td>미디엄 워시 블루 하이웨스트 스트레이트 데님</td><td><b>허리밴드·벨트고리·버튼 플라이</b>가 크롭 니트 밑단 위로 보임 · <b>와이드 스트레이트</b> 실루엣 · 풀 렝스 · 밑단이 신발 위에서 부드럽게 끊김</td></tr>
-              <tr><th>가방</th><td>브라운 스웨이드 크로스백</td><td><b>조절 스트랩</b>을 몸에 대각선으로 걸고 <b>가방은 힙 높이</b> · 플랩 클로저 · 무광 스웨이드 · 로고·레터링 없음</td></tr>
-              <tr><th>신발</th><td>오프화이트 레더 로우톱 스니커즈</td><td>얇은 <b>플랫 솔</b> · 매끈한 레더 · 살짝 길든 상태 · 두 짝 분리·바닥 밀착 · 발끝 서기 없음 · 맨발 없음</td></tr>
-              <tr><th>헤어</th><td>센터 파트 두 갈래 로우 브레이드</td><td>모자·헤어 액세서리 없음 · <b>정수리 가운데 가르마</b> · 양쪽 어깨 앞으로 늘어뜨린 <b>두 갈래 브레이드</b> · 관자·목덜미 잔머리 · 소두·8등신 비율이 드러남</td></tr>
-              <tr><th>공간·소품</th><td>새벽 두 시 24시간 코인세탁소 앞 골목</td><td>유리창 너머 <b>드럼 세탁기 줄</b>과 따뜻한 백색 형광 · 창에 옅게 서린 김 · 옆의 <b>접이식 금속 벤치</b> · <b>젖은 검은 아스팔트</b>의 긴 반사 · 오래된 셔터와 벽돌벽 · 읽히는 글자·간판·로고 없음</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="prompt-box" style="margin-top:10px">
-          <pre id="product-note">이미지에는 브랜드 로고·레터링을 넣지 않았습니다.
-ITZY 류진이 2026-12-12 김포국제공항에서 입고 나온 다크 그레이 앙고라 니트 재킷·청바지·브라운 스웨이드 크로스백에서 무드와 코디 구조만 참조했고, 동일 상품이 확인되지 않았으므로 이 세트는 '○○○ 스타일 가상인물 재해석 · 비슷한 코디 · 무드 재현'입니다. 실제 인물의 얼굴은 복제하지 않았습니다.
-원본의 마스크와 모자는 재해석에서 제외했습니다. 얼굴을 가리면 네 컷이 같은 사람으로 읽히는 단서가 사라지기 때문이고, 공항 대신 12월 새벽 두 시의 24시간 셀프 코인세탁소 유리창 앞 골목으로 공간을 옮겨 형광 생활광과 젖은 아스팔트 반사로 재구성했습니다.
-가격·판매처·상품 링크는 공개 페이지에 붙이지 않습니다. 이 회차의 참고 아이템 정보는 운영용 기록에만 정리해 두었습니다.
-1번 컷을 기준 컷으로 확정했고, 2~4번은 그 기준 컷을 --edit 베이스로 확장했습니다. 확장 프롬프트에는 'the knit coat stays open at the front with both sleeves on', 'the pink ribbed top covers her chest to the collarbone', 'smooth fine angora knit with no pattern, no print and no logo', 'two loose low braids stay intact on both shoulders', 'both white leather sneakers stay separate and flat on the wet asphalt' 문장을 KEEP IDENTICAL 블록 안에 넣었습니다.
-최종 렌더는 2번 2회·3번 1회·4번 4회입니다. 4번은 카메라 지시를 세 번 바꿔도 같은 구도로만 나와, 손·발·얼굴이 가장 깨끗한 회차를 채택했습니다.
-남은 흠은 2번 프레임 하단이 데님 허리밴드까지 걸친 것, 3번 프레임이 가슴까지 내려온 것, 4번 뒷발 뒤꿈치가 조금 들린 것입니다. 모두 원본 크기에서 두드러지지 않는 수준입니다.</pre>
-        </div>
-      </section>
-
-      <section class="block">
-        <div class="block-head">
+    <!-- ═══════════ 3. 이미지 프롬프트 복사 ═══════════ -->
+<section class="block"><div class="block-head">
           <div>
             <p class="label">Image Prompt</p>
             <h2>이미지 프롬프트 — 장면 기본 블록 + 포즈 한 줄</h2>
             <p class="sub">1번 컷을 기준으로 확정하고, 2~4번은 그 컷을 <code>--edit</code> 베이스로 확장했습니다 · 아래는 그때의 기본 블록 하나 + 컷별 포즈 한 줄 구조 그대로</p>
           </div>
           <button class="btn" type="button" data-copy="prompt-base">기본 블록 복사</button>
-        </div>
-        <div class="prompt-box">
+        </div><div class="prompt-box">
           <pre id="prompt-base">vertical 9:16 portrait, single standalone frame, no collage, no grid, no split screen. Raw candid iPhone behind-the-scenes photo, crisp 1x iPhone main camera lens clarity, subtle film grain. A 20-21 year old Korean woman with a Seoul street-cast look: clean slim V-line face, K-pop visual-center tier clear defined features, small head, 8-head ratio, long legs, voluminous upper body with a narrow waist and slender limbs, natural soft-matte skin finish with visible micro-pores, healthy warm-neutral undertone, tack-sharp focus on her eyes and eyelashes, no motion blur, no soft focus, no amber or yellow AI cast, no plastic or wax skin smoothing, no oily shine, no pale chalky cast, apparent age 20-21, no freckles, no age spots, no mature facial structure.
 
 Wardrobe: she wears a dark charcoal-grey chunky angora-blend knit coat-jacket with a wide ribbed collar, large matte tonal buttons and two patch pockets, but it is worn completely unbuttoned and wide open, both front panels swung outward and hanging straight down beside her arms and slightly behind her hips, so the jacket never closes across her middle and adds no width across her chest or waist; the open front edge runs in a straight vertical line down to the hem. Under it a body-hugging dusty rose pink fine-ribbed cropped long-sleeve knit top with a crew neck that covers her chest up to the collarbone, fitting tightly to the torso so it follows the curve of her full bust and pulls in at her ribs, making the contrast between her voluminous upper body and her narrow waist unmistakable. The muted grey-rose knit ends at her natural waist where the high-waisted medium-wash blue straight-leg denim jeans begin: the horizontal denim waistband, belt loops and button fly clearly visible above the hem of the pink top, full length, the hem breaking softly over the shoes. A small brown suede crossbody bag on an adjustable strap worn diagonally across her body with the bag resting at her hip.
@@ -591,22 +450,14 @@ Setting: a narrow Seoul back street at 2 a.m., she stands directly in front of t
 Camera: 28mm main lens at waist height, three-quarter full body framing.
 
 Lighting: soft diffused fluorescent light from the laundry window mixing with the cold street ambient, gentle shadow falloff, balanced exposure with rich midtone contrast, healthy warm-neutral skin tone, dusty rose pink reading as a muted grey rose and not neon, no pink tint on her skin.</pre>
-        </div>
-
-<!-- relook-v2:ad-after-copy -->
-        <div class="ad-slot" data-slot="detail-after-copy"></div>
-        <!-- /relook-v2:ad-after-copy -->
-
-        <div class="block-head" style="margin-top:18px">
+        </div><!-- relook-v2:ad-after-copy --><div class="ad-slot" data-slot="detail-after-copy"></div><!-- /relook-v2:ad-after-copy --><div class="block-head" style="margin-top:18px">
           <div>
             <p class="label">Pose Prompts</p>
             <h2>포즈별 4줄 복사</h2>
             <p class="sub">기본 블록 아래에 원하는 포즈 4줄을 붙여 컷별로 복사해 쓰세요.</p>
           </div>
           <button class="btn ghost" type="button" data-copy="prompt-poses-all">포즈 전체 복사</button>
-        </div>
-
-        <div class="vblock">
+        </div><div class="vblock">
           <div class="vblock-head">
             <div>
               <p class="t"><em>Pose 1</em>유리창 앞 3/4 전신, 가방 플랩 위 손과 코트 앞자락 옆 손</p>
@@ -616,9 +467,7 @@ Lighting: soft diffused fluorescent light from the laundry window mixing with th
           </div>
           <div class="prompt-box"><pre id="prompt-pose-1">[POSE 1 - 유리창 앞 3/4 전신, 가방 플랩 위 손과 코트 앞자락 옆 손]
 Pose: 28mm lens at waist height, three-quarter full-body framing from the top of her head to both shoes. She stands slightly off-centre, her body about ten degrees away from the camera, chin level, looking straight into the lens with a neutral-chic expression and a faint closed-mouth smile. Both hands are relaxed, free of any furniture, and anatomically correct with exactly five fingers each: her right arm hangs down close to her body with the hand in a soft loose curl, fingertips lightly brushing the front hem of the knit coat at her hip, the fingers gathered loosely as separate rounded forms with soft knuckle creases and the thumb clearly apart, no finger hiding behind another, no fingers fused into blades, no tapered, stubbed or extra finger. Her left hand rests lightly on the front flap of the brown suede crossbody bag at her hip, four fingers and thumb separated and clearly readable with crisp edges. Neither hand touches the bench, no hands in pockets, no crossed arms. Weight on the back leg with the front knee slightly bent, both off-white leather low-top sneakers clearly separated and resting flat on the wet asphalt, no pointed toes, no symmetrical front-facing stance.</pre></div>
-        </div>
-
-        <div class="vblock">
+        </div><div class="vblock">
           <div class="vblock-head">
             <div>
               <p class="t"><em>Pose 2</em>브레이드 끝을 손끝으로 집고 어깨 너머 보는, 가슴 높이 35mm 허리 위 타이트</p>
@@ -628,9 +477,7 @@ Pose: 28mm lens at waist height, three-quarter full-body framing from the top of
           </div>
           <div class="prompt-box"><pre id="prompt-pose-2">[POSE 2 - 브레이드 끝을 손끝으로 집고 어깨 너머로 보는, 가슴 높이 35mm 허리 위 타이트]
 Pose: 35mm lens at her chest height, close and tight, so her head, shoulders, chest and arms fill almost the whole picture and the bottom edge of the frame cuts just below her natural waist at the denim waistband - her legs and shoes never appear in the frame. Her body is turned about thirty degrees away from the camera in a three-quarter profile, shoulders angled, chin dipped slightly, and she looks back over her near shoulder straight into the lens with a calm confident half-smile, mouth closed, eyes fully in focus. Her near hand comes up to the braid that falls on the near shoulder and pinches its end lightly between thumb and fingertips, wrist relaxed, four fingers softly curled and clearly separated, no fused fingers, the braid never fusing with her fingers or her wrist. Her far hand rests on the flap of the brown suede crossbody bag at her hip with relaxed separated fingers. The pink ribbed top stays exactly in place covering her chest to the collarbone, the knit coat stays open at the front without slipping off her shoulders, and both braids stay intact.</pre></div>
-        </div>
-
-        <div class="vblock">
+        </div><div class="vblock">
           <div class="vblock-head">
             <div>
               <p class="t"><em>Pose 3</em>손을 뺀 가슴 위 클로즈업, 고개를 기울여 가까이 눈맞춤</p>
@@ -640,9 +487,7 @@ Pose: 35mm lens at her chest height, close and tight, so her head, shoulders, ch
           </div>
           <div class="prompt-box"><pre id="prompt-pose-3">[POSE 3 - 고개를 살짝 기울여 가까이 눈을 맞추는, 가슴 위 클로즈업]
 Pose: 50mm lens at her chin height, very close to her, a tight beauty close-up in which her face, neck and the open knit collar with the ribbed crew neck stay inside the picture, the bottom edge of the frame running across her upper chest just above the ribbed knit's chest line, her head large and high in the picture and slightly off-centre. Her head tips gently toward one shoulder, she leans a touch closer to the lens and meets it with lively close eye contact, a warm open expression on the edge of a smile with her lips just barely parted, bright clear eyes with visible catchlights, individual eyelashes resolved, natural blush in her cheeks, fine baby hairs and flyaways at her temples catching the light, real skin micro-pores and a soft-matte finish. Both arms hang straight down outside the crop - no hand, no wrist, no forearm and no elbow anywhere in the frame, nothing entering the picture from the bottom corners. One braid lies across the near shoulder inside the crop and the background falls into a soft blurred wash of fluorescent laundry light and dark brick.</pre></div>
-        </div>
-
-        <div class="vblock">
+        </div><div class="vblock">
           <div class="vblock-head">
             <div>
               <p class="t"><em>Pose 4</em>젖은 골목으로 걸어 나오는 전신 히어로</p>
@@ -652,13 +497,11 @@ Pose: 50mm lens at her chin height, very close to her, a tight beauty close-up i
           </div>
           <div class="prompt-box"><pre id="prompt-pose-4">[POSE 4 - 젖은 골목 아스팔트로 걸어 나오는 전신 히어로, 바닥 40cm 로우앵글]
 Pose: 24mm wide lens held only about forty centimetres above the wet asphalt and tilted up at her, so her whole body from the top of her head to both shoes stays inside the picture. Because the camera is that low, both off-white sneakers are the biggest, sharpest objects near the bottom edge and stand well apart with a visible strip of wet asphalt between them, her legs rise steeply and look long, her hips sit around the middle of the frame, her head sits high near the top edge and looks noticeably smaller than her shoes. She has just walked out of the laundry doorway and is mid-stride toward the camera on the wet alley asphalt, her legs clearly apart in an open natural stride with no crossing and no overlap of the knees or calves, the leading shoe flat and level on the ground, the rear shoe clearly separate behind it and almost flat, no tiptoe, no pointed toe, no floating sole, exactly two shoes and never one merged shoe, and neither shoe hidden behind the coat hem or the denim hem. Her left hand rests on the flap of the brown suede crossbody bag with relaxed separated fingers, and her right hand rests against the front panel of the knit coat at hip height with four straight clearly separated fingers and the thumb on the near side. She looks up into the lens with a faint open-mouthed smile and chin slightly raised, eyes sharp and alive, and the wet asphalt reflects the laundry light in long streaks around her shoes.</pre></div>
-        </div>
+        </div><p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 공간·같은 옷은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>코트 앞섶이 닫혀 허리선이 사라지지 않았는지</b>, <b>두 갈래 브레이드가 풀려 긴 생머리가 되지 않았는지</b>, 앙고라 니트에 무늬·엠보싱이 생기지 않았는지, 타이트 컷에서 <b>프레임이 어디서 끊겼는지</b>, 히어로 컷에서 <b>두 스니커즈가 한 짝으로 합쳐지지 않았는지</b> 확대해 확인합니다.</p></section>
 
-        <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 공간·같은 옷은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>코트 앞섶이 닫혀 허리선이 사라지지 않았는지</b>, <b>두 갈래 브레이드가 풀려 긴 생머리가 되지 않았는지</b>, 앙고라 니트에 무늬·엠보싱이 생기지 않았는지, 타이트 컷에서 <b>프레임이 어디서 끊겼는지</b>, 히어로 컷에서 <b>두 스니커즈가 한 짝으로 합쳐지지 않았는지</b> 확대해 확인합니다.</p>
-      </section>
-
-      <!-- relook-v2:video-modules -->
-      <section class="block relook-video-modules" id="video-modules" data-video-vars='{"outfit": "A dark charcoal-grey chunky angora-blend knit coat-jacket with a wide ribbed collar, large matte tonal buttons and two patch pockets, but it is worn completely unbuttoned and wide open, both front panels swung outward and hanging straight down beside her arms and slightly behind her hips", "setting": "a narrow Seoul back street at 2 a.m., she stands directly in front of the glass front of a 24-hour self-service coin laundry, a row of front-load washing machines glowing warm white fluorescent behind the glass", "prop": "A small brown suede crossbody bag on an adjustable strap worn diagonally across her body with the bag resting at her hip", "mood": "cool street attitude — direct gaze, relaxed swagger, late-night hush"}' data-vars='{"outfit": "A dark charcoal-grey chunky angora-blend knit coat-jacket with a wide ribbed collar, large matte tonal buttons and two patch pockets, but it is worn completely unbuttoned and wide open, both front panels swung outward and hanging straight down beside her arms and slightly behind her hips", "setting": "a narrow Seoul back street at 2 a.m., she stands directly in front of the glass front of a 24-hour self-service coin laundry, a row of front-load washing machines glowing warm white fluorescent behind the glass", "prop": "A small brown suede crossbody bag on an adjustable strap worn diagonally across her body with the bag resting at her hip", "mood": "cool street attitude — direct gaze, relaxed swagger, late-night hush"}'>
+    <!-- ═══════════ 4. 공통 영상 프롬프트 2모듈 ═══════════ -->
+<!-- relook-v2:video-modules -->
+<section class="block relook-video-modules" id="video-modules" data-video-vars='{"outfit": "A dark charcoal-grey chunky angora-blend knit coat-jacket with a wide ribbed collar, large matte tonal buttons and two patch pockets, but it is worn completely unbuttoned and wide open, both front panels swung outward and hanging straight down beside her arms and slightly behind her hips", "setting": "a narrow Seoul back street at 2 a.m., she stands directly in front of the glass front of a 24-hour self-service coin laundry, a row of front-load washing machines glowing warm white fluorescent behind the glass", "prop": "A small brown suede crossbody bag on an adjustable strap worn diagonally across her body with the bag resting at her hip", "mood": "cool street attitude — direct gaze, relaxed swagger, late-night hush"}' data-vars='{"outfit": "A dark charcoal-grey chunky angora-blend knit coat-jacket with a wide ribbed collar, large matte tonal buttons and two patch pockets, but it is worn completely unbuttoned and wide open, both front panels swung outward and hanging straight down beside her arms and slightly behind her hips", "setting": "a narrow Seoul back street at 2 a.m., she stands directly in front of the glass front of a 24-hour self-service coin laundry, a row of front-load washing machines glowing warm white fluorescent behind the glass", "prop": "A small brown suede crossbody bag on an adjustable strap worn diagonally across her body with the bag resting at her hip", "mood": "cool street attitude — direct gaze, relaxed swagger, late-night hush"}'>
         <div class="block-head">
           <div>
             <p class="label">Video Prompt Modules</p>
@@ -668,10 +511,10 @@ Pose: 24mm wide lens held only about forty centimetres above the wet asphalt and
         </div>
         <noscript><p class="rvm-error">영상 프롬프트 모듈은 JavaScript를 켜면 표시됩니다.</p></noscript>
       </section>
-      <!-- /relook-v2:video-modules -->
-
-      <!-- relook-v2:legacy-videos -->
-      <details class="legacy-videos">
+<!-- /relook-v2:video-modules -->
+    <!-- ═══════════ 5. 기존 컷별 영상 프롬프트 (참고용 접이식) ═══════════ -->
+<!-- relook-v2:legacy-videos -->
+<details class="legacy-videos">
         <summary>기존 컷별 영상 프롬프트 보기 (참고용) — Meta AI 10초 영상 프롬프트 4종</summary>
 <section class="block">
         <div class="block-head">
@@ -820,9 +663,98 @@ Do not reduce, flatten, compress, or reshape the original body during movement.<
         </div>
       </section>
       </details>
-      <!-- /relook-v2:legacy-videos -->
+<!-- /relook-v2:legacy-videos -->
 
-      <section class="block">
+    <!-- ═══════════ 6. 상세 메모 · 조명 노트 (참고용 접이식) ═══════════ -->
+    <details class="legacy-notes" id="legacy-notes">
+      <summary>상세 메모·조명 노트 보기 (참고용)</summary>
+      <div class="notes-body">
+<div class="light-card">
+        <p class="label" style="margin-bottom:8px">Light Note</p>
+        <p><b>주광</b> 12월 새벽 두 시, <b>24시간 코인세탁소 유리창</b> 너머 드럼 세탁기들의 따뜻한 백색 형광이 얼굴 쪽 주광이 된다. 스트로브가 아니라 유리를 지난 확산광이라 이목구비에는 부드러운 방향광만 남는다</p>
+        <p><b>반사</b> 젖은 검은 아스팔트가 세탁기 불빛을 길게 되쏘아 다리 쪽 암부를 채운다 — 덕분에 차콜 앙고라 니트의 결이 검게 죽지 않고, 브라운 스웨이드 크로스백의 플랩 가장자리가 가장 밝게 산다</p>
+        <p><b>노출</b> 야간 형광 회차는 얼굴이 파랗게 죽거나 노랗게 뜨기 쉬우므로 <code>balanced exposure with rich midtone contrast</code>·<code>healthy warm-neutral undertone</code>를 넣고, 앰버 톤과 밀랍 광택을 막기 위해 <code>no amber or yellow AI cast</code>·<code>no plastic or wax skin smoothing</code>·<code>no oily shine</code>를 함께 적는다. 이너 핑크는 <code>dusty rose as a muted grey rose, not neon</code>으로 낮추고 <code>no pink tint on her skin</code>으로 살에는 번지지 않게 한다</p>
+      </div>
+
+<p class="lede">12월 새벽 두 시, <b>24시간 셀프 코인세탁소 유리창 앞 좁은 골목</b>에서 아이폰으로 한 장씩 찍은 것 같은 <b>비하인드 4컷</b>입니다. 코디는 <b>ITZY 류진</b>의 <b>2026-12-12 김포국제공항 출국</b> 공항패션 — 다크 그레이 앙고라 니트 재킷에 편안한 청바지, 브라운 스웨이드 크로스백 — 에서 <b>무드와 코디 구조만</b> 가져와 <b>가상인물로 재해석</b>한 것입니다. <b>차콜 그레이 앙고라 블렌드 니트 코트 재킷</b>은 드롭 숄더로 어깨가 자연스럽게 떨어지고 허벅지 중간까지 오는 기장에, 넓은 골지 카라를 열어 앞섶이 곧게 내려갑니다. 큰 매트 톤온톤 버튼과 패치 포켓 두 개, 무지 니트. 안에는 <b>더스티 로즈 핑크 파인리브 크롭 니트</b>를 붙여 입어 허리선과 볼륨의 대비를 살렸고, 아래는 <b>미디엄 워시 블루 하이웨스트 와이드 스트레이트 데님</b>, 힙에는 <b>브라운 스웨이드 크로스백</b>, 발에는 <b>오프화이트 레더 로우톱 스니커즈</b>입니다. 원본의 마스크와 모자로 가려진 부분 대신 <b>센터 파트로 가른 두 갈래 로우 브레이드</b>로 헤어를 식별하게 했고, 공항 대신 <b>형광 생활광과 젖은 아스팔트 반사가 있는 새벽 골목</b>으로 공간을 옮겼습니다. 실제 인물의 얼굴을 복제하지 않았고 <b>동일 상품이 아니라</b> <b>비슷한 코디 · 무드 재현</b>입니다. 이번 회차의 축은 <b>“코인세탁소 앞 네 거리”</b>입니다. ① 유리창 앞에 선 <b>3/4 전신</b> ② 브레이드 끝을 손끝으로 집고 어깨 너머를 보는 <b>허리 위 타이트</b> ③ 손을 모두 빼고 눈을 맞추는 <b>가슴 위 클로즈업</b> ④ 젖은 골목을 걸어 나오는 <b>전신 히어로</b> — 같은 자리에서 거리와 카메라 높이, 손이 하는 일만 바꾼 네 장면입니다. 세 컷 중 두 컷(2·3번)은 <b>인물이 화면을 꽉 채우는 타이트 프레이밍</b>이고, 네 컷 모두 <b>열린 앞섶</b>과 <b>무지 앙고라 니트</b>, <b>두 갈래 브레이드</b>를 문장으로 고정해 확장에서 구조가 무너지지 않게 했습니다.</p>
+
+<div class="specs">
+        <dl>
+          <dt>비율</dt><dd>9:16 세로 · 941 × 1672 px · 4컷</dd>
+          <dt>구성</dt><dd>4컷 세트 — 유리창 앞 3/4 전신 · 브레이드 끝을 집고 어깨 너머 보는 허리 위 타이트 · 손을 뺀 가슴 위 클로즈업 · 젖은 골목 전신 히어로</dd>
+          <dt>촬영</dt><dd>아이폰 후면 28mm·35mm·50mm·24mm 상당 · 1인 핸드헬드 · 12월 새벽 두 시 코인세탁소 앞 골목 (타이트 35mm 가슴 높이 · 클로즈업 50mm 턱 높이, 히어로는 바닥 40cm 낮은 앵글)</dd>
+          <dt>조명</dt><dd>유리창 너머 드럼 세탁기의 따뜻한 백색 형광 + 차가운 새벽 가로등 주변광 + 젖은 아스팔트 반사 · 화보 스트로브 없음 · 직광 플래시 없음</dd>
+          <dt>질감</dt><dd>미세 필름 그레인 · 자연 모공 유지(왁스 광택 없음) · 앙고라 니트의 보송한 표면과 골지 카라, 파인리브의 세로 골, 데님의 워싱 결, 스웨이드 플랩의 무광, 젖은 아스팔트의 물기</dd>
+          <dt>손 처리</dt><dd>컷 1은 코트 앞자락에 살짝 닿는 오른손 + 가방 플랩 위 왼손 · 컷 2는 브레이드 끝을 집는 손가락 + 가방 플랩 위 손 · 컷 3은 양팔을 내려 <b>손이 프레임에 없음</b> · 컷 4는 가방 플랩 위 손 + 코트 앞자락 옆 손 · 전 컷 스니커즈 착용, 맨발 없음</dd>
+          <dt>코디</dt><dd>차콜 앙고라 블렌드 니트 코트 재킷(앞섶 열림·큰 매트 버튼·패치 포켓 2개) · 더스티 로즈 파인리브 크롭 니트 · 미디엄 워시 하이웨스트 스트레이트 데님 · 브라운 스웨이드 크로스백 · 오프화이트 레더 로우톱 스니커즈 — 상세는 아래 코디 구성</dd>
+          <dt>영상 활용</dt><dd>각 컷을 Meta AI 첫 프레임으로 → 9:16 · 10초(300프레임) · 1x 실시간 · 무대사 (1번은 셔터 박자 시선·고개·어깨 전환, 2번은 0.2~0.8초 마이크로 리액션·브레이드 터치, 3번은 원테이크 랙포커스 감성형, 4번은 스냅 오빗 + 어깨 너머 회고)</dd>
+          <dt>연령대</dt><dd>20대 초반 인상 · 프롬프트 20~21세</dd>
+        </dl>
+      </div>
+
+<div class="linkbox">
+        <p><b>이 세트는 GUIDE 09(동일 인물 고정·릴스 스타트컷), GUIDE 07(포즈·손 처리), GUIDE 08(화각·앵글·배경), GUIDE 14(밝은 톤·핑크 포인트)를 그대로 씁니다</b>
+          기준 컷을 <code>--edit</code> 베이스로 확장하는 순서는 GUIDE 09, <b>브레이드 끝을 손끝으로 집는 손</b>처럼 가는 물체를 잡는 각도는 GUIDE 07, <b>가슴 높이 타이트와 바닥 40cm 로우앵글</b>은 GUIDE 08, <b>야간 형광 아래에서 살이 파랗게 죽지 않게 하는 문장</b>은 GUIDE 14에 있습니다.</p>
+        <a class="go-link" href="./guides.html#guide-09">GUIDE 09 · 동일 인물 고정·릴스 스타트컷 →</a>
+      </div>
+
+<section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">4 Cuts</p>
+            <h2>4컷 구성과 영상 역할</h2>
+            <p class="sub">자세·화각·카메라 높이·시선을 네 축으로 분리 · 2·3번은 인물이 화면을 꽉 채우는 타이트 프레이밍 · 코트는 네 컷 모두 앞섶 열림과 무지 앙고라 유지</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="vtable">
+            <caption>컷별 포즈 · 프레이밍 · 영상 역할</caption>
+            <thead><tr><th>컷</th><th>포즈</th><th>프레이밍</th><th>영상 역할</th></tr></thead>
+            <tbody>
+              <tr><th>1</th><td>몸을 10도 튼 3/4로 서서 <b>오른손을 코트 앞자락 옆에 느슨하게 두고 왼손은 가방 플랩 위에</b> · 정면 응시 · 옅은 미소 · <b>두 스니커즈 분리·젖은 바닥 밀착</b></td><td>정수리 ~ 신발끝 · 허리 높이 28mm · 3/4 전신</td><td>VIDEO 1 — MAIN · SHUTTER-BEAT TRANSITION</td></tr>
+              <tr><th>2</th><td>몸을 30도 튼 반측면에서 어깨 너머로 렌즈를 봄 · <b>가까운 손으로 어깨 앞 로우 브레이드 끝을 손끝으로 가볍게 집고</b> 반대 손은 가방 플랩 위 · 턱은 살짝 아래</td><td><b>허리 위 타이트</b> · 35mm · 가슴 높이 (하단이 데님 허리밴드에서 끊김)</td><td>VIDEO 2 — TIGHT · MICRO REACTION</td></tr>
+              <tr><th>3</th><td>고개를 살짝 기울여 <b>카메라와 가까이 눈을 맞춤</b> · <b>양팔을 내려 손이 프레임에 없음</b> · 입꼬리에 아주 작은 미소 · 맑은 눈동자와 속눈썹 초점</td><td><b>가슴 위 클로즈업</b> · 턱 높이 50mm (하단은 이너 니트 가슴선 위에서 끊김)</td><td>VIDEO 3 — CLOSE-UP · RACK-FOCUS ONE TAKE</td></tr>
+              <tr><th>4</th><td>유리창 앞에서 <b>젖은 골목으로 걸어 나오는 동세</b> · 가방 플랩 위 손 + 코트 앞자락 옆 손 · 입을 살짝 벌린 미소 · <b>두 스니커즈가 서로 다른 디딤에서 분리</b></td><td>정수리 ~ 신발끝 · <b>바닥 40cm 로우앵글</b> 24mm</td><td>VIDEO 4 — HERO CUT · SNAP ORBIT</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+<section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Coordination</p>
+            <h2>코디 구성 — 차콜 한 겹 위에 더스티 로즈 한 겹, 아래는 데님과 화이트</h2>
+            <p class="sub">○○○ 스타일 가상인물 재해석 · 비슷한 코디 · 특정 상품의 동일 제품이 아닙니다</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="vtable">
+            <caption>부위 · 표현 · 이미지에서 읽히는 조건</caption>
+            <thead><tr><th>부위</th><th>표현</th><th>이미지에서 읽히는 조건</th></tr></thead>
+            <tbody>
+              <tr><th>아우터</th><td>차콜 그레이 앙고라 블렌드 니트 코트 재킷</td><td><b>드롭 숄더</b>로 어깨가 자연스럽게 떨어짐 · <b>허벅지 중간 기장</b> · <b>넓은 골지 카라를 열어 앞섶이 곧게</b> 내려감 · <b>큰 매트 톤온톤 버튼</b> · <b>패치 포켓 2개</b> · <b>무지 니트</b>(무늬·엠보싱·로고 없음) · 보송한 앙고라 표면</td></tr>
+              <tr><th>이너</th><td>더스티 로즈 파인리브 크롭 니트</td><td>크루넥으로 <b>쇄골까지 가슴을 덮음</b> · 몸에 붙는 핏 · <b>골지 밑단이 자연 허리선에서 끝남</b> · 뮤트 그레이 로즈(형광 핑크 아님) · 무지</td></tr>
+              <tr><th>하의</th><td>미디엄 워시 블루 하이웨스트 스트레이트 데님</td><td><b>허리밴드·벨트고리·버튼 플라이</b>가 크롭 니트 밑단 위로 보임 · <b>와이드 스트레이트</b> 실루엣 · 풀 렝스 · 밑단이 신발 위에서 부드럽게 끊김</td></tr>
+              <tr><th>가방</th><td>브라운 스웨이드 크로스백</td><td><b>조절 스트랩</b>을 몸에 대각선으로 걸고 <b>가방은 힙 높이</b> · 플랩 클로저 · 무광 스웨이드 · 로고·레터링 없음</td></tr>
+              <tr><th>신발</th><td>오프화이트 레더 로우톱 스니커즈</td><td>얇은 <b>플랫 솔</b> · 매끈한 레더 · 살짝 길든 상태 · 두 짝 분리·바닥 밀착 · 발끝 서기 없음 · 맨발 없음</td></tr>
+              <tr><th>헤어</th><td>센터 파트 두 갈래 로우 브레이드</td><td>모자·헤어 액세서리 없음 · <b>정수리 가운데 가르마</b> · 양쪽 어깨 앞으로 늘어뜨린 <b>두 갈래 브레이드</b> · 관자·목덜미 잔머리 · 소두·8등신 비율이 드러남</td></tr>
+              <tr><th>공간·소품</th><td>새벽 두 시 24시간 코인세탁소 앞 골목</td><td>유리창 너머 <b>드럼 세탁기 줄</b>과 따뜻한 백색 형광 · 창에 옅게 서린 김 · 옆의 <b>접이식 금속 벤치</b> · <b>젖은 검은 아스팔트</b>의 긴 반사 · 오래된 셔터와 벽돌벽 · 읽히는 글자·간판·로고 없음</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="prompt-box" style="margin-top:10px">
+          <pre id="product-note">이미지에는 브랜드 로고·레터링을 넣지 않았습니다.
+ITZY 류진이 2026-12-12 김포국제공항에서 입고 나온 다크 그레이 앙고라 니트 재킷·청바지·브라운 스웨이드 크로스백에서 무드와 코디 구조만 참조했고, 동일 상품이 확인되지 않았으므로 이 세트는 '○○○ 스타일 가상인물 재해석 · 비슷한 코디 · 무드 재현'입니다. 실제 인물의 얼굴은 복제하지 않았습니다.
+원본의 마스크와 모자는 재해석에서 제외했습니다. 얼굴을 가리면 네 컷이 같은 사람으로 읽히는 단서가 사라지기 때문이고, 공항 대신 12월 새벽 두 시의 24시간 셀프 코인세탁소 유리창 앞 골목으로 공간을 옮겨 형광 생활광과 젖은 아스팔트 반사로 재구성했습니다.
+가격·판매처·상품 링크는 공개 페이지에 붙이지 않습니다. 이 회차의 참고 아이템 정보는 운영용 기록에만 정리해 두었습니다.
+1번 컷을 기준 컷으로 확정했고, 2~4번은 그 기준 컷을 --edit 베이스로 확장했습니다. 확장 프롬프트에는 'the knit coat stays open at the front with both sleeves on', 'the pink ribbed top covers her chest to the collarbone', 'smooth fine angora knit with no pattern, no print and no logo', 'two loose low braids stay intact on both shoulders', 'both white leather sneakers stay separate and flat on the wet asphalt' 문장을 KEEP IDENTICAL 블록 안에 넣었습니다.
+최종 렌더는 2번 2회·3번 1회·4번 4회입니다. 4번은 카메라 지시를 세 번 바꿔도 같은 구도로만 나와, 손·발·얼굴이 가장 깨끗한 회차를 채택했습니다.
+남은 흠은 2번 프레임 하단이 데님 허리밴드까지 걸친 것, 3번 프레임이 가슴까지 내려온 것, 4번 뒷발 뒤꿈치가 조금 들린 것입니다. 모두 원본 크기에서 두드러지지 않는 수준입니다.</pre>
+        </div>
+      </section>
+
+<section class="block">
         <div class="block-head">
           <div>
             <p class="label">Operation Memo</p>
@@ -870,7 +802,7 @@ quick snap orbit in the first 1.4 seconds only, then locked. no further orbit, n
         </div>
       </section>
 
-      <section class="block">
+<section class="block">
         <div class="block-head">
           <div>
             <p class="label">Key Points</p>
@@ -887,7 +819,7 @@ quick snap orbit in the first 1.4 seconds only, then locked. no further orbit, n
         </div>
       </section>
 
-      <section class="block">
+<section class="block">
         <div class="block-head">
           <div>
             <p class="label">Variables</p>
@@ -913,7 +845,7 @@ quick snap orbit in the first 1.4 seconds only, then locked. no further orbit, n
         </div>
       </section>
 
-      <section class="block">
+<section class="block">
         <div class="block-head">
           <div>
             <p class="label">Lecture</p>
@@ -934,10 +866,11 @@ quick snap orbit in the first 1.4 seconds only, then locked. no further orbit, n
           <li><b>걷는 히어로는 <b>두 짝의 신발</b>을 따로 적는다</b> — 로우앵글 걷기 컷은 두 다리가 한 신발로 합쳐지기 쉽다. <code>exactly two shoes and never one merged shoe</code>, <code>no floating sole</code>, <code>no pointed toe</code>가 있어야 두 짝이 살아남는다.</li>
         </ol>
       </section>
-    </section>
+      </div>
+    </details>
   </main>
 
-    <!-- relook-v2:ad-bottom -->
+<!-- relook-v2:ad-bottom -->
   <div class="ad-slot" data-slot="detail-bottom"></div>
   <!-- /relook-v2:ad-bottom -->
 

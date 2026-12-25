@@ -24,6 +24,7 @@ import os
 import re
 import subprocess
 import sys
+from collections import Counter
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(BASE)
@@ -223,15 +224,22 @@ def main():
             if len(old_pres) != len(new_pres):
                 fail('[보존] <pre> 개수가 달라짐: %s' % f)
                 continue
-            for op, np_ in zip(old_pres, new_pres):
-                if re.match(r'<pre[^>]*id="(?:prompt|video|cut)', op) or '<pre' not in op:
-                    if op != np_:
-                        fail('[보존] 프롬프트 <pre> 원문이 달라짐: %s' % f)
-                else:
-                    # 비프롬프트 메모(pre): 내부 용어 '픽스' → '확정' 정리만 허용
-                    norm = op.replace('기준 컷(픽스)으로 확정했고', '기준 컷으로 확정했고').replace('픽스', '확정')
-                    if norm != np_:
-                        fail('[보존] 메모 <pre> 내용이 달라짐: %s' % f)
+            # 마스터 구조 통일로 블록 순서는 바뀔 수 있으므로 '순서 무관 다중집합'으로 비교한 뒤
+            # 원문 문자열은 1글자도 다르지 않음을 확인한다 (비프롬프트 메모 pre 만 '픽스'→'확정' 정리 허용).
+            def _norm_pre(x):
+                if re.match(r'<pre[^>]*id="(?:prompt|video|cut)', x):
+                    return x
+                return x.replace('기준 컷(픽스)으로 확정했고', '기준 컷으로 확정했고').replace('픽스', '확정')
+            if Counter(_norm_pre(x) for x in old_pres) != Counter(_norm_pre(x) for x in new_pres):
+                fail('[보존] <pre> 원문 다중집합이 달라짐: %s' % f)
+            # prompt-*/video-* 원문은 등장 횟수까지 그대로
+            for pid in ('prompt-base', 'prompt-pose-1', 'prompt-pose-2', 'prompt-pose-3',
+                        'prompt-pose-4', 'video-1', 'video-2', 'video-3', 'video-4'):
+                pat = re.compile(r'<pre[^>]*id="%s"[^>]*>.*?</pre>' % re.escape(pid), re.S)
+                a = pat.findall(old)
+                b = pat.findall(new)
+                if a != b:
+                    fail('[보존] %s 원문이 달라짐: %s' % (pid, f))
             if head_meta(old) != head_meta(new):
                 fail('[보존] head 메타(canonical/OG/JSON-LD)가 달라짐: %s' % f)
             # 이미지 태그 수·src 동일
@@ -271,6 +279,77 @@ def main():
             if '기존 컷별 영상 프롬프트 보기 (참고용)' not in s:
                 fail('[레거시] summary 문구 없음: %s' % f)
     print('legacy details %d편 / 영상 섹션 보유 %d편' % (legacy_pages, had_video))
+
+    # ── 10. v2 마스터 구조 통일 (PRM-070 기준) ────────────────
+    MASTER = '20261225_새벽_스트릿_청담블랙바이커니하이.html'
+    n_hero = n_spec = n_lect = n_notes = 0
+    for f in detail_files:
+        s = open(f, encoding='utf-8').read()
+        is_master = (f == MASTER)
+        # - 스펙 3줄(비율/렌즈/조명)
+        m = re.search(r'<dl class="specchips">(.*?)</dl>', s, re.S)
+        if not m:
+            fail('[통일] specchips 없음: %s' % f)
+        else:
+            dts = re.findall(r'<dt>(.*?)</dt><dd>(.*?)</dd>', m.group(1))
+            if [d[0] for d in dts] != ['비율', '렌즈', '조명'] or any(not d[1].strip() for d in dts):
+                fail('[통일] specchips 3줄(비율/렌즈/조명) 아님: %s → %s' % (f, dts))
+            else:
+                n_spec += 1
+        # - 강의 포인트 01~03
+        m = re.search(r'<section class="block" id="lecture-points"[^>]*>.*?<ol class="points">(.*?)</ol>', s, re.S)
+        if not m:
+            fail('[통일] 강의 포인트 섹션 없음: %s' % f)
+        else:
+            lis = re.findall(r'<li[^>]*>(.*?)</li>', m.group(1), re.S)
+            if len(lis) < 3 or any('—' not in re.sub(r'<[^>]+>', '', x) for x in lis[:3]):
+                fail('[통일] 강의 포인트 3줄 아님: %s (%d)' % (f, len(lis)))
+            else:
+                n_lect += 1
+        # - 히어로 블록·배지·해시태그
+        if s.count('class="hero-block"') != 1 or 'class="hero-grid"' not in s:
+            fail('[통일] hero-block 구조 아님: %s' % f)
+        else:
+            n_hero += 1
+        if not re.search(r'<p class="badge"><span class="chip">PRM-\d+</span>', s) or '<p class="concept">' not in s:
+            fail('[통일] badge/concept 없음: %s' % f)
+        # - 하단 접이식 참고 영역
+        if is_master:
+            if '<details class="legacy-notes"' in s:
+                fail('[통일] 마스터 PRM-070 에 legacy-notes 가 생김')
+            continue
+        if 'relook-v2:uniform-v1' not in s:
+            fail('[통일] uniform 마커 없음: %s' % f)
+        if s.count('<details class="legacy-notes"') != 1:
+            fail('[통일] legacy-notes %d회(1 기대): %s' % (s.count('<details class="legacy-notes"'), f))
+            continue
+        n_notes += 1
+        if '<summary>상세 메모·조명 노트 보기 (참고용)</summary>' not in s:
+            fail('[통일] legacy-notes summary 문구 없음: %s' % f)
+        body_before_notes = s.split('<details class="legacy-notes"', 1)[0]
+        body_after_notes = s.split('<details class="legacy-notes"', 1)[1]
+        # LIGHT NOTE(light-card) 는 반드시 legacy-notes 안에만
+        if 'light-card' in body_before_notes:
+            fail('[통일] LIGHT NOTE 가 상단에 남음: %s' % f)
+        if re.search(r'class="light-card"', body_before_notes):
+            fail('[통일] light-card 상단 노출: %s' % f)
+        # 3열·4열 표는 반드시 legacy-notes 안에만
+        if '<table' in body_before_notes:
+            fail('[통일] 표가 기본 화면에 남음: %s' % f)
+        # legacy-notes 가 </details> 로 제대로 닫힌 뒤 ad-bottom/footer 순서인지
+        tail = s.split('<details class="legacy-notes"', 1)[1]
+        if tail.find('</details>') < 0 or tail.find('</details>') > tail.find('data-slot="detail-bottom"'):
+            fail('[통일] legacy-notes 닫힘 순서 이상: %s' % f)
+        # legacy-videos 는 legacy-notes 보다 앞(기본 화면 접이식 영역 순서)
+        if '<details class="legacy-videos">' in s and s.find('<details class="legacy-videos">') > s.find('<details class="legacy-notes"'):
+            fail('[통일] legacy-videos 가 legacy-notes 뒤에 있음: %s' % f)
+        # legacy-notes 안에 원문 요소(예: shop·specs·강의 활용 포인트)가 남아 있는지 — 최소 1개 블록
+        if 'class="notes-body"' not in tail.split('</details>', 1)[0]:
+            fail('[통일] notes-body 없음: %s' % f)
+    print('마스터 구조 통일: hero %d · specchips %d · 강의포인트 %d · legacy-notes %d (총 %d편)' % (
+        n_hero, n_spec, n_lect, n_notes, len(detail_files)))
+    if n_notes != len(detail_files) - 1:
+        fail('[통일] legacy-notes 적용 편수 %d != %d' % (n_notes, len(detail_files) - 1))
 
     # ── 요약 ───────────────────────────────────────────────
     print()

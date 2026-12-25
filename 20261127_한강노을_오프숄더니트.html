@@ -8,17 +8,9 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f7f5f1'/%3E%3Ctext x='50' y='68' font-size='54' font-family='Helvetica,Arial' font-weight='bold' text-anchor='middle' fill='%23a4551f'%3EP%3C/text%3E%3C/svg%3E">
 <style>
   :root{
-    --paper:#f7f5f1;
-    --card:#fffefb;
-    --ink:#191a1c;
-    --ink-soft:#5c5f66;
-    --ink-faint:#8d8f95;
-    --line:#e2ddd4;
-    --line-strong:#cec7bb;
-    --accent:#a4551f;
-    --accent-soft:#f6ece4;
-    --code-bg:#fbf8f3;
-    --radius:4px;
+    --paper:#f7f5f1; --card:#fffefb; --ink:#191a1c; --ink-soft:#5c5f66; --ink-faint:#8d8f95;
+    --line:#e2ddd4; --line-strong:#cec7bb; --accent:#2f6f63; --accent-soft:#e9f2ef;
+    --code-bg:#fbf8f3; --head-bg:#faf7f2; --radius:8px;
   }
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
@@ -31,210 +23,208 @@
   img{display:block; max-width:100%}
   button{font-family:inherit}
   a{color:inherit}
+  .page{max-width:1000px; margin:0 auto; padding:0 clamp(14px,4vw,36px) 44px}
 
-  .page{max-width:1240px; margin:0 auto; padding:0 clamp(16px,4vw,40px) 72px}
-
-  /* ── 마스트헤드 ─────────────────────────────────── */
+  /* ── 마스트헤드 (기존 유지) ─────────────────────────── */
   .masthead{
-    display:flex; align-items:baseline; justify-content:space-between; gap:16px;
-    padding:22px 0 16px; border-bottom:1px solid var(--line-strong);
-    margin-bottom:clamp(24px,4vw,44px); flex-wrap:wrap;
+    display:flex; align-items:baseline; justify-content:space-between; gap:12px;
+    padding:18px 0 12px; border-bottom:1px solid var(--line-strong);
+    margin-bottom:clamp(18px,3vw,30px); flex-wrap:wrap;
   }
   .brand{font-size:12px; letter-spacing:.28em; text-transform:uppercase; font-weight:700; color:var(--ink)}
+  .brand a{text-decoration:none; color:inherit}
   .brand span{color:var(--accent)}
-  .mast-note{font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint)}
+  .mast-note{font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint)}
+  .mast-links{display:flex; align-items:center; gap:14px; flex-wrap:wrap}
+  .mast-nav{display:flex; align-items:center; gap:3px; flex-wrap:wrap}
+  .mast-nav a{
+    font-size:12px; letter-spacing:.05em; text-decoration:none; color:var(--ink-soft);
+    padding:5px 10px; border-radius:4px; transition:.16s ease; white-space:nowrap;
+  }
+  .mast-nav a:hover{color:var(--accent); background:var(--accent-soft)}
+  .mast-nav a.is-active{background:var(--ink); color:#fff}
 
-  /* ── 2단 레이아웃 ───────────────────────────────── */
-  .layout{display:grid; grid-template-columns:minmax(0,390px) minmax(0,1fr); gap:clamp(26px,4.5vw,60px); align-items:start}
-
-  /* ── 좌: 비주얼 ─────────────────────────────────── */
-  .visual{min-width:0}
-  .hero{margin:0}
-  .hero-frame{
-    position:relative; display:block; width:100%; padding:0; border:1px solid var(--line-strong);
-    background:#ece9e2; border-radius:var(--radius); overflow:hidden; cursor:zoom-in;
-    aspect-ratio:9/16;
-  }
-  .hero-frame img{width:100%; height:100%; object-fit:cover; transition:transform .5s ease}
-  .hero-frame:hover img{transform:scale(1.015)}
-  .hero-frame::after{
-    content:"크게 보기"; position:absolute; right:10px; bottom:10px;
-    background:rgba(25,26,28,.72); color:#fff; font-size:11px; letter-spacing:.04em;
-    padding:4px 9px; border-radius:999px; opacity:0; transition:opacity .25s;
-  }
-  .hero-frame:hover::after{opacity:1}
-  .hero-cap{
-    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
-    padding:10px 2px 0; font-size:12.5px; color:var(--ink-soft);
-  }
-  .hero-cap b{font-weight:600; color:var(--ink)}
-
-  .label{
-    margin:0; font-size:11px; letter-spacing:.22em; text-transform:uppercase;
-    font-weight:700; color:var(--accent);
-  }
-  .light-card{
-    margin:24px 0 0; padding:14px 16px; border:1px solid var(--line);
-    background:var(--card); border-radius:var(--radius);
-  }
-  .light-card p{margin:0 0 8px; font-size:12.5px; color:var(--ink-soft); line-height:1.65}
-  .light-card p:last-child{margin:0}
-  .light-card b{color:var(--ink)}
-  .visual-note{margin:12px 0 0; font-size:11.5px; color:var(--ink-faint); line-height:1.5}
-
-  /* ── 우: 본문 ───────────────────────────────────── */
-  .detail{min-width:0}
-  .eyebrow{
-    display:flex; flex-wrap:wrap; align-items:center; gap:9px;
-    margin:0 0 14px; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);
-  }
-  .chip{
-    background:var(--ink); color:#fff; font-size:11px; letter-spacing:.12em;
-    padding:4px 9px; border-radius:2px; font-weight:700;
-  }
-  h1{
-    font-size:clamp(25px,2.6vw,36px); line-height:1.28; letter-spacing:-.03em;
-    margin:0 0 16px; font-weight:700;
-  }
-  .lede{margin:0 0 20px; font-size:15.5px; line-height:1.75; color:var(--ink-soft); font-weight:400}
-
-  .tags{display:flex; flex-wrap:wrap; gap:7px; margin:0 0 22px; padding:0; list-style:none}
-  .tags li{
-    font-size:12px; color:var(--ink-soft); border:1px solid var(--line-strong);
-    padding:3px 10px; border-radius:999px; background:transparent;
-  }
-
-  .specs{margin:0 0 26px; padding:16px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
-  .specs dl{margin:0; display:grid; grid-template-columns:88px 1fr; gap:7px 14px; font-size:13.5px}
-  .specs dt{color:var(--ink-faint); font-size:12px; letter-spacing:.06em; text-transform:uppercase; padding-top:3px}
-  .specs dd{margin:0; color:var(--ink)}
-
-  .linkbox{
-    display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;
-    margin:0 0 30px; padding:14px 16px; border:1px solid var(--line-strong);
-    border-left:2px solid var(--accent); background:var(--card); border-radius:var(--radius);
-  }
-  .linkbox p{margin:0; font-size:12.8px; color:var(--ink-soft); line-height:1.6}
-  .linkbox b{display:block; color:var(--ink); font-size:13.5px; margin-bottom:3px; letter-spacing:-.01em}
-  .linkbox a.go-link{
-    font-size:12.5px; color:var(--accent); text-decoration:none; white-space:nowrap;
-    border-bottom:1px solid var(--line-strong); padding-bottom:1px;
-  }
-  .linkbox a.go-link:hover{border-color:var(--accent)}
-
-  .block{margin-bottom:34px}
-  .block-head{
-    display:flex; align-items:flex-start; justify-content:space-between; gap:14px;
-    flex-wrap:wrap; margin-bottom:12px;
-  }
-  .block-head h2{margin:4px 0 0; font-size:17.5px; letter-spacing:-.02em}
-  .block-head .sub{margin:5px 0 0; font-size:12.5px; color:var(--ink-faint); line-height:1.55}
+  /* ── 공통 블록 ──────────────────────────────────────── */
+  .block{margin-bottom:clamp(26px,4vw,40px)}
+  .block-head{display:flex; align-items:flex-end; justify-content:space-between; gap:10px 14px; flex-wrap:wrap; margin-bottom:12px}
+  .label{margin:0 0 3px; font-size:11px; letter-spacing:.2em; text-transform:uppercase; font-weight:700; color:var(--accent)}
+  .block-head h2{margin:0; font-size:clamp(19px,2.4vw,22px); letter-spacing:-.02em; line-height:1.3}
+  .sub{margin:5px 0 0; font-size:12.6px; color:var(--ink-soft); line-height:1.55}
+  .sub code, .pcard code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:11.5px; background:#f1ece3; padding:1px 4px; border-radius:2px}
+  .sub code{white-space:nowrap}
 
   .btn{
     appearance:none; border:1px solid var(--ink); background:var(--ink); color:#fff;
-    font-size:12px; font-weight:600; letter-spacing:.02em; padding:7px 13px; border-radius:2px;
-    cursor:pointer; transition:background .18s, color .18s, border-color .18s; white-space:nowrap;
+    font-size:12px; font-weight:600; letter-spacing:.02em; padding:7px 12px; border-radius:4px;
+    cursor:pointer; transition:background .18s, color .18s, border-color .18s; white-space:nowrap; line-height:1.3;
   }
   .btn:hover{background:#000}
   .btn.is-done{background:var(--accent); border-color:var(--accent)}
   .btn.ghost{background:transparent; color:var(--ink); border-color:var(--line-strong)}
   .btn.ghost:hover{background:#fff; border-color:var(--ink)}
 
-  .prompt-box{
-    border:1px solid var(--line); border-left:2px solid var(--accent);
-    background:var(--code-bg); border-radius:var(--radius);
+  /* ── 1. 히어로 ─────────────────────────────────────── */
+  .hero-block{margin-bottom:clamp(26px,4vw,40px)}
+  .hero-grid{display:grid; grid-template-columns:minmax(0,350px) minmax(0,1fr); gap:clamp(22px,4vw,46px); align-items:start}
+  .hero-media{min-width:0}
+  .hero{margin:0}
+  .hero-frame{
+    position:relative; display:block; width:100%; padding:0; border:1px solid var(--line-strong);
+    background:#ece9e2; border-radius:var(--radius); overflow:hidden; cursor:zoom-in; aspect-ratio:9/16;
   }
-  .prompt-box pre{
-    margin:0; padding:16px 18px; background:transparent;
-    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
-    font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
+  .hero-frame img{width:100%; height:100%; object-fit:cover; transition:transform .5s ease}
+  .hero-frame:hover img{transform:scale(1.015)}
+  .hero-count{
+    position:absolute; left:10px; top:10px; z-index:2;
+    background:rgba(25,26,28,.78); color:#fff; font-size:11px; letter-spacing:.12em;
+    padding:3px 8px; border-radius:3px;
   }
-  .prompt-box pre.tall{max-height:360px; overflow:auto}
+  .cutstrip{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:6px; margin:8px 0 0}
+  .cut{
+    position:relative; display:block; padding:0; border:1px solid var(--line);
+    background:#ece9e2; border-radius:4px; overflow:hidden; cursor:pointer; aspect-ratio:9/16;
+    transition:border-color .16s ease;
+  }
+  .cut img{width:100%; height:100%; object-fit:cover}
+  .cut span{
+    position:absolute; left:4px; bottom:4px; font-size:10px; letter-spacing:.08em;
+    color:#fff; background:rgba(25,26,28,.7); padding:1px 5px; border-radius:2px;
+  }
+  .cut:hover{border-color:var(--ink-soft)}
+  .cut.is-on{border-color:var(--accent); box-shadow:0 0 0 2px var(--accent-soft)}
+  .hero-cap{margin:8px 0 0; font-size:12.5px; color:var(--ink-soft); line-height:1.5}
+  .hero-cap b{font-weight:600; color:var(--ink)}
+  .hero-hint{margin:2px 0 0; font-size:11px; color:var(--ink-faint); line-height:1.5}
 
-  .table-wrap{margin:0; overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
-  .vtable{width:100%; border-collapse:collapse; font-size:12.8px; min-width:560px}
-  .vtable caption{caption-side:top; text-align:left; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint); padding:10px 12px 8px}
-  .vtable th,.vtable td{padding:8px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; line-height:1.6}
-  .vtable thead th{font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint); background:#faf7f2; font-weight:700}
-  .vtable tbody tr:last-child td, .vtable tbody tr:last-child th{border-bottom:none}
-  .vtable tbody th{font-weight:700; color:var(--ink); white-space:nowrap}
-  .vtable code{
-    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:11.8px;
-    background:#f1ece3; padding:1px 4px; border-radius:2px;
+  .hero-info{min-width:0}
+  .badge{
+    display:flex; flex-wrap:wrap; align-items:center; gap:7px; margin:0 0 10px;
+    font-size:11.5px; letter-spacing:.08em; color:var(--ink-soft); text-transform:uppercase;
   }
+  .badge .chip{background:var(--ink); color:#fff; font-size:11px; letter-spacing:.12em; padding:3px 8px; border-radius:3px; font-weight:700}
+  h1{font-size:clamp(22px,2.8vw,32px); line-height:1.28; letter-spacing:-.03em; margin:0 0 10px; font-weight:700}
+  .concept{margin:0 0 12px; font-size:15px; line-height:1.65; color:var(--ink-soft)}
+  .tags{display:flex; flex-wrap:wrap; gap:6px; margin:0 0 14px; padding:0; list-style:none}
+  .tags li{font-size:11.5px; color:var(--ink-soft); border:1px solid var(--line-strong); padding:2px 9px; border-radius:999px; line-height:1.5}
+  .specchips{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; margin:0}
+  .specchips div{border:1px solid var(--line); background:var(--card); border-radius:6px; padding:8px 9px; min-width:0}
+  .specchips dt{font-size:10px; letter-spacing:.14em; color:var(--accent); font-weight:700; margin-bottom:1px}
+  .specchips dd{margin:0; font-size:12.2px; line-height:1.45; color:var(--ink)}
 
+  /* ── 2. 강의 포인트 카드 ───────────────────────────── */
+  .card{border:1px solid var(--line); background:var(--card); border-radius:var(--radius); box-shadow:0 1px 0 rgba(25,26,28,.02)}
+  .points-card{padding:14px 14px 2px}
   .points{margin:0; padding:0; list-style:none; counter-reset:p}
-  .points li{
-    position:relative; padding:0 0 16px 34px; font-size:14px; line-height:1.75; color:#2c2e33;
-  }
+  .points li{position:relative; padding:0 0 13px 32px; font-size:14.2px; line-height:1.66; color:#2c2e33}
   .points li::before{
     counter-increment:p; content:counter(p,decimal-leading-zero);
-    position:absolute; left:0; top:2px; font-size:11px; font-weight:700;
-    letter-spacing:.06em; color:var(--accent);
+    position:absolute; left:0; top:0; width:22px; height:22px; border-radius:999px;
+    display:flex; align-items:center; justify-content:center;
+    font-size:10px; font-weight:700; letter-spacing:.02em; color:var(--accent);
+    background:var(--accent-soft); border:1px solid #cfe0db;
   }
-  .points li b{font-weight:700; color:var(--ink)}
-  .points code{
-    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12.2px;
-    background:#f1ece3; padding:1px 5px; border-radius:2px;
+  .points li b{color:var(--ink); font-weight:700}
+
+  /* ── 3·4. 프롬프트 카드 ────────────────────────────── */
+  .pcard{border:1px solid var(--line); background:var(--card); border-radius:var(--radius); overflow:hidden; margin:0 0 9px}
+  .pcard-head{
+    display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:2px 10px;
+    padding:8px 12px; background:var(--head-bg); border-bottom:1px solid var(--line);
+  }
+  .pcard-head .ttl{min-width:0}
+  .pcard-head .meta{display:flex; flex-wrap:wrap; align-items:center; gap:3px 6px; margin:0 0 1px; font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; font-weight:700; color:var(--accent); line-height:1.5}
+  .pcard-head .meta em{font-style:normal}
+  .pcard-head .t{margin:0; font-size:13.4px; font-weight:700; letter-spacing:-.01em; line-height:1.4; min-width:0}
+  .kchip{display:inline-block; font-size:10px; font-weight:700; letter-spacing:.04em; color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:1px 7px; white-space:nowrap; text-transform:none}
+  .len{display:inline-block; font-size:10px; color:var(--ink-soft); letter-spacing:.02em; white-space:nowrap; background:#f1ece3; border-radius:999px; padding:1px 7px; font-weight:500; text-transform:none}
+  .prompt-box{background:var(--code-bg)}
+  .prompt-box pre{
+    margin:0; padding:11px 13px; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
+    font-size:11.8px; line-height:1.72; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
+    max-height:296px; overflow:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
   }
 
+  /* ── 접힌 상세 ─────────────────────────────────────── */
+  .more{margin:4px 0 0; border:1px solid var(--line); background:var(--card); border-radius:var(--radius); overflow:hidden}
+  .more summary{
+    list-style:none; cursor:pointer; display:flex; align-items:center; justify-content:space-between; gap:10px;
+    padding:12px 14px; font-size:13.5px; font-weight:600; letter-spacing:-.01em;
+  }
+  .more summary::-webkit-details-marker{display:none}
+  .more summary .plus{color:var(--accent); font-weight:700; font-size:15px; line-height:1; transition:transform .2s}
+  .more[open] summary .plus{transform:rotate(45deg)}
+  .more-body{padding:12px 14px 14px; border-top:1px dashed var(--line)}
+  .outfit-grid{display:grid; grid-template-columns:1fr 1fr; gap:7px; margin:0 0 12px; padding:0}
+  .outfit-grid div{border:1px solid var(--line); border-radius:6px; padding:7px 9px; background:#fff; min-width:0}
+  .outfit-grid dt{font-size:10px; letter-spacing:.12em; color:var(--accent); font-weight:700; margin-bottom:1px}
+  .outfit-grid dd{margin:0; font-size:12.2px; line-height:1.5; color:var(--ink-soft)}
+  .guide-row{display:flex; flex-wrap:wrap; gap:6px; margin:0}
+  .guide-row a{
+    display:inline-block; font-size:11.8px; text-decoration:none; color:var(--accent);
+    border:1px solid var(--line-strong); background:#fff; padding:5px 10px; border-radius:999px; line-height:1.4;
+  }
+  .guide-row a:hover{border-color:var(--accent); background:var(--accent-soft)}
+
+  /* ── 푸터 (기존 유지) ──────────────────────────────── */
   footer{
-    margin-top:52px; padding-top:18px; border-top:1px solid var(--line-strong);
-    display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
-    font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint);
+    margin-top:40px; padding-top:16px; border-top:1px solid var(--line-strong);
+    display:flex; justify-content:space-between; gap:10px 12px; flex-wrap:wrap;
+    font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint);
   }
   footer a{text-decoration:none; border-bottom:1px solid var(--line-strong)}
   footer a:hover{color:var(--accent); border-color:var(--accent)}
+  .foot-nav{display:flex; flex-wrap:wrap; gap:6px 14px; width:100%; padding-bottom:10px; margin-bottom:0; border-bottom:1px dashed var(--line)}
+  .foot-nav a{text-decoration:none; border-bottom:0; color:var(--ink-soft); letter-spacing:.04em}
+  .foot-nav a:hover{color:var(--accent)}
+  .foot-nav a.is-here{color:var(--ink); font-weight:600}
 
-  /* ── 라이트박스 ─────────────────────────────────── */
-  .lightbox{position:fixed; inset:0; z-index:50; background:rgba(14,14,16,.94); display:flex; flex-direction:column; padding:18px}
+  /* ── 라이트박스 ─────────────────────────────────────── */
+  .lightbox{position:fixed; inset:0; z-index:50; background:rgba(14,14,16,.95); display:flex; flex-direction:column; padding:18px}
   .lightbox[hidden]{display:none}
-  .lb-imgwrap{flex:1; display:flex; align-items:center; justify-content:center; min-height:0}
+  .lb-imgwrap{flex:1; display:flex; align-items:center; justify-content:center; min-height:0; position:relative}
   .lightbox img{max-width:100%; max-height:100%; object-fit:contain; border-radius:2px}
   .lb-bar{display:flex; align-items:center; justify-content:space-between; gap:14px; padding-top:12px; color:#e9e6e0; font-size:12.5px}
   .lb-bar a{color:#fff; text-decoration:underline; text-underline-offset:3px}
-  .lb-nav{display:flex; align-items:center; gap:8px}
   .lb-btn{
     appearance:none; background:transparent; border:1px solid rgba(255,255,255,.4); color:#fff;
     width:32px; height:32px; border-radius:50%; cursor:pointer; font-size:14px; line-height:1;
   }
   .lb-btn:hover{background:rgba(255,255,255,.12)}
-  .lb-close{position:absolute; right:14px; top:12px; z-index:2}
+  .lb-close{position:absolute; right:14px; top:12px; z-index:3}
+  .lb-nav{position:absolute; top:50%; transform:translateY(-50%); z-index:2; width:44px; height:44px; font-size:20px; background:rgba(14,14,16,.55)}
+  .lb-prev{left:10px}
+  .lb-next{right:10px}
   .lb-cap{color:#cfcac2}
+  .lb-tools{display:flex; align-items:center; gap:12px}
 
-  @media (max-width:900px){
-    .layout{grid-template-columns:1fr; gap:30px}
-    h1{font-size:26px}
+  /* ── 반응형 ───────────────────────────────────────── */
+  @media (max-width:860px){
+    .hero-grid{grid-template-columns:1fr; gap:14px}
+  }
+  @media (min-width:861px){
+    .hero-media{position:sticky; top:14px}
   }
   @media (max-width:520px){
     body{font-size:14.5px}
-    .specs dl{grid-template-columns:74px 1fr}
-    .prompt-box pre{font-size:12px; padding:14px}
+    .masthead{padding:14px 0 10px}
+    .mast-links{gap:8px}
+    .mast-nav a{padding:4px 9px}
+    .specchips{grid-template-columns:1fr; gap:5px}
+    .specchips div{display:flex; align-items:baseline; gap:10px; padding:6px 10px}
+    .specchips dt{width:30px; flex:none; margin:0; letter-spacing:.08em}
+    .specchips dd{font-size:12.5px}
+    .pcard-head{padding:8px 11px}
+    .pcard-head .t{font-size:12.8px}
+    .prompt-box pre{padding:10px 11px; font-size:11.3px; max-height:272px}
+    .points-card{padding:12px 12px 1px}
+    .points li{font-size:13.6px; padding-left:30px}
+    .outfit-grid{grid-template-columns:1fr 1fr; gap:6px}
+    .lb-nav{width:38px; height:38px; font-size:17px}
   }
   @media print{
     body{background:#fff}
     .lightbox,.btn{display:none !important}
-    .layout{grid-template-columns:1fr}
   }
-
-  /* ── 정적 배포용: 상단 목록 복귀 링크 ─────────────── */
-  .brand a{text-decoration:none; color:inherit}
-  .mast-links{display:flex; align-items:center; gap:14px; flex-wrap:wrap}
-  .back-link{font-size:12px; letter-spacing:.06em; color:var(--ink-soft); text-decoration:none; border-bottom:1px solid var(--line-strong); padding-bottom:1px}
-  .back-link:hover{color:var(--accent); border-color:var(--accent)}
-  .mast-nav{display:flex; align-items:center; gap:4px}
-  .mast-nav a{
-    font-size:12px; letter-spacing:.06em; text-decoration:none; color:var(--ink-soft);
-    padding:5px 11px; border-radius:2px; transition:.16s ease;
-  }
-  .mast-nav a:hover{color:var(--accent); background:var(--accent-soft)}
-  .mast-nav a.is-active{background:var(--ink); color:#fff}
-  /* FOOTNAV:START */
-  .foot-nav{display:flex; flex-wrap:wrap; gap:6px 16px; width:100%; padding-bottom:10px; margin-bottom:0; border-bottom:1px dashed var(--line)}
-  .foot-nav a{text-decoration:none; border-bottom:0; color:var(--ink-soft); letter-spacing:.04em}
-  .foot-nav a:hover{color:var(--accent)}
-  .foot-nav a.is-here{color:var(--ink); font-weight:600}
-  /* FOOTNAV:END */
 </style>
 <!-- SEO:START (자동 생성 · tools/seo_upgrade.py) -->
 <link rel="canonical" href="https://yahanbam1117-glitch.github.io/prompt-archive/20261127_%ED%95%9C%EA%B0%95%EB%85%B8%EC%9D%84_%EC%98%A4%ED%94%84%EC%88%84%EB%8D%94%EB%8B%88%ED%8A%B8.html">
@@ -353,11 +343,14 @@
     </div>
   </header>
 
-  <main class="layout">
+  <main>
+    <!-- relook-v2:uniform-v1 — PRM-070 마스터 구조 -->
 
-    <!-- ─────────── 좌: 대표 이미지 ─────────── -->
-    <section class="visual" aria-label="이미지">
-      <figure class="hero">
+    <!-- ═══════════ 1. 히어로 — 사진 + 한눈에 요약 ═══════════ -->
+    <section class="hero-block" aria-label="히어로">
+      <div class="hero-grid">
+        <div class="hero-media">
+<figure class="hero">
         <a class="hero-frame" id="heroLink" href="./images/20261127_한강노을_오프숄더니트.png" target="_blank" rel="noopener"
            data-local="./images/20261127_한강노을_오프숄더니트.png">
           <img id="heroImage" src="./images/20261127_한강노을_오프숄더니트.png"
@@ -369,32 +362,14 @@
           <span>9:16</span>
         </figcaption>
       </figure>
+<p class="visual-note">이미지를 누르면 원본 크기로 볼 수 있습니다.</p>
+        </div>
 
-      <div class="light-card">
-        <p class="label" style="margin-bottom:8px">Light Note</p>
-        <p><b>태양</b> 해지기 30~40분 전 · 오른쪽 어깨 뒤, 프레임 밖</p>
-        <p><b>얼굴</b> 열린 그늘 + 보도·강물 반사광 (플래시 없음)</p>
-        <p><b>결과</b> 머리카락·어깨·니트 골 결의 얇은 림라이트 (태양 원반은 프레임 오른쪽 밖)</p>
-      </div>
-
-      <p class="visual-note">이미지를 누르면 원본 크기로 볼 수 있습니다.</p>
-    </section>
-
-    <!-- ─────────── 우: 정보 + 프롬프트 + 가이드 ─────────── -->
-    <section class="detail">
-      <!-- relook-v2:ad-after-gallery -->
-<div class="ad-slot" data-slot="detail-after-gallery"></div>
-<!-- /relook-v2:ad-after-gallery -->
-      <p class="eyebrow">
-        <span class="chip">PRM-005</span>
-        <span>2026.11.27</span>
-        <span>·</span>
-        <span>역광 / 룩북</span>
-      </p>
-      <h1>노을 역광 한강 산책 · 아이보리 오프숄더 니트</h1>
-      <p class="lede">해가 지기 직전의 서울 한강 산책로. 넓은 보트넥이 한쪽 어깨로 흘러내린 아이보리 골지 니트가 몸선을 따라 흐르고, 하이웨이스트 연청 슬림 데님이 허리선을 잡아 줍니다. 3/4로 서서 가방 스트랩을 쥔 채 카메라를 바라보는 순간, 해는 오른쪽 가장자리 바로 밖에 있어 머리카락과 어깨 윤곽, 니트의 골만 얇게 타오르고 얼굴은 강물 반사광으로만 채워집니다.</p>
-
-      <ul class="tags">
+        <div class="hero-info">
+          <p class="badge"><span class="chip">PRM-005</span> <span>2026.11.27</span> <span>·</span> <span>역광 / 룩북</span></p>
+          <h1>노을 역광 한강 산책 · 아이보리 오프숄더 니트</h1>
+          <p class="concept">해가 지기 직전의 서울 한강 산책로. 넓은 보트넥이 한쪽 어깨로 흘러내린 아이보리 골지 니트가 몸선을 따라 흐르고, 하이웨이스트 연청 슬림 데님이 허리선을 잡아 줍니다.</p>
+<ul class="tags">
         <li>#역광</li>
         <li>#골든아워</li>
         <li>#한강</li>
@@ -403,51 +378,56 @@
         <li>#룩북</li>
         <li>#실사</li>
       </ul>
-
-      <div class="specs">
-        <dl>
-          <dt>비율</dt><dd>9:16 세로 · 941 × 1672 px</dd>
-          <dt>구성</dt><dd>대표 1컷 (허벅지 위 3/4, 허리선이 드러나는 스탠딩)</dd>
-          <dt>촬영</dt><dd>50mm · f/2.0 · ISO 400 · 해지기 30~40분 전</dd>
-          <dt>문법</dt><dd>자연어 서술형 · 영문 단일 문단 + 한글 수정용 템플릿</dd>
-          <dt>연령대</dt><dd>20대 중반 인상 (프롬프트에 나이 미기재)</dd>
-        </dl>
+          <dl class="specchips">
+            <div><dt>비율</dt><dd>9:16 (941×1672)</dd></div>
+            <div><dt>렌즈</dt><dd>50mm</dd></div>
+            <div><dt>조명</dt><dd>해지기 30~40분 전 · 오른쪽 어깨 뒤, 프레임 밖</dd></div>
+          </dl>
+        </div>
       </div>
+    </section>
 
-      <div class="linkbox">
-        <p><b>이 컷의 빛 세팅은 GUIDE 04 프리셋 B입니다</b>
-          시간대별 자연광·역광 가이드에서 프리셋 A·B·C와 함정 네 가지를 함께 볼 수 있습니다.</p>
-        <a class="go-link" href="./guides.html#g04-8">GUIDE 04 · 조명 프리셋 3 →</a>
+    <!-- relook-v2:ad-after-gallery -->
+<div class="ad-slot" data-slot="detail-after-gallery"></div>
+<!-- /relook-v2:ad-after-gallery -->
+
+    <!-- ═══════════ 2. 강의 포인트 ═══════════ -->
+    <section class="block" id="lecture-points" aria-label="강의 포인트">
+      <div class="block-head">
+        <div>
+          <p class="label">Key Points</p>
+          <h2>강의 포인트</h2>
+        </div>
       </div>
+      <div class="card points-card">
+        <ol class="points">
+          <li><b>빛이 먼저, 옷이 다음</b> — 같은 빛 블록에 의상만 바꾸면 “같은 저녁의 다른 룩”이 된다. 옷을 먼저 바꾸면 시간대가 흩어진다.</li>
+          <li><b>태양은 프레임 밖</b> — 해를 화면에 넣으면 역광 보정 때문에 얼굴이 죽는다. 림라이트만 남기고 플레어는 가장자리에서 조금만.</li>
+          <li><b>얼굴은 반사광</b> — <code>bounced light from the pale path and the river</code>가 이 컷의 얼굴 밝기다. 플래시를 넣는 순간 저녁이 사라진다.</li>
+        </ol>
+      </div>
+    </section>
 
-      <section class="block">
-        <div class="block-head">
+    <!-- ═══════════ 3. 이미지 프롬프트 복사 ═══════════ -->
+<section class="block"><div class="block-head">
           <div>
             <p class="label">Final Prompt</p>
             <h2>영문 압축 프롬프트 (베이스)</h2>
             <p class="sub">인물 → 헤어 → 의상·소품 → 빛 → 배경·촬영 순서의 단일 문단</p>
           </div>
           <button class="btn" type="button" data-copy="prompt-base">프롬프트 복사</button>
-        </div>
-        <div class="prompt-box">
+        </div><div class="prompt-box">
           <pre id="prompt-base">Vertical 9:16 editorial fashion photograph, 50mm lens at f/2.0, of a strikingly beautiful young adult Korean woman in her mid-twenties standing on the Han River riverside path in Seoul at golden hour, framed from mid-thigh up. Her body is angled three-quarter to the camera, weight on one leg, the slim knit and high-waist jeans drawing a clear hourglass line, her head tilted slightly as she looks into the lens with a soft confident smile. She has a refined oval face, clean clear skin with a luminous dewy complexion, bright dark brown eyes, softly defined straight brows, a slender nose and full natural lips. Long dark brown hair with soft waves and a few flyaway strands catching the light. She wears a slim-fitting ivory ribbed knit off-shoulder top with a wide boat neckline slipping off one shoulder, the fine ribbed knit hugging her figure and defining a narrow waist and a naturally curving feminine silhouette, with high-waist light-wash slim-fit denim jeans following the hip and leg line, a thin gold necklace and small gold hoop earrings. One hand holds the strap of a canvas tote bag at her shoulder; the other arm rests behind her back. The low sun is hidden just beyond the right edge of the frame, thirty to forty minutes before sunset, and appears only as a warm glow at the corner and a thin rim light along her hair, her bare shoulder and the ribbed knit, while her face is lit by soft bounced light from the pale path and the river, no flash, no sun disc. Background: paved riverside path, low metal railing, softly blurred joggers and a bridge in warm haze, orange-to-cool-blue gradient sky, mild veiling haze, subtle film grain, photorealistic, natural skin texture, realistic anatomy, no beauty filter, no digital gloss, no 3D render, no text, no logos.</pre>
-        </div>
+        </div><!-- relook-v2:ad-after-copy --><div class="ad-slot" data-slot="detail-after-copy"></div><!-- /relook-v2:ad-after-copy --></section>
 
-<!-- relook-v2:ad-after-copy -->
-        <div class="ad-slot" data-slot="detail-after-copy"></div>
-        <!-- /relook-v2:ad-after-copy -->
-      </section>
-
-      <section class="block">
-        <div class="block-head">
+<section class="block"><div class="block-head">
           <div>
             <p class="label">Editable Template</p>
             <h2>한글 수정용 템플릿</h2>
             <p class="sub">대괄호 다섯 곳만 갈아끼우면 같은 인물로 다른 노을 컷 · 나머지 문장은 그대로 둔다</p>
           </div>
           <button class="btn" type="button" data-copy="prompt-kr">템플릿 복사</button>
-        </div>
-        <div class="prompt-box">
+        </div><div class="prompt-box">
           <pre id="prompt-kr">[인물 · 헤어]
 20대 중반 한국인 여성, 또렷한 계란형 얼굴, 맑고 투명한 피부, 짙은 갈색 눈, 옅은 미소, 잔물결이 있는 긴 밤색 머리와 빛을 받는 몇 가닥 잔머리.
 
@@ -462,10 +442,68 @@
 
 [배경 · 촬영]
 [서울 한강 산책로(낮은 철제 난간 · 흐릿한 러너 · 다리)], 노을 그라데이션 하늘과 옅은 헤이즈, 필름 그레인, 9:16 세로.</pre>
-        </div>
-      </section>
+        </div></section>
 
-      <section class="block">
+<section class="block"><div class="block-head">
+          <div>
+            <p class="label">Light Block</p>
+            <h2>GUIDE 04 프리셋 B · 그대로 붙이는 빛 블록</h2>
+            <p class="sub">다른 의상·장소에 재사용할 때 이 블록만 유지하면 같은 노을이 따라온다</p>
+          </div>
+          <button class="btn ghost" type="button" data-copy="prompt-light">빛 블록 복사</button>
+        </div><div class="prompt-box">
+          <pre id="prompt-light">[LIGHT — golden hour backlight]
+Late sun 30 to 40 minutes before sunset, low behind her [right / left] shoulder and just outside the frame.
+The sun reads only as a rim: warm hair edge, shoulder line, knit texture; the face is in open shade.
+Fill comes from the pale ground and the water, not from a lamp or flash.
+Warm-to-cool sky gradient behind, mild haze, soft flare from the sun side, highlights kept.
+ISO 400, natural grain, no HDR, no fill flash.</pre>
+        </div></section>
+
+    <!-- ═══════════ 4. 공통 영상 프롬프트 2모듈 ═══════════ -->
+<!-- relook-v2:video-modules -->
+<section class="block relook-video-modules" id="video-modules" data-video-vars='{"outfit": "A slim-fitting ivory ribbed knit off-shoulder top with a wide boat neckline slipping off one shoulder, the fine ribbed knit hugging her figure and defining a narrow waist and a naturally curving feminine silhouette, with high-waist light-wash slim-fit denim jeans following the hip and leg line", "setting": "the Han River riverside path in Seoul at golden hour — a paved path, low metal railing, softly blurred joggers and a bridge in warm haze, orange-to-cool-blue gradient sky", "prop": "the strap of a canvas tote bag at her shoulder", "mood": "soft editorial calm — easy elegance, gentle expression"}' data-vars='{"outfit": "A slim-fitting ivory ribbed knit off-shoulder top with a wide boat neckline slipping off one shoulder, the fine ribbed knit hugging her figure and defining a narrow waist and a naturally curving feminine silhouette, with high-waist light-wash slim-fit denim jeans following the hip and leg line", "setting": "the Han River riverside path in Seoul at golden hour — a paved path, low metal railing, softly blurred joggers and a bridge in warm haze, orange-to-cool-blue gradient sky", "prop": "the strap of a canvas tote bag at her shoulder", "mood": "soft editorial calm — easy elegance, gentle expression"}'>
+        <div class="block-head">
+          <div>
+            <p class="label">Video Prompt Modules</p>
+            <h2>공통 영상 프롬프트 2모듈 — 15초 공통 랜덤 점프샷 · 10초 원테이크 여친짤</h2>
+            <p class="sub">의상·배경·소품·분위기 <b>변수 4줄</b>만 이 페이지 전용입니다 · 공통 본문은 <code>assets/video-modules.js</code> 한 곳에서 관리해 템플릿을 고치면 전 페이지에 동시에 반영됩니다 · 각 모듈의 <b>프롬프트 복사</b> 버튼으로 바로 붙여넣고, <b>다른 변주 뽑기</b>로 컷 변주를 다시 뽑을 수 있습니다.</p>
+          </div>
+        </div>
+        <noscript><p class="rvm-error">영상 프롬프트 모듈은 JavaScript를 켜면 표시됩니다.</p></noscript>
+      </section>
+<!-- /relook-v2:video-modules -->
+
+    <!-- ═══════════ 6. 상세 메모 · 조명 노트 (참고용 접이식) ═══════════ -->
+    <details class="legacy-notes" id="legacy-notes">
+      <summary>상세 메모·조명 노트 보기 (참고용)</summary>
+      <div class="notes-body">
+<div class="light-card">
+        <p class="label" style="margin-bottom:8px">Light Note</p>
+        <p><b>태양</b> 해지기 30~40분 전 · 오른쪽 어깨 뒤, 프레임 밖</p>
+        <p><b>얼굴</b> 열린 그늘 + 보도·강물 반사광 (플래시 없음)</p>
+        <p><b>결과</b> 머리카락·어깨·니트 골 결의 얇은 림라이트 (태양 원반은 프레임 오른쪽 밖)</p>
+      </div>
+
+<p class="lede">해가 지기 직전의 서울 한강 산책로. 넓은 보트넥이 한쪽 어깨로 흘러내린 아이보리 골지 니트가 몸선을 따라 흐르고, 하이웨이스트 연청 슬림 데님이 허리선을 잡아 줍니다. 3/4로 서서 가방 스트랩을 쥔 채 카메라를 바라보는 순간, 해는 오른쪽 가장자리 바로 밖에 있어 머리카락과 어깨 윤곽, 니트의 골만 얇게 타오르고 얼굴은 강물 반사광으로만 채워집니다.</p>
+
+<div class="specs">
+        <dl>
+          <dt>비율</dt><dd>9:16 세로 · 941 × 1672 px</dd>
+          <dt>구성</dt><dd>대표 1컷 (허벅지 위 3/4, 허리선이 드러나는 스탠딩)</dd>
+          <dt>촬영</dt><dd>50mm · f/2.0 · ISO 400 · 해지기 30~40분 전</dd>
+          <dt>문법</dt><dd>자연어 서술형 · 영문 단일 문단 + 한글 수정용 템플릿</dd>
+          <dt>연령대</dt><dd>20대 중반 인상 (프롬프트에 나이 미기재)</dd>
+        </dl>
+      </div>
+
+<div class="linkbox">
+        <p><b>이 컷의 빛 세팅은 GUIDE 04 프리셋 B입니다</b>
+          시간대별 자연광·역광 가이드에서 프리셋 A·B·C와 함정 네 가지를 함께 볼 수 있습니다.</p>
+        <a class="go-link" href="./guides.html#g04-8">GUIDE 04 · 조명 프리셋 3 →</a>
+      </div>
+
+<section class="block">
         <div class="block-head">
           <div>
             <p class="label">Variable Guide</p>
@@ -489,39 +527,7 @@
         </div>
       </section>
 
-      <section class="block">
-        <div class="block-head">
-          <div>
-            <p class="label">Light Block</p>
-            <h2>GUIDE 04 프리셋 B · 그대로 붙이는 빛 블록</h2>
-            <p class="sub">다른 의상·장소에 재사용할 때 이 블록만 유지하면 같은 노을이 따라온다</p>
-          </div>
-          <button class="btn ghost" type="button" data-copy="prompt-light">빛 블록 복사</button>
-        </div>
-        <div class="prompt-box">
-          <pre id="prompt-light">[LIGHT — golden hour backlight]
-Late sun 30 to 40 minutes before sunset, low behind her [right / left] shoulder and just outside the frame.
-The sun reads only as a rim: warm hair edge, shoulder line, knit texture; the face is in open shade.
-Fill comes from the pale ground and the water, not from a lamp or flash.
-Warm-to-cool sky gradient behind, mild haze, soft flare from the sun side, highlights kept.
-ISO 400, natural grain, no HDR, no fill flash.</pre>
-        </div>
-      </section>
-
-      <!-- relook-v2:video-modules -->
-      <section class="block relook-video-modules" id="video-modules" data-video-vars='{"outfit": "A slim-fitting ivory ribbed knit off-shoulder top with a wide boat neckline slipping off one shoulder, the fine ribbed knit hugging her figure and defining a narrow waist and a naturally curving feminine silhouette, with high-waist light-wash slim-fit denim jeans following the hip and leg line", "setting": "the Han River riverside path in Seoul at golden hour — a paved path, low metal railing, softly blurred joggers and a bridge in warm haze, orange-to-cool-blue gradient sky", "prop": "the strap of a canvas tote bag at her shoulder", "mood": "soft editorial calm — easy elegance, gentle expression"}' data-vars='{"outfit": "A slim-fitting ivory ribbed knit off-shoulder top with a wide boat neckline slipping off one shoulder, the fine ribbed knit hugging her figure and defining a narrow waist and a naturally curving feminine silhouette, with high-waist light-wash slim-fit denim jeans following the hip and leg line", "setting": "the Han River riverside path in Seoul at golden hour — a paved path, low metal railing, softly blurred joggers and a bridge in warm haze, orange-to-cool-blue gradient sky", "prop": "the strap of a canvas tote bag at her shoulder", "mood": "soft editorial calm — easy elegance, gentle expression"}'>
-        <div class="block-head">
-          <div>
-            <p class="label">Video Prompt Modules</p>
-            <h2>공통 영상 프롬프트 2모듈 — 15초 공통 랜덤 점프샷 · 10초 원테이크 여친짤</h2>
-            <p class="sub">의상·배경·소품·분위기 <b>변수 4줄</b>만 이 페이지 전용입니다 · 공통 본문은 <code>assets/video-modules.js</code> 한 곳에서 관리해 템플릿을 고치면 전 페이지에 동시에 반영됩니다 · 각 모듈의 <b>프롬프트 복사</b> 버튼으로 바로 붙여넣고, <b>다른 변주 뽑기</b>로 컷 변주를 다시 뽑을 수 있습니다.</p>
-          </div>
-        </div>
-        <noscript><p class="rvm-error">영상 프롬프트 모듈은 JavaScript를 켜면 표시됩니다.</p></noscript>
-      </section>
-      <!-- /relook-v2:video-modules -->
-
-      <section class="block">
+<section class="block">
         <div class="block-head">
           <div>
             <p class="label">Teaching Points</p>
@@ -540,10 +546,11 @@ ISO 400, natural grain, no HDR, no fill flash.</pre>
           <li><b>9:16 · 941×1672</b> — 릴스·숏폼·인스타 세로 규격에 그대로 맞는다.</li>
         </ol>
       </section>
-    </section>
+      </div>
+    </details>
   </main>
 
-    <!-- relook-v2:ad-bottom -->
+<!-- relook-v2:ad-bottom -->
   <div class="ad-slot" data-slot="detail-bottom"></div>
   <!-- /relook-v2:ad-bottom -->
 

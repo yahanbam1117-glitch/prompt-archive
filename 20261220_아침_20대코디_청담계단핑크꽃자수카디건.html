@@ -8,17 +8,9 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f7f5f1'/%3E%3Ctext x='50' y='68' font-size='54' font-family='Helvetica,Arial' font-weight='bold' text-anchor='middle' fill='%232f6f63'%3EP%3C/text%3E%3C/svg%3E">
 <style>
   :root{
-    --paper:#f7f5f1;
-    --card:#fffefb;
-    --ink:#191a1c;
-    --ink-soft:#5c5f66;
-    --ink-faint:#8d8f95;
-    --line:#e2ddd4;
-    --line-strong:#cec7bb;
-    --accent:#2f6f63;
-    --accent-soft:#e9f2ef;
-    --code-bg:#fbf8f3;
-    --radius:4px;
+    --paper:#f7f5f1; --card:#fffefb; --ink:#191a1c; --ink-soft:#5c5f66; --ink-faint:#8d8f95;
+    --line:#e2ddd4; --line-strong:#cec7bb; --accent:#2f6f63; --accent-soft:#e9f2ef;
+    --code-bg:#fbf8f3; --head-bg:#faf7f2; --radius:8px;
   }
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
@@ -31,66 +23,67 @@
   img{display:block; max-width:100%}
   button{font-family:inherit}
   a{color:inherit}
+  .page{max-width:1000px; margin:0 auto; padding:0 clamp(14px,4vw,36px) 44px}
 
-  .page{max-width:1240px; margin:0 auto; padding:0 clamp(16px,4vw,40px) 72px}
-
-  /* ── 마스트헤드 ─────────────────────────────────── */
+  /* ── 마스트헤드 (기존 유지) ─────────────────────────── */
   .masthead{
-    display:flex; align-items:baseline; justify-content:space-between; gap:16px;
-    padding:22px 0 16px; border-bottom:1px solid var(--line-strong);
-    margin-bottom:clamp(24px,4vw,44px); flex-wrap:wrap;
+    display:flex; align-items:baseline; justify-content:space-between; gap:12px;
+    padding:18px 0 12px; border-bottom:1px solid var(--line-strong);
+    margin-bottom:clamp(18px,3vw,30px); flex-wrap:wrap;
   }
   .brand{font-size:12px; letter-spacing:.28em; text-transform:uppercase; font-weight:700; color:var(--ink)}
   .brand a{text-decoration:none; color:inherit}
   .brand span{color:var(--accent)}
-  .mast-note{font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint)}
-  .mast-links{display:flex; align-items:center; gap:18px; flex-wrap:wrap}
-  .mast-nav{display:flex; align-items:center; gap:4px}
+  .mast-note{font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint)}
+  .mast-links{display:flex; align-items:center; gap:14px; flex-wrap:wrap}
+  .mast-nav{display:flex; align-items:center; gap:3px; flex-wrap:wrap}
   .mast-nav a{
-    font-size:12px; letter-spacing:.06em; text-decoration:none; color:var(--ink-soft);
-    padding:5px 11px; border-radius:2px; transition:.16s ease;
+    font-size:12px; letter-spacing:.05em; text-decoration:none; color:var(--ink-soft);
+    padding:5px 10px; border-radius:4px; transition:.16s ease; white-space:nowrap;
   }
   .mast-nav a:hover{color:var(--accent); background:var(--accent-soft)}
   .mast-nav a.is-active{background:var(--ink); color:#fff}
 
-  /* ── 2단 레이아웃 ───────────────────────────────── */
-  .layout{display:grid; grid-template-columns:minmax(0,390px) minmax(0,1fr); gap:clamp(26px,4.5vw,60px); align-items:start}
+  /* ── 공통 블록 ──────────────────────────────────────── */
+  .block{margin-bottom:clamp(26px,4vw,40px)}
+  .block-head{display:flex; align-items:flex-end; justify-content:space-between; gap:10px 14px; flex-wrap:wrap; margin-bottom:12px}
+  .label{margin:0 0 3px; font-size:11px; letter-spacing:.2em; text-transform:uppercase; font-weight:700; color:var(--accent)}
+  .block-head h2{margin:0; font-size:clamp(19px,2.4vw,22px); letter-spacing:-.02em; line-height:1.3}
+  .sub{margin:5px 0 0; font-size:12.6px; color:var(--ink-soft); line-height:1.55}
+  .sub code, .pcard code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:11.5px; background:#f1ece3; padding:1px 4px; border-radius:2px}
+  .sub code{white-space:nowrap}
 
-  /* ── 좌: 비주얼 ─────────────────────────────────── */
-  .visual{min-width:0}
+  .btn{
+    appearance:none; border:1px solid var(--ink); background:var(--ink); color:#fff;
+    font-size:12px; font-weight:600; letter-spacing:.02em; padding:7px 12px; border-radius:4px;
+    cursor:pointer; transition:background .18s, color .18s, border-color .18s; white-space:nowrap; line-height:1.3;
+  }
+  .btn:hover{background:#000}
+  .btn.is-done{background:var(--accent); border-color:var(--accent)}
+  .btn.ghost{background:transparent; color:var(--ink); border-color:var(--line-strong)}
+  .btn.ghost:hover{background:#fff; border-color:var(--ink)}
+
+  /* ── 1. 히어로 ─────────────────────────────────────── */
+  .hero-block{margin-bottom:clamp(26px,4vw,40px)}
+  .hero-grid{display:grid; grid-template-columns:minmax(0,350px) minmax(0,1fr); gap:clamp(22px,4vw,46px); align-items:start}
+  .hero-media{min-width:0}
   .hero{margin:0}
   .hero-frame{
     position:relative; display:block; width:100%; padding:0; border:1px solid var(--line-strong);
-    background:#ece9e2; border-radius:var(--radius); overflow:hidden; cursor:zoom-in;
-    aspect-ratio:9/16;
+    background:#ece9e2; border-radius:var(--radius); overflow:hidden; cursor:zoom-in; aspect-ratio:9/16;
   }
   .hero-frame img{width:100%; height:100%; object-fit:cover; transition:transform .5s ease}
   .hero-frame:hover img{transform:scale(1.015)}
-  .hero-frame::after{
-    content:"크게 보기"; position:absolute; right:10px; bottom:10px;
-    background:rgba(25,26,28,.72); color:#fff; font-size:11px; letter-spacing:.04em;
-    padding:4px 9px; border-radius:999px; opacity:0; transition:opacity .25s;
-  }
-  .hero-frame:hover::after{opacity:1}
   .hero-count{
     position:absolute; left:10px; top:10px; z-index:2;
     background:rgba(25,26,28,.78); color:#fff; font-size:11px; letter-spacing:.12em;
-    padding:3px 8px; border-radius:2px;
+    padding:3px 8px; border-radius:3px;
   }
-  .hero-cap{
-    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
-    padding:10px 2px 0; font-size:12.5px; color:var(--ink-soft);
-  }
-  .hero-cap b{font-weight:600; color:var(--ink)}
-
-  .cutstrip{
-    display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px;
-    margin:14px 0 0;
-  }
+  .cutstrip{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:6px; margin:8px 0 0}
   .cut{
     position:relative; display:block; padding:0; border:1px solid var(--line);
-    background:#ece9e2; border-radius:2px; overflow:hidden; cursor:pointer; aspect-ratio:9/16;
-    transition:border-color .16s ease, transform .16s ease;
+    background:#ece9e2; border-radius:4px; overflow:hidden; cursor:pointer; aspect-ratio:9/16;
+    transition:border-color .16s ease;
   }
   .cut img{width:100%; height:100%; object-fit:cover}
   .cut span{
@@ -99,140 +92,93 @@
   }
   .cut:hover{border-color:var(--ink-soft)}
   .cut.is-on{border-color:var(--accent); box-shadow:0 0 0 2px var(--accent-soft)}
+  .hero-cap{margin:8px 0 0; font-size:12.5px; color:var(--ink-soft); line-height:1.5}
+  .hero-cap b{font-weight:600; color:var(--ink)}
+  .hero-hint{margin:2px 0 0; font-size:11px; color:var(--ink-faint); line-height:1.5}
 
-  .label{
-    margin:0; font-size:11px; letter-spacing:.22em; text-transform:uppercase;
-    font-weight:700; color:var(--accent);
+  .hero-info{min-width:0}
+  .badge{
+    display:flex; flex-wrap:wrap; align-items:center; gap:7px; margin:0 0 10px;
+    font-size:11.5px; letter-spacing:.08em; color:var(--ink-soft); text-transform:uppercase;
   }
-  .light-card{
-    margin:24px 0 0; padding:14px 16px; border:1px solid var(--line);
-    background:var(--card); border-radius:var(--radius);
-  }
-  .light-card p{margin:0 0 8px; font-size:12.5px; color:var(--ink-soft); line-height:1.65}
-  .light-card p:last-child{margin:0}
-  .light-card b{color:var(--ink)}
-  .visual-note{margin:12px 0 0; font-size:11.5px; color:var(--ink-faint); line-height:1.5}
+  .badge .chip{background:var(--ink); color:#fff; font-size:11px; letter-spacing:.12em; padding:3px 8px; border-radius:3px; font-weight:700}
+  h1{font-size:clamp(22px,2.8vw,32px); line-height:1.28; letter-spacing:-.03em; margin:0 0 10px; font-weight:700}
+  .concept{margin:0 0 12px; font-size:15px; line-height:1.65; color:var(--ink-soft)}
+  .tags{display:flex; flex-wrap:wrap; gap:6px; margin:0 0 14px; padding:0; list-style:none}
+  .tags li{font-size:11.5px; color:var(--ink-soft); border:1px solid var(--line-strong); padding:2px 9px; border-radius:999px; line-height:1.5}
+  .specchips{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; margin:0}
+  .specchips div{border:1px solid var(--line); background:var(--card); border-radius:6px; padding:8px 9px; min-width:0}
+  .specchips dt{font-size:10px; letter-spacing:.14em; color:var(--accent); font-weight:700; margin-bottom:1px}
+  .specchips dd{margin:0; font-size:12.2px; line-height:1.45; color:var(--ink)}
 
-  /* ── 우: 본문 ───────────────────────────────────── */
-  .detail{min-width:0}
-  .eyebrow{
-    display:flex; flex-wrap:wrap; align-items:center; gap:9px;
-    margin:0 0 14px; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);
-  }
-  .eyebrow .chip{
-    background:var(--ink); color:#fff; font-size:11px; letter-spacing:.12em;
-    padding:4px 9px; border-radius:2px; font-weight:700;
-  }
-  h1{
-    font-size:clamp(25px,2.6vw,36px); line-height:1.28; letter-spacing:-.03em;
-    margin:0 0 16px; font-weight:700;
-  }
-  .lede{margin:0 0 20px; font-size:15.5px; line-height:1.75; color:var(--ink-soft); font-weight:400}
-  .lede b{color:var(--ink); font-weight:600}
-
-  .tags{display:flex; flex-wrap:wrap; gap:7px; margin:0 0 22px; padding:0; list-style:none}
-  .tags li{
-    font-size:12px; color:var(--ink-soft); border:1px solid var(--line-strong);
-    padding:3px 10px; border-radius:999px; background:transparent;
-  }
-
-  .specs{margin:0 0 26px; padding:16px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
-  .specs dl{margin:0; display:grid; grid-template-columns:88px 1fr; gap:7px 14px; font-size:13.5px}
-  .specs dt{color:var(--ink-faint); font-size:12px; letter-spacing:.06em; text-transform:uppercase; padding-top:3px}
-  .specs dd{margin:0; color:var(--ink)}
-
-  .linkbox{
-    display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;
-    margin:0 0 30px; padding:14px 16px; border:1px solid var(--line-strong);
-    border-left:2px solid var(--accent); background:var(--card); border-radius:var(--radius);
-  }
-  .linkbox p{margin:0; font-size:12.8px; color:var(--ink-soft); line-height:1.6}
-  .linkbox b{display:block; color:var(--ink); font-size:13.5px; margin-bottom:3px; letter-spacing:-.01em}
-  .linkbox a.go-link{
-    font-size:12.5px; color:var(--accent); text-decoration:none; white-space:nowrap;
-    border-bottom:1px solid var(--line-strong); padding-bottom:1px;
-  }
-  .linkbox a.go-link:hover{border-color:var(--accent)}
-
-  .block{margin-bottom:34px}
-  .block-head{
-    display:flex; align-items:flex-start; justify-content:space-between; gap:14px;
-    flex-wrap:wrap; margin-bottom:12px;
-  }
-  .block-head h2{margin:4px 0 0; font-size:17.5px; letter-spacing:-.02em}
-  .block-head h2 small{display:block; font-size:12px; font-weight:600; letter-spacing:.1em; color:var(--ink-faint); text-transform:uppercase; margin-bottom:4px}
-  .block-head .sub{margin:5px 0 0; font-size:12.5px; color:var(--ink-faint); line-height:1.55}
-
-  .btn{
-    appearance:none; border:1px solid var(--ink); background:var(--ink); color:#fff;
-    font-size:12px; font-weight:600; letter-spacing:.02em; padding:7px 13px; border-radius:2px;
-    cursor:pointer; transition:background .18s, color .18s, border-color .18s; white-space:nowrap;
-  }
-  .btn:hover{background:#000}
-  .btn.is-done{background:var(--accent); border-color:var(--accent)}
-  .btn.ghost{background:transparent; color:var(--ink); border-color:var(--line-strong)}
-  .btn.ghost:hover{background:#fff; border-color:var(--ink)}
-
-  .prompt-box{
-    border:1px solid var(--line); border-left:2px solid var(--accent);
-    background:var(--code-bg); border-radius:var(--radius);
-  }
-  .prompt-box pre{
-    margin:0; padding:16px 18px; background:transparent;
-    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
-    font-size:12.6px; line-height:1.85; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
-  }
-
-  /* 영상 프롬프트 4종 */
-  .vblock{margin:0 0 18px; padding:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
-  .vblock-head{
-    display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
-    padding:11px 14px; border-bottom:1px solid var(--line); background:#faf7f2;
-    border-radius:var(--radius) var(--radius) 0 0;
-  }
-  .vblock-head .t{margin:0; font-size:13.5px; font-weight:700; letter-spacing:-.01em}
-  .vblock-head .t em{font-style:normal; color:var(--accent); letter-spacing:.08em; font-size:11px; margin-right:8px; text-transform:uppercase}
-  .vblock-head .m{margin:2px 0 0; font-size:11.5px; color:var(--ink-faint)}
-  .vblock .prompt-box{border:0; border-left:0; background:transparent; border-radius:0}
-  .vblock .prompt-box pre{font-size:12.2px; line-height:1.8; max-height:320px; overflow:auto}
-
-  .table-wrap{margin:0; overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
-  .vtable{width:100%; border-collapse:collapse; font-size:12.8px; min-width:560px}
-  .vtable caption{caption-side:top; text-align:left; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint); padding:10px 12px 8px}
-  .vtable th,.vtable td{padding:8px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; line-height:1.6}
-  .vtable thead th{font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint); background:#faf7f2; font-weight:700}
-  .vtable tbody tr:last-child td, .vtable tbody tr:last-child th{border-bottom:none}
-  .vtable tbody th{font-weight:700; color:var(--ink); white-space:nowrap}
-  .vtable code{
-    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:11.8px;
-    background:#f1ece3; padding:1px 4px; border-radius:2px;
-  }
-  .vtable a{color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line-strong)}
-
+  /* ── 2. 강의 포인트 카드 ───────────────────────────── */
+  .card{border:1px solid var(--line); background:var(--card); border-radius:var(--radius); box-shadow:0 1px 0 rgba(25,26,28,.02)}
+  .points-card{padding:14px 14px 2px}
   .points{margin:0; padding:0; list-style:none; counter-reset:p}
-  .points li{
-    position:relative; padding:0 0 16px 34px; font-size:14px; line-height:1.75; color:#2c2e33;
-  }
+  .points li{position:relative; padding:0 0 13px 32px; font-size:14.2px; line-height:1.66; color:#2c2e33}
   .points li::before{
     counter-increment:p; content:counter(p,decimal-leading-zero);
-    position:absolute; left:0; top:2px; font-size:11px; font-weight:700;
-    letter-spacing:.06em; color:var(--accent);
+    position:absolute; left:0; top:0; width:22px; height:22px; border-radius:999px;
+    display:flex; align-items:center; justify-content:center;
+    font-size:10px; font-weight:700; letter-spacing:.02em; color:var(--accent);
+    background:var(--accent-soft); border:1px solid #cfe0db;
   }
-  .points li b{font-weight:700; color:var(--ink)}
-  .points code{
-    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12.2px;
-    background:#f1ece3; padding:1px 5px; border-radius:2px;
+  .points li b{color:var(--ink); font-weight:700}
+
+  /* ── 3·4. 프롬프트 카드 ────────────────────────────── */
+  .pcard{border:1px solid var(--line); background:var(--card); border-radius:var(--radius); overflow:hidden; margin:0 0 9px}
+  .pcard-head{
+    display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:2px 10px;
+    padding:8px 12px; background:var(--head-bg); border-bottom:1px solid var(--line);
+  }
+  .pcard-head .ttl{min-width:0}
+  .pcard-head .meta{display:flex; flex-wrap:wrap; align-items:center; gap:3px 6px; margin:0 0 1px; font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; font-weight:700; color:var(--accent); line-height:1.5}
+  .pcard-head .meta em{font-style:normal}
+  .pcard-head .t{margin:0; font-size:13.4px; font-weight:700; letter-spacing:-.01em; line-height:1.4; min-width:0}
+  .kchip{display:inline-block; font-size:10px; font-weight:700; letter-spacing:.04em; color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:1px 7px; white-space:nowrap; text-transform:none}
+  .len{display:inline-block; font-size:10px; color:var(--ink-soft); letter-spacing:.02em; white-space:nowrap; background:#f1ece3; border-radius:999px; padding:1px 7px; font-weight:500; text-transform:none}
+  .prompt-box{background:var(--code-bg)}
+  .prompt-box pre{
+    margin:0; padding:11px 13px; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
+    font-size:11.8px; line-height:1.72; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
+    max-height:296px; overflow:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
   }
 
+  /* ── 접힌 상세 ─────────────────────────────────────── */
+  .more{margin:4px 0 0; border:1px solid var(--line); background:var(--card); border-radius:var(--radius); overflow:hidden}
+  .more summary{
+    list-style:none; cursor:pointer; display:flex; align-items:center; justify-content:space-between; gap:10px;
+    padding:12px 14px; font-size:13.5px; font-weight:600; letter-spacing:-.01em;
+  }
+  .more summary::-webkit-details-marker{display:none}
+  .more summary .plus{color:var(--accent); font-weight:700; font-size:15px; line-height:1; transition:transform .2s}
+  .more[open] summary .plus{transform:rotate(45deg)}
+  .more-body{padding:12px 14px 14px; border-top:1px dashed var(--line)}
+  .outfit-grid{display:grid; grid-template-columns:1fr 1fr; gap:7px; margin:0 0 12px; padding:0}
+  .outfit-grid div{border:1px solid var(--line); border-radius:6px; padding:7px 9px; background:#fff; min-width:0}
+  .outfit-grid dt{font-size:10px; letter-spacing:.12em; color:var(--accent); font-weight:700; margin-bottom:1px}
+  .outfit-grid dd{margin:0; font-size:12.2px; line-height:1.5; color:var(--ink-soft)}
+  .guide-row{display:flex; flex-wrap:wrap; gap:6px; margin:0}
+  .guide-row a{
+    display:inline-block; font-size:11.8px; text-decoration:none; color:var(--accent);
+    border:1px solid var(--line-strong); background:#fff; padding:5px 10px; border-radius:999px; line-height:1.4;
+  }
+  .guide-row a:hover{border-color:var(--accent); background:var(--accent-soft)}
+
+  /* ── 푸터 (기존 유지) ──────────────────────────────── */
   footer{
-    margin-top:52px; padding-top:18px; border-top:1px solid var(--line-strong);
-    display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
-    font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint);
+    margin-top:40px; padding-top:16px; border-top:1px solid var(--line-strong);
+    display:flex; justify-content:space-between; gap:10px 12px; flex-wrap:wrap;
+    font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint);
   }
   footer a{text-decoration:none; border-bottom:1px solid var(--line-strong)}
   footer a:hover{color:var(--accent); border-color:var(--accent)}
+  .foot-nav{display:flex; flex-wrap:wrap; gap:6px 14px; width:100%; padding-bottom:10px; margin-bottom:0; border-bottom:1px dashed var(--line)}
+  .foot-nav a{text-decoration:none; border-bottom:0; color:var(--ink-soft); letter-spacing:.04em}
+  .foot-nav a:hover{color:var(--accent)}
+  .foot-nav a.is-here{color:var(--ink); font-weight:600}
 
-  /* ── 라이트박스 ─────────────────────────────────── */
+  /* ── 라이트박스 ─────────────────────────────────────── */
   .lightbox{position:fixed; inset:0; z-index:50; background:rgba(14,14,16,.95); display:flex; flex-direction:column; padding:18px}
   .lightbox[hidden]{display:none}
   .lb-imgwrap{flex:1; display:flex; align-items:center; justify-content:center; min-height:0; position:relative}
@@ -245,64 +191,41 @@
   }
   .lb-btn:hover{background:rgba(255,255,255,.12)}
   .lb-close{position:absolute; right:14px; top:12px; z-index:3}
-  .lb-nav{
-    position:absolute; top:50%; transform:translateY(-50%); z-index:2;
-    width:44px; height:44px; font-size:20px; background:rgba(14,14,16,.55);
-  }
+  .lb-nav{position:absolute; top:50%; transform:translateY(-50%); z-index:2; width:44px; height:44px; font-size:20px; background:rgba(14,14,16,.55)}
   .lb-prev{left:10px}
   .lb-next{right:10px}
   .lb-cap{color:#cfcac2}
   .lb-tools{display:flex; align-items:center; gap:12px}
 
-  @media (max-width:900px){
-    .layout{grid-template-columns:1fr; gap:30px}
-    h1{font-size:26px}
+  /* ── 반응형 ───────────────────────────────────────── */
+  @media (max-width:860px){
+    .hero-grid{grid-template-columns:1fr; gap:14px}
+  }
+  @media (min-width:861px){
+    .hero-media{position:sticky; top:14px}
   }
   @media (max-width:520px){
     body{font-size:14.5px}
-    .specs dl{grid-template-columns:74px 1fr}
-    .prompt-box pre{font-size:12px; padding:14px}
-    .cutstrip{gap:6px}
+    .masthead{padding:14px 0 10px}
+    .mast-links{gap:8px}
+    .mast-nav a{padding:4px 9px}
+    .specchips{grid-template-columns:1fr; gap:5px}
+    .specchips div{display:flex; align-items:baseline; gap:10px; padding:6px 10px}
+    .specchips dt{width:30px; flex:none; margin:0; letter-spacing:.08em}
+    .specchips dd{font-size:12.5px}
+    .pcard-head{padding:8px 11px}
+    .pcard-head .t{font-size:12.8px}
+    .prompt-box pre{padding:10px 11px; font-size:11.3px; max-height:272px}
+    .points-card{padding:12px 12px 1px}
+    .points li{font-size:13.6px; padding-left:30px}
+    .outfit-grid{grid-template-columns:1fr 1fr; gap:6px}
     .lb-nav{width:38px; height:38px; font-size:17px}
   }
   @media print{
     body{background:#fff}
     .lightbox,.btn{display:none !important}
-    .layout{grid-template-columns:1fr}
   }
-  /* FOOTNAV:START */
-  .foot-nav{display:flex; flex-wrap:wrap; gap:6px 16px; width:100%; padding-bottom:10px; margin-bottom:0; border-bottom:1px dashed var(--line)}
-  .foot-nav a{text-decoration:none; border-bottom:0; color:var(--ink-soft); letter-spacing:.04em}
-  .foot-nav a:hover{color:var(--accent)}
-  .foot-nav a.is-here{color:var(--ink); font-weight:600}
-  /* FOOTNAV:END */
-  /* SHOP:START */
-  .shop{margin:24px 0 0; padding:16px 18px 18px; border:1px solid var(--line-strong); background:var(--card); border-radius:var(--radius)}
-  .shop-label{margin:0 0 4px; font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; font-weight:700; color:var(--accent)}
-  .shop h2{margin:0 0 12px; font-size:16px; letter-spacing:-.015em; line-height:1.4}
-  .shop-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(238px,1fr)); gap:10px; margin:0; padding:0; list-style:none}
-  .shop-card{display:flex; flex-direction:column; gap:5px; padding:12px 13px 13px; border:1px solid var(--line); border-radius:2px; background:#fff}
-  .shop-part{align-self:flex-start; font-size:10px; letter-spacing:.1em; font-weight:700; text-transform:uppercase; color:var(--accent); background:var(--accent-soft); padding:2px 7px; border-radius:2px}
-  .shop-name{font-size:13.5px; line-height:1.45; font-weight:600; text-decoration:none; color:var(--ink)}
-  .shop-name:hover{color:var(--accent); text-decoration:underline; text-underline-offset:2px}
-  .shop-mall{font-size:11.5px; color:var(--ink-faint); line-height:1.5}
-  .shop-price{font-size:13px; color:var(--ink-soft); margin-top:auto; padding-top:5px}
-  .shop-price s{color:var(--ink-faint); margin-right:6px; font-size:12px}
-  .shop-price b{color:var(--ink); font-size:15px; letter-spacing:-.01em}
-  .shop-cta{display:block; margin-top:7px; text-align:center; font-size:12.5px; letter-spacing:.02em; text-decoration:none; color:#fff; background:var(--ink); padding:8px 10px; border-radius:2px; transition:.16s ease}
-  .shop-cta:hover{background:var(--accent)}
-  .shop-note{margin:12px 0 0; font-size:11px; line-height:1.6; color:var(--ink-faint)}
-  @media (max-width:720px){
-    .shop{padding:14px 14px 16px}
-    .shop-grid{grid-template-columns:1fr 1fr; gap:8px}
-    .shop-card{padding:10px 11px 11px}
-    .shop-name{font-size:12.5px}
-    .shop-price b{font-size:14px}
-  }
-  @media (max-width:520px){
-    .shop-grid{grid-template-columns:1fr}
-  }
-  /* SHOP:END */</style>
+</style>
 <!-- SEO:START (자동 생성 · tools/seo_upgrade.py) -->
 <link rel="canonical" href="https://yahanbam1117-glitch.github.io/prompt-archive/20261220_%EC%95%84%EC%B9%A8_20%EB%8C%80%EC%BD%94%EB%94%94_%EC%B2%AD%EB%8B%B4%EA%B3%84%EB%8B%A8%ED%95%91%ED%81%AC%EA%BD%83%EC%9E%90%EC%88%98%EC%B9%B4%EB%94%94%EA%B1%B4.html">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
@@ -420,11 +343,14 @@
     </div>
   </header>
 
-  <main class="layout">
+  <main>
+    <!-- relook-v2:uniform-v1 — PRM-070 마스터 구조 -->
 
-    <!-- ─────────── 좌: 4컷 갤러리 ─────────── -->
-    <section class="visual" aria-label="4컷 갤러리">
-      <figure class="hero">
+    <!-- ═══════════ 1. 히어로 — 사진 + 한눈에 요약 ═══════════ -->
+    <section class="hero-block" aria-label="히어로">
+      <div class="hero-grid">
+        <div class="hero-media">
+<figure class="hero">
         <a class="hero-frame" id="heroLink" href="./images/20261220_아침_청담계단_핑크꽃자수카디건_1.png" target="_blank" rel="noopener"
            data-local="./images/20261220_아침_청담계단_핑크꽃자수카디건_1.png">
           <span class="hero-count" id="heroCount">1 / 4</span>
@@ -437,8 +363,7 @@
           <span>9:16</span>
         </figcaption>
       </figure>
-
-      <div class="cutstrip" id="cutstrip" role="group" aria-label="4컷 선택">
+<div class="cutstrip" id="cutstrip" role="group" aria-label="4컷 선택">
         <button class="cut is-on" type="button" data-i="0" aria-label="컷 1 · 계단에 걸터앉은 전신 기준 컷 보기">
           <img src="./images/thumbs/20261220_아침_청담계단_핑크꽃자수카디건_1_480.jpg" alt="컷 1 썸네일 · 계단에 걸터앉은 전신 기준 컷" loading="lazy">
           <span>01</span>
@@ -456,32 +381,14 @@
           <span>04</span>
         </button>
       </div>
+<p class="visual-note">썸네일을 누르면 그 컷으로 바뀌고, 이미지를 누르면 원본 크기 라이트박스가 열립니다(‹ › · ←/→ 로 컷 이동).</p>
+        </div>
 
-      <div class="light-card">
-        <p class="label" style="margin-bottom:8px">Light Note</p>
-        <p><b>주광</b> 12월 겨울 오전 열 시 반, 청담동 테라스에 낮게 드는 <b>겨울 아침 햇살</b>이 대리석 계단과 크림 어닝 아래를 따뜻하게 비춘다. 맑은 겨울 하늘의 푸른 빛이 그림자 속에 깔리고, 계단 위로 긴 그림자가 대각선으로 드리운다</p>
-        <p><b>반사</b> 크림빛 대리석 계단과 유리 통창이 아침 빛을 부드럽게 되받아, <b>블러시 핑크 파인게이지 니트의 보송한 파일과 버건디 로즈 꽃자수의 입체감</b>, <b>아이보리 A라인 미니스커트의 매트한 표면</b>, <b>초콜릿 브라운 스웨이드 롱부츠의 결</b>이 또렷하게 읽힌다</p>
-        <p><b>노출</b> 밝은 주간 회차라 <code>bright low winter morning sun from the front-left</code>·<code>warm natural daylight</code>·<code>controlled highlights</code>로 잡고, <code>balanced exposure with rich midtone contrast</code>·<code>healthy warm-neutral undertone</code>·<code>no amber or yellow AI cast</code>·<code>no oily shine</code>·<code>no pale chalky cast</code>·<code>no plastic or wax skin smoothing</code>를 함께 적는다. 핑크 가디건 색이 피부에 번지지 않게 <code>the pink reading muted soft blush, not neon</code>·<code>no pink tint on her skin</code>을 네 컷 모두에 붙인다</p>
-      </div>
-
-      <p class="visual-note">썸네일을 누르면 그 컷으로 바뀌고, 이미지를 누르면 원본 크기 라이트박스가 열립니다(‹ › · ←/→ 로 컷 이동).</p>
-    </section>
-
-    <!-- ─────────── 우: 정보 + 프롬프트 + 영상 프롬프트 ─────────── -->
-    <section class="detail">
-      <!-- relook-v2:ad-after-gallery -->
-<div class="ad-slot" data-slot="detail-after-gallery"></div>
-<!-- /relook-v2:ad-after-gallery -->
-      <p class="eyebrow">
-        <span class="chip">PRM-062</span>
-        <span>2026.12.20</span>
-        <span>·</span>
-        <span>20대코디 / 겨울 아침</span>
-      </p>
-      <h1>겨울 아침 청담동 대리석 계단 — 블러시 핑크 꽃자수 크롭 가디건 4컷</h1>
-      <p class="lede">12월 겨울 오전 열 시 반, <b>서울 청담동 모던 브런치 카페의 야외 대리석 계단 테라스</b>에서 아이폰으로 한 장씩 찍은 것 같은 <b>비하인드 4컷</b>입니다. 코디는 <b>ITZY 채령</b>이 <b>2026-11-10 오전 서울 성동구 성수동 '무신사 뷰티 성수' 그랜드 오픈 기념 포토콜</b>에서 입은 착장 — <b>꽃자수 핑크 가디건 · 화이트 미니스커트 · 브라운 스웨이드 롱부츠 · 긴 롱 웨이브</b> — 에서 <b>무드와 코디 구조만</b> 가져와 <b>가상인물로 재해석</b>한 것입니다. 가디건은 <b>블러시 핑크 파인게이지 울 블렌드 라운드넥 크롭 니트</b>로, 톤온톤 핑크 커버드 버튼으로 목선까지 전부 잠그고 가슴에 밀착해 허리로 좁게 조이는 핏, <b>오른쪽 어깨에서 가슴으로 흐르는 토널 버건디 로즈 3D 꽃자수와 페탈 아플리케</b>를 달았습니다. 아래는 <b>하이웨스트 아이보리 화이트 A라인 미니스커트</b>와 <b>시어 블랙 20데니어 타이츠</b>, <b>초콜릿 브라운 매트 스웨이드 니하이 롱부츠</b>(슬림 6.5cm 스택 블록힐), 곁에 둔 <b>더스티 로즈 스무스 레더 미니 숄더백</b>으로 이어 가고, 헤어는 <b>리치 다크 초콜릿 브라운 긴 굵은 웨이브</b>에 <b>앞머리 없는 살짝 옆 가르마</b>입니다. 원본 가디건은 보도에서 플로럴 아플리케/엠브로이더리 카디건 계열로 소개되었으나 매체마다 제품명·품번 표기가 달라 <b>동일 상품으로 단정하지 않았고</b>, 스커트·타이츠·가방도 재해석이므로 모든 표기에 <b>비슷한 코디 · 무드 재현</b>으로 적습니다. 이번 회차는 Gold Seed v1.2의 세트 아키타입 <b>유형 A(착석·휴식 룩북형)</b>로 짰습니다. 축은 <b>"대리석 계단의 네 거리"</b>입니다. ① 계단에 걸터앉아 한쪽 다리를 계단 아래로 길게 뻗은 <b>24mm 로우앵글 전신 기준 컷</b> ② 상체를 살짝 틀고 미니백을 곁에 둔 <b>35mm 타이트</b> ③ 긴 웨이브 한 가닥을 귀 뒤로 넘기는 <b>50mm 근접 바스트</b> ④ 계단에서 일어서 옆 보도로 걸어 나가다 어깨 너머로 돌아보는 <b>24mm 전신 워킹 히어로</b> — 같은 대리석 계단에서 거리와 카메라 높이, 손이 하는 일만 바꾼 네 장면입니다. 세 컷 중 두 컷(2·3번)은 <b>인물이 화면을 꽉 채우는 타이트 프레이밍</b>이고, 네 컷 모두 <b>목선까지 잠근 핑크 꽃자수 크롭 가디건</b>, <b>아이보리 A라인 미니스커트</b>, <b>시어 블랙 타이츠</b>, <b>초콜릿 브라운 스웨이드 니하이 롱부츠</b>, <b>더스티 로즈 미니백</b>, <b>긴 다크 초콜릿 브라운 웨이브</b>를 문장으로 고정해 확장에서 구조가 무너지지 않게 했습니다.</p>
-
-      <ul class="tags">
+        <div class="hero-info">
+          <p class="badge"><span class="chip">PRM-062</span> <span>2026.12.20</span> <span>·</span> <span>20대코디 / 겨울 아침</span></p>
+          <h1>겨울 아침 청담동 대리석 계단 — 블러시 핑크 꽃자수 크롭 가디건 4컷</h1>
+          <p class="concept">12월 겨울 오전 열 시 반, 서울 청담동 모던 브런치 카페의 야외 대리석 계단 테라스에서 아이폰으로 한 장씩 찍은 것 같은 비하인드 4컷입니다.</p>
+<ul class="tags">
         <li>#핑크꽃자수카디건</li>
         <li>#화이트미니스커트</li>
         <li>#브라운롱부츠</li>
@@ -493,110 +400,54 @@
         <li>#채령스타일</li>
         <li>#비슷한코디</li>
       </ul>
-
-      <div class="specs">
-        <dl>
-          <dt>비율</dt><dd>9:16 세로 · 941 × 1672 px · 4컷</dd>
-          <dt>구성</dt><dd>4컷 세트 — 계단에 걸터앉은 전신 기준 컷 · 미니백 곁에 둔 35mm 타이트 · 머리카락을 귀 뒤로 넘기는 50mm 근접 바스트 · 계단을 내려와 돌아보는 전신 워킹 히어로</dd>
-          <dt>촬영</dt><dd>아이폰 후면 24mm·35mm·50mm·24mm 상당 · 1인 핸드헬드 · 12월 겨울 오전 열 시 반 청담동 야외 대리석 계단 테라스 (기준 컷 24mm 최저 계단 높이 · 타이트 35mm 앉은 눈높이 · 근접 바스트 50mm 눈높이 · 히어로 24mm 로우앵글)</dd>
-          <dt>조명</dt><dd>겨울 오전 자연광(전면 왼쪽에서 낮게 드는 햇살) · 맑은 겨울 하늘의 푸른 그림자 · 전용 스트로브 없음 · 과한 직광 플래시 없음</dd>
-          <dt>질감</dt><dd>미세 필름 그레인 · 자연 모공 유지(왁스 광택 없음) · 파인게이지 니트의 보송한 파일과 버건디 로즈 꽃자수/페탈 아플리케, 톤온톤 커버드 버튼, 아이보리 A라인 스커트의 매트한 표면, 시어 타이츠의 반투명, 초콜릿 브라운 스웨이드의 결, 크림 대리석의 옅은 회색 결</dd>
-          <dt>손 처리</dt><dd>컷 1은 대리석 계단에 손바닥 아래로 얹은 오른손 + 세운 무릎 위의 왼손 · 컷 2는 계단에 댄 오른손 + 미니백 윗단에 올린 왼손 · 컷 3은 긴 웨이브 한 가닥을 귀 뒤로 넘기는 오른손 · 컷 4는 어깨 스트랩 부근의 한 손과 자연스럽게 내린 다른 손 · 전 컷 니하이 롱부츠 착용, 맨발 없음 · 컷 1은 굽힌 오른쪽 부츠가 계단 모서리에 걸쳐 접지가 완전히 평평하지 않음</dd>
-          <dt>코디</dt><dd>블러시 핑크 꽃자수 크롭 니트 가디건(목선까지 잠금) · 하이웨스트 아이보리 A라인 미니스커트 · 시어 블랙 20데니어 타이츠 · 초콜릿 브라운 스웨이드 니하이 롱부츠 · 더스티 로즈 미니 숄더백 — 상세는 아래 코디 구성</dd>
-          <dt>영상 활용</dt><dd>각 컷을 Meta AI 첫 프레임으로 → 9:16 · 10초(300프레임) · 1x 실시간 · 무대사 (1번은 계단 거치 POV, 2번은 고정 카메라 손동작·자세 전환, 3번은 원테이크 푸시인 → 정지 컷아웃, 4번은 헤어플립 브리지 워킹 히어로)</dd>
-          <dt>연령대</dt><dd>20대 초반 인상 · 프롬프트 20~21세</dd>
-        </dl>
+          <dl class="specchips">
+            <div><dt>비율</dt><dd>9:16 (941×1672) · 4컷</dd></div>
+            <div><dt>렌즈</dt><dd>24 / 35 / 50 / 24mm</dd></div>
+            <div><dt>조명</dt><dd>겨울 오전 자연광(전면 왼쪽에서 낮게 드는 햇살) · 맑은 겨울 하늘의 푸른 그림자</dd></div>
+          </dl>
+        </div>
       </div>
+    </section>
 
-      <div class="linkbox">
-        <p><b>이 세트는 GUIDE 09(동일 인물 고정·릴스 스타트컷), GUIDE 07(포즈·손 처리), GUIDE 08(화각·앵글·배경), GUIDE 17(10초 무대사 영상 프롬프트 설계)를 그대로 씁니다</b>
-          기준 컷을 <code>--edit</code> 베이스로 확장하는 순서는 GUIDE 09, <b>머리카락을 귀 뒤로 넘기는 손</b>처럼 손가락이 얼굴 가까이 가는 동작은 GUIDE 07, <b>최저 계단 높이 24mm 로우앵글 전신 · 앉은 눈높이 35mm 타이트 · 눈높이 50mm 근접 바스트</b>의 화각과 높이는 GUIDE 08, <b>겨울 아침 자연광 아래에서 카메라 원칙을 편마다 바꾸는 10초 영상 설계</b>는 GUIDE 17에 있습니다.</p>
-        <a class="go-link" href="./guides.html#guide-09">GUIDE 09 · 동일 인물 고정·릴스 스타트컷 →</a>
+    <!-- relook-v2:ad-after-gallery -->
+<div class="ad-slot" data-slot="detail-after-gallery"></div>
+<!-- /relook-v2:ad-after-gallery -->
+
+    <!-- ═══════════ 2. 강의 포인트 ═══════════ -->
+    <section class="block" id="lecture-points" aria-label="강의 포인트">
+      <div class="block-head">
+        <div>
+          <p class="label">Key Points</p>
+          <h2>강의 포인트</h2>
+        </div>
       </div>
+      <div class="card points-card">
+        <ol class="points">
+          <li><b>꽃자수 가디건은 '목선까지 잠근 커버드 버튼 + 오른어깨→가슴 꽃자수'를 문장으로 적는다</b> — '핑크 가디건'만 적으면 앞여밈이 벌어지거나 꽃자수가 사라지고, 크롭 밑단이 내려와 스커트 허리선을 덮는다.</li>
+          <li><b>핑크는 soft blush로 낮추고 아이보리·초콜릿 브라운으로 무게를 잡는다</b> — 핑크가 네온으로 뜨지 않게 <code>the pink reading muted soft blush, not neon</code>·<code>no pink tint on her skin</code>을 함께 적는다.</li>
+          <li><b>타이트 두 컷은 카메라 높이와 손의 역할로 분리한다</b> — 둘 다 앉은 타이트지만 2번은 무릎·부츠 상단까지, 3번은 카디건 밑단에서 끊기는 근접 바스트다.</li>
+        </ol>
+      </div>
+    </section>
 
-      <section class="block">
-        <div class="block-head">
-          <div>
-            <p class="label">4 Cuts</p>
-            <h2>4컷 구성과 영상 역할</h2>
-            <p class="sub">아키타입 유형 A(착석·휴식 룩북형) · 거리·카메라 높이·시선을 네 축으로 분리 · 2·3번은 인물이 화면을 꽉 채우는 타이트 프레이밍 · 꽃자수 가디건은 네 컷 모두 목선까지 잠금</p>
-          </div>
-        </div>
-        <div class="table-wrap">
-          <table class="vtable">
-            <caption>컷별 포즈 · 프레이밍 · 영상 역할</caption>
-            <thead><tr><th>컷</th><th>포즈</th><th>프레이밍</th><th>영상 역할</th></tr></thead>
-            <tbody>
-              <tr><th>1</th><td>대리석 계단에 걸터앉아 <b>왼다리를 계단 아래 오른쪽 전경으로 길게 뻗고</b> 오른 무릎을 세움 · 오른손은 계단에 손바닥 아래로, 왼손은 세운 무릎 위에 가볍게 · 카메라를 향한 옅은 미소 · <b>뻗은 왼발 부츠는 바닥 밀착</b></td><td>정수리 ~ 뻗은 부츠 바닥 · <b>최저 계단 높이 24mm 로우앵글 전신</b></td><td>VIDEO 1 — MAIN · PHONE-ON-STEP POV</td></tr>
-              <tr><th>2</th><td>계단에 걸터앉아 상체를 살짝 틀고 <b>계단에 댄 오른손과 더스티 로즈 미니백 윗단에 올린 왼손</b> · 머리를 살짝 기울여 카메라를 보는 옅은 미소</td><td><b>타이트 1</b> · 35mm 앉은 눈높이 (머리 ~ 무릎·부츠 상단, 머리 위 여백 약 13.5%)</td><td>VIDEO 2 — TIGHT · FIXED CAMERA HAND &amp; POSTURE TRANSITIONS</td></tr>
-              <tr><th>3</th><td><b>긴 웨이브 한 가닥을 귀 뒤로 살짝 넘기는 오른손</b> · 고개를 살짝 기울이고 눈을 맞춤 · 입술 닫힌 잔잔한 미소 · 뒤로 대리석 계단·황동 난간·화분 bokeh</td><td><b>타이트 2</b> · 50mm 눈높이 근접 바스트 (카디건 밑단·스커트 시작까지)</td><td>VIDEO 3 — CLOSE-UP · ONE-TAKE PUSH-IN → STILL CUTOUT</td></tr>
-              <tr><th>4</th><td>계단에서 일어서 옆 보도로 <b>걸어 나가다 왼쪽 어깨 너머로 카메라를 돌아보는</b> 전신 워킹 · 두 초콜릿 브라운 부츠 분리·블록힐·바닥 밀착</td><td>정수리 ~ 부츠 바닥 · <b>24mm 로우앵글 전신</b></td><td>VIDEO 4 — HERO CUT · HAIR-FLIP BRIDGE WALKING HERO</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      <section class="block">
-        <div class="block-head">
-          <div>
-            <p class="label">Coordination</p>
-            <h2>코디 구성 — 목선까지 잠근 블러시 핑크 꽃자수 가디건, 아이보리 A라인 한 줄</h2>
-            <p class="sub">○○○ 스타일 가상인물 재해석 · 비슷한 코디 · 4종 모두 비슷한 실루엣 참고 아이템</p>
-          </div>
-        </div>
-        <div class="table-wrap">
-          <table class="vtable">
-            <caption>부위 · 표현 · 이미지에서 읽히는 조건</caption>
-            <thead><tr><th>부위</th><th>표현</th><th>이미지에서 읽히는 조건</th></tr></thead>
-            <tbody>
-              <tr><th>아우터</th><td>블러시 핑크 파인게이지 울 블렌드 라운드넥 크롭 니트 가디건</td><td>보송한 <b>파인게이지 니트 파일</b> · <b>목선까지 전부 잠근 톤온톤 핑크 커버드 버튼</b> · 가슴에 밀착해 <b>허리로 좁게 조이는 핏</b> · <b>허리선에서 끝나는 크롭 기장</b> · <b>오른쪽 어깨에서 가슴·소매로 흐르는 토널 버건디 로즈 3D 꽃자수·페탈 아플리케</b> · 골지 커프스·밑단 · <b>무지</b>(로고·프린트 없음)</td></tr>
-              <tr><th>하의</th><td>하이웨스트 아이보리 화이트 A라인 미니스커트</td><td>매끈한 <b>매트 원단</b> · 허리에서 잔잔히 퍼지는 <b>A라인 플레어</b> · 허벅지 상단 기장 · <b>무지</b> · 가디건 밑단 아래로 허리선이 표시됨</td></tr>
-              <tr><th>타이츠</th><td>시어 블랙 20데니어 타이츠</td><td><b>반투명 시어</b>가 다리 라인을 잇고 · 불투명 레깅스가 아님 · 따뜻한 조명에서 다크 브라운 시어로 읽히는 정도</td></tr>
-              <tr><th>신발</th><td>초콜릿 브라운 스웨이드 니하이 롱부츠</td><td><b>매트 스웨이드</b> · 슬림 아몬드 토 · <b>슬림 6.5cm 스택 블록힐</b> · 무릎 바로 아래에서 끝나는 <b>피티드 샤프트</b> · 두 짝 분리·블록힐 보임·바닥 밀착(컷 1의 굽힌 오른쪽 부츠는 계단 모서리에 걸쳐 접지가 완전히 평평하지 않음) · 맨발 없음</td></tr>
-              <tr><th>가방</th><td>더스티 로즈 스무스 레더 미니 숄더백</td><td>얇은 스트랩 · 로고 없음 · <b>컷 1·2는 계단 위 곁에 두고</b>, <b>컷 4는 어깨에 멤</b> · 로즈 핑크 포인트</td></tr>
-              <tr><th>헤어</th><td>리치 다크 초콜릿 브라운 긴 굵은 웨이브</td><td>양어깨로 흘러 <b>가슴 아래까지</b> · 살짝 옆 가르마 · <b>앞머리 없음</b> · 관자 잔머리 · 모자·선글라스·마스크·리본 없음 · 작은 귀걸이 스터드만</td></tr>
-              <tr><th>공간·소품</th><td>12월 겨울 오전 열 시 반 서울 청담동 야외 대리석 계단 테라스</td><td>크림빛 <b>대리석 계단</b>(옅은 회색 결) · 낮은 <b>황동·대리석 난간</b> · 클립드 박스우드와 마른 겨울 단풍나무 화분 · 유리 통창과 <b>크림 어닝</b>의 스토어프런트 · 맑은 겨울 하늘 · 긴 아침 그림자 · 읽히는 글자·간판·로고 없음</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="prompt-box" style="margin-top:10px">
-          <pre id="product-note">이미지에는 브랜드 로고·레터링을 넣지 않았습니다.
-ITZY 채령이 2026-11-10 오전 서울 성동구 성수동 '무신사 뷰티 성수' 그랜드 오픈 기념 포토콜에서 입은 꽃자수 핑크 가디건, 화이트 미니스커트, 브라운 스웨이드 롱부츠, 긴 롱 웨이브 헤어에서 무드와 코디 구조만 참조했으므로 이 세트는 'ITZY 채령 스타일 가상인물 재해석 · 비슷한 코디 · 무드 재현'입니다. 실제 인물의 얼굴은 복제하지 않았습니다.
-원본 가디건은 보도에서 플로럴 아플리케/엠브로이더리 카디건 계열로 소개되었으나 매체마다 제품명·품번·시즌 표기가 달라 동일 상품으로 단정하지 않았습니다. 스커트·타이츠·가방도 재해석이며 4종 모두 비슷한 실루엣 참고 아이템입니다.
-가격·판매처·상품 링크는 공개 페이지에 붙이지 않습니다. 이 회차의 참고 아이템 정보는 운영용 기록에만 정리해 두었습니다.
-1번 컷을 순수 프롬프트로 새 생성해 기준 컷으로 확정했고(Gold Seed v1.2 · 세트 아키타입 유형 A 착석·휴식 룩북형 · 독립 인물 Type 1 청순·투명 사슴상 센터형), 2~4번은 그 기준 컷을 --edit 베이스로 확장했습니다. 확장 프롬프트에는 'soft blush-pink fine-gauge wool-blend knit cardigan buttoned all the way up to the neckline with small tone-on-tone pink fabric-covered buttons', 'tonal burgundy-rose dimensional floral embroidery and delicate petal applique cascading from her right shoulder across the chest and along one upper sleeve', 'high-waisted ivory-white wool-blend A-line mini skirt with a clean gentle flare and short hem at the upper thigh', 'sheer black 20-denier tights', 'chocolate-brown matte suede stretch knee-high boots with slim almond-shaped toes, a slim 6.5 cm stacked block heel', 'rich dark chocolate-brown long thick glossy hair in soft loose voluminous large waves over both shoulders down past her chest, a clean slightly off-center part with a bare forehead and no bangs' 문장을 KEEP IDENTICAL 블록 안에 넣었습니다.
-최종 렌더는 2번 3회·3번 1회·4번 3회입니다. 2번은 세 후보 중 가장 타이트한 프레이밍(머리 위 여백 약 13.5%)에 꽃자수·허리·스커트 플레어·미니백이 한 화면에 정리된 2차를 채택했습니다. 3번은 1차에서 바로 합격권이라 1회 만에 채택했습니다. 4번은 카메라를 낮추는 지시를 세 번 바꿔 1차 18.5%·2차 15%에서 3차 14%로 프레이밍을 좁히고 로우앵글에 가장 가까운 3차를 채택했습니다.
-남은 흠은 2번에서 계단에 댄 오른손의 새끼손가락이 각도상 가려진 것과 상체 틀기가 완만해 정면 앉은 구도에 가까운 것, 가디건 커버드 버튼이 6개로 보여 1번(5개)과 1개 차이가 나는 것, 3번에서 머리 위 여백이 약 15%로 큰 것과 귀 뒤로 넘기는 손이 검지·중지·엄지 위주로 보이는 것, 4번에서 카메라가 계획한 발목 높이 로우앵글까지 내려가지 않은 것과 몸이 돌아간 탓에 꽃자수 위치가 가슴 중앙~왼쪽에서 보이는 것입니다. 모두 원본 크기에서는 두드러지지 않는 수준입니다.</pre>
-        </div>
-      </section>
-
-      <section class="block">
-        <div class="block-head">
+    <!-- ═══════════ 3. 이미지 프롬프트 복사 ═══════════ -->
+<section class="block"><div class="block-head">
           <div>
             <p class="label">Image Prompt</p>
             <h2>이미지 프롬프트 — 장면 기본 블록 + 포즈 한 줄</h2>
             <p class="sub">1번 컷을 순수 프롬프트로 새 생성해 기준 컷으로 확정하고, 2~4번은 그 컷을 <code>--edit</code> 베이스로 확장했습니다 · 아래는 그때의 기본 블록 하나 + 컷별 포즈 한 줄 구조 그대로</p>
           </div>
           <button class="btn" type="button" data-copy="prompt-base">기본 블록 복사</button>
-        </div>
-        <div class="prompt-box">
+        </div><div class="prompt-box">
           <pre id="prompt-base">vertical 9:16 portrait, single standalone frame, no collage, no grid, no split screen. Candid handheld iPhone snapshot with a 24mm 1x main lens look, subtle natural film grain, shot at ten thirty on a crisp, bright December morning on the sunlit outdoor marble stair terrace of a modern brunch cafe in Cheongdam-dong, Seoul. FRAMING LOCK: tight full-body low-angle framing in which her seated figure fills about ninety percent of the frame height: the camera is placed very close, only a couple of steps below her at the level of the lowest marble step, so the top of her hair sits only about six percent below the top edge of the frame with just a tiny sliver of pale blue sky above her crown, no big empty headroom above her, and the sole of her extended knee-high boot ends only about three percent above the bottom edge; nothing of her is cut off, the camera looks upward about eighteen to twenty degrees so her head looks tiny and her legs look endlessly long. SUBJECT: an adult Korean woman, 20 to 21 years old, an extraordinary top-tier K-pop visual-center beauty with a pure, clear, dewy, angelic first-love aura — a fresh, luminous, breathtakingly pretty face with perfectly balanced delicate features that anyone in Seoul would instantly call stunning at first glance. FACE: an exceptionally small, narrow, delicately tapered V-line face, slim lean cheeks that narrow cleanly into a small refined pointed chin, a slim neat jawline, zero fullness and zero puffiness, with a very small doll-like delicate head; large, clear, round doe eyes that sit level and symmetrical and are wide open and fully awake, big bright dark-brown irises filling the eyes, each eye with a deep, clean, well-defined natural double eyelid crease and softly rounded outer corners that stay level — bright, innocent, sparkling, dewy, never elongated, never slanted, never upturned, never pulled tight, never half-closed; glass-clear dark-brown pupils with crisp lively catchlights, long fine naturally curled lashes; neat soft straight natural dark-brown eyebrows following the brow bone; a delicately high, slim, straight nose bridge with a refined small tip; softly full, neatly shaped lips in a translucent rose-pink MLBB tint with a moist glossy sheer glow, held in a calm, pure, gently closed-lip smile with a faint blush of shy warmth and quiet confidence — serene, fresh, tender and modern, never severe, never haughty, never old-fashioned. Apparent age 20-21, no freckles, no blemishes, no age spots, no mature facial structure. MAKEUP: clean, transparent, expensive Cheongdam-dong lookbook makeup with a first-love purity: clear dewy young skin with a soft natural luminance and a very light sheer base, no heavy powder; only a very thin soft-brown tightline along the lash roots and a subtle natural lash curl, no thick eyeliner, no dark eyeshadow, no smoky eye, no drawn-on or extended eye corners, nothing overdone; a sheer pale baby-rose blush blended softly high on her cheeks; a light translucent rose-pink glossy lip tint; the whole look light, fresh, expensive and modern, never tacky, never dated, never cakey. SKIN AND FOCUS: natural soft-matte skin finish with fine visible micro-pores and a healthy warm-neutral undertone; balanced exposure with rich midtone contrast, skin shadows and natural blood color kept alive, no washed-out pale chalky cast, no oily shine, no plastic or wax smoothing, no amber or yellow cast. Tack-sharp focus on her eyes and eyelashes, crisp 1x iPhone main camera lens clarity, no motion blur, no soft focus. PROPORTIONS: extreme 8.5-to-9-head high-fashion illustration proportions: her head is astonishingly TINY and delicate, like a small doll-like head, its crown-to-chin height only about one-ninth of her standing height, set on a long slender neck above narrow petal shoulders; her legs from the short skirt hem down to her boot soles are dramatically long and lean — one leg stretched diagonally down the marble steps fills the entire lower half of the frame, longer than her torso and head combined, with slim narrow thighs, knees and calves from top to bottom, never heavy, never muscular, never wide; the extended boot in the lower foreground looks bigger than her whole head; a very narrow cinched waist clearly visible at the high white skirt waistband contrasts against a noticeably full, rounded bust hugged by the fitted pink cardigan, a dramatic glamorous hourglass silhouette with slim arms, never boxy, never stocky, never bulky, never 7-head, never short-legged, never large-headed. HAIR: rich dark chocolate-brown hair, long and thick and glossy, falling in soft, loose, voluminous large waves over both shoulders down past her chest; long face-framing side waves curl softly inward along her cheeks and jawline so her face looks even smaller and narrower; a clean slightly off-center part with a bare forehead and no bangs; a few wispy tendrils at her temples. No hat, no sunglasses, no mask, no hair ribbon. OUTFIT: a fitted soft blush-pink fine-gauge wool-blend knit cardigan with a classic round neckline, buttoned all the way up to the neckline with small tone-on-tone pink fabric-covered buttons so no bare chest shows, hugging a full rounded bust and drawing in tightly to her very narrow waist, the cropped hem ending exactly at her natural waist, with tonal burgundy-rose dimensional floral embroidery and delicate petal applique cascading from her right shoulder across the chest and along one upper sleeve, fine ribbed cuffs and hem, smooth fine knit, no logo, no print, no readable text. A high-waisted ivory-white wool-blend A-line mini skirt with a clean wide waistband sitting fully visible at her natural waist, short hem at the upper thigh, smooth matte fabric, a gentle clean flare, no pattern, no belt, no logo. Sheer black 20-denier tights over her long slim legs, the sheer tights giving a light translucent sheen that shows the clean slim line of her legs. Chocolate-brown matte suede stretch knee-high boots with slim almond-shaped toes, a slim 6.5 cm stacked block heel, and a fitted shaft that hugs the calf and ends just below the knee; exactly two separate boots, both fully inside the frame with clear space around them, both block heels clearly visible, both resting flat and level on the marble steps. A small dusty-rose smooth leather mini shoulder bag with a thin strap sits on the marble step right beside her left hip, no logo, no visible hardware branding. POSE: she sits relaxed on a pale cream marble step about two steps above the lowest step, her body angled three-quarter toward the camera; her left leg is stretched long and straight downward along the steps toward the lower-right foreground, the knee-high boot planted with its block heel and full sole resting flat and level on the flat tread of the lowest step, not dangling over a stair edge; her right leg is bent with the knee raised and the right boot standing flat and level on the step beside her; her torso is upright with a slight natural lean, shoulders relaxed; her head turns to the camera, chin slightly lowered, eyes looking straight into the lens with a calm, pure, faint closed-lip smile; her right hand rests palm-down on the flat marble step beside her right hip with all five fingers relaxed, clearly separated and naturally curved; her left hand rests lightly on her raised right knee with all five fingers visible, softly curled, natural nails, thumb resting beside the index finger; natural hand proportions, all five digits readable on both hands, no clenched fist, no mitten hand, no fused fingers, no hands in pockets, no arms crossed, hands never covering her face. CAMERA AND FRAMING: 24mm wide-angle iPhone lens held very low near the lowest marble step, tilted upward about fifteen to eighteen degrees for a candid true low-angle full-body shot; the pale cream marble steps with subtle grey veining fill the lower foreground and rise diagonally behind her, the horizon low; full figure from the crown of her head down to both boots, the top of her hair almost kissing the top edge with only about six percent headroom, the extended boot ending just above the bottom edge with a small clean gap of about three percent, the extended boot near the lower-right foreground corner reading clearly bigger than her whole head; the low wide perspective stretches her legs dramatically, makes her torso and head look tiny, and runs her long legs up the entire lower two-thirds of the frame; strong diagonal stair lines receding upward into the background, not a centered symmetrical standing pose, not a studio portrait. SETTING: a quiet upscale modern brunch cafe terrace on a refined Cheongdam-dong street at ten thirty on a bright December morning: wide pale cream marble outdoor stairs with subtle grey veining and clean bevelled edges; a slim low marble-and-brass side balustrade along the stairs; two large cream stone planters with clipped evergreen boxwood and a bare winter Japanese maple; behind the top of the steps a modern storefront with tall clear glass windows and a small cream awning; a clear pale blue winter sky; long crisp morning shadows stretching diagonally across the steps. No other people, no banners, no signage, no logos, no readable text anywhere. LIGHT: bright low winter morning sun from the front-left of frame, warm natural daylight, soft clean shadow falloff, controlled highlights, balanced exposure with rich midtone contrast, real skin and fabric texture; palette of soft blush pink, ivory white, chocolate brown, sheer black and pale cream marble, the pink reading muted soft blush, not neon, no pink tint on her skin, no amber or yellow AI cast.</pre>
-        </div>
-
-<!-- relook-v2:ad-after-copy -->
-        <div class="ad-slot" data-slot="detail-after-copy"></div>
-        <!-- /relook-v2:ad-after-copy -->
-
-        <div class="block-head" style="margin-top:18px">
+        </div><!-- relook-v2:ad-after-copy --><div class="ad-slot" data-slot="detail-after-copy"></div><!-- /relook-v2:ad-after-copy --><div class="block-head" style="margin-top:18px">
           <div>
             <p class="label">Pose Prompts</p>
             <h2>포즈별 4줄 복사</h2>
             <p class="sub">기본 블록 아래에 원하는 포즈 4줄을 붙여 컷별로 복사해 쓰세요.</p>
           </div>
           <button class="btn ghost" type="button" data-copy="prompt-poses-all">포즈 전체 복사</button>
-        </div>
-
-        <div class="vblock">
+        </div><div class="vblock">
           <div class="vblock-head">
             <div>
               <p class="t"><em>Pose 1</em>대리석 계단에 걸터앉아 한쪽 다리를 길게 뻗은, 최저 계단 높이 24mm 로우앵글 전신 기준 컷</p>
@@ -606,9 +457,7 @@ ITZY 채령이 2026-11-10 오전 서울 성동구 성수동 '무신사 뷰티 �
           </div>
           <div class="prompt-box"><pre id="prompt-pose-1">[POSE 1 - 대리석 계단에 걸터앉아 한쪽 다리를 길게 뻗은, 최저 계단 높이 24mm 로우앵글 전신 기준 컷]
 Pose: 24mm wide-angle lens held very low at the level of the lowest marble step and tilted upward about fifteen to eighteen degrees, a tight full-body low-angle framing in which her seated figure fills about ninety percent of the frame height - the top of her hair sits only about six percent below the top edge with a tiny sliver of pale blue sky above her crown, and the sole of her extended knee-high boot ends only about three percent above the bottom edge. She sits relaxed on a pale cream marble step about two steps above the lowest step, body angled three-quarter toward the camera; her left leg is stretched long and straight downward along the steps toward the lower-right foreground with the knee-high boot planted flat, block heel and full sole resting level on the flat tread of the lowest step, not dangling over a stair edge; her right leg is bent with the knee raised and the right boot standing flat on the step beside her; torso upright with a slight natural lean, shoulders relaxed. Her head turns to the camera, chin slightly lowered, eyes straight into the lens with a calm, pure, faint closed-lip smile. Her right hand rests palm-down on the flat marble step beside her right hip with all five fingers relaxed and clearly separated; her left hand rests lightly on her raised right knee with all five fingers visible, softly curled, thumb beside the index finger. The small dusty-rose smooth leather mini shoulder bag sits on the marble step right beside her left hip. Pale cream marble steps with subtle grey veining fill the lower foreground and rise diagonally behind her; a slim low marble-and-brass side balustrade runs up the right; cream stone planters with clipped evergreen boxwood and a bare winter Japanese maple, a modern storefront with tall clear glass windows and a small cream awning, a clear pale blue winter sky, long crisp morning shadows across the steps. Bright low winter morning sun from the front-left of frame; palette of soft blush pink, burgundy rose embroidery, ivory white, chocolate brown, sheer black and pale cream marble, the pink reading muted soft blush, not neon, no pink tint on her skin, no amber or yellow AI cast.</pre></div>
-        </div>
-
-        <div class="vblock">
+        </div><div class="vblock">
           <div class="vblock-head">
             <div>
               <p class="t"><em>Pose 2</em>더스티 로즈 미니백 곁에 두고 상체를 살짝 튼, 35mm 앉은 눈높이 타이트</p>
@@ -618,9 +467,7 @@ Pose: 24mm wide-angle lens held very low at the level of the lowest marble step 
           </div>
           <div class="prompt-box"><pre id="prompt-pose-2">[POSE 2 - 더스티 로즈 미니백 곁에 두고 상체를 살짝 튼, 35mm 앉은 눈높이 타이트]
 Pose: 35mm main lens held very close at about her seated eye height, a tight diagonal three-quarter seated portrait in which her figure fills about ninety percent of the frame height - the top of her hair sits only about four percent below the top edge of the frame, and the bottom edge cuts across her knees and the top of one knee-high boot, so the cardigan, the high-waisted ivory skirt, the sheer black tights and the tops of the brown boots at the lower corner are all shown. She is still seated on the pale cream marble steps, body turned three-quarter diagonally across the frame, her shoulders angled toward the low marble-and-brass side balustrade on the viewer's left, her upper body twisting gently back toward the camera in a relaxed S-curve so her bust and narrow waist read in a flattering diagonal. Her head turns to the camera with a slight tilt, chin slightly lowered, eyes straight into the lens with a calm, pure, gently closed-lip smile. Her right arm reaches down and her right hand rests palm-down on the flat marble step beside her right hip at the lower-left, all five fingers relaxed and clearly separated with short neat nails; her left hand rests lightly on the top edge of the small dusty-rose leather mini bag sitting on the marble step right beside her left hip at the right of the frame, fingers draped naturally over the bag's top edge and thin strap, all five digits readable. The burgundy-rose floral embroidery cascading from her right shoulder across her chest is the visual anchor of the upper-left, and the cropped cardigan hem at her narrow waist and the clean ivory A-line skirt flare are clearly visible at mid-frame. Background softly out of focus: more pale marble steps, the slim brass-and-marble handrail, a clipped boxwood planter, the cream awning and tall glass storefront, a corner of pale blue winter sky. Bright low winter morning sun from the front-left of frame, warm natural daylight, soft clean shadow falloff, controlled highlights, balanced exposure with rich midtone contrast, palette of soft blush pink, burgundy rose embroidery, ivory white, chocolate brown, sheer black and pale cream marble, the pink reading muted soft blush, not neon, no pink tint on her skin, no amber or yellow AI cast.</pre></div>
-        </div>
-
-        <div class="vblock">
+        </div><div class="vblock">
           <div class="vblock-head">
             <div>
               <p class="t"><em>Pose 3</em>긴 웨이브 한 가닥을 귀 뒤로 넘기는 손이 들어간, 50mm 눈높이 근접 바스트</p>
@@ -630,9 +477,7 @@ Pose: 35mm main lens held very close at about her seated eye height, a tight dia
           </div>
           <div class="prompt-box"><pre id="prompt-pose-3">[POSE 3 - 긴 웨이브 한 가닥을 귀 뒤로 넘기는 손이 들어간, 50mm 눈높이 근접 바스트]
 Pose: 50mm main lens held at her eye level, an intimate close-up bust portrait in which her face and upper chest fill the frame - the top of her hair sits only about four percent below the top edge, and the bottom edge ends around her cinched natural waist just below the cropped cardigan hem, so the full rose floral embroidery across her right shoulder and chest, the tone-on-tone pink covered buttons and the round neckline are all clearly visible, with a sliver of the high-waisted ivory skirt at the very bottom. Her right hand is lifted to her temple on the viewer's left: the fingertips of her index and middle fingers gently tuck one long wavy lock of hair behind her ear, the other fingers softly curled and clearly separated, the wrist relaxed and the arm coming up from below the frame, short neat nails; her left hand is out of frame below. Her head tilts very slightly toward the raised hand, chin slightly lowered, eyes looking directly into the lens with a soft, pure, calm closed-lip smile; the morning sun catches her irises so both eyes carry crisp bright round catchlights and the individual lashes and natural double eyelid crease read clearly. Soft depth of field: behind her the cream marble steps, the slim brass handrail, the clipped boxwood planter, the glass storefront with its cream awning and a patch of pale blue winter sky melt into a gentle natural blur, while her eyes, lashes and skin pores stay tack sharp. Long face-framing waves curl softly along her cheeks and a few wispy baby hairs at her temple catch the sunlight. Bright low winter morning sun from the front-left of frame, warm natural daylight, soft clean shadow falloff, controlled highlights, balanced exposure with rich midtone contrast, palette of soft blush pink, burgundy rose embroidery, ivory cream marble, chocolate brown hair and pale blue sky, the pink reading muted soft blush, not neon, no pink tint on her skin, no amber or yellow AI cast.</pre></div>
-        </div>
-
-        <div class="vblock">
+        </div><div class="vblock">
           <div class="vblock-head">
             <div>
               <p class="t"><em>Pose 4</em>계단에서 일어서 옆 보도로 걸어 나가다 어깨 너머로 돌아보는, 24mm 로우앵글 전신 워킹 히어로</p>
@@ -642,13 +487,11 @@ Pose: 50mm main lens held at her eye level, an intimate close-up bust portrait i
           </div>
           <div class="prompt-box"><pre id="prompt-pose-4">[POSE 4 - 계단에서 일어서 옆 보도로 걸어 나가다 어깨 너머로 돌아보는, 24mm 로우앵글 전신 워킹 히어로]
 Pose: 24mm wide-angle lens held very low near the pale stone pavement at about knee height and tilted upward about fifteen to eighteen degrees, full figure from the crown of her head down to both boots - the top of her hair sits only about five percent below the top edge with a small sliver of pale blue winter sky above her crown, and the soles of her boots end only about three percent above the bottom edge. She has stood up from the marble steps and is walking away from them along the pale stone sidewalk beside the cafe toward the side walkway, her body angled three-quarter away from the camera in a light, natural mid-stride - the front boot planted flat and level with its full sole and block heel on the pavement, the rear boot a short step behind with its entire sole and block heel also resting flat and level on the ground, no pointed toe, no lifted heel, so the two chocolate-brown suede knee-high boots are clearly separate with a clean gap between them and both block heels are visible. She has turned her head and upper shoulders back over her left shoulder to look straight into the lens, chin level, with a soft, pure, warm closed-lip smile; her long chocolate-brown waves swing slightly with the turn, one side lifting softly behind her shoulder. The same small dusty-rose smooth leather mini shoulder bag now hangs at her hip from its thin strap over her shoulder, her left hand gently touching the thin strap at her collarbone with relaxed fingers, while her right arm swings naturally down and slightly behind her at her side with an open relaxed hand, all five digits readable. Her legs are dramatically long and lean, filling the lower half of the frame, with a tiny doll-like head, a long slender neck and a cinched narrow waist under the cropped blush-pink cardigan, extreme 8.5-to-9-head proportions. Behind and to the left the pale cream marble steps with their brass-and-marble balustrade descend out of frame; around her the modern brunch cafe storefront with tall glass windows and the cream awning, the boxwood planters, the bare winter tree, the wide pale sidewalk with long crisp morning shadows stretching diagonally across the paving. Bright low winter morning sun from the front-left of frame, warm natural daylight, soft clean shadow falloff, controlled highlights, balanced exposure with rich midtone contrast, palette of soft blush pink, burgundy rose embroidery, ivory white, chocolate brown, sheer black and pale cream marble, the pink reading muted soft blush, not neon, no pink tint on her skin, no amber or yellow AI cast.</pre></div>
-        </div>
+        </div><p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 공간·같은 옷은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>가디건이 목선까지 잠겨 있는지</b>, <b>커버드 버튼 개수와 오른어깨→가슴 꽃자수 위치가 유지되는지</b>, <b>크롭 밑단이 내려가 스커트 허리선을 덮지 않는지</b>, <b>두 브라운 롱부츠가 한 짝으로 합쳐지지 않았는지</b> 확대해 확인합니다.</p></section>
 
-        <p class="sub" style="margin-top:10px">포즈 4줄만 복사해 기본 블록 아래에 붙이면 컷이 바뀝니다. 2~4번을 <code>--edit</code>으로 확장할 때는 “같은 얼굴·같은 공간·같은 옷은 그대로 두고 프레이밍과 포즈만 바꾼다”는 문장을 앞에 붙이고, <b>가디건이 목선까지 잠겨 있는지</b>, <b>커버드 버튼 개수와 오른어깨→가슴 꽃자수 위치가 유지되는지</b>, <b>크롭 밑단이 내려가 스커트 허리선을 덮지 않는지</b>, <b>두 브라운 롱부츠가 한 짝으로 합쳐지지 않았는지</b> 확대해 확인합니다.</p>
-      </section>
-
-      <!-- relook-v2:video-modules -->
-      <section class="block relook-video-modules" id="video-modules" data-video-vars='{"outfit": "A fitted soft blush-pink fine-gauge wool-blend knit cardigan with a classic round neckline, buttoned all the way up to the neckline with small tone-on-tone pink fabric-covered buttons so no bare chest shows, hugging a full rounded bust and drawing in tightly to her very narrow waist", "setting": "a quiet upscale modern brunch cafe terrace on a refined Cheongdam-dong street at ten thirty on a bright December morning: wide pale cream marble outdoor stairs with subtle grey veining and clean bevelled edges", "prop": "A small dusty-rose smooth leather mini shoulder bag with a thin strap sits on the marble step right beside her left hip", "mood": "fresh girlfriend-next-door warmth — bright eyes, gentle smile, bright morning freshness"}' data-vars='{"outfit": "A fitted soft blush-pink fine-gauge wool-blend knit cardigan with a classic round neckline, buttoned all the way up to the neckline with small tone-on-tone pink fabric-covered buttons so no bare chest shows, hugging a full rounded bust and drawing in tightly to her very narrow waist", "setting": "a quiet upscale modern brunch cafe terrace on a refined Cheongdam-dong street at ten thirty on a bright December morning: wide pale cream marble outdoor stairs with subtle grey veining and clean bevelled edges", "prop": "A small dusty-rose smooth leather mini shoulder bag with a thin strap sits on the marble step right beside her left hip", "mood": "fresh girlfriend-next-door warmth — bright eyes, gentle smile, bright morning freshness"}'>
+    <!-- ═══════════ 4. 공통 영상 프롬프트 2모듈 ═══════════ -->
+<!-- relook-v2:video-modules -->
+<section class="block relook-video-modules" id="video-modules" data-video-vars='{"outfit": "A fitted soft blush-pink fine-gauge wool-blend knit cardigan with a classic round neckline, buttoned all the way up to the neckline with small tone-on-tone pink fabric-covered buttons so no bare chest shows, hugging a full rounded bust and drawing in tightly to her very narrow waist", "setting": "a quiet upscale modern brunch cafe terrace on a refined Cheongdam-dong street at ten thirty on a bright December morning: wide pale cream marble outdoor stairs with subtle grey veining and clean bevelled edges", "prop": "A small dusty-rose smooth leather mini shoulder bag with a thin strap sits on the marble step right beside her left hip", "mood": "fresh girlfriend-next-door warmth — bright eyes, gentle smile, bright morning freshness"}' data-vars='{"outfit": "A fitted soft blush-pink fine-gauge wool-blend knit cardigan with a classic round neckline, buttoned all the way up to the neckline with small tone-on-tone pink fabric-covered buttons so no bare chest shows, hugging a full rounded bust and drawing in tightly to her very narrow waist", "setting": "a quiet upscale modern brunch cafe terrace on a refined Cheongdam-dong street at ten thirty on a bright December morning: wide pale cream marble outdoor stairs with subtle grey veining and clean bevelled edges", "prop": "A small dusty-rose smooth leather mini shoulder bag with a thin strap sits on the marble step right beside her left hip", "mood": "fresh girlfriend-next-door warmth — bright eyes, gentle smile, bright morning freshness"}'>
         <div class="block-head">
           <div>
             <p class="label">Video Prompt Modules</p>
@@ -658,10 +501,10 @@ Pose: 24mm wide-angle lens held very low near the pale stone pavement at about k
         </div>
         <noscript><p class="rvm-error">영상 프롬프트 모듈은 JavaScript를 켜면 표시됩니다.</p></noscript>
       </section>
-      <!-- /relook-v2:video-modules -->
-
-      <!-- relook-v2:legacy-videos -->
-      <details class="legacy-videos">
+<!-- /relook-v2:video-modules -->
+    <!-- ═══════════ 5. 기존 컷별 영상 프롬프트 (참고용 접이식) ═══════════ -->
+<!-- relook-v2:legacy-videos -->
+<details class="legacy-videos">
         <summary>기존 컷별 영상 프롬프트 보기 (참고용) — Meta AI 10초 영상 프롬프트 4종</summary>
 <section class="block">
         <div class="block-head">
@@ -807,9 +650,98 @@ Do not reduce, flatten, compress, or reshape the original body during movement.<
 
       </section>
       </details>
-      <!-- /relook-v2:legacy-videos -->
+<!-- /relook-v2:legacy-videos -->
 
-      <section class="block">
+    <!-- ═══════════ 6. 상세 메모 · 조명 노트 (참고용 접이식) ═══════════ -->
+    <details class="legacy-notes" id="legacy-notes">
+      <summary>상세 메모·조명 노트 보기 (참고용)</summary>
+      <div class="notes-body">
+<div class="light-card">
+        <p class="label" style="margin-bottom:8px">Light Note</p>
+        <p><b>주광</b> 12월 겨울 오전 열 시 반, 청담동 테라스에 낮게 드는 <b>겨울 아침 햇살</b>이 대리석 계단과 크림 어닝 아래를 따뜻하게 비춘다. 맑은 겨울 하늘의 푸른 빛이 그림자 속에 깔리고, 계단 위로 긴 그림자가 대각선으로 드리운다</p>
+        <p><b>반사</b> 크림빛 대리석 계단과 유리 통창이 아침 빛을 부드럽게 되받아, <b>블러시 핑크 파인게이지 니트의 보송한 파일과 버건디 로즈 꽃자수의 입체감</b>, <b>아이보리 A라인 미니스커트의 매트한 표면</b>, <b>초콜릿 브라운 스웨이드 롱부츠의 결</b>이 또렷하게 읽힌다</p>
+        <p><b>노출</b> 밝은 주간 회차라 <code>bright low winter morning sun from the front-left</code>·<code>warm natural daylight</code>·<code>controlled highlights</code>로 잡고, <code>balanced exposure with rich midtone contrast</code>·<code>healthy warm-neutral undertone</code>·<code>no amber or yellow AI cast</code>·<code>no oily shine</code>·<code>no pale chalky cast</code>·<code>no plastic or wax skin smoothing</code>를 함께 적는다. 핑크 가디건 색이 피부에 번지지 않게 <code>the pink reading muted soft blush, not neon</code>·<code>no pink tint on her skin</code>을 네 컷 모두에 붙인다</p>
+      </div>
+
+<p class="lede">12월 겨울 오전 열 시 반, <b>서울 청담동 모던 브런치 카페의 야외 대리석 계단 테라스</b>에서 아이폰으로 한 장씩 찍은 것 같은 <b>비하인드 4컷</b>입니다. 코디는 <b>ITZY 채령</b>이 <b>2026-11-10 오전 서울 성동구 성수동 '무신사 뷰티 성수' 그랜드 오픈 기념 포토콜</b>에서 입은 착장 — <b>꽃자수 핑크 가디건 · 화이트 미니스커트 · 브라운 스웨이드 롱부츠 · 긴 롱 웨이브</b> — 에서 <b>무드와 코디 구조만</b> 가져와 <b>가상인물로 재해석</b>한 것입니다. 가디건은 <b>블러시 핑크 파인게이지 울 블렌드 라운드넥 크롭 니트</b>로, 톤온톤 핑크 커버드 버튼으로 목선까지 전부 잠그고 가슴에 밀착해 허리로 좁게 조이는 핏, <b>오른쪽 어깨에서 가슴으로 흐르는 토널 버건디 로즈 3D 꽃자수와 페탈 아플리케</b>를 달았습니다. 아래는 <b>하이웨스트 아이보리 화이트 A라인 미니스커트</b>와 <b>시어 블랙 20데니어 타이츠</b>, <b>초콜릿 브라운 매트 스웨이드 니하이 롱부츠</b>(슬림 6.5cm 스택 블록힐), 곁에 둔 <b>더스티 로즈 스무스 레더 미니 숄더백</b>으로 이어 가고, 헤어는 <b>리치 다크 초콜릿 브라운 긴 굵은 웨이브</b>에 <b>앞머리 없는 살짝 옆 가르마</b>입니다. 원본 가디건은 보도에서 플로럴 아플리케/엠브로이더리 카디건 계열로 소개되었으나 매체마다 제품명·품번 표기가 달라 <b>동일 상품으로 단정하지 않았고</b>, 스커트·타이츠·가방도 재해석이므로 모든 표기에 <b>비슷한 코디 · 무드 재현</b>으로 적습니다. 이번 회차는 Gold Seed v1.2의 세트 아키타입 <b>유형 A(착석·휴식 룩북형)</b>로 짰습니다. 축은 <b>"대리석 계단의 네 거리"</b>입니다. ① 계단에 걸터앉아 한쪽 다리를 계단 아래로 길게 뻗은 <b>24mm 로우앵글 전신 기준 컷</b> ② 상체를 살짝 틀고 미니백을 곁에 둔 <b>35mm 타이트</b> ③ 긴 웨이브 한 가닥을 귀 뒤로 넘기는 <b>50mm 근접 바스트</b> ④ 계단에서 일어서 옆 보도로 걸어 나가다 어깨 너머로 돌아보는 <b>24mm 전신 워킹 히어로</b> — 같은 대리석 계단에서 거리와 카메라 높이, 손이 하는 일만 바꾼 네 장면입니다. 세 컷 중 두 컷(2·3번)은 <b>인물이 화면을 꽉 채우는 타이트 프레이밍</b>이고, 네 컷 모두 <b>목선까지 잠근 핑크 꽃자수 크롭 가디건</b>, <b>아이보리 A라인 미니스커트</b>, <b>시어 블랙 타이츠</b>, <b>초콜릿 브라운 스웨이드 니하이 롱부츠</b>, <b>더스티 로즈 미니백</b>, <b>긴 다크 초콜릿 브라운 웨이브</b>를 문장으로 고정해 확장에서 구조가 무너지지 않게 했습니다.</p>
+
+<div class="specs">
+        <dl>
+          <dt>비율</dt><dd>9:16 세로 · 941 × 1672 px · 4컷</dd>
+          <dt>구성</dt><dd>4컷 세트 — 계단에 걸터앉은 전신 기준 컷 · 미니백 곁에 둔 35mm 타이트 · 머리카락을 귀 뒤로 넘기는 50mm 근접 바스트 · 계단을 내려와 돌아보는 전신 워킹 히어로</dd>
+          <dt>촬영</dt><dd>아이폰 후면 24mm·35mm·50mm·24mm 상당 · 1인 핸드헬드 · 12월 겨울 오전 열 시 반 청담동 야외 대리석 계단 테라스 (기준 컷 24mm 최저 계단 높이 · 타이트 35mm 앉은 눈높이 · 근접 바스트 50mm 눈높이 · 히어로 24mm 로우앵글)</dd>
+          <dt>조명</dt><dd>겨울 오전 자연광(전면 왼쪽에서 낮게 드는 햇살) · 맑은 겨울 하늘의 푸른 그림자 · 전용 스트로브 없음 · 과한 직광 플래시 없음</dd>
+          <dt>질감</dt><dd>미세 필름 그레인 · 자연 모공 유지(왁스 광택 없음) · 파인게이지 니트의 보송한 파일과 버건디 로즈 꽃자수/페탈 아플리케, 톤온톤 커버드 버튼, 아이보리 A라인 스커트의 매트한 표면, 시어 타이츠의 반투명, 초콜릿 브라운 스웨이드의 결, 크림 대리석의 옅은 회색 결</dd>
+          <dt>손 처리</dt><dd>컷 1은 대리석 계단에 손바닥 아래로 얹은 오른손 + 세운 무릎 위의 왼손 · 컷 2는 계단에 댄 오른손 + 미니백 윗단에 올린 왼손 · 컷 3은 긴 웨이브 한 가닥을 귀 뒤로 넘기는 오른손 · 컷 4는 어깨 스트랩 부근의 한 손과 자연스럽게 내린 다른 손 · 전 컷 니하이 롱부츠 착용, 맨발 없음 · 컷 1은 굽힌 오른쪽 부츠가 계단 모서리에 걸쳐 접지가 완전히 평평하지 않음</dd>
+          <dt>코디</dt><dd>블러시 핑크 꽃자수 크롭 니트 가디건(목선까지 잠금) · 하이웨스트 아이보리 A라인 미니스커트 · 시어 블랙 20데니어 타이츠 · 초콜릿 브라운 스웨이드 니하이 롱부츠 · 더스티 로즈 미니 숄더백 — 상세는 아래 코디 구성</dd>
+          <dt>영상 활용</dt><dd>각 컷을 Meta AI 첫 프레임으로 → 9:16 · 10초(300프레임) · 1x 실시간 · 무대사 (1번은 계단 거치 POV, 2번은 고정 카메라 손동작·자세 전환, 3번은 원테이크 푸시인 → 정지 컷아웃, 4번은 헤어플립 브리지 워킹 히어로)</dd>
+          <dt>연령대</dt><dd>20대 초반 인상 · 프롬프트 20~21세</dd>
+        </dl>
+      </div>
+
+<div class="linkbox">
+        <p><b>이 세트는 GUIDE 09(동일 인물 고정·릴스 스타트컷), GUIDE 07(포즈·손 처리), GUIDE 08(화각·앵글·배경), GUIDE 17(10초 무대사 영상 프롬프트 설계)를 그대로 씁니다</b>
+          기준 컷을 <code>--edit</code> 베이스로 확장하는 순서는 GUIDE 09, <b>머리카락을 귀 뒤로 넘기는 손</b>처럼 손가락이 얼굴 가까이 가는 동작은 GUIDE 07, <b>최저 계단 높이 24mm 로우앵글 전신 · 앉은 눈높이 35mm 타이트 · 눈높이 50mm 근접 바스트</b>의 화각과 높이는 GUIDE 08, <b>겨울 아침 자연광 아래에서 카메라 원칙을 편마다 바꾸는 10초 영상 설계</b>는 GUIDE 17에 있습니다.</p>
+        <a class="go-link" href="./guides.html#guide-09">GUIDE 09 · 동일 인물 고정·릴스 스타트컷 →</a>
+      </div>
+
+<section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">4 Cuts</p>
+            <h2>4컷 구성과 영상 역할</h2>
+            <p class="sub">아키타입 유형 A(착석·휴식 룩북형) · 거리·카메라 높이·시선을 네 축으로 분리 · 2·3번은 인물이 화면을 꽉 채우는 타이트 프레이밍 · 꽃자수 가디건은 네 컷 모두 목선까지 잠금</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="vtable">
+            <caption>컷별 포즈 · 프레이밍 · 영상 역할</caption>
+            <thead><tr><th>컷</th><th>포즈</th><th>프레이밍</th><th>영상 역할</th></tr></thead>
+            <tbody>
+              <tr><th>1</th><td>대리석 계단에 걸터앉아 <b>왼다리를 계단 아래 오른쪽 전경으로 길게 뻗고</b> 오른 무릎을 세움 · 오른손은 계단에 손바닥 아래로, 왼손은 세운 무릎 위에 가볍게 · 카메라를 향한 옅은 미소 · <b>뻗은 왼발 부츠는 바닥 밀착</b></td><td>정수리 ~ 뻗은 부츠 바닥 · <b>최저 계단 높이 24mm 로우앵글 전신</b></td><td>VIDEO 1 — MAIN · PHONE-ON-STEP POV</td></tr>
+              <tr><th>2</th><td>계단에 걸터앉아 상체를 살짝 틀고 <b>계단에 댄 오른손과 더스티 로즈 미니백 윗단에 올린 왼손</b> · 머리를 살짝 기울여 카메라를 보는 옅은 미소</td><td><b>타이트 1</b> · 35mm 앉은 눈높이 (머리 ~ 무릎·부츠 상단, 머리 위 여백 약 13.5%)</td><td>VIDEO 2 — TIGHT · FIXED CAMERA HAND &amp; POSTURE TRANSITIONS</td></tr>
+              <tr><th>3</th><td><b>긴 웨이브 한 가닥을 귀 뒤로 살짝 넘기는 오른손</b> · 고개를 살짝 기울이고 눈을 맞춤 · 입술 닫힌 잔잔한 미소 · 뒤로 대리석 계단·황동 난간·화분 bokeh</td><td><b>타이트 2</b> · 50mm 눈높이 근접 바스트 (카디건 밑단·스커트 시작까지)</td><td>VIDEO 3 — CLOSE-UP · ONE-TAKE PUSH-IN → STILL CUTOUT</td></tr>
+              <tr><th>4</th><td>계단에서 일어서 옆 보도로 <b>걸어 나가다 왼쪽 어깨 너머로 카메라를 돌아보는</b> 전신 워킹 · 두 초콜릿 브라운 부츠 분리·블록힐·바닥 밀착</td><td>정수리 ~ 부츠 바닥 · <b>24mm 로우앵글 전신</b></td><td>VIDEO 4 — HERO CUT · HAIR-FLIP BRIDGE WALKING HERO</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+<section class="block">
+        <div class="block-head">
+          <div>
+            <p class="label">Coordination</p>
+            <h2>코디 구성 — 목선까지 잠근 블러시 핑크 꽃자수 가디건, 아이보리 A라인 한 줄</h2>
+            <p class="sub">○○○ 스타일 가상인물 재해석 · 비슷한 코디 · 4종 모두 비슷한 실루엣 참고 아이템</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="vtable">
+            <caption>부위 · 표현 · 이미지에서 읽히는 조건</caption>
+            <thead><tr><th>부위</th><th>표현</th><th>이미지에서 읽히는 조건</th></tr></thead>
+            <tbody>
+              <tr><th>아우터</th><td>블러시 핑크 파인게이지 울 블렌드 라운드넥 크롭 니트 가디건</td><td>보송한 <b>파인게이지 니트 파일</b> · <b>목선까지 전부 잠근 톤온톤 핑크 커버드 버튼</b> · 가슴에 밀착해 <b>허리로 좁게 조이는 핏</b> · <b>허리선에서 끝나는 크롭 기장</b> · <b>오른쪽 어깨에서 가슴·소매로 흐르는 토널 버건디 로즈 3D 꽃자수·페탈 아플리케</b> · 골지 커프스·밑단 · <b>무지</b>(로고·프린트 없음)</td></tr>
+              <tr><th>하의</th><td>하이웨스트 아이보리 화이트 A라인 미니스커트</td><td>매끈한 <b>매트 원단</b> · 허리에서 잔잔히 퍼지는 <b>A라인 플레어</b> · 허벅지 상단 기장 · <b>무지</b> · 가디건 밑단 아래로 허리선이 표시됨</td></tr>
+              <tr><th>타이츠</th><td>시어 블랙 20데니어 타이츠</td><td><b>반투명 시어</b>가 다리 라인을 잇고 · 불투명 레깅스가 아님 · 따뜻한 조명에서 다크 브라운 시어로 읽히는 정도</td></tr>
+              <tr><th>신발</th><td>초콜릿 브라운 스웨이드 니하이 롱부츠</td><td><b>매트 스웨이드</b> · 슬림 아몬드 토 · <b>슬림 6.5cm 스택 블록힐</b> · 무릎 바로 아래에서 끝나는 <b>피티드 샤프트</b> · 두 짝 분리·블록힐 보임·바닥 밀착(컷 1의 굽힌 오른쪽 부츠는 계단 모서리에 걸쳐 접지가 완전히 평평하지 않음) · 맨발 없음</td></tr>
+              <tr><th>가방</th><td>더스티 로즈 스무스 레더 미니 숄더백</td><td>얇은 스트랩 · 로고 없음 · <b>컷 1·2는 계단 위 곁에 두고</b>, <b>컷 4는 어깨에 멤</b> · 로즈 핑크 포인트</td></tr>
+              <tr><th>헤어</th><td>리치 다크 초콜릿 브라운 긴 굵은 웨이브</td><td>양어깨로 흘러 <b>가슴 아래까지</b> · 살짝 옆 가르마 · <b>앞머리 없음</b> · 관자 잔머리 · 모자·선글라스·마스크·리본 없음 · 작은 귀걸이 스터드만</td></tr>
+              <tr><th>공간·소품</th><td>12월 겨울 오전 열 시 반 서울 청담동 야외 대리석 계단 테라스</td><td>크림빛 <b>대리석 계단</b>(옅은 회색 결) · 낮은 <b>황동·대리석 난간</b> · 클립드 박스우드와 마른 겨울 단풍나무 화분 · 유리 통창과 <b>크림 어닝</b>의 스토어프런트 · 맑은 겨울 하늘 · 긴 아침 그림자 · 읽히는 글자·간판·로고 없음</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="prompt-box" style="margin-top:10px">
+          <pre id="product-note">이미지에는 브랜드 로고·레터링을 넣지 않았습니다.
+ITZY 채령이 2026-11-10 오전 서울 성동구 성수동 '무신사 뷰티 성수' 그랜드 오픈 기념 포토콜에서 입은 꽃자수 핑크 가디건, 화이트 미니스커트, 브라운 스웨이드 롱부츠, 긴 롱 웨이브 헤어에서 무드와 코디 구조만 참조했으므로 이 세트는 'ITZY 채령 스타일 가상인물 재해석 · 비슷한 코디 · 무드 재현'입니다. 실제 인물의 얼굴은 복제하지 않았습니다.
+원본 가디건은 보도에서 플로럴 아플리케/엠브로이더리 카디건 계열로 소개되었으나 매체마다 제품명·품번·시즌 표기가 달라 동일 상품으로 단정하지 않았습니다. 스커트·타이츠·가방도 재해석이며 4종 모두 비슷한 실루엣 참고 아이템입니다.
+가격·판매처·상품 링크는 공개 페이지에 붙이지 않습니다. 이 회차의 참고 아이템 정보는 운영용 기록에만 정리해 두었습니다.
+1번 컷을 순수 프롬프트로 새 생성해 기준 컷으로 확정했고(Gold Seed v1.2 · 세트 아키타입 유형 A 착석·휴식 룩북형 · 독립 인물 Type 1 청순·투명 사슴상 센터형), 2~4번은 그 기준 컷을 --edit 베이스로 확장했습니다. 확장 프롬프트에는 'soft blush-pink fine-gauge wool-blend knit cardigan buttoned all the way up to the neckline with small tone-on-tone pink fabric-covered buttons', 'tonal burgundy-rose dimensional floral embroidery and delicate petal applique cascading from her right shoulder across the chest and along one upper sleeve', 'high-waisted ivory-white wool-blend A-line mini skirt with a clean gentle flare and short hem at the upper thigh', 'sheer black 20-denier tights', 'chocolate-brown matte suede stretch knee-high boots with slim almond-shaped toes, a slim 6.5 cm stacked block heel', 'rich dark chocolate-brown long thick glossy hair in soft loose voluminous large waves over both shoulders down past her chest, a clean slightly off-center part with a bare forehead and no bangs' 문장을 KEEP IDENTICAL 블록 안에 넣었습니다.
+최종 렌더는 2번 3회·3번 1회·4번 3회입니다. 2번은 세 후보 중 가장 타이트한 프레이밍(머리 위 여백 약 13.5%)에 꽃자수·허리·스커트 플레어·미니백이 한 화면에 정리된 2차를 채택했습니다. 3번은 1차에서 바로 합격권이라 1회 만에 채택했습니다. 4번은 카메라를 낮추는 지시를 세 번 바꿔 1차 18.5%·2차 15%에서 3차 14%로 프레이밍을 좁히고 로우앵글에 가장 가까운 3차를 채택했습니다.
+남은 흠은 2번에서 계단에 댄 오른손의 새끼손가락이 각도상 가려진 것과 상체 틀기가 완만해 정면 앉은 구도에 가까운 것, 가디건 커버드 버튼이 6개로 보여 1번(5개)과 1개 차이가 나는 것, 3번에서 머리 위 여백이 약 15%로 큰 것과 귀 뒤로 넘기는 손이 검지·중지·엄지 위주로 보이는 것, 4번에서 카메라가 계획한 발목 높이 로우앵글까지 내려가지 않은 것과 몸이 돌아간 탓에 꽃자수 위치가 가슴 중앙~왼쪽에서 보이는 것입니다. 모두 원본 크기에서는 두드러지지 않는 수준입니다.</pre>
+        </div>
+      </section>
+
+<section class="block">
         <div class="block-head">
           <div>
             <p class="label">Operation Memo</p>
@@ -856,7 +788,7 @@ CUT1 대리석 계단에 걸터앉은 전신 기준 컷 (3초) → CUT3 머리�
         </div>
       </section>
 
-      <section class="block">
+<section class="block">
         <div class="block-head">
           <div>
             <p class="label">Key Points</p>
@@ -873,7 +805,7 @@ CUT1 대리석 계단에 걸터앉은 전신 기준 컷 (3초) → CUT3 머리�
         </div>
       </section>
 
-      <section class="block">
+<section class="block">
         <div class="block-head">
           <div>
             <p class="label">Variables</p>
@@ -897,7 +829,7 @@ CUT1 대리석 계단에 걸터앉은 전신 기준 컷 (3초) → CUT3 머리�
         </div>
       </section>
 
-      <section class="block">
+<section class="block">
         <div class="block-head">
           <div>
             <p class="label">Lecture</p>
@@ -916,10 +848,11 @@ CUT1 대리석 계단에 걸터앉은 전신 기준 컷 (3초) → CUT3 머리�
           <li><b>걷는 히어로는 두 짝의 니하이 롱부츠를 따로 적는다</b> — 긴 부츠는 두 다리가 한 짝으로 합쳐지거나 발끝으로 서기 쉽다. <code>both chocolate-brown suede knee-high boots separate with their own shafts, both block heels visible, both soles planted flat and level on the ground whenever a foot lands, never merged, never on tiptoe</code>가 있어야 스트라이드가 살아남는다.</li>
         </ol>
       </section>
-    </section>
+      </div>
+    </details>
   </main>
 
-    <!-- relook-v2:ad-bottom -->
+<!-- relook-v2:ad-bottom -->
   <div class="ad-slot" data-slot="detail-bottom"></div>
   <!-- /relook-v2:ad-bottom -->
 
