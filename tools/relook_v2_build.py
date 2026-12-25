@@ -136,8 +136,12 @@ def parse_cards(index_html):
 
 def detail_page_summary(fname):
     s = open(fname, encoding='utf-8').read()
-    m = re.search(r'<p class="lede">(.*?)</p>', s, re.S)
-    lede = strip_tags(m.group(1)) if m else ''
+    lede = ''
+    for cls in ('lede', 'concept'):
+        m = re.search(r'<p class="%s">(.*?)</p>' % cls, s, re.S)
+        if m:
+            lede = clean(htmllib.unescape(re.sub(r'<[^>]+>', '', m.group(1))))
+            break
     if not lede:
         og = re.search(r'<meta property="og:description" content="([^"]*)"', s)
         lede = strip_tags(og.group(1)) if og else ''
