@@ -365,10 +365,10 @@
   .reset-btn{appearance:none; background:none; border:0; padding:4px 2px; font:inherit; font-size:11.5px; color:var(--ink-soft); text-decoration:underline; text-underline-offset:3px; cursor:pointer}
   .reset-btn:hover{color:var(--accent)}
 
-  /* ── 카드 그리드 (세로 비율이 섞여 있어 masonry 컬럼) ── */
-  .grid{columns:4; column-gap:clamp(18px,2.4vw,30px)}
+  /* ── 카드 그리드 (프롬프트 목록과 같은 행 우선 그리드 — 최신 컷이 위·왼쪽부터) ── */
+  .grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:clamp(18px,2.4vw,30px)}
   .card{
-    display:block; break-inside:avoid; margin:0 0 clamp(18px,2.4vw,30px);
+    display:flex; flex-direction:column; margin:0;
     background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
     overflow:hidden; text-decoration:none; color:inherit;
     transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
@@ -390,16 +390,32 @@
     background:var(--accent); padding:4px 8px; border-radius:2px;
     box-shadow:0 2px 10px rgba(25,26,28,.22);
   }
-  .card-body{padding:13px 14px 14px}
+  .date-badge{
+    position:absolute; right:10px; top:10px; z-index:2;
+    font-size:10px; letter-spacing:.04em; line-height:1.6; color:var(--ink-soft);
+    background:rgba(255,254,251,.92); backdrop-filter:blur(4px);
+    padding:2px 7px; border-radius:2px; border:1px solid rgba(206,199,187,.9);
+  }
+  .card-body{padding:13px 14px 14px; display:flex; flex-direction:column; flex:1}
   .card-kicker{margin:0 0 4px; font-size:11px; letter-spacing:.12em; color:var(--accent); font-weight:700}
   .card h2{margin:0; font-size:15.5px; line-height:1.42; letter-spacing:-.02em; font-weight:700}
   .tags{display:flex; flex-wrap:wrap; gap:5px; margin:8px 0 0; padding:0; list-style:none}
   .tags li{font-size:11px; color:var(--ink-soft); background:var(--accent-soft); padding:2px 7px; border-radius:2px; line-height:1.55}
-  .card-summary{margin:8px 0 0; font-size:12.3px; line-height:1.6; color:var(--ink-soft)}
-  .go{margin-top:11px; padding-top:9px; font-size:12px; letter-spacing:.04em; color:var(--ink); border-top:1px solid var(--line); display:flex; justify-content:space-between; align-items:center}
+  .card-summary{margin:8px 0 11px; font-size:12.3px; line-height:1.6; color:var(--ink-soft)}
+  .go{margin-top:auto; padding-top:9px; font-size:12px; letter-spacing:.04em; color:var(--ink); border-top:1px solid var(--line); display:flex; justify-content:space-between; align-items:center}
   .go i{font-style:normal; color:var(--accent)}
 
   .list-status{margin:4px 0 14px; font-size:12px; color:var(--ink-faint); letter-spacing:.02em}
+  .loadmore-wrap{display:flex; justify-content:center; margin:26px 0 0}
+  .loadmore-wrap[hidden]{display:none}
+  .loadmore-btn{
+    appearance:none; border:1px solid var(--ink); background:var(--card); color:var(--ink);
+    font:inherit; font-size:13px; font-weight:600; letter-spacing:.02em;
+    padding:11px 22px; border-radius:999px; cursor:pointer;
+    transition:background .18s, color .18s, border-color .18s;
+  }
+  .loadmore-btn:hover{background:var(--ink); color:#fff}
+  .loadmore-btn[disabled]{opacity:.5; cursor:default}
   .empty{display:none; padding:54px 0; text-align:center; color:var(--ink-faint); font-size:14px}
   .empty.is-on{display:block}
   .empty a{color:var(--accent)}
@@ -587,9 +603,6 @@
   .lb-tools{display:flex; align-items:center; gap:12px}
 
   /* ── 반응형 ─────────────────────────────────────── */
-  @media (max-width:1000px){
-    .grid{columns:3}
-  }
   @media (max-width:860px){
     .hero-grid{grid-template-columns:1fr; gap:14px}
     .hero-media{max-width:min(78vw,300px); margin:0 auto; width:100%}
@@ -607,14 +620,14 @@
     .stat b{font-size:20px}
     .controls{padding:10px 0 8px}
     .filterbar{padding:8px 0 12px; margin-bottom:16px; gap:8px 12px}
-    .grid{columns:2; column-gap:14px}
-    .card{margin-bottom:16px}
+    .grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:14px}
     .card-body{padding:11px 12px 12px}
     .card h2{font-size:13.8px; line-height:1.4}
     .card-kicker{font-size:10px; letter-spacing:.08em}
     .card .tags, .card-summary{display:none}
-    .go{font-size:11px; margin-top:8px; padding-top:8px}
+    .go{font-size:11px; margin-top:auto; padding-top:8px}
     .prm{font-size:10px; letter-spacing:.06em; padding:2px 6px; left:8px; top:8px}
+    .date-badge{font-size:9px; padding:2px 5px; right:8px; top:8px}
     .best-badge{font-size:10px; padding:3px 6px; right:8px; bottom:8px}
     .chip{padding:5px 10px; font-size:11px}
     .chip.chip-sm{padding:4px 9px; font-size:10.5px}
@@ -707,6 +720,9 @@
 
     <main class="grid" id="grid" aria-live="polite"></main>
     <p class="list-status" id="listStatus" aria-live="polite"></p>
+    <div class="loadmore-wrap" id="loadmoreWrap" hidden>
+      <button class="loadmore-btn" id="loadmore" type="button">더 보기</button>
+    </div>
     <p class="empty" id="empty">조건에 맞는 컷이 없습니다. 다른 키워드나 필터로 찾아보세요.</p>
 
     <noscript><p class="empty is-on">이 페이지는 JavaScript가 필요합니다.</p></noscript>
@@ -755,6 +771,7 @@
   var CATS = ['오피스룩', '일상·카페', '스트릿', '무대·아이돌', '에디토리얼', '스포츠', '이브닝', '한복·전통'];
   var FRAMINGS = ['전신', '상반신', '클로즈업'];
   var MODES = ['조합형', '멤버별'];
+  var PAGE_SIZE = 12;
 
   var ITEMS = [];
   var byId = {};
@@ -773,7 +790,18 @@
     });
   });
 
-  var state = { cat: 'all', framing: 'all', mode: 'all', bestOnly: false, q: '' };
+  /* 최신순 고정 정렬 — 자동 수거로 새 배치가 어느 위치에 추가되든 항상 최신 컷이 맨 위로 */
+  function newestFirst(a, b) {
+    var da = String(a.created_date || ''), db = String(b.created_date || '');
+    if (da !== db) return da < db ? 1 : -1;
+    var ba = String(a._batch || ''), bb = String(b._batch || '');
+    if (ba !== bb) return ba < bb ? 1 : -1;
+    var ia = String(a.id || ''), ib = String(b.id || '');
+    return ia < ib ? 1 : ia > ib ? -1 : 0;
+  }
+  ITEMS.sort(newestFirst);
+
+  var state = { cat: 'all', framing: 'all', mode: 'all', bestOnly: false, q: '', shown: PAGE_SIZE };
   var listScroll = 0;
   var lastHash = '';
   var baseTitle = document.title;
@@ -781,7 +809,8 @@
 
   function $(id) { return document.getElementById(id); }
   var listView = $('listView'), detailView = $('detailView'), grid = $('grid'),
-      emptyEl = $('empty'), statusEl = $('listStatus'), qEl = $('q'), bestEl = $('bestOnly');
+      emptyEl = $('empty'), statusEl = $('listStatus'), qEl = $('q'), bestEl = $('bestOnly'),
+      loadWrap = $('loadmoreWrap'), loadBtn = $('loadmore');
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -822,6 +851,7 @@
       if (!btn) return;
       Array.prototype.forEach.call(box.querySelectorAll('.chip'), function (b) { b.classList.toggle('is-on', b === btn); });
       state[key] = btn.getAttribute(attr);
+      state.shown = PAGE_SIZE;
       renderList();
     });
   }
@@ -847,6 +877,7 @@
       '<div class="thumb" style="aspect-ratio:' + c.orig.w + '/' + c.orig.h + '">' +
         '<img src="' + pubOf(it) + '" width="' + c.w720.w + '" height="' + c.w720.h + '" loading="lazy" decoding="async" alt="' + esc(altOf(it)) + '">' +
         '<span class="prm" title="' + it.id + '">' + shortId(it.id) + '</span>' +
+        '<span class="date-badge">' + esc(String(it.created_date || '').replace(/-/g, '.')) + '</span>' +
         (it.is_best ? '<span class="best-badge">★ 베스트컷</span>' : '') +
       '</div>' +
       '<div class="card-body">' +
@@ -861,11 +892,14 @@
   function renderList() {
     var list = ITEMS.filter(matches);
     var total = ITEMS.filter(visible).length;
-    grid.innerHTML = list.map(cardHTML).join('');
+    var shown = list.slice(0, state.shown);
+    grid.innerHTML = shown.map(cardHTML).join('');
     statusEl.textContent = list.length === total
-      ? '전체 ' + total + '컷 표시 중'
-      : total + '컷 중 ' + list.length + '컷 표시 중';
+      ? '전체 ' + total + '컷 · 최신순'
+      : '조건에 맞는 컷 ' + list.length + '컷 · 최신순';
     emptyEl.classList.toggle('is-on', list.length === 0);
+    loadWrap.hidden = list.length === 0 || state.shown >= list.length;
+    loadBtn.textContent = '더 보기 (' + Math.min(state.shown, list.length) + ' / ' + list.length + ')';
   }
 
   /* ── 상세 ──────────────────────────────────────────── */
@@ -1110,7 +1144,13 @@
 
   bestEl.addEventListener('change', function () {
     state.bestOnly = bestEl.checked;
+    state.shown = PAGE_SIZE;
     $('bestToggle').classList.toggle('is-on', bestEl.checked);
+    renderList();
+  });
+
+  loadBtn.addEventListener('click', function () {
+    state.shown += PAGE_SIZE;
     renderList();
   });
 
@@ -1119,12 +1159,13 @@
     clearTimeout(qTimer);
     qTimer = setTimeout(function () {
       state.q = qEl.value.trim().toLowerCase();
+      state.shown = PAGE_SIZE;
       renderList();
     }, 120);
   });
 
   $('resetBtn').addEventListener('click', function () {
-    state = { cat: 'all', framing: 'all', mode: 'all', bestOnly: false, q: '' };
+    state = { cat: 'all', framing: 'all', mode: 'all', bestOnly: false, q: '', shown: PAGE_SIZE };
     qEl.value = '';
     bestEl.checked = false;
     $('bestToggle').classList.remove('is-on');
