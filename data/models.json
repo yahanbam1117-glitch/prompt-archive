@@ -1,0 +1,504 @@
+{
+ "schema_version": "1.0",
+ "updated_at": "2026-12-26T22:33:32+09:00",
+ "categories": [
+  "오피스룩",
+  "일상·카페",
+  "스트릿",
+  "무대·아이돌",
+  "에디토리얼",
+  "스포츠",
+  "이브닝",
+  "한복·전통"
+ ],
+ "framings": [
+  "전신",
+  "상반신",
+  "클로즈업"
+ ],
+ "modes": [
+  "조합형",
+  "멤버별"
+ ],
+ "original_drive": {
+  "account": "yahanbam1117@gmail.com",
+  "folder_id": "1sTjKEfGSsjafX39y57bIFcRt59Ty7340",
+  "folder_name": "원본_개별파일",
+  "folder_url": "https://drive.google.com/drive/folders/1sTjKEfGSsjafX39y57bIFcRt59Ty7340",
+  "sharing": "owner-only (비공개)"
+ },
+ "batches": [
+  {
+   "batch_id": "CP-20261226-B001",
+   "created_at": "2026-12-26T21:26:00+09:00",
+   "source": "seolsia",
+   "items": [
+    {
+     "id": "CP-20261226-B001-01",
+     "file": "images/CP-20261226-B001-01.webp",
+     "sha256": "d2225f44c716c4f4d532af771f022fc131c6151f9fc6d2af8227ba3284704e48",
+     "title": "코워킹 라운지 오피스룩",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "오피스룩",
+     "outfit_code": "OF",
+     "impression": "청순 내추럴",
+     "hair": "허니블론드 하프업",
+     "background": "밝은 코워킹 라운지",
+     "action": "노트북과 커피를 들고 걷는 포즈",
+     "framing": "전신",
+     "lighting": "창가 자연광",
+     "aspect_ratio": "9:16",
+     "created_date": "2026-12-26",
+     "prompt_en": "Photorealistic editorial photograph of an adult Korean model in her twenties, a completely new individual with a distinct facial structure: long oval face, clear skin, minimal makeup look, natural brows, quiet confident expression. Honey blonde hair in a half-up style. Fully clothed office outfit: fitted ivory shirt tucked into high-waist charcoal tailored trousers, loafers, thin gold hoop earrings. Full body shot, head to shoes visible, standing in a bright coworking lounge holding a closed laptop and a coffee cup, mid-step as if walking to a meeting. Large windows, soft window daylight, blurred desks and plants in the background. Natural skin texture with visible pores, sharp facial detail, professional lighting with a soft key light and subtle rim light, shot on a full-frame camera with an 85mm lens, anatomically correct hands, no illustration, no CGI, no plastic skin, no text, no watermark, no logo.",
+     "summary_ko": "허니블론드 하프업 헤어에 아이보리 셔츠와 차콜 슬랙스를 입고 코워킹 라운지를 걷는 오피스룩 전신 컷.",
+     "breakdown_ko": {
+      "face": "긴 타원형 얼굴, 맑은 피부, 내추럴 메이크업",
+      "hair": "허니블론드 하프업",
+      "outfit": "아이보리 셔츠, 차콜 하이웨이스트 슬랙스, 로퍼",
+      "background": "통창과 식물이 있는 코워킹 라운지",
+      "pose": "노트북과 커피를 들고 걷는 전신 포즈"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": false,
+     "batch_id": "CP-20261226-B001",
+     "pub_file": "images/models/CP-20261226-B001-01-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 386944,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 72052,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1goAs6fhVfMa8I0_qwsWMDGaKImhLDxfk",
+     "original_view_url": "https://drive.google.com/file/d/1goAs6fhVfMa8I0_qwsWMDGaKImhLDxfk/view",
+     "original_drive_file_id": "1goAs6fhVfMa8I0_qwsWMDGaKImhLDxfk"
+    },
+    {
+     "id": "CP-20261226-B001-02",
+     "file": "images/CP-20261226-B001-02.webp",
+     "sha256": "ed12ebfc8009a09c28622b7b57ee246e54d604f920690883740bcc8a423e39fc",
+     "title": "아이시 스트릭 스튜디오",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "에디토리얼",
+     "outfit_code": "ED",
+     "impression": "클래식 아이돌",
+     "hair": "직흑 롱헤어, 아이시블루 한 줄기",
+     "background": "베이지 스튜디오 배경",
+     "action": "웃으며 머리카락을 만지는 포즈",
+     "framing": "상반신",
+     "lighting": "스튜디오 소프트박스",
+     "aspect_ratio": "4:5",
+     "created_date": "2026-12-26",
+     "prompt_en": "Photorealistic editorial photograph of an adult Korean idol model in her twenties, a completely new individual with a distinct facial structure: slim oval face, large clear eyes, straight brows, small refined nose, gentle closed-mouth smile turning into a candid laugh. Long straight ink-black hair with center part and exactly one icy blue streak on one side. Fully clothed editorial outfit: tailored slate-blue blazer set with wide-leg trousers, sculptural silver earrings. Upper body shot in a photo studio with a warm beige seamless backdrop, turning slightly toward camera while laughing naturally, one hand lightly touching her hair. Bright studio softbox lighting. Natural skin texture with visible pores, sharp facial detail, soft key light and subtle rim light, shot on a full-frame camera with an 85mm lens, anatomically correct hands, no illustration, no CGI, no plastic skin, no text, no watermark, no logo.",
+     "summary_ko": "아이시블루 한 줄기가 포인트인 직흑 롱헤어와 슬레이트블루 블레이저 셋업의 스튜디오 상반신 컷.",
+     "breakdown_ko": {
+      "face": "슬림한 타원형 얼굴, 크고 맑은 눈",
+      "hair": "센터파트 직흑 롱헤어, 아이시블루 스트릭 한 줄기",
+      "outfit": "슬레이트블루 블레이저 셋업, 실버 이어링",
+      "background": "따뜻한 베이지 스튜디오",
+      "pose": "웃으며 머리를 만지는 상반신 포즈"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": false,
+     "batch_id": "CP-20261226-B001",
+     "pub_file": "images/models/CP-20261226-B001-02-720.webp",
+     "orig_w": 1408,
+     "orig_h": 1760,
+     "orig_bytes": 439504,
+     "pub_w": 720,
+     "pub_h": 900,
+     "pub_bytes": 40066,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1MmRCfvQ5IS3_KMi1BomtIC36TxQzrLZJ",
+     "original_view_url": "https://drive.google.com/file/d/1MmRCfvQ5IS3_KMi1BomtIC36TxQzrLZJ/view",
+     "original_drive_file_id": "1MmRCfvQ5IS3_KMi1BomtIC36TxQzrLZJ"
+    },
+    {
+     "id": "CP-20261226-B001-03",
+     "file": "images/CP-20261226-B001-03.webp",
+     "sha256": "402d8fc6fb55818e39997d96054baea2b487d3e8e1e7430ebfed6aa16328428f",
+     "title": "백스테이지 무대복 컷",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "무대·아이돌",
+     "outfit_code": "ST",
+     "impression": "소프트글램",
+     "hair": "버건디 숏보브, 일자 앞머리",
+     "background": "음악방송 백스테이지 복도",
+     "action": "로드케이스에 앉아 마이크를 든 포즈",
+     "framing": "상반신",
+     "lighting": "따뜻한 실내 조명",
+     "aspect_ratio": "4:5",
+     "created_date": "2026-12-26",
+     "prompt_en": "Photorealistic editorial photograph of an adult Korean idol model in her twenties, a completely new individual with a distinct facial structure: heart-shaped face, warm brown eyes, soft contour, pale pink lips, relaxed smile. Burgundy-tinted short bob haircut with straight bangs. Fully clothed stage outfit: structured deep-navy stage jacket with silver trim, pleated skirt with opaque shorts underneath, knee-high black boots, holding a handheld microphone. Three-quarter shot, sitting on a road case in a music show backstage corridor and turning toward camera, makeup mirrors and warm practical lights softly blurred behind her. Natural skin texture with visible pores, sharp facial detail, professional lighting with a soft key light and subtle rim light, shot on a full-frame camera with an 85mm lens, anatomically correct hands, no illustration, no CGI, no plastic skin, no text, no watermark, no logo.",
+     "summary_ko": "버건디 숏보브에 네이비 무대복을 입고 백스테이지 로드케이스에 앉은 아이돌 컷.",
+     "breakdown_ko": {
+      "face": "하트형 얼굴, 따뜻한 브라운 눈, 소프트글램",
+      "hair": "버건디 숏보브, 일자 앞머리",
+      "outfit": "네이비 무대 재킷, 플리츠 스커트, 니부츠",
+      "background": "메이크업 거울이 있는 백스테이지 복도",
+      "pose": "로드케이스에 앉아 마이크를 들고 카메라를 보는 포즈"
+     },
+     "is_best": true,
+     "best_reason": "얼굴 선명도와 백스테이지 스토리, 무대복 완성도가 뛰어나 아이돌 자산과 숏폼 후보로 적합",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20261226-B001",
+     "pub_file": "images/models/CP-20261226-B001-03-720.webp",
+     "orig_w": 1408,
+     "orig_h": 1760,
+     "orig_bytes": 408700,
+     "pub_w": 720,
+     "pub_h": 900,
+     "pub_bytes": 63310,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1bybyLygyobN2UfClzBnpt5uiBx7IkMTr",
+     "original_view_url": "https://drive.google.com/file/d/1bybyLygyobN2UfClzBnpt5uiBx7IkMTr/view",
+     "original_drive_file_id": "1bybyLygyobN2UfClzBnpt5uiBx7IkMTr"
+    },
+    {
+     "id": "CP-20261226-B001-04",
+     "file": "images/CP-20261226-B001-04.webp",
+     "sha256": "c83da9f47633daef79a51de63b34122cf8756ae627b8f64892c288408d0e8921",
+     "title": "옥상 노을 뒤돌아보기",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "스트릿",
+     "outfit_code": "DY",
+     "impression": "쿨 스트릿",
+     "hair": "다크브라운 샤그컷",
+     "background": "노을 지는 도심 옥상",
+     "action": "어깨 너머로 뒤돌아보는 포즈",
+     "framing": "클로즈업",
+     "lighting": "골든아워 햇빛",
+     "aspect_ratio": "9:16",
+     "created_date": "2026-12-26",
+     "prompt_en": "Photorealistic editorial photograph of an adult Korean model in her twenties, a completely new individual with a distinct facial structure: sharp jawline, calm narrow eyes, straight brows, defined lips, neutral confident expression. Dark brown shoulder-length shag haircut with wispy layers moving slightly in the wind. Fully clothed casual street outfit: plain washed-black baby tee with a secure neckline, olive cargo pants, small crossbody bag, thin silver chain necklace. Face close-up with outfit detail visible, looking back over one shoulder at camera on a city rooftop at dusk, golden hour sunlight on one cheek, blurred city skyline and warm bokeh behind her. Natural skin texture with visible pores, sharp facial detail, soft key light and subtle rim light, shot on a full-frame camera with an 85mm lens, anatomically correct hands, no illustration, no CGI, no plastic skin, no text, no watermark, no logo.",
+     "summary_ko": "다크브라운 샤그컷과 워시드블랙 베이비티로 옥상 노을에서 뒤돌아보는 스트릿 클로즈업.",
+     "breakdown_ko": {
+      "face": "선명한 턱선, 차분한 눈매",
+      "hair": "어깨 기장 다크브라운 샤그컷",
+      "outfit": "워시드블랙 베이비티, 올리브 카고팬츠, 크로스백",
+      "background": "노을과 도심 스카이라인이 보이는 옥상",
+      "pose": "어깨 너머로 뒤돌아보는 클로즈업"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": false,
+     "batch_id": "CP-20261226-B001",
+     "pub_file": "images/models/CP-20261226-B001-04-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 385934,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 71256,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1fE7-3BiscMXvgCYNSeM0Fo6hRK-vgOG7",
+     "original_view_url": "https://drive.google.com/file/d/1fE7-3BiscMXvgCYNSeM0Fo6hRK-vgOG7/view",
+     "original_drive_file_id": "1fE7-3BiscMXvgCYNSeM0Fo6hRK-vgOG7"
+    }
+   ]
+  },
+  {
+   "batch_id": "CP-20261226-B002",
+   "created_at": "2026-12-26T21:39:00+09:00",
+   "source": "seolsia",
+   "items": [
+    {
+     "id": "CP-20261226-B002-01",
+     "file": "images/CP-20261226-B002-01.webp",
+     "sha256": "1cdd196182ece716d86f7def8bc2a3d067bf7ddd98b9992ef7db18c322b74f0b",
+     "title": "카페 테라스 리본 양갈래",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "일상·카페",
+     "outfit_code": "BT",
+     "impression": "큐트 캐주얼",
+     "hair": "초콜릿브라운 리본 양갈래",
+     "background": "햇살 좋은 카페 테라스",
+     "action": "컵을 두 손으로 들고 앉은 포즈",
+     "framing": "상반신",
+     "lighting": "오후 자연광",
+     "aspect_ratio": "4:5",
+     "created_date": "2026-12-26",
+     "prompt_en": "Photorealistic editorial photograph of an adult Korean model in her twenties, a completely new individual with a distinct facial structure: round-oval face, bright round eyes, soft cheeks, small nose, cheerful open smile. Chocolate brown hair in twintails with small cream ribbons. Fully clothed outfit: cream ribbed button-front cardigan worn closed, sage pleated midi skirt, ballet flats, small stud earrings. Upper body shot sitting at a cafe terrace table, holding a cup with both hands and smiling at camera, sunlit street and blurred cafe umbrellas behind her, soft afternoon daylight. Natural skin texture with visible pores, sharp facial detail, professional lighting with a soft key light and subtle rim light, shot on a full-frame camera with an 85mm lens, anatomically correct hands, no illustration, no CGI, no plastic skin, no text, no watermark, no logo.",
+     "summary_ko": "리본 양갈래와 크림 가디건으로 카페 테라스에서 커피를 든 일상 컷.",
+     "breakdown_ko": {
+      "face": "둥근 타원형 얼굴, 밝은 눈, 환한 미소",
+      "hair": "초콜릿브라운 양갈래, 크림 리본",
+      "outfit": "크림 골지 가디건, 세이지 플리츠 스커트",
+      "background": "파라솔이 있는 카페 테라스",
+      "pose": "컵을 두 손으로 들고 앉아 웃는 포즈"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": false,
+     "batch_id": "CP-20261226-B002",
+     "pub_file": "images/models/CP-20261226-B002-01-720.webp",
+     "orig_w": 1408,
+     "orig_h": 1760,
+     "orig_bytes": 532074,
+     "pub_w": 720,
+     "pub_h": 900,
+     "pub_bytes": 78196,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1mPj3-6zKmatr3Fca_rGAj-kHs5AXDXhE",
+     "original_view_url": "https://drive.google.com/file/d/1mPj3-6zKmatr3Fca_rGAj-kHs5AXDXhE/view",
+     "original_drive_file_id": "1mPj3-6zKmatr3Fca_rGAj-kHs5AXDXhE"
+    },
+    {
+     "id": "CP-20261226-B002-02",
+     "file": "images/CP-20261226-B002-02.webp",
+     "sha256": "770a05829ef124ad3ced8c21bac9a69d5b88a0f05dadcdae2948b87ef061e641",
+     "title": "호텔 로비 와인 드레스",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "이브닝",
+     "outfit_code": "EV",
+     "impression": "시크 에디토리얼",
+     "hair": "애쉬베이지 로우번",
+     "background": "호텔 로비 대리석 계단",
+     "action": "계단 난간에 기대 선 포즈",
+     "framing": "전신",
+     "lighting": "샹들리에 따뜻한 조명",
+     "aspect_ratio": "9:16",
+     "created_date": "2026-12-26",
+     "prompt_en": "Photorealistic editorial photograph of an adult Korean model in her twenties, a completely new individual with a distinct facial structure: angular cheekbones, deep-set eyes, matte rose lips, direct confident gaze. Ash beige hair in a sleek low bun with a few face-framing strands. Fully clothed elegant outfit: wine-colored midi evening dress with a secure neckline and long sheer-free sleeves, elegant drop earrings, heeled sandals. Full body shot, head to shoes visible, leaning lightly against a marble staircase railing in a luxury hotel lobby, chandelier bokeh and warm ambient light behind her. Natural skin texture with visible pores, sharp facial detail, professional lighting with a soft key light and subtle rim light, shot on a full-frame camera with an 85mm lens, anatomically correct hands, no illustration, no CGI, no plastic skin, no text, no watermark, no logo.",
+     "summary_ko": "애쉬베이지 로우번과 와인 미디 드레스로 호텔 로비 계단에 선 이브닝 전신 컷.",
+     "breakdown_ko": {
+      "face": "각진 광대, 깊은 눈매, 매트한 입술",
+      "hair": "애쉬베이지 슬릭 로우번",
+      "outfit": "와인 미디 이브닝 드레스, 드롭 이어링, 힐 샌들",
+      "background": "샹들리에와 대리석 계단이 있는 호텔 로비",
+      "pose": "난간에 기대 선 전신 포즈"
+     },
+     "is_best": true,
+     "best_reason": "프리미엄 모델 자산감과 전신 구도 완성도가 뛰어나 숏폼 후보로 적합",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20261226-B002",
+     "pub_file": "images/models/CP-20261226-B002-02-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 491378,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 99480,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1Im-BCi4Zr2YaUEv_oc7urlvd2E9OMuwI",
+     "original_view_url": "https://drive.google.com/file/d/1Im-BCi4Zr2YaUEv_oc7urlvd2E9OMuwI/view",
+     "original_drive_file_id": "1Im-BCi4Zr2YaUEv_oc7urlvd2E9OMuwI"
+    },
+    {
+     "id": "CP-20261226-B002-03",
+     "file": "images/CP-20261226-B002-03.webp",
+     "sha256": "f3f2333e3357b9e2583a4eddd91656877197a6df63eee9a18c592580c754688b",
+     "title": "테니스 코트 스윙 액션",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "스포츠",
+     "outfit_code": "SP",
+     "impression": "발랄 스포티",
+     "hair": "직흑 하이포니테일",
+     "background": "야외 테니스 코트",
+     "action": "라켓을 휘두르는 동작",
+     "framing": "전신",
+     "lighting": "아침 햇빛",
+     "aspect_ratio": "9:16",
+     "created_date": "2026-12-26",
+     "prompt_en": "Photorealistic editorial photograph of an adult Korean model in her twenties, a completely new individual with a distinct facial structure: bright eyes, visible smile lines, energetic expression, defined brows. Ink black hair in a high ponytail. Fully clothed sports outfit: white tennis dress with green trim and opaque shorts underneath, white court sneakers, plain wristband with no logo. Three-quarter action shot on an outdoor tennis court, mid-swing holding a tennis racket, tennis ball in the air, net and green court softly blurred behind her, bright morning sunlight. Natural skin texture with visible pores, sharp facial detail, professional lighting with a soft key light and subtle rim light, shot on a full-frame camera with an 85mm lens, anatomically correct hands, no illustration, no CGI, no plastic skin, no text, no watermark, no logo.",
+     "summary_ko": "하이포니테일과 화이트 테니스 드레스로 코트에서 스윙하는 스포츠 액션 컷.",
+     "breakdown_ko": {
+      "face": "밝은 눈, 활기찬 표정",
+      "hair": "직흑 하이포니테일",
+      "outfit": "그린 트림 화이트 테니스 드레스, 코트 스니커즈",
+      "background": "네트와 녹지가 있는 야외 테니스 코트",
+      "pose": "라켓을 휘두르는 중간 동작"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": false,
+     "batch_id": "CP-20261226-B002",
+     "pub_file": "images/models/CP-20261226-B002-03-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 581996,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 113836,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1Zob7vRKAPJMWjfDBgM7gI3FntrHhFq9x",
+     "original_view_url": "https://drive.google.com/file/d/1Zob7vRKAPJMWjfDBgM7gI3FntrHhFq9x/view",
+     "original_drive_file_id": "1Zob7vRKAPJMWjfDBgM7gI3FntrHhFq9x"
+    },
+    {
+     "id": "CP-20261226-B002-04",
+     "file": "images/CP-20261226-B002-04.webp",
+     "sha256": "abc0a6719feebf259f7d56df12133b759b384528704e5f8843bc401a89c0b242",
+     "title": "한옥 마당 한복 퓨전",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "한복·전통",
+     "outfit_code": "HN",
+     "impression": "우아한 모델",
+     "hair": "코퍼 루즈웨이브",
+     "background": "한옥 마당과 소나무",
+     "action": "치맛자락을 잡고 걷는 포즈",
+     "framing": "전신",
+     "lighting": "늦은 오후 햇빛",
+     "aspect_ratio": "9:16",
+     "created_date": "2026-12-26",
+     "prompt_en": "Photorealistic editorial photograph of an adult Korean model in her twenties, a completely new individual with a distinct facial structure: balanced proportions, calm gaze, refined nose bridge, composed gentle expression. Copper hair in loose waves over one shoulder. Fully clothed modern hanbok-inspired outfit: pastel lilac jeogori-style top with a flowing ivory wrap skirt, norigae pendant accent, low heels. Three-quarter shot walking slowly through a hanok courtyard, one hand lightly lifting the skirt hem, curved tiled roof and pine tree behind her, soft late-afternoon light. Natural skin texture with visible pores, sharp facial detail, professional lighting with a soft key light and subtle rim light, shot on a full-frame camera with an 85mm lens, anatomically correct hands, no illustration, no CGI, no plastic skin, no text, no watermark, no logo.",
+     "summary_ko": "코퍼 웨이브 헤어와 라일락 한복 퓨전으로 한옥 마당을 걷는 컷.",
+     "breakdown_ko": {
+      "face": "균형 잡힌 비율, 차분한 시선",
+      "hair": "코퍼 루즈웨이브",
+      "outfit": "라일락 저고리형 상의, 아이보리 랩 스커트, 노리개",
+      "background": "기와지붕과 소나무가 있는 한옥 마당",
+      "pose": "치맛자락을 잡고 천천히 걷는 포즈"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": false,
+     "batch_id": "CP-20261226-B002",
+     "pub_file": "images/models/CP-20261226-B002-04-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 583324,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 131606,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1NM3Z8Ge7JCtHFwhV6R4N-Ili8sSW-Ish",
+     "original_view_url": "https://drive.google.com/file/d/1NM3Z8Ge7JCtHFwhV6R4N-Ili8sSW-Ish/view",
+     "original_drive_file_id": "1NM3Z8Ge7JCtHFwhV6R4N-Ili8sSW-Ish"
+    }
+   ]
+  }
+ ],
+ "compression": {
+  "CP-20261226-B001-01": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 386944,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2378699,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 72052
+   }
+  },
+  "CP-20261226-B001-02": {
+   "orig": {
+    "w": 1408,
+    "h": 1760,
+    "bytes": 439504,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2322965,
+   "w720": {
+    "w": 720,
+    "h": 900,
+    "bytes": 40066
+   }
+  },
+  "CP-20261226-B001-03": {
+   "orig": {
+    "w": 1408,
+    "h": 1760,
+    "bytes": 408700,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2456227,
+   "w720": {
+    "w": 720,
+    "h": 900,
+    "bytes": 63310
+   }
+  },
+  "CP-20261226-B001-04": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 385934,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2417344,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 71256
+   }
+  },
+  "CP-20261226-B002-01": {
+   "orig": {
+    "w": 1408,
+    "h": 1760,
+    "bytes": 532074,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 3094061,
+   "w720": {
+    "w": 720,
+    "h": 900,
+    "bytes": 78196
+   }
+  },
+  "CP-20261226-B002-02": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 491378,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2757714,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 99480
+   }
+  },
+  "CP-20261226-B002-03": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 581996,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 3053018,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 113836
+   }
+  },
+  "CP-20261226-B002-04": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 583324,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 3149548,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 131606
+   }
+  }
+ }
+}
