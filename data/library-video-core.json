@@ -1,0 +1,615 @@
+{
+  "track": "video-core-30",
+  "title": "영상 핵심 공통 프롬프트 & 30선",
+  "target_count": 30,
+  "current_count": 18,
+  "updated_at": "2026-12-30",
+  "tier": "free",
+  "note": "모든 항목은 현재 무료로 공개됩니다. 15초 팩 P1~P14는 국문 원문, 공통 모듈 2종과 Trendy Shorts 사례 2편은 영문 원문을 그대로 실었습니다.",
+  "framework": {
+    "eyebrow": "Core Framework",
+    "title": "공통 4층 구조 — LOCK · FREE · ENGINE · GUARD",
+    "lede": "이미지 1장만 첨부해도 실행마다 의상·배경·표정·행동이 새로 뽑히도록 나눈 4층 설계입니다. 얼굴과 비율은 1층에 잠그고, 2층이 매 실행마다 달라지는 값(의상·배경 배색·표정 톤·핵심 행동)을 뽑고, 3층이 편집 리듬을, 4층이 무너짐을 막습니다.",
+    "layers": [
+      {
+        "key": "LOCK",
+        "step": "1층",
+        "role": "고정",
+        "desc": "얼굴·헤어·체형·실사 피부결·의사 R2V 선언. 첫 프레임의 인물 정체성을 절대 바꾸지 않습니다.",
+        "points": [
+          "얼굴형·눈매·입술·턱선",
+          "헤어 스타일·가르마",
+          "체형 비율·피부결",
+          "의사 R2V(참조 이미지 = 인물 정체성) 선언"
+        ]
+      },
+      {
+        "key": "FREE",
+        "step": "2층",
+        "role": "랜덤",
+        "desc": "실행마다 의상·배경 배색·표정 톤·핵심 행동 4개를 자율 추첨합니다.",
+        "points": [
+          "OUTFIT_MODE: RANDOM_NEW · KEEP_REFERENCE · ACCESSORY_SWAP",
+          "MOOD_MODE: RANDOM · SEDUCTIVE_PROVOCATIVE · HIP_CONFIDENT · PLAYFUL_CUTE · LUXURY_CHIC",
+          "ACTION_SLOTS: 오프너 1 + 대비되는 미드 비트 4 + 클로저 1",
+          "STAGE_COLOR_PALETTE: 4색 대비 팔레트 4종 중 1개"
+        ]
+      },
+      {
+        "key": "ENGINE",
+        "step": "3층",
+        "role": "틀 고정",
+        "desc": "편집 리듬과 컷 구조를 엔진 4종 중 하나로 고정합니다. [ENGINE: ...] 줄을 지우면 모델이 매번 랜덤 선택합니다.",
+        "points": [
+          "E1_TRIGGER — 그래픽 충돌 고속 컷 (약 BPM 150 · 14~16mm · 12~18 하드 컷)",
+          "E2_5LOOK_VFX — 룩북 모프 (약 BPM 132 · 리퀴드 글라스 워프 5룩)",
+          "E3_POV_ONETAKE — 전면 카메라 POV 원테이크 (팔에서 나오는 모든 카메라 무브)",
+          "E4_JUMPCUT_RHYTHM — 멀티 앵글 점프컷 (약 BPM 122~140 · 박자마다 클린 점프컷)"
+        ]
+      },
+      {
+        "key": "GUARD",
+        "step": "4층",
+        "role": "고정",
+        "desc": "자연 무게 물리·3단계 페이즈·위치 락으로 결과가 무너지지 않게 막습니다.",
+        "points": [
+          "자연 무게 물리: 중력·탄성·반 박자 늦은 관성, 정지 시 미세한 정착",
+          "3단계 페이즈: 예비동작 → 피크 → 팔로스루",
+          "위치 락: 네크라인·지퍼 깊이와 소품 위치 고정",
+          "손·구도: 손가락 5개 자연 연결, 잘린 프레임 방지"
+        ]
+      }
+    ],
+    "specs": [
+      {
+        "label": "10초 클립",
+        "value": "9:16 · 10.00초(300프레임) · 30fps · 1x 실시간 · 영문 1,000자 이내(최대 1,200자)"
+      },
+      {
+        "label": "15초 클립",
+        "value": "9:16 · 15초 · 24~30fps · 8컷 정박 타임코드 또는 원테이크 · 무컷/점프컷"
+      },
+      {
+        "label": "화면 비율",
+        "value": "9:16 세로 기본(릴스·쇼츠). 필요 시 3:4·4:5"
+      },
+      {
+        "label": "배경 고정",
+        "value": "zero background drift · SPACE LOCK으로 좌우와 기준물을 고정"
+      },
+      {
+        "label": "음향·자막",
+        "value": "BGM·자막·슬로우 모션 없음 — 음악과 자막은 게시·편집 단계에서 얹기"
+      }
+    ],
+    "dialogue": {
+      "title": "한글 대사 허용 규칙",
+      "status": "허용 — 한 클립에 한 문장",
+      "rules": [
+        "한 클립에 한 문장, 35자 이내",
+        "초당 7~8음절 속도, 중간 쉼 0.3초",
+        "영어 약어는 한글 발음으로 병기",
+        "입모양·시선은 대사 구간에만 정확히, 나머지 구간은 다문 입 유지"
+      ],
+      "example": "She speaks one short Korean line at 7 to 8 syllables per second with a 0.3 second pause in the middle: \"오늘은… 나만 봐줄 거예요?\""
+    },
+    "flicker": {
+      "title": "화면 깜빡임 금지 · 셔터음만",
+      "rules": [
+        "black flash · white flash · strobe · flicker 전면 금지",
+        "컷 전환은 clean hard cut, 필요할 때만 crisp camera shutter click sound",
+        "모노크롬·듀오톤 액센트 컷은 2~4프레임 단발만(연속 스트로브 금지)"
+      ]
+    }
+  },
+  "categories": [
+    "원테이크·핸드헬드",
+    "랜덤 변주",
+    "고정 카메라",
+    "하이퍼리얼",
+    "만능 템플릿",
+    "점프컷·멀티앵글"
+  ],
+  "sources": [
+    {
+      "key": "pack",
+      "label": "15초 스마트폰 영상 팩"
+    },
+    {
+      "key": "module",
+      "label": "공통 영상 모듈"
+    },
+    {
+      "key": "trendy-shorts",
+      "label": "Trendy Shorts"
+    }
+  ],
+  "items": [
+    {
+      "id": "VID-001",
+      "num": 1,
+      "title": "P1 원테이크 카메라 스윕 + 엔딩 키스 버전",
+      "category": "원테이크·핸드헬드",
+      "type_label": "타임라인형",
+      "format": "15초 · 9:16 · 30fps · 원테이크",
+      "dialogue": "무대사",
+      "lang": "ko",
+      "tags": [
+        "타임라인형",
+        "P1",
+        "15초",
+        "9:16",
+        "원테이크·핸드헬드"
+      ],
+      "summary": "한 손으로 폰을 든 1인칭 구도로 손목 회전과 팔의 원근 이동만으로 15초를 연속 촬영. 얼굴 일부에서 시작해 하의 허리선 → 측면 → 얼굴로 돌아오는 5구간 타임라인.",
+      "thumb": "",
+      "prompt": "15초, 9:16 세로, 30fps, 원테이크 실사 스마트폰 셀카 영상.\n첨부된 이미지 속 인물의 얼굴, 헤어스타일, 의상, 액세서리, 체형, 조명, 배경을 처음부터 끝까지 그대로 유지한다.\n\n[전체 흐름 및 카메라 워크]\n한 손으로 스마트폰을 들고 찍는 자연스러운 핸드헬드 1인칭 셀카 구도. 다른 한 손은 하의 허리선이나 의상 측면에 가볍게 얹는다. 컷 전환이나 페이드 없이 손목의 부드러운 회전과 팔의 원근 이동만으로 15초를 연속 촬영한다.\n\n[타임라인]\n- 00.00~02.00: 화면 왼쪽에 얼굴 일부가 살짝 걸린 채 시작해 손목 스냅으로 카메라를 아래로 부드럽게 내린다. 어깨와 상의를 스쳐 하의 허리선 가까이 밀착되며 자연스러운 모션 블러가 생긴다.\n- 02.00~04.50: 반대쪽 손이 의상 허리선에 자연스럽게 닿는 초근접 컷. 손가락의 미세한 움직임과 옷감의 질감, 주름이 사실적으로 보인다.\n- 04.50~08.50: 카메라가 부드러운 호를 그리며 천천히 뒤로 물러나 상·하의 전체 핏과 실루엣이 여유 있게 보이도록 비스듬히 훑는다. 인물이 몸을 살짝 틀어 측면 라인을 보여주고, 배경은 시차에 따라 자연스럽게 흐른다.\n- 08.50~11.80: 측면 허리와 어깨선을 따라 카메라가 다시 위로 올라온다. 낮은 각도에서 얼굴을 되찾은 뒤 손목이 살짝 기울며 시선이 렌즈와 마주치고, 움직임에 따라 머리카락이 자연스럽게 흩날린다.\n- 11.80~15.00: 카메라가 정면 초근접으로 안정되게 돌아오며 인물이 부드럽게 미소 짓고 화면 가까이 천천히 다가온다. 눈을 가볍게 감거나 웃는 눈매로 입술을 내밀어 렌즈에 닿을 듯 가볍게 키스하며, 근접 촬영 특유의 자연스러운 아웃포커스로 여운을 남기고 마무리한다.\n\n[스타일 및 품질]\n실제 최신 스마트폰으로 촬영한 듯한 자연스러운 노출, 피부결, 미세한 흔들림, 원근감과 배경 시차. 인물의 말하기나 과장된 연기 없이 자연스러운 호흡과 시선 처리만 유지한다.\n\n[네거티브 프롬프트]\n얼굴·헤어·의상·배경 변경, 컷 전환, 페이드아웃, 슬로우모션, 화면 분할, 검은 테두리, 손가락 기형, 추가 팔다리, 키스 시 입술·얼굴 왜곡, 3D 애니메이션·플라스틱 피부 질감, 자막, 워터마크.",
+      "source": "pack",
+      "source_label": "15초 스마트폰 영상 팩",
+      "source_ref": "P1",
+      "url": "./guides.html#guide-20",
+      "url_label": "GUIDE 20 · 15초 실사 영상 19종",
+      "tier": "free",
+      "added_at": "2026-12-30"
+    },
+    {
+      "id": "VID-002",
+      "num": 2,
+      "title": "P2 기본 표정 변화 + 구도 전환 버전 (미소·수줍·삐짐)",
+      "category": "랜덤 변주",
+      "type_label": "랜덤 변주형",
+      "format": "15초 · 9:16 · 30fps · 원테이크",
+      "dialogue": "무대사",
+      "lang": "ko",
+      "tags": [
+        "랜덤 변주형",
+        "P2",
+        "15초",
+        "9:16",
+        "랜덤 변주"
+      ],
+      "summary": "미소·수줍·삐짐 표정, 잔머리 넘기기·어깨 틀기, 미디엄→클로즈업 무빙 풀에서 3~4가지를 매번 새로 조합하는 원테이크.",
+      "thumb": "",
+      "prompt": "15초, 9:16 세로, 30fps, 원테이크 실사 스마트폰 핸드헬드 영상.\n첨부된 이미지 속 인물의 얼굴, 헤어스타일, 의상, 액세서리, 체형, 조명, 배경을 처음부터 끝까지 원본 그대로 고정한다.\n\n[핵심 연출: 자연스러운 즉흥 변주]\n정해진 순서로 딱딱하게 연출하지 않고, 친한 사람이 스마트폰으로 가까이서 찍어주듯 자연스럽고 즉흥적인 흐름으로 15초 동안 이어간다. 아래의 표정, 포즈, 카메라 무빙 중 3~4가지를 매번 자연스럽게 조합해 부드럽게 연결한다.\n\n- 표정 변화 풀: 사랑스럽고 환한 미소, 수줍게 시선을 살짝 피했다가 다시 카메라를 보는 눈빛, 살짝 삐진 듯 입술을 내밀거나 볼을 살짝 부풀리는 표정, 고개를 갸웃하며 장난스럽게 웃는 표정.\n- 자연스러운 포즈·제스처 풀: 바람이나 움직임에 흩날리는 머리카락을 손으로 슬쩍 넘기기, 어깨와 허리를 살짝 틀어 실루엣 보여주기, 옷깃이나 소품을 가볍게 만지기, 카메라 쪽으로 천천히 몸을 기울여 다가오기.\n- 카메라 구도·무빙 풀: 미디엄샷에서 시작해 얼굴 클로즈업으로 부드럽게 접근, 상반신에서 허리 라인으로 천천히 내려갔다 다시 얼굴로 올라오는 팬, 눈높이에서 살짝 로우·하이 앵글로 옮겨가는 각도 전환, 손목 움직임에 따른 자연스러운 핸드헬드 흔들림과 원근 변화.\n\n[리듬과 마무리]\n컷 전환 없이 한 호흡으로 이어지며, 표정이 바뀔 때마다 카메라 거리와 각도도 호흡에 맞춰 자연스럽게 따라 움직인다. 마지막 2~3초는 얼굴 클로즈업으로 시선을 맞추며 매력적인 여운(미소 또는 수줍은 눈맞춤)으로 마무리한다.\n\n[스타일 및 품질]\n실제 최신 스마트폰 촬영 특유의 자연스러운 노출, 피부결, 머리카락 움직임, 배경 시차와 미세한 아웃포커스. 과장된 연기나 대사 없이 자연스러운 호흡만 유지한다.\n\n[네거티브 프롬프트]\n얼굴·헤어·의상·체형·배경 변형, 컷 전환, 페이드아웃, 슬로우모션, 화면 분할, 손가락 기형, 추가 팔다리, 표정 변화 시 얼굴 일그러짐, 3D 애니메이션·인형 같은 피부, 자막, 워터마크.",
+      "source": "pack",
+      "source_label": "15초 스마트폰 영상 팩",
+      "source_ref": "P2",
+      "url": "./guides.html#guide-20",
+      "url_label": "GUIDE 20 · 15초 실사 영상 19종",
+      "tier": "free",
+      "added_at": "2026-12-30"
+    },
+    {
+      "id": "VID-003",
+      "num": 3,
+      "title": "P3 가벼운 리듬·댄스 숏폼 버전",
+      "category": "랜덤 변주",
+      "type_label": "랜덤 변주형",
+      "format": "15초 · 9:16 · 30fps · 원테이크",
+      "dialogue": "무대사",
+      "lang": "ko",
+      "tags": [
+        "랜덤 변주형",
+        "P3",
+        "15초",
+        "9:16",
+        "랜덤 변주"
+      ],
+      "summary": "신나는 음악에 맞춰 어깨·골반 흔들기, 손하트, 반 바퀴 턴, 스텝을 3~4가지씩 조합하는 리듬 댄스 숏폼.",
+      "thumb": "",
+      "prompt": "15초, 9:16 세로, 30fps, 원테이크 실사 스마트폰 핸드헬드 영상.\n첨부된 이미지 속 인물의 얼굴, 헤어스타일, 의상, 액세서리, 체형, 조명, 배경을 원본 그대로 고정한다.\n\n[핵심 연출: 리듬감 있는 즉흥 댄스 변주]\n신나는 음악에 맞춰 자연스럽게 몸을 흔들며 즐기는 숏폼 댄스 분위기. 아래 요소 중 3~4가지를 매번 자유롭게 조합해 한 호흡으로 이어간다.\n\n- 동작·포즈 풀: 어깨와 골반을 리듬에 맞춰 가볍게 흔들기, 양손이나 한 손으로 가벼운 포인트 안무·손하트·브이, 제자리에서 반 바퀴 턴하며 머리카락 흩날리기, 리듬 타며 카메라 쪽으로 스텝 밟아 다가오기.\n- 표정 풀: 자신감 넘치는 아이돌 미소, 박자에 맞춘 윙크, 리듬 타다 터지는 환한 웃음, 잠깐 도도하게 렌즈 응시.\n- 카메라 무빙 풀: 박자에 맞춰 살짝 바운스하는 핸드헬드, 미디엄샷에서 전신·허리선으로 훑었다가 다시 얼굴로 줌인, 인물의 회전을 따라 살짝 옆으로 돌아가는 팔로우 무빙.\n\n[마무리]\n마지막 2초는 포인트 포즈나 윙크와 함께 카메라를 보며 환하게 웃고 자연스럽게 끝난다.\n\n[네거티브 프롬프트]\n얼굴·의상·체형·배경 변형, 컷 전환, 슬로우모션, 팔다리 꼬임, 손가락 기형, 과장된 아크로바틱 동작, 3D 애니메이션 질감, 자막, 워터마크.",
+      "source": "pack",
+      "source_label": "15초 스마트폰 영상 팩",
+      "source_ref": "P3",
+      "url": "./guides.html#guide-20",
+      "url_label": "GUIDE 20 · 15초 실사 영상 19종",
+      "tier": "free",
+      "added_at": "2026-12-30"
+    },
+    {
+      "id": "VID-004",
+      "num": 4,
+      "title": "P4 카메라로 훅 다가와 키스하는 버전",
+      "category": "랜덤 변주",
+      "type_label": "랜덤 변주형",
+      "format": "15초 · 9:16 · 30fps · 원테이크",
+      "dialogue": "무대사",
+      "lang": "ko",
+      "tags": [
+        "랜덤 변주형",
+        "P4",
+        "15초",
+        "9:16",
+        "랜덤 변주"
+      ],
+      "summary": "자연스럽게 눈을 맞추다가 후반 3~4초에 장난스럽게 카메라로 훅 다가와 렌즈에 닿을 듯 키스하는 1인칭 전개.",
+      "thumb": "",
+      "prompt": "15초, 9:16 세로, 30fps, 원테이크 실사 스마트폰 핸드헬드 영상.\n첨부된 이미지 속 인물의 얼굴, 헤어스타일, 의상, 액세서리, 체형, 조명, 배경을 원본 그대로 고정한다.\n\n[핵심 연출: 설렘 빌드업 + 돌발 클로즈업 키스]\n평소처럼 자연스럽게 시선을 주고받다가, 타이밍을 재듯 장난스럽게 카메라로 훅 다가와 화면에 키스하는 1인칭 시점. 아래 요소를 자연스럽게 조합한다.\n\n- 초반~중반 변주 풀: 카메라를 향해 수줍게 웃기, 머리카락을 귀 뒤로 넘기며 눈 맞추기, 고개를 갸웃하며 가까이 오라는 듯 손짓하기, 상반신과 허리선이 살짝 스치는 자연스러운 몸짓.\n- 카메라 무빙 풀: 미디엄샷에서 천천히 거리를 좁히는 핸드헬드, 인물의 시선을 따라 미세하게 흔들리는 1인칭 호흡, 순간적으로 가까워지는 틸트와 원근감.\n- 하이라이트(후반 3~4초): 장난기 어린 미소를 짓다가 순식간에 카메라로 훅 다가와, 눈을 가볍게 감고 입술을 내밀어 렌즈에 닿을 듯 키스한다. 근접 촬영 특유의 자연스러운 아웃포커스로 여운을 남기고 마무리한다.\n\n[네거티브 프롬프트]\n얼굴·의상·체형·배경 변형, 컷 전환, 페이드아웃, 키스 시 입술·코·얼굴 왜곡, 손가락 기형, 인형 같은 피부, 자막, 워터마크.",
+      "source": "pack",
+      "source_label": "15초 스마트폰 영상 팩",
+      "source_ref": "P4",
+      "url": "./guides.html#guide-20",
+      "url_label": "GUIDE 20 · 15초 실사 영상 19종",
+      "tier": "free",
+      "added_at": "2026-12-30"
+    },
+    {
+      "id": "VID-005",
+      "num": 5,
+      "title": "P5 친구가 장난치듯 찍는 찐친 무빙 버전",
+      "category": "랜덤 변주",
+      "type_label": "랜덤 변주형",
+      "format": "15초 · 9:16 · 30fps · 원테이크",
+      "dialogue": "무대사",
+      "lang": "ko",
+      "tags": [
+        "랜덤 변주형",
+        "P5",
+        "15초",
+        "9:16",
+        "랜덤 변주"
+      ],
+      "summary": "친구가 장난치듯 카메라를 들이대는 리얼 핸드헬드. 놀라 웃기·손바닥으로 렌즈 가리기·삐진 척 같은 반응을 즉흥적으로 조합.",
+      "thumb": "",
+      "prompt": "15초, 9:16 세로, 30fps, 원테이크 실사 스마트폰 핸드헬드 영상.\n첨부된 이미지 속 인물의 얼굴, 헤어스타일, 의상, 액세서리, 체형, 조명, 배경을 원본 그대로 고정한다.\n\n[핵심 연출: 장난기 가득한 리얼 핸드헬드]\n친구가 옆에서 장난치듯 카메라를 들이대고 움직이는 자연스러운 일상 브이로그 감성. 아래 반응을 즉흥적으로 3~4개 조합한다.\n\n- 인물 반응 풀: 갑자기 다가온 카메라에 놀라 살짝 웃음 터뜨리기, 손바닥으로 렌즈를 가리는 시늉하다 빼기, 살짝 삐진 척 입술 내밀고 고개 돌렸다 다시 쳐다보기, 장난스럽게 눈 흘기며 웃기, 머리카락 정리하다 카메라 의식하기.\n- 카메라 무빙 풀: 갑자기 얼굴로 확 당겼다가 뒤로 빠지는 장난스러운 줌·거리 변화, 인물 주위를 반원처럼 살짝 맴도는 워킹 무빙, 화면이 비스듬히 기울어지는 로우·하이 앵글 전환, 웃음에 맞춰 살짝 흔들리는 리얼 핸드헬드.\n\n[마무리]\n마지막은 결국 참지 못하고 환하게 웃으며 카메라와 눈을 맞추는 자연스러운 클로즈업으로 끝난다.\n\n[네거티브 프롬프트]\n얼굴·의상·체형·배경 변형, 컷 전환, 화면 분할, 과도한 모션 블러로 인물 식별 불가, 손가락 기형, 3D 플라스틱 질감, 자막, 워터마크.",
+      "source": "pack",
+      "source_label": "15초 스마트폰 영상 팩",
+      "source_ref": "P5",
+      "url": "./guides.html#guide-20",
+      "url_label": "GUIDE 20 · 15초 실사 영상 19종",
+      "tier": "free",
+      "added_at": "2026-12-30"
+    },
+    {
+      "id": "VID-006",
+      "num": 6,
+      "title": "P6 데이트 팔로우캠 (여친짤) 버전",
+      "category": "랜덤 변주",
+      "type_label": "랜덤 변주형",
+      "format": "15초 · 9:16 · 30fps · 원테이크",
+      "dialogue": "무대사",
+      "lang": "ko",
+      "tags": [
+        "랜덤 변주형",
+        "P6",
+        "15초",
+        "9:16",
+        "랜덤 변주"
+      ],
+      "summary": "연인이 옆이나 살짝 뒤에서 따라가며 찍어주는 1인칭 팔로우캠. 앞서 걷다 뒤돌아보며 웃기, 머리카락 쓸어 넘기기로 이어지는 흐름.",
+      "thumb": "",
+      "prompt": "15초, 9:16 세로, 30fps, 원테이크 실사 스마트폰 핸드헬드 영상.\n첨부된 이미지 속 인물의 얼굴, 헤어스타일, 의상, 액세서리, 체형, 조명, 배경을 원본 그대로 고정한다.\n\n[핵심 연출: 같이 걷는 듯한 1인칭 데이트 무빙]\n연인이 바로 옆이나 살짝 뒤에서 따라가며 찍어주는 듯한 따뜻한 시선. 아래 요소를 자연스럽게 이어간다.\n\n- 인물 행동 풀: 한두 걸음 앞서 걷다가 뒤돌아보며 환하게 미소 짓기, 바람에 날리는 머리카락을 쓸어 넘기며 눈 맞추기, 살짝 수줍게 웃으며 카메라 쪽으로 손 내밀기, 어깨 너머로 흘깃 돌아보는 시선 처리.\n- 카메라 무빙 풀: 걸음걸이에 맞춰 부드럽게 따라가는 핸드헬드 팔로우, 뒷모습·측면 실루엣에서 돌아보는 얼굴 클로즈업으로 자연스럽게 전환, 햇빛이나 주변 빛이 스치며 생기는 은은한 깊이감.\n\n[마무리]\n마지막 2~3초는 뒤돌아 선 채 가까이 다가와 다정하게 눈을 맞추며 미소 짓고 마무리한다.\n\n[네거티브 프롬프트]\n얼굴·의상·체형·배경 변형, 컷 전환, 페이드아웃, 배경 공간 왜곡, 손가락 기형, 추가 팔다리, 3D 애니메이션 질감, 자막, 워터마크.",
+      "source": "pack",
+      "source_label": "15초 스마트폰 영상 팩",
+      "source_ref": "P6",
+      "url": "./guides.html#guide-20",
+      "url_label": "GUIDE 20 · 15초 실사 영상 19종",
+      "tier": "free",
+      "added_at": "2026-12-30"
+    },
+    {
+      "id": "VID-007",
+      "num": 7,
+      "title": "P7 시크·도도 화보 버전",
+      "category": "랜덤 변주",
+      "type_label": "랜덤 변주형",
+      "format": "15초 · 9:16 · 30fps · 원테이크",
+      "dialogue": "무대사",
+      "lang": "ko",
+      "tags": [
+        "랜덤 변주형",
+        "P7",
+        "15초",
+        "9:16",
+        "랜덤 변주"
+      ],
+      "summary": "감정을 절제한 나른한 눈빛과 도도한 시선, 머리카락 쓸어 넘기기·어깨 틀기, 로우앵글 틸트업·느린 아크 무브로 이어지는 시크 화보.",
+      "thumb": "",
+      "prompt": "15초, 9:16 세로, 30fps, 원테이크 실사 스마트폰 핸드헬드 영상.\n첨부된 이미지 속 인물의 얼굴, 헤어스타일, 의상, 액세서리, 체형, 조명, 배경을 원본 그대로 고정한다.\n\n[핵심 연출: 도도하고 시크한 패션 화보 무빙]\n감정을 절제한 채 시선과 분위기만으로 압도하는 매거진 비하인드 컷 느낌. 아래 요소 중 3~4가지를 매번 자연스럽게 조합해 느리고 우아한 호흡으로 연결한다.\n\n- 표정·시선 풀: 무표정에 가까운 나른하고 도도한 눈빛, 턱을 살짝 들어 카메라를 내려다보는 시선, 입꼬리만 미세하게 올리는 시크한 미소, 시선을 옆으로 던졌다가 천천히 렌즈로 되돌리기.\n- 포즈·제스처 풀: 한 손으로 머리카락을 천천히 쓸어 넘기기, 어깨선을 비스듬히 틀어 목선과 쇄골·실루엣 강조하기, 아우터 깃이나 소품을 무심하게 만지기, 고개를 살짝 젖히며 시선 고정하기.\n- 카메라 무빙 풀: 로우 앵글에서 천천히 상반신과 얼굴로 올라오는 틸트 업, 인물 주위를 우아하게 감싸듯 도는 느린 핸드헬드 아크, 미디엄샷에서 눈빛 중심의 타이트 클로즈업으로 서서히 접근.\n\n[마무리]\n마지막 2~3초는 도도한 눈맞춤을 유지한 채 미세하게 입꼬리만 올리며 여운 있게 끝난다.\n\n[네거티브 프롬프트]\n얼굴·의상·체형·배경 변형, 과장된 활짝 웃음, 컷 전환, 슬로우모션, 손가락 기형, 3D 플라스틱 피부, 자막, 워터마크.",
+      "source": "pack",
+      "source_label": "15초 스마트폰 영상 팩",
+      "source_ref": "P7",
+      "url": "./guides.html#guide-20",
+      "url_label": "GUIDE 20 · 15초 실사 영상 19종",
+      "tier": "free",
+      "added_at": "2026-12-30"
+    },
+    {
+      "id": "VID-008",
+      "num": 8,
+      "title": "P8 밤거리 감성 버전",
+      "category": "랜덤 변주",
+      "type_label": "랜덤 변주형",
+      "format": "15초 · 9:16 · 30fps · 원테이크",
+      "dialogue": "무대사",
+      "lang": "ko",
+      "tags": [
+        "랜덤 변주형",
+        "P8",
+        "15초",
+        "9:16",
+        "랜덤 변주"
+      ],
+      "summary": "가로등·네온 보케가 흐르는 저속 핸드헬드. 밤바람에 머리카락이 흩날릴 때 눈을 깜빡이는 등 야간 감성 무드.",
+      "thumb": "",
+      "prompt": "15초, 9:16 세로, 30fps, 원테이크 실사 스마트폰 핸드헬드 영상.\n첨부된 이미지 속 인물의 얼굴, 헤어스타일, 의상, 액세서리, 체형, 조명, 배경을 원본 그대로 고정한다. (야간·저녁·네온·가로등 사진에 특히 잘 어울리는 감성 연출)\n\n[핵심 연출: 영화 같은 밤거리 시네마틱 핸드헬드]\n어스름한 저녁이나 불빛이 반짝이는 밤거리에서 누군가 곁에서 담아주는 듯한 아련하고 몽환적인 분위기. 아래 요소를 자연스럽게 조합한다.\n\n- 표정·분위기 풀: 주변 불빛을 바라보다가 천천히 카메라를 향해 짓는 부드러운 미소, 살짝 아련하고 깊은 눈빛, 밤바람에 머리카락이 흩날릴 때 눈을 가볍게 깜빡이는 자연스러운 표정, 수줍게 입술을 살짝 머금는 표정.\n- 행동·포즈 풀: 가볍게 한 걸음 옮기며 돌아보기, 밤바람에 날리는 앞머리와 긴 머리를 손으로 정리하기, 난간이나 어깨 쪽으로 몸을 살짝 기대듯 방향 틀기, 카메라를 향해 천천히 고개 기울이기.\n- 카메라 무빙 풀: 배경의 가로등·네온 보케가 부드럽게 흐르는 저속 핸드헬드, 어깨 너머 측면에서 정면 얼굴로 감싸듯 돌아오는 무빙, 야간 스마트폰 촬영 특유의 은은한 빛 번짐과 자연스러운 초점 이동.\n\n[마무리]\n마지막 2~3초는 배경 불빛이 부드럽게 번지는 가운데, 카메라와 깊이 눈을 맞추며 잔잔한 미소로 마무리한다.\n\n[네거티브 프롬프트]\n얼굴·의상·체형·배경 변형, 낮 조명으로 바뀌는 현상, 컷 전환, 페이드아웃, 과도한 노이즈나 얼굴 뭉개짐, 손가락 기형, 3D 애니메이션 질감, 자막, 워터마크.",
+      "source": "pack",
+      "source_label": "15초 스마트폰 영상 팩",
+      "source_ref": "P8",
+      "url": "./guides.html#guide-20",
+      "url_label": "GUIDE 20 · 15초 실사 영상 19종",
+      "tier": "free",
+      "added_at": "2026-12-30"
+    },
+    {
+      "id": "VID-009",
+      "num": 9,
+      "title": "P9 상반신·얼굴 표정 강조 버전",
+      "category": "랜덤 변주",
+      "type_label": "랜덤 변주형",
+      "format": "15초 · 9:16 · 30fps · 원테이크",
+      "dialogue": "무대사",
+      "lang": "ko",
+      "tags": [
+        "랜덤 변주형",
+        "P9",
+        "15초",
+        "9:16",
+        "랜덤 변주"
+      ],
+      "summary": "카메라 흔들림을 줄이고 바스트샷~얼굴 클로즈업 구간에서 눈빛·미소·입매의 미세한 표정 변화에 집중.",
+      "thumb": "",
+      "prompt": "15초, 9:16 세로, 30fps, 원테이크 실사 스마트폰 핸드헬드 영상.\n첨부된 이미지 속 인물의 얼굴, 헤어스타일, 의상, 액세서리, 조명, 배경을 원본 그대로 고정한다.\n\n[핵심 연출: 미세 표정 중심의 클로즈업 핸드헬드]\n카메라를 크게 흔들지 않고 바스트샷과 얼굴 클로즈업 구간에 집중해, 눈빛·미소·입매의 섬세한 변화를 생생하게 담아낸다. 아래 요소를 자연스럽게 3~4단계로 이어간다.\n\n- 표정 변화 풀: 따뜻하고 사랑스러운 미소, 잠깐 눈을 동그랗게 뜨며 장난스럽게 바라보기, 수줍게 시선을 아래로 내렸다가 다시 올리며 웃기, 살짝 삐진 듯 입술을 가볍게 내밀기, 눈웃음과 함께 자연스러운 윙크.\n- 상반신 제스처 풀: 고개를 좌우로 살짝 기울이기, 손끝으로 머리카락이나 볼·턱선을 가볍게 스치기, 어깨를 살짝 으쓱하며 웃기, 숨결이 느껴질 정도로 카메라 쪽으로 미세하게 상체 기울이기.\n- 카메라 무빙 풀: 바스트샷에서 얼굴 클로즈업으로 아주 부드럽게 오가는 완만한 거리 변화, 인물의 시선 높이에 맞춘 안정적인 핸드헬드 호흡, 눈동자와 입술에 초점이 또렷하게 유지되는 자연스러운 심도.\n\n[마무리]\n마지막 2~3초는 가장 매력적인 표정으로 렌즈와 정면으로 눈을 맞추며 부드럽게 미소 짓고 끝난다.\n\n[네거티브 프롬프트]\n얼굴·헤어·의상·배경 변형, 전신으로 멀어지는 구도, 과도한 카메라 흔들림, 컷 전환, 표정 전환 시 입·눈 일그러짐, 과도한 보정·밀랍 피부, 자막, 워터마크.",
+      "source": "pack",
+      "source_label": "15초 스마트폰 영상 팩",
+      "source_ref": "P9",
+      "url": "./guides.html#guide-20",
+      "url_label": "GUIDE 20 · 15초 실사 영상 19종",
+      "tier": "free",
+      "added_at": "2026-12-30"
+    },
+    {
+      "id": "VID-010",
+      "num": 10,
+      "title": "P10 셀카 방송·리액션 공용 버전",
+      "category": "고정 카메라",
+      "type_label": "고정 카메라",
+      "format": "15초 · 9:16 · 30fps · 고정 카메라",
+      "dialogue": "무대사",
+      "lang": "ko",
+      "tags": [
+        "고정 카메라",
+        "P10",
+        "15초",
+        "9:16",
+        "고정 카메라"
+      ],
+      "summary": "고정 카메라 앞에서 렌즈 가까이 시작해 상체 리액션(숄더 팝·볼 하트·윙크)을 즉흥적으로 펼치고 다시 가까이 다가와 마무리.",
+      "thumb": "",
+      "prompt": "15초, 9:16 세로, 30fps, 고정 카메라, 원테이크, 무대사, 실제 속도(슬로우모션 없음).\n첨부된 이미지 속 인물의 얼굴, 헤어스타일, 의상, 체형, 조명, 배경을 원본 그대로 고정한다. (의상만 바꾸고 싶을 때: 의상은 [원하는 의상 입력]으로 자연스럽게 변경한다.)\n\n[핵심 연출: 셀카 방송 리액션 변주]\n카메라를 켜고 화면을 확인하듯 렌즈 가까이 얼굴을 숙여 눈을 맞추며 시작한다. 이후 자연스럽게 상체를 세워 카메라 앞에서 즉흥적으로 리액션하고, 마지막에 다시 가까이 다가와 마무리한다. 매번 똑같지 않도록 아래 풀에서 3~4가지 동작과 표정을 골라 순서·방향·박자·전환 시점을 자유롭게 바꾼다.\n\n- 오프닝 풀(0~2초): 가까이 숙여 졸린 듯한 눈웃음, 화면 확인하듯 살짝 고개 갸웃하며 미소, 입술 살짝 내밀고 눈 맞추기.\n- 중반 동작·리액션 풀(2~12초): 가벼운 숄더 팝, 어깨 롤, 머리카락 쓸어 넘기기, 볼 하트 또는 손하트, 박자에 맞춘 가벼운 상체 바운스, 손으로 턱 괴거나 옷깃 매만지기.\n- 표정 전환 풀: 사랑스러운 미소, 수줍게 시선 피했다 돌아오기, 장난스러운 윙크, 살짝 삐진 듯 볼 부풀리기.\n- 엔딩 풀(12~15초): 다시 카메라로 가까이 숙여 가볍게 키스(뽀뽀), 또는 환한 눈웃음과 손인사로 마무리.\n\n[질감 및 네거티브]\n맑은 자연광 또는 실내 실사 스마트폰 화질, 자연스러운 피부결·잔머리 유지.\n네거티브: 컷 전환, 카메라 흔들림, 슬로우모션, 얼굴·체형 변형, 손가락 기형, 과도한 보정·플라스틱 피부, 자막, 워터마크.",
+      "source": "pack",
+      "source_label": "15초 스마트폰 영상 팩",
+      "source_ref": "P10",
+      "url": "./guides.html#guide-20",
+      "url_label": "GUIDE 20 · 15초 실사 영상 19종",
+      "tier": "free",
+      "added_at": "2026-12-30"
+    },
+    {
+      "id": "VID-011",
+      "num": 11,
+      "title": "P11 무보정 실사 + 구도·배경 자유 변주 버전",
+      "category": "하이퍼리얼",
+      "type_label": "하이퍼리얼",
+      "format": "15초 · 9:16 · 30fps · 원테이크",
+      "dialogue": "무대사",
+      "lang": "ko",
+      "tags": [
+        "하이퍼리얼",
+        "P11",
+        "15초",
+        "9:16",
+        "하이퍼리얼"
+      ],
+      "summary": "4K 하이퍼리얼 실사 핸드헬드. 미디엄·전신·얼굴 초근접을 매번 다른 순서로 오가며 모공·입술결·잔머리와 옷감 질감을 그대로 살립니다.",
+      "thumb": "",
+      "prompt": "15초, 9:16 세로, 4K, 30fps, 원테이크 하이퍼리얼 실사 핸드헬드 영상.\n첨부된 이미지 속 인물의 얼굴, 헤어스타일, 체형, 의상을 원본 그대로 유지한다. (배경은 원본 공간 안에서 카메라 이동에 따라 자연스럽게 시차가 흐르도록 두거나, 바꾸고 싶을 때만 [원하는 배경: 예) 럭셔리 전시장 / 네온 밤거리 / 햇살 드는 카페 거리]로 전환한다.)\n\n[핵심 연출: 무보정 실사 질감 + 구도·배경 자유 변주]\n얼굴에만 머물지 않고 미디엄·전신샷, 상반신·허리 라인, 얼굴 초근접을 매번 다른 순서로 부드럽게 오가는 원테이크. 뷰티 필터 없는 실제 피부결(모공, 자연스러운 입술결, 잔머리)과 옷감의 주름·질감을 생생하게 살린다. 아래 풀에서 3~4가지를 자유롭게 조합해 이어간다.\n\n- 구도·카메라 무빙 풀: 인물이 한두 걸음 움직이거나 몸을 틀 때 따라가는 핸드헬드 팔로우, 전신·허리 실루엣에서 상반신과 얼굴 클로즈업으로 서서히 당겨지는 줌·접근, 인물 주위를 반원처럼 돌아 배경과 공간감이 함께 바뀌는 아크 무빙, 로우 앵글에서 눈높이로 올라오는 틸트 업.\n- 표정·행동 변주 풀: 카메라를 향해 시크하게 시선 고정, 수줍게 미소 지으며 머리카락 쓸어 넘기기, 어깨와 허리를 틀어 의상 핏과 포즈 바꾸기, 장난스럽게 렌즈 쪽으로 가까이 다가오며 눈맞춤.\n- 조명·현장감: 공간의 실제 자연광 또는 간접 조명이 움직임에 따라 얼굴과 의상에 자연스럽게 흐르며, 실제 현장 촬영 같은 자연스러운 대비로 피부·눈동자·의상 질감을 또렷하게 살린다. *(※ Meta AI 등 공개 아카이브용 10초 변환 시 플래시/깜빡임 문구 제외)*\n\n[마무리]\n마지막 2~3초는 자연스럽게 거리를 좁히며 카메라와 정면으로 눈을 맞추는 인상적인 표정(도도한 시선 또는 매력적인 미소)으로 마무리한다.\n\n[네거티브]\n고정된 평면 배경, 얼굴만 반복되는 정적인 구도, 과도한 뷰티 필터, 플라스틱·밀랍 피부, 3D·애니메이션 질감, 컷 전환, 눈 초점 이탈, 손가락 기형, 자막, 스티커, 워터마크.",
+      "source": "pack",
+      "source_label": "15초 스마트폰 영상 팩",
+      "source_ref": "P11",
+      "url": "./guides.html#guide-20",
+      "url_label": "GUIDE 20 · 15초 실사 영상 19종",
+      "tier": "free",
+      "added_at": "2026-12-30"
+    },
+    {
+      "id": "VID-012",
+      "num": 12,
+      "title": "P12 사진 첨부·미첨부 겸용 슬롯 변주형",
+      "category": "만능 템플릿",
+      "type_label": "만능 템플릿",
+      "format": "15초 · 9:16 · 30fps · 슬롯 선택형(고정/핸드헬드)",
+      "dialogue": "무대사",
+      "lang": "ko",
+      "tags": [
+        "만능 템플릿",
+        "P12",
+        "15초",
+        "9:16",
+        "만능 템플릿"
+      ],
+      "summary": "사진 첨부·미첨부 모두에 쓰는 슬롯 변주형. 표정 풀·행동 풀·엔딩을 [ ] 슬롯으로 바꿔 끼우는 만능 템플릿.",
+      "thumb": "",
+      "prompt": "15초, 9:16 세로, 30fps, [고정 카메라 / 자연스러운 핸드헬드] 원테이크 실사 영상, 무대사, 실제 속도.\n[사진 첨부 시: 첨부 이미지의 얼굴·헤어·체형을 원본 그대로 고정 / 미첨부 시: 20대 초반 한국 여성, 자연스러운 피부결과 잔머리].\n의상은 [원본 유지 또는 원하는 의상], 배경과 조명은 [원본 유지 또는 원하는 공간·빛]으로 설정한다.\n\n카메라 앞에서 방송하듯 렌즈와 눈을 맞추며 시작해, [표정 풀: 미소 / 수줍음 / 도도함 / 삐짐 / 윙크]와 [행동 풀: 머리 넘기기 / 어깨 리듬 / 볼 하트 / 가까이 다가오기]를 매번 다른 순서와 타이밍으로 자연스럽게 연결한다.\n마지막 2~3초는 카메라에 가까이 다가와 [키스 / 심쿵 눈맞춤 / 환한 미소]로 여운을 남기고 마무리한다.\n\n네거티브: 컷 전환, 슬로우모션, 얼굴·의상 붕괴, 손가락 기형, 과도한 뷰티 필터·3D 질감, 자막, 워터마크.",
+      "source": "pack",
+      "source_label": "15초 스마트폰 영상 팩",
+      "source_ref": "P12",
+      "url": "./guides.html#guide-20",
+      "url_label": "GUIDE 20 · 15초 실사 영상 19종",
+      "tier": "free",
+      "added_at": "2026-12-30"
+    },
+    {
+      "id": "VID-013",
+      "num": 13,
+      "title": "P13 뮤직비디오·화보 고속 전환 버전",
+      "category": "점프컷·멀티앵글",
+      "type_label": "멀티앵글 점프컷",
+      "format": "15초 · 9:16 · 30fps · 점프컷",
+      "dialogue": "무대사",
+      "lang": "ko",
+      "tags": [
+        "멀티앵글 점프컷",
+        "P13",
+        "15초",
+        "9:16",
+        "점프컷·멀티앵글"
+      ],
+      "summary": "하이 앵글·로우 앵글·부감·웜즈아이·더치 앵글을 빠른 점프컷으로 넘나드는 뮤직비디오·화보 고속 전환.",
+      "thumb": "",
+      "prompt": "15초, 9:16 세로, 30fps, 고속 멀티앵글 점프컷 실사 영상.\n첨부된 이미지 속 성인 여성의 얼굴, 헤어스타일, 의상, 체형, 조명, 배경 환경을 모든 컷에서 완벽하게 일관성 있게 유지한다.\n\n[핵심 연출: 빠른 점프컷 & 멀티앵글 전환] *(※ 공개 아카이브 10초 변환 시 플래시컷 대신 clean hard cut + 셔터음 적용)*\n카메라가 멈추지 않고 빠른 템포로 촬영하며, 빠른 점프컷으로 다양한 영화적 앵글을 15초 동안 숨 가쁘게 넘나든다:\n- 앵글 구성: 하이 앵글, 로우 앵글, 미디엄샷, 부감 헤드샷, 웜즈아이(초저각) 샷, 화면이 비스듬히 기운 더치 앵글, 위에서 내려다보는 얼굴 클로즈업.\n- 카메라 무빙: 인물의 실루엣과 상반신을 따라 위아래로 빠르게 훑는 수직 이동, 급격한 근접 줌인, 과감한 핸드헬드 흔들림.\n\n[인물 움직임 및 표정 변주]\n컷이 바뀔 때마다 인물은 어깨 너머로 뒤돌아보며 카메라와 눈을 맞추거나, 머리카락을 흩날리며 고개를 젖히고, 도도한 시선·매혹적인 미소·장난스러운 눈빛·카메라로 훅 다가오는 포즈를 역동적으로 번갈아 보여준다.\n\n[영상 질감]\n고급 핸드헬드 필름 카메라로 찍은 듯한 거친 필름 그레인, 순간적인 아웃포커스, 역동적인 손떨림과 생동감 있는 현장감. 점프컷.\n\n[네거티브]\n인물 얼굴·체형·의상·배경이 컷마다 달라지는 현상, 슬로우모션, 정적인 고정 구도, 3D 애니메이션·플라스틱 피부, 손가락 기형, 자막, 워터마크.",
+      "source": "pack",
+      "source_label": "15초 스마트폰 영상 팩",
+      "source_ref": "P13",
+      "url": "./guides.html#guide-20",
+      "url_label": "GUIDE 20 · 15초 실사 영상 19종",
+      "tier": "free",
+      "added_at": "2026-12-30"
+    },
+    {
+      "id": "VID-014",
+      "num": 14,
+      "title": "P14 랜덤 표정·포즈 고속 릴스 버전",
+      "category": "점프컷·멀티앵글",
+      "type_label": "멀티앵글 점프컷",
+      "format": "15초 · 9:16 · 30fps · 점프컷",
+      "dialogue": "무대사",
+      "lang": "ko",
+      "tags": [
+        "멀티앵글 점프컷",
+        "P14",
+        "15초",
+        "9:16",
+        "점프컷·멀티앵글"
+      ],
+      "summary": "1~2초 간격 점프컷으로 하이 앵글·로우 앵글·바스트·얼굴 초근접을 오가며 표정과 포즈를 매번 새로 조합하는 고속 릴스.",
+      "thumb": "",
+      "prompt": "15초, 9:16 세로, 30fps, 리드미컬한 멀티앵글 점프컷 스마트폰 실사 영상.\n첨부된 이미지 속 인물의 얼굴, 헤어, 의상, 체형, 배경을 모든 컷에서 동일하게 고정한다.\n\n[핵심 연출: 컷마다 바뀌는 앵글과 표정]\n리듬감 있는 점프컷으로 1~2초 간격의 장면 전환을 자연스럽게 이어간다. 매번 다른 조합으로 하이 앵글, 로우 앵글, 미디엄샷, 바스트샷, 얼굴 초근접, 비스듬한 틸트 앵글을 자유롭게 오간다.\n\n- 컷별 표정·포즈 풀: 어깨 너머로 돌아보는 시선, 환한 미소와 윙크, 수줍게 시선 피했다가 다시 렌즈 응시, 머리카락 넘기기, 카메라를 향해 살짝 다가와 입술 내밀기, 상반신에서 얼굴로 빠르게 올라오는 수직 무빙.\n- 질감: 자연스러운 필름 입자감, 컷 전환 직후 순간적으로 잡히는 오토포커스 호흡, 생생한 핸드헬드 흔들림.\n\n[마무리]\n마지막 2초는 얼굴 초근접 컷에서 카메라와 정면으로 눈을 맞추며 강렬한 미소 또는 가벼운 키스 제스처로 여운을 남기고 끝난다. 점프컷.\n\n[네거티브]\n컷마다 얼굴·의상·배경이 바뀌는 현상, 뻣뻣한 포즈, 과도한 보정·밀랍 피부, 팔다리 왜곡, 자막, 워터마크.",
+      "source": "pack",
+      "source_label": "15초 스마트폰 영상 팩",
+      "source_ref": "P14",
+      "url": "./guides.html#guide-20",
+      "url_label": "GUIDE 20 · 15초 실사 영상 19종",
+      "tier": "free",
+      "added_at": "2026-12-30"
+    },
+    {
+      "id": "VID-015",
+      "num": 15,
+      "title": "10초 원테이크 여친짤 (공통 모듈)",
+      "category": "원테이크·핸드헬드",
+      "type_label": "공통 모듈",
+      "format": "10초 · 9:16 · 30fps · 원테이크 · 무컷",
+      "dialogue": "무대사",
+      "lang": "en",
+      "tags": [
+        "공통 모듈",
+        "onetake10s",
+        "원테이크",
+        "여친시점",
+        "10초"
+      ],
+      "summary": "컷 전환 없이 시선·호흡·살짝 턴·미소만으로 10초를 버티는 원테이크. 의상·배경·소품·분위기 변수 4줄만 바꿔 모든 페이지에서 재사용하는 공통 모듈(onetake10s)입니다.",
+      "thumb": "",
+      "prompt": "9:16 vertical, 10.00s, 30fps, 1x real-time, silent, no text/music, no flash/strobe/flicker; keep her exact face, hair, outfit and setting from the first frame. One handheld one-take, no cuts, no zoom, no fade-out; gentle natural sway with soft focus breathing, an intimate arm's-length girlfriend-camera distance. OUTFIT: the exact outfit from the reference image — same garments, colors, fit and accessories. SETTING: the same place and background as the reference image. PROP: no extra handheld prop — only the pieces she is already wearing in the reference image. MOOD: natural, composed on-camera presence — soft eyes, easy confidence.\n0.0-2.5s: 35mm eye-level, close three-quarter framing; she looks just past the lens with a soft breath, then her eyes drift into the camera as a small warm smile starts.\n2.5-5.0s: a soft loose strand slips across her cheek and she tucks it behind her ear without breaking eye contact, her head tilting a little.\n5.0-7.5s: she steps half a pace closer, chin lifting, the background dropping into a softer blur as her eyes sparkle.\n7.5-10.0s: she settles back to the lens, eyes locked, faint closed-lip smile widening a touch; one slow blink; last 0.5s still.\nLOCK: the same background stays behind her; zero background drift. NEGATIVE: face drift, outfit change, warped fingers, plastic skin, slow motion, flash, strobe, subtitles, logo.",
+      "source": "module",
+      "source_label": "공통 영상 모듈",
+      "source_ref": "onetake10s",
+      "url": "./guides.html#guide-24",
+      "url_label": "GUIDE 24 · 공통 프레임워크",
+      "tier": "free",
+      "added_at": "2026-12-30"
+    },
+    {
+      "id": "VID-016",
+      "num": 16,
+      "title": "15초 공통 랜덤 점프샷 8컷 (공통 모듈)",
+      "category": "점프컷·멀티앵글",
+      "type_label": "공통 모듈",
+      "format": "15초 · 9:16 · 24fps · 8컷 정박 점프컷",
+      "dialogue": "무대사",
+      "lang": "en",
+      "tags": [
+        "공통 모듈",
+        "jumpcut15s",
+        "8컷",
+        "정박 타임코드",
+        "매치컷"
+      ],
+      "summary": "0.000~15.000초 8컷 타임코드를 고정하고 컷마다 앵글·동작만 바꾸는 점프샷 모듈. 2번 컷 eyes arrive first, 7.5초 매치컷→7.625초 드롭, 14.833초 손바닥 암전까지 검증된 구조입니다.",
+      "thumb": "",
+      "prompt": "Create one photorealistic vertical 9:16 fashion film, exactly 15.00 seconds, 24 fps, starting in motion from the reference image. Cast the adult Korean woman in the photo as the only performer. IDENTITY AND CONTINUITY LOCK: keep her exact face shape, eyes, lips, jawline, complexion, age and hairstyle from the reference image. OUTFIT: the exact outfit from the reference image — same garments, colors, fit and accessories. SETTING: the same place and background as the reference image. PROP: no extra handheld prop — only the pieces she is already wearing in the reference image. MOOD: natural, composed on-camera presence — soft eyes, easy confidence. Zero background drift. Soft natural skin texture with visible pores, crisp catchlights, realistic fabric and leather sheen, grounded contact shadows. No speech, no singing, no lip sync, no flash strobe, no flicker.\n\nPRECISE SHOT-BY-SHOT TIMELINE (viewer perspective, crisp hard cuts on the beat; COUNT LOCK — exactly 8 shots at 1.750 / 3.250 / 4.750 / 6.750 / 8.250 / 10.250 / 12.500 / 14.833, never add or drop a cut):\n[0.000-1.750s] SHOT 01 — OPENING STANCE: 24mm low-angle full body matching the reference frame; subtle breathing, slow confident push-in, calm faint smile.\n[1.750-3.250s] SHOT 02 — EYES ARRIVE FIRST: clean hard cut to 50mm tight three-quarter portrait; her head starts turned slightly to the side, her eyes snap back to the lens first, then her face turns smoothly through natural rim light, loose wispy strands shifting softly.\n[3.250-4.750s] SHOT 03 — TWO FINGERS TO LENS: 35mm waist-up shot; she raises her left hand in a playful narrow V toward the lens until her fingertips soften in the foreground while one sharp eye locks onto the camera behind them. Cut directly on the forward motion.\n[4.750-6.750s] SHOT 04 — LOW-ANGLE STRIDE & DETAIL: hard cut to ankle-height 24mm wide shot looking slightly up; she takes two crisp steps forward along the ground, heels firmly planted with crisp heel clicks, legs long and clearly separated, hair and hem swaying naturally with the stride.\n[6.750-8.250s] SHOT 05 — MATCH CUT MACRO: rush tightly onto the fabric and hardware texture of the outfit until it fills the frame for a split second at 7.50s; on the bass drop at 7.625s, snap back smoothly to a centered head-to-thigh 35mm framing as warm rim light blooms behind her.\n[8.250-10.250s] SHOT 06 — HAIR SWAY & POSE SHIFT: still 35mm medium shot; she slides her left fingertips once behind her ear, turns her shoulders diagonally to show the tailored silhouette, briefly gives a cool composed pout, then softens into a faint confident half-smile.\n[10.250-12.500s] SHOT 07 — 180-DEGREE PIVOT WALK: hard cut to 24mm slightly low wide shot; she walks smoothly away, hair swinging naturally, pauses, glances back over her shoulder directly into the lens with luminous eye contact.\n[12.500-15.000s] SHOT 08 — GOODBYE & BLACKOUT: 50mm intimate close-up, soft background bokeh behind her, slow relaxed movement. She raises her right palm toward the camera with a warm private smile; at 13.75s her hand advances toward the lens, crosses her face at 14.25s, fills the lens softly out of focus at 14.50s darkening the frame, then cuts cleanly to pure black at 14.833s and holds black. No end card.\n\nAUDIO: Original instrumental only — sleek modern K-pop electronic runway groove with tight bassline, subtle crisp hi-hats, soft camera shutter clicks on hard cuts, distant muted heel clicks during SHOT 04, deep downbeat drop at 7.625s, clean fade on black. No speech, no vocals.\n\nSTRICT CONSISTENCY & QUALITY CONTROL: One adult performer. One outfit. One prop set exactly as locked. One 180-degree pivot. Prioritize facial identity, crisp eye contact, natural finger joints, the fabric match cut and the final palm blackout. Avoid face drift, extra limbs, warped hands, plastic skin smoothing, bag clipping into legs, random spins, split screens, text, logos, watermarks.",
+      "source": "module",
+      "source_label": "공통 영상 모듈",
+      "source_ref": "jumpcut15s",
+      "url": "./guides.html#guide-24",
+      "url_label": "GUIDE 24 · 공통 프레임워크",
+      "tier": "free",
+      "added_at": "2026-12-30"
+    },
+    {
+      "id": "VID-017",
+      "num": 17,
+      "title": "TS-008C · 샴페인 잔 너머로 다가오는 연말 밤 (10초)",
+      "category": "원테이크·핸드헬드",
+      "type_label": "이미지 첨부 10초",
+      "format": "10초 · 9:16 · 원테이크 푸시인",
+      "dialogue": "무대사",
+      "lang": "en",
+      "tags": [
+        "Trendy Shorts",
+        "TS-008C",
+        "10초",
+        "원테이크",
+        "푸시인"
+      ],
+      "summary": "첨부 이미지를 첫 프레임이자 인물 기준으로 고정한 10초 원테이크. 샴페인 잔을 내밀었다가 머리카락을 넘기고 윙크로 마무리하는 장면 전환 없는 흐름입니다.",
+      "thumb": "images/trendy-shorts/trendy-short-008c-burgundy-satin-corset-poster.jpg",
+      "prompt": "Use the attached image as the exact opening frame and identity, outfit, champagne glass, room, and light reference; vertical 9:16, one slow handheld push-in with real hand weight, no zoom. Keep the same adult virtual woman in the burgundy satin off-shoulder corset with black lace trim and gold piping. From 0 to 1 second she is already moving, raising the champagne coupe toward the lens so the glass fills the lower foreground; from 1 to 3 seconds she lowers the glass slightly and a provocative half-smile forms, eyes first, head tilting half a beat later; from 3 to 7 seconds she sweeps her hair back, pops one bare shoulder, and glances away then back to the lens; from 7 to 10 seconds she leans in close over the glass and ends on a stable wink. Warm light from camera-left with falloff, skin pores and blood tone, fine grain, halation around fairy lights, hair and satin settling late. Silent, no dialogue, no lip-sync, 1x speed, no outfit or background change, no distorted hands, no text, no watermark, no real-person likeness.",
+      "source": "trendy-shorts",
+      "source_label": "Trendy Shorts",
+      "source_ref": "TS-008C",
+      "url": "./trendy-short-008c-burgundy-satin-corset.html",
+      "url_label": "TS-008C 상세 보기",
+      "tier": "free",
+      "added_at": "2026-12-30"
+    },
+    {
+      "id": "VID-018",
+      "num": 18,
+      "title": "TS-011 · 미드나잇 네이비 새틴 대사 (15초)",
+      "category": "점프컷·멀티앵글",
+      "type_label": "한글 대사 15초",
+      "format": "15초 · 9:16 · 24fps · 원테이크 + 점프컷",
+      "dialogue": "한글 대사",
+      "lang": "en",
+      "tags": [
+        "Trendy Shorts",
+        "TS-011",
+        "15초",
+        "한글 대사",
+        "점프컷"
+      ],
+      "summary": "한글 대사가 들어간 15초 통합 원문. 0~5초 클로즈업 원테이크에서 \"오늘은… 나만 봐줄 거예요?\"를 초당 7~8음절·중간 0.3초 쉼으로 말하고, 이후 1~2초 점프컷으로 앵글을 바꿉니다.",
+      "thumb": "images/ts-011/thumbnail.webp",
+      "prompt": "Vertical 9:16, 15 seconds, photorealistic. The attached image is the fixed anchor: identical face, small mole below the left eye, long dark-brown wavy hair, midnight-navy satin slip dress, silver knit bolero, dim bedroom, cold moonlight from camera-right. Only movement and camera change. Fine organic grain, 180-degree shutter motion blur, highlight roll-off on satin, dry matte skin with fine pores, peach fuzz and subtle blood tone in every shot, autofocus breathing after each cut, weighted handheld shake.\n\n[0.0-1.0s] No cut. The sheer curtain stirs, moonlight shifts across her cheek, she finishes turning to the lens, lips parting, extreme close-up. [1.0-3.4s] No cut. She speaks one short Korean line at 7 to 8 syllables per second with a 0.3 second pause in the middle: \"오늘은… 나만 봐줄 거예요?\" Exact mouth movement, gaze locked on the lens, slight head tilt on the last word. [3.4-5.0s] No cut. Smile reaches mouth corners first, then eyes; two irregular blinks, fast close, slower open; one breath lifts her shoulders.\n\nThen 1 to 2 second jump cuts, same anchor, varied angles: [5.0-6.5s] low angle, she leans down toward the lens, hair falling forward, sulky pout melting into a smile. [6.5-8.0s] side angle, she pulls the bolero back onto her shoulder and looks back over it, wink. [8.0-9.5s] high angle, both hands gather her hair to one side, shy eye-smile, curtain light crossing her face. [9.5-11.0s] close side profile turning front, lips parting as if about to speak again, then a small laugh. [11.0-13.0s] medium shot, slow sway in place, satin catching moonlight with real fabric weight, gaze never leaving the lens. [13.0-15.0s] Extreme close-up rush into her eyes, she whispers nothing, smiles with eyes open, gaze drifts toward the curtain at the very end, looping back to the opening turn.\n\nNo face drift, no outfit change, no distorted hands, no extra fingers, no wax skin, no flat lighting, no subtitles, no text, no watermark.",
+      "source": "trendy-shorts",
+      "source_label": "Trendy Shorts",
+      "source_ref": "TS-011",
+      "url": "./trendy-short-011-midnight-navy-satin-line.html",
+      "url_label": "TS-011 상세 보기",
+      "tier": "free",
+      "added_at": "2026-12-30"
+    }
+  ]
+}

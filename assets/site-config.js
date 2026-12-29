@@ -24,10 +24,35 @@
         'home-bottom': '',
         'detail-after-gallery': '',
         'detail-after-copy': '',
-        'detail-bottom': ''
+        'detail-bottom': '',
+        'library-top': '',
+        'library-list': '',
+        'library-bottom': ''
       }
     },
-    index: { pageSize: 12, mode: 'loadmore' }
+    index: { pageSize: 12, mode: 'loadmore' },
+
+    /* ── 라이브러리 멤버십 스위치 (설계만 · 현재 비활성) ────────────────
+       지금은 전체 무료 공개 단계라 enabled: false 그대로 둡니다.
+       나중에 유료화를 켤 때는
+         1) enabled: true
+         2) checkoutUrl 에 결제/구독 페이지 주소를 채우고
+         3) 라이브러리 항목 JSON 의 tier 를 "free" / "pro" 로 나눈 뒤
+            freePreviewCount 개까지만 무료 열람, 이후는 tier === "pro" 잠금
+       으로 동작합니다. 지금은 어떤 결제창·가격표도 노출하지 않습니다. */
+    membership: {
+      enabled: false,
+      checkoutUrl: '',
+      freePreviewCount: 20,
+      badgeLabel: '무료 공개 · 콘텐츠 확장 중',
+      planName: 'Library Pro',
+      /* 항목 데이터의 tier 값 규칙: "free" = 무료 공개, "pro" = 유료화 시 잠금 대상.
+         enabled: false 인 동안에는 tier 와 관계없이 전 항목이 무료로 열립니다. */
+      tierRules: {
+        free: '전체 무료 공개 (현재 기본값)',
+        pro: '유료화 시 freePreviewCount 다음 항목부터 잠금 · 전체 열람'
+      }
+    }
   };
 
   window.RELOOK_CONFIG = CONFIG;
