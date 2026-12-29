@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "updated_at": "2026-12-30T05:20:51+09:00",
+ "updated_at": "2026-12-30T05:49:42+09:00",
  "categories": [
   "오피스룩",
   "일상·카페",
@@ -3836,6 +3836,49 @@
      "original_drive_file_id": "1Nc4jzhxUduvg4PyTXDDnBhGUqt_EkYwo"
     },
     {
+     "id": "CP-20261230-B005-03",
+     "file": "images/CP-20261230-B005-03.webp",
+     "sha256": "bf98a4e47c750522a08713471abf23d28018af882b01bb6e501e7a13df03f242",
+     "title": "버건디 벨벳 스커트 수트",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "에디토리얼",
+     "outfit_code": "ED",
+     "impression": "우아한 에디토리얼",
+     "hair": "다크브라운 롱 웨이브, 얼굴을 감싸는 잔머리",
+     "background": "창가 빛이 드는 스튜디오형 실내, 스툴과 접힌 코트",
+     "action": "스툴에 앉아 렌즈를 향해 시선을 들어올리는 순간",
+     "framing": "상반신",
+     "lighting": "창가 단일 측면광, 85mm + 필름 그레인",
+     "aspect_ratio": "9:16",
+     "created_date": "2026-12-30",
+     "prompt_en": "Photorealistic editorial photo, vertical 9:16. A Korean woman in her mid-20s, K-pop idol and fashion model style, soft oval face with delicate jawline, clear luminous skin with natural dewy glow, realistic fine pores and subtle skin texture, mostly matte skin with a soft sheen only on the nose tip, stray wispy hairs resting on her cheek left untouched, almond dark-brown eyes with natural symmetrical aegyosal and bright window-shaped catchlights, slender nose, naturally rosy lips with fine lip lines, clean idol-style minimal makeup. Long dark-brown waves past the shoulders with wispy strands framing the face. Feminine hourglass silhouette, defined bust and hips with a slim waist, slender idol proportions, long legs, balanced upper and lower body proportions. Outfit: burgundy velvet mini skirt suit, cinched-waist tailored jacket with power shoulders, matte velvet texture with soft sheen, deep burgundy with black tonal buttons, asymmetric hem and flap pockets, knee-high black boots. One core moment: she is just lifting her eyes toward the lens, gaze steady, faintest smile that never fully forms. Single light source: soft window side light, highlight on the nose tip, light through hair strands, lash shadows, shallow depth of field with strongly blurred studio background, 85mm portrait lens, subtle film grain. Off-center composition, a stool and a folded coat as everyday props in the background. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, moles or beauty marks anywhere on the face, abnormal pupils, deformed fingers, text, watermark, logos, frozen awkward pose.",
+     "summary_ko": "버건디 벨벳 미니 스커트 수트로 창가 빛 아래 앉은 에디토리얼 컷이다.",
+     "breakdown_ko": {
+      "face": "부드러운 타원형 얼굴, 자연 메이크업과 실제 피부 질감",
+      "hair": "다크브라운 롱 웨이브, 잔머리 방치",
+      "outfit": "버건디 벨벳 미니 스커트 수트, 니하이 블랙 부츠",
+      "background": "창가와 스툴, 접힌 코트가 있는 실내",
+      "pose": "앉은 자세에서 렌즈를 응시하는 시선"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": false,
+     "batch_id": "CP-20261230-B005",
+     "pub_file": "images/models/CP-20261230-B005-03-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 334560,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 56826,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=16KI4Z3zO7mZU3OpJJqztvkLd02drcp20",
+     "original_view_url": "https://drive.google.com/file/d/16KI4Z3zO7mZU3OpJJqztvkLd02drcp20/view",
+     "original_drive_file_id": "16KI4Z3zO7mZU3OpJJqztvkLd02drcp20"
+    },
+    {
      "id": "CP-20261230-B005-04",
      "file": "images/CP-20261230-B005-04.webp",
      "sha256": "64146e175e6f7f6daa7ea5c1daf0e848da4a914282e10156f07a9d98ae519778",
@@ -5084,6 +5127,20 @@
     "w": 720,
     "h": 1280,
     "bytes": 170896
+   }
+  },
+  "CP-20261230-B005-03": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 334560,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2092078,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 56826
    }
   }
  }
