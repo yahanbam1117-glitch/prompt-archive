@@ -145,6 +145,97 @@
   .rule li::before{content:""; position:absolute; left:0; top:.72em; width:5px; height:1px; background:var(--accent)}
   .rule blockquote{margin:8px 0 0; padding:8px 10px; border-left:2px solid var(--accent); background:var(--code-bg); font-size:11.6px; line-height:1.6; color:var(--ink); font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; overflow-wrap:anywhere}
 
+  /* ── 변수 조립기 ───────────────────────────── */
+  .builder{margin:0 0 clamp(26px,4vw,42px); padding-top:clamp(18px,2.8vw,26px); border-top:1px solid var(--line)}
+  .builder-head h2{margin:0; font-size:clamp(19px,2.4vw,24px); letter-spacing:-.02em; line-height:1.32}
+  .builder-lede{margin:8px 0 0; max-width:86ch; font-size:13px; color:var(--ink-soft); line-height:1.7}
+  .bstep{margin:clamp(16px,2.4vw,22px) 0 0}
+  .bstep-head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin:0 0 10px}
+  .bstep-num{font-size:10.5px; letter-spacing:.16em; font-weight:700; color:#fff; background:var(--accent); border-radius:2px; padding:2px 7px; line-height:1.6}
+  .bstep-head h3{margin:0; font-size:15.5px; letter-spacing:-.02em; line-height:1.4}
+  .bstep-hint{font-size:11.5px; color:var(--ink-faint); line-height:1.5}
+
+  .preset-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px}
+  .pcard{display:flex; flex-direction:column; min-width:0; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; cursor:pointer; transition:border-color .16s, box-shadow .16s}
+  .pcard:hover{border-color:var(--line-strong)}
+  .pcard:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+  .pcard.is-on{border-color:var(--accent); box-shadow:0 0 0 2px var(--accent-soft), 0 0 0 3px var(--accent)}
+  .pmedia{position:relative; width:100%; aspect-ratio:16/10; background:#1c1d1f; overflow:hidden; flex:none}
+  .pmedia video{display:block; width:100%; height:100%; object-fit:cover; object-position:50% 20%; background:#111}
+  .pmedia.is-slot{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; text-align:center; padding:10px; background:repeating-linear-gradient(135deg,#f3efe8 0 10px,#faf8f4 10px 20px); border-bottom:1px dashed var(--line-strong); color:var(--ink-soft)}
+  .pmedia.is-slot b{font-size:12px; letter-spacing:.01em; font-weight:700}
+  .pmedia.is-slot span{font-size:10.5px; color:var(--ink-faint); line-height:1.5}
+  .pmedia-badge{position:absolute; left:8px; top:8px; font-size:10px; letter-spacing:.04em; font-weight:700; color:#fff; background:rgba(25,26,28,.78); padding:2px 7px; border-radius:2px; line-height:1.6; pointer-events:none}
+  .pcard-body{padding:10px 12px 12px; display:flex; flex-direction:column; gap:4px; min-width:0; flex:1 1 auto}
+  .pcard-short{font-size:10.5px; letter-spacing:.04em; font-weight:700; color:var(--accent); line-height:1.5}
+  .pcard-body h4{margin:0; font-size:13.5px; line-height:1.4; letter-spacing:-.02em; font-weight:700}
+  .pname-en{display:block; font-size:10.5px; letter-spacing:.02em; color:var(--ink-faint); font-weight:600; margin-top:1px}
+  .pcard-desc{margin:0; font-size:11.6px; line-height:1.6; color:var(--ink-soft)}
+  .pcard-link{margin-top:2px; font-size:11px; font-weight:700; color:var(--accent); text-decoration:none; border-bottom:1px solid #c5ddd8; align-self:flex-start; padding-bottom:1px}
+  .pcard-link:hover{border-color:var(--accent)}
+
+  .bform{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px 16px; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:14px 14px 15px}
+  .bfield{display:flex; flex-direction:column; min-width:0; gap:6px}
+  .bform-full{grid-column:1 / -1}
+  .bfield-label{font-size:12px; font-weight:700; letter-spacing:-.01em; color:var(--ink); display:flex; align-items:baseline; gap:6px; flex-wrap:wrap; line-height:1.4}
+  .bfield-label .ben{font-size:10px; letter-spacing:.1em; text-transform:uppercase; font-weight:700; color:var(--ink-faint)}
+  .binput{width:100%; padding:9px 11px; border:1px solid var(--line-strong); background:#fff; border-radius:var(--radius); font:inherit; font-size:13px; color:var(--ink); line-height:1.5}
+  select.binput{appearance:none; -webkit-appearance:none; padding-right:30px; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%235c5f66' stroke-width='1.6'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 11px center}
+  .binput:focus{outline:none; border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft)}
+  .binput:disabled{background:#f4f1ec; color:var(--ink-faint); cursor:not-allowed; box-shadow:none}
+  textarea.binput{resize:vertical; min-height:66px}
+  .bfield-hint{margin:0; font-size:11px; line-height:1.55; color:var(--ink-faint)}
+  .bchips{display:flex; flex-wrap:wrap; gap:5px}
+  .bchip{appearance:none; border:1px solid var(--line-strong); background:#fff; color:var(--ink-soft); padding:3px 9px; border-radius:999px; font:inherit; font-size:11px; line-height:1.6; cursor:pointer; transition:.15s; white-space:nowrap}
+  .bchip:hover{border-color:var(--ink-soft); color:var(--ink)}
+  .bchip.is-on{border-color:var(--accent); background:var(--accent-soft); color:var(--accent); font-weight:700}
+  .bseg{display:flex; flex-wrap:wrap; gap:6px}
+  .bseg-opt{position:relative; display:inline-flex; cursor:pointer}
+  .bseg-opt input{position:absolute; opacity:0; width:1px; height:1px; margin:0}
+  .bseg-opt span{display:inline-flex; align-items:center; border:1px solid var(--line-strong); background:#fff; border-radius:999px; padding:5px 12px; font-size:12px; line-height:1.5; color:var(--ink-soft); transition:.15s}
+  .bseg-opt input:checked + span{background:var(--ink); border-color:var(--ink); color:#fff; font-weight:600}
+  .bseg-opt input:focus-visible + span{outline:2px solid var(--accent); outline-offset:2px}
+  .bdlg-row{display:flex; align-items:center; gap:8px}
+  .bdlg-row .binput{flex:1 1 auto; min-width:0}
+  .bcount{flex:none; font-size:11px; font-weight:700; letter-spacing:.02em; color:var(--accent); background:var(--accent-soft); border:1px solid #c5ddd8; border-radius:999px; padding:3px 9px; white-space:nowrap; line-height:1.6}
+  .bcount.is-off{color:var(--ink-faint); background:#f4f1ec; border-color:var(--line)}
+  .bcount.is-over{color:#a4551f; background:#f6ece4; border-color:#e6cfbd}
+  .bfixed{display:flex; align-items:center; gap:8px 12px; flex-wrap:wrap; border:1px dashed var(--line-strong); border-radius:var(--radius); padding:9px 12px; background:var(--head-bg)}
+  .bfixed-opt{display:inline-flex; align-items:center; gap:7px; font-size:12.5px; font-weight:600; color:var(--ink); line-height:1.4}
+  .bfixed-opt input{-webkit-appearance:none; appearance:none; width:16px; height:16px; margin:0; flex:none; border:1px solid var(--accent); border-radius:3px; background:var(--accent); position:relative; opacity:1}
+  .bfixed-opt input::after{content:""; position:absolute; left:4px; top:1px; width:5px; height:9px; border:solid #fff; border-width:0 2px 2px 0; transform:rotate(45deg)}
+  .bfixed-opt input:disabled{opacity:1; cursor:default}
+  .bfixed-note{font-size:11px; color:var(--ink-faint); letter-spacing:.02em}
+
+  .bpreview-bar{display:flex; align-items:center; justify-content:space-between; gap:8px 14px; flex-wrap:wrap; margin:0 0 8px}
+  .blegend{display:flex; flex-wrap:wrap; gap:5px}
+  .bleg{font-size:10.5px; font-weight:700; letter-spacing:.03em; padding:2px 8px; border-radius:2px; line-height:1.6; border:1px solid transparent}
+  .bleg-lock{color:#2f6f63; background:#e9f2ef; border-color:#c5ddd8}
+  .bleg-free{color:#a4551f; background:#f6ece4; border-color:#e6cfbd}
+  .bleg-engine{color:#3b6ea5; background:#e9f0f8; border-color:#c6d8ec}
+  .bleg-guard{color:#5c5f66; background:#efede9; border-color:var(--line-strong)}
+  .bmeta{font-size:11px; color:var(--ink-faint); letter-spacing:.02em}
+  .bmeta.is-over{color:#a4551f; font-weight:700}
+  .bpreview{
+    margin:0; padding:14px 15px; background:var(--code-bg); border:1px solid var(--line); border-radius:var(--radius);
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Droid Sans Mono",monospace;
+    font-size:11.6px; line-height:1.72; white-space:pre-wrap; overflow-wrap:anywhere; color:#2a2b2e;
+    max-height:560px; overflow:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
+  }
+  .lyrow{display:block; border-left:3px solid var(--lyc); padding:2px 0 2px 11px; margin:0 0 12px}
+  .lyrow:last-child{margin-bottom:0}
+  .lyrow-lock{--lyc:#2f6f63}
+  .lyrow-free{--lyc:#a4551f}
+  .lyrow-engine{--lyc:#3b6ea5}
+  .lyrow-guard{--lyc:#8d8f95}
+  .lytag{display:inline-block; font-weight:700; letter-spacing:.03em; color:var(--lyc); margin-bottom:1px}
+  .bactions{display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin-top:12px}
+  .bcopy{padding:9px 16px; font-size:12.5px}
+  .bcopynote{font-size:11.5px; color:var(--accent); font-weight:600; margin-left:2px}
+  .bfoot-hint{margin-top:8px}
+  .builder-jump{display:inline-block; margin-top:5px; font-size:12.5px; font-weight:700; color:var(--accent); text-decoration:none; border-bottom:1px solid #c5ddd8; padding-bottom:1px}
+  .builder-jump:hover{border-color:var(--accent)}
+
   /* ── 샘플 라이브러리 ────────────────────────────── */
   .libsec-head{margin:0 0 10px; padding-top:clamp(16px,2.6vw,24px); border-top:1px solid var(--line)}
   .libsec-head h2{margin:0; font-size:clamp(19px,2.4vw,24px); letter-spacing:-.02em; line-height:1.32}
@@ -270,8 +361,11 @@
 
   @media (max-width:980px){
     .rules{grid-template-columns:1fr}
+    .preset-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   }
   @media (max-width:720px){
+    .bform{grid-template-columns:1fr}
+    .bpreview{max-height:440px; font-size:11.2px}
     .masthead{padding:14px 0 10px; margin-bottom:18px}
     .intro{grid-template-columns:1fr; align-items:start; margin-bottom:14px}
     .eyebrow{margin-bottom:6px}
@@ -281,6 +375,9 @@
     .controls{padding:10px 0 8px}
     .filterbar{gap:8px 12px}
     .reset-btn{margin-left:0}
+  }
+  @media (max-width:560px){
+    .preset-grid{grid-template-columns:1fr}
   }
   @media (max-width:520px){
     body{font-size:14.5px}
@@ -321,6 +418,7 @@
       <p class="badge-line">
         <span class="tier-badge" id="libBadge">무료 공개 · 콘텐츠 확장 중</span>
         <span class="part-pill">PART 05 · 영상 확장 심화 · 부록 B (<span id="badgeCount">18</span> / 30종)</span>
+        <a class="badge-link" href="#builder">변수 조립기로 바로가기 ↓</a>
         <a class="badge-link" href="./library.html#part-05">← 본편 6파트 커리큘럼(library.html)으로 돌아가기</a>
         <a class="badge-link" href="./library-real-person.html#appendix">부록 A · 실사 모델 100선 →</a>
       </p>
@@ -367,13 +465,108 @@
 
   <div class="ad-slot" data-slot="library-list"></div>
 
+  <!-- ═══════════ 영상 프롬프트 변수 조립기 ═══════════ -->
+  <section class="builder" id="builder" aria-label="영상 프롬프트 변수 조립기">
+    <div class="builder-head">
+      <p class="eyebrow" id="bEyebrow">Interactive Builder · Variable Assembler</p>
+      <h2 id="bTitle">영상 프롬프트 변수 조립기</h2>
+      <p class="builder-lede" id="bLede">공통 4층 구조(LOCK·FREE·ENGINE·GUARD)는 그대로 두고, 바꾸고 싶은 변수만 갈아끼우면 완성 프롬프트가 실시간으로 조립됩니다. 기법을 고르고 의상·장소·조명·동작·대사만 입력한 뒤 원클릭으로 복사하세요.</p>
+    </div>
+
+    <div class="bstep">
+      <div class="bstep-head">
+        <span class="bstep-num">01</span>
+        <h3>기법 프리셋 선택</h3>
+        <span class="bstep-hint">기법을 고르면 변수 기본값과 ENGINE 타임코드가 함께 바뀝니다</span>
+      </div>
+      <div class="preset-grid" id="presetGrid" role="radiogroup" aria-label="기법 프리셋"></div>
+      <p class="load-error" id="bErr" hidden>조립기 프리셋을 불러오지 못했습니다. 부록 B의 원문 프롬프트는 그대로 사용할 수 있습니다.</p>
+    </div>
+
+    <div class="bstep">
+      <div class="bstep-head">
+        <span class="bstep-num">02</span>
+        <h3>바꿀 변수 입력</h3>
+        <span class="bstep-hint">LOCK·GUARD는 고정 — 여기서는 2층 FREE와 ENGINE만 바뀝니다</span>
+      </div>
+      <div class="bform">
+        <div class="bfield">
+          <label class="bfield-label" for="bFormat">출력 길이·비율 <span class="ben">Length &amp; Ratio</span></label>
+          <select class="binput" id="bFormat"></select>
+          <p class="bfield-hint">타임코드와 프레임 수는 선택한 길이에 맞춰 자동으로 스케일됩니다.</p>
+        </div>
+        <div class="bfield">
+          <label class="bfield-label" for="bLighting">조명 <span class="ben">Lighting</span></label>
+          <select class="binput" id="bLighting"></select>
+          <p class="bfield-hint">영문 압축본에는 선택한 조명의 영문 표현이 자동으로 들어갑니다.</p>
+        </div>
+        <div class="bfield">
+          <label class="bfield-label" for="bOutfit">의상 <span class="ben">Outfit</span></label>
+          <input class="binput" id="bOutfit" type="text" autocomplete="off" placeholder="예: 크림 트위드 크롭 재킷 + 블랙 미니 스커트">
+          <div class="bchips" id="bOutfitChips" role="group" aria-label="의상 추천 칩"></div>
+        </div>
+        <div class="bfield">
+          <label class="bfield-label" for="bLocation">장소 <span class="ben">Location</span></label>
+          <input class="binput" id="bLocation" type="text" autocomplete="off" placeholder="예: 성수동 카페 창가">
+          <div class="bchips" id="bLocationChips" role="group" aria-label="장소 추천 칩"></div>
+        </div>
+        <div class="bfield">
+          <label class="bfield-label" for="bAction">핵심 동작·표정 <span class="ben">Action &amp; Gaze</span></label>
+          <textarea class="binput" id="bAction" rows="2" placeholder="선택한 기법의 기본 동작이 자동으로 채워집니다"></textarea>
+          <p class="bfield-hint">기법을 바꾸면 기본값이 다시 채워집니다. 비워 두면 기법 기본 동작을 사용합니다.</p>
+        </div>
+        <div class="bfield">
+          <span class="bfield-label" id="bDlgLabel">대사 모드 <span class="ben">Dialogue</span></span>
+          <div class="bseg" role="radiogroup" aria-labelledby="bDlgLabel">
+            <label class="bseg-opt"><input type="radio" name="bDlgMode" value="none" checked><span id="bDlgNoneLabel">무대사 (입 다묾 · 호흡만)</span></label>
+            <label class="bseg-opt"><input type="radio" name="bDlgMode" value="ko"><span id="bDlgKoLabel">한글 대사 포함</span></label>
+          </div>
+          <div class="bdlg-row">
+            <input class="binput" id="bLine" type="text" autocomplete="off" maxlength="90" disabled placeholder="한 문장, 35자 이내 — 예: 오늘은… 나만 봐줄 거예요?" aria-label="한글 대사 입력">
+            <span class="bcount" id="bLineCount" aria-live="polite">0 / 35자 권장</span>
+          </div>
+          <p class="bfield-hint" id="bDlgHint">초당 7~8음절 · 35자 이내 · 중간 쉼 0.3초 · 영어 약어는 한글 발음 병기 (예: AI → 에이아이)</p>
+        </div>
+        <div class="bfixed bform-full">
+          <label class="bfixed-opt"><input type="checkbox" checked disabled><span id="bFixedLabel">깨끗한 하드컷 + 셔터음만 (깜빡임 금지)</span></label>
+          <span class="bfixed-note" id="bFixedNote">고정 규칙 · 모든 프리셋에 자동 적용</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="bstep">
+      <div class="bstep-head">
+        <span class="bstep-num">03</span>
+        <h3>실시간 완성 프롬프트</h3>
+        <span class="bstep-hint" id="bViewHint">한글 구조본 · 원리 확인용</span>
+      </div>
+      <div class="bpreview-bar">
+        <div class="blegend" aria-label="4층 구조 색상 안내">
+          <span class="bleg bleg-lock">LOCK 고정</span>
+          <span class="bleg bleg-free">FREE 변수</span>
+          <span class="bleg bleg-engine">ENGINE 기법</span>
+          <span class="bleg bleg-guard">GUARD 고정</span>
+        </div>
+        <span class="bmeta" id="bMeta"></span>
+      </div>
+      <pre class="bpreview" id="bPreview" tabindex="0" aria-label="완성 프롬프트 미리보기">조립기 데이터를 불러오는 중…</pre>
+      <div class="bactions">
+        <button class="btn bcopy" id="bCopy" type="button">완성 프롬프트 복사</button>
+        <button class="btn ghost" id="bReset" type="button">초기화</button>
+        <button class="btn ghost" id="bLang" type="button" aria-pressed="false">영문 압축본 보기</button>
+        <span class="bcopynote" id="bNote" aria-live="polite"></span>
+      </div>
+      <p class="bfield-hint bfoot-hint" id="bNoteText">한글 구조본은 4층 원리를 읽는 용도, 영문 압축본은 모델 입력용입니다. 의상·장소·동작에 입력한 한글 변수는 영문 압축본에도 그대로 들어갑니다.</p>
+    </div>
+  </section>
+
   <!-- ═══════════ 샘플 라이브러리 ═══════════ -->
   <section class="libsec" id="appendix" aria-label="부록 B · 영상 핵심 공통 프롬프트 30선">
     <span id="samples" aria-hidden="true"></span>
     <div class="libsec-head">
       <p class="eyebrow">Appendix B · Bonus Reference Pack</p>
       <h2>부록 B · 영상 핵심 공통 프롬프트 30선</h2>
-      <p class="sub">현재 <b id="countNow">18</b>종 / 목표 30종 — <b>15초 스마트폰 영상 팩 P1~P14</b> + <b>공통 영상 모듈 2종</b>(10초 원테이크 · 15초 랜덤 점프샷) + <b>Trendy Shorts 2편</b>(무대사 10초 · 한글 대사 15초). 카테고리와 대사 여부로 거르고, 프롬프트를 원클릭으로 복사하세요.</p>
+      <p class="sub">현재 <b id="countNow">18</b>종 / 목표 30종 — <b>15초 스마트폰 영상 팩 P1~P14</b> + <b>공통 영상 모듈 2종</b>(10초 원테이크 · 15초 랜덤 점프샷) + <b>Trendy Shorts 2편</b>(무대사 10초 · 한글 대사 15초). 카테고리와 대사 여부로 거르고, 프롬프트를 원클릭으로 복사하세요.<br><a class="builder-jump" href="#builder">↑ 변수만 바꾸고 싶다면 위 조립기를 쓰세요</a></p>
     </div>
 
     <div class="controls">
@@ -629,6 +822,340 @@
     render();
   });
 
+  /* ── 변수 조립기 ──────────────────────────────────── */
+  var B = null;
+  var bState = { presetId: null, lang: 'ko' };
+
+  function bPresetById(id) {
+    if (!B || !B.presets || !B.presets.length) return null;
+    for (var i = 0; i < B.presets.length; i++) if (B.presets[i].id === id) return B.presets[i];
+    return B.presets[0];
+  }
+  function bFormatById(id) {
+    if (!B || !B.formats) return null;
+    for (var i = 0; i < B.formats.length; i++) if (B.formats[i].id === id) return B.formats[i];
+    return B.formats[0];
+  }
+  function bLightingById(id) {
+    if (!B || !B.lightings) return null;
+    for (var i = 0; i < B.lightings.length; i++) if (B.lightings[i].id === id) return B.lightings[i];
+    return B.lightings[0];
+  }
+  function bPad(t) {
+    var s = Number(t).toFixed(2);
+    while (s.length < 5) s = '0' + s;
+    return s;
+  }
+  function bCharLen(s) { return (String(s == null ? '' : s).match(/[\s\S]/g) || []).length; }
+
+  function bRenderPresets() {
+    var grid = $('presetGrid');
+    grid.innerHTML = B.presets.map(function (p) {
+      var m = p.media || {};
+      var media;
+      if (m.type === 'video') {
+        media = '<div class="pmedia">' +
+          '<video controls muted playsinline preload="metadata" poster="./' + esc(m.poster || '') + '" aria-label="' + esc(p.name) + ' 대표 영상">' +
+            '<source src="./' + esc(m.src) + '" type="video/mp4">' +
+          '</video>' +
+          '<span class="pmedia-badge">' + esc(m.label || '대표 영상') + '</span>' +
+        '</div>';
+      } else {
+        media = '<div class="pmedia is-slot"><b>' + esc(m.label || '대표 영상 제작 예정 · 슬롯') + '</b><span>' + esc(m.note || '아직 등록된 영상이 없습니다') + '</span></div>';
+      }
+      var link = (m.type === 'video' && m.href) ? '<a class="pcard-link" href="' + esc(m.href) + '">' + esc(m.hrefLabel || '상세 보기 →') + '</a>' : '';
+      return '<article class="pcard" role="radio" tabindex="0" aria-checked="false" data-preset="' + esc(p.id) + '" aria-label="' + esc(p.name) + '">' +
+        media +
+        '<div class="pcard-body">' +
+          '<span class="pcard-short">' + esc(p.short || '') + '</span>' +
+          '<h4>' + esc(p.name) + '<span class="pname-en">' + esc(p.nameEn || '') + '</span></h4>' +
+          '<p class="pcard-desc">' + esc(p.desc || '') + '</p>' +
+          link +
+        '</div>' +
+      '</article>';
+    }).join('');
+  }
+
+  function bRenderChips(boxId, chips, field) {
+    var box = $(boxId);
+    box.innerHTML = (chips || []).map(function (c) {
+      return '<button class="bchip" type="button" data-val="' + esc(c) + '">' + esc(c) + '</button>';
+    }).join('');
+    box.addEventListener('click', function (e) {
+      var btn = e.target.closest ? e.target.closest('.bchip') : null;
+      if (!btn) return;
+      bState[field] = btn.getAttribute('data-val');
+      $(field === 'outfit' ? 'bOutfit' : 'bLocation').value = bState[field];
+      bSyncChips();
+      bRenderPreview();
+    });
+  }
+  function bSyncChips() {
+    Array.prototype.forEach.call(document.querySelectorAll('#bOutfitChips .bchip'), function (b) {
+      b.classList.toggle('is-on', b.getAttribute('data-val') === bState.outfit);
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('#bLocationChips .bchip'), function (b) {
+      b.classList.toggle('is-on', b.getAttribute('data-val') === bState.location);
+    });
+  }
+
+  function bSyncDlgUI() {
+    var on = bState.dlgMode === 'ko';
+    $('bLine').disabled = !on;
+    var n = bCharLen(bState.line || '');
+    var max = (B.dialogue && B.dialogue.maxChars) || 35;
+    var countEl = $('bLineCount');
+    countEl.textContent = n + ' / ' + max + '자 권장' + (on && n > max ? ' · 초과' : '');
+    countEl.classList.toggle('is-off', !on);
+    countEl.classList.toggle('is-over', on && n > max);
+    var base = (B.dialogue && B.dialogue.hint) || '';
+    if (on) {
+      var syl = ((bState.line || '').match(/[\uAC00-\uD7A3]/g) || []).length;
+      $('bDlgHint').textContent = base + (syl > 0 ? ' · 예상 발화 약 ' + (syl / 7.5).toFixed(1) + '초 (' + syl + '음절)' : '');
+    } else {
+      $('bDlgHint').textContent = base;
+    }
+  }
+
+  function bApplyPresetDefaults(preset) {
+    var d = preset.defaults || {};
+    bState.presetId = preset.id;
+    bState.formatId = d.format || (B.formats[0] && B.formats[0].id);
+    bState.outfit = d.outfit || '';
+    bState.location = d.location || '';
+    bState.lighting = d.lighting || (B.lightings[0] && B.lightings[0].id);
+    bState.action = d.action || '';
+    bState.dlgMode = d.dialogue === 'ko' ? 'ko' : 'none';
+    bState.line = d.line || '';
+    $('bFormat').value = bState.formatId;
+    $('bLighting').value = bState.lighting;
+    $('bOutfit').value = bState.outfit;
+    $('bLocation').value = bState.location;
+    $('bAction').value = bState.action;
+    Array.prototype.forEach.call(document.querySelectorAll('input[name="bDlgMode"]'), function (r) {
+      r.checked = (r.value === bState.dlgMode);
+    });
+    $('bLine').value = bState.line;
+    bSyncDlgUI();
+    bSyncChips();
+    bRenderPreview();
+  }
+
+  function bSelectPreset(id) {
+    var p = bPresetById(id);
+    if (!p) return;
+    Array.prototype.forEach.call(document.querySelectorAll('#presetGrid .pcard'), function (c) {
+      var on = c.getAttribute('data-preset') === p.id;
+      c.classList.toggle('is-on', on);
+      c.setAttribute('aria-checked', on ? 'true' : 'false');
+      if (!on) {
+        var v = c.querySelector('video');
+        if (v && !v.paused) { try { v.pause(); } catch (e) {} }
+      }
+    });
+    bApplyPresetDefaults(p);
+  }
+
+  function bBeats(preset, fmt) {
+    var k = fmt.dur / (preset.baseDur || 15);
+    return (preset.beats || []).map(function (b) {
+      return { s: b.s * k, e: b.e * k, ko: b.ko, en: b.en, koAlt: b.koAlt || '', enAlt: b.enAlt || '' };
+    });
+  }
+
+  function bCompose() {
+    var p = bPresetById(bState.presetId);
+    var fmt = bFormatById(bState.formatId);
+    var light = bLightingById(bState.lighting);
+    var isEn = bState.lang === 'en';
+    var dlgOn = bState.dlgMode === 'ko';
+    var line = (bState.line || '').trim();
+    var outfit = (bState.outfit || '').trim() || p.defaults.outfit;
+    var location = (bState.location || '').trim() || p.defaults.location;
+    var action = (bState.action || '').trim() || p.defaults.action;
+    var beats = bBeats(p, fmt);
+    var hasLineBeat = false;
+    for (var i = 0; i < beats.length; i++) if (beats[i].ko.indexOf('{line}') !== -1) { hasLineBeat = true; break; }
+    var lineShown = line || (isEn ? '[Korean line]' : '[한글 대사 한 문장]');
+    var frames = fmt.dur * fmt.fps;
+    var layers;
+
+    if (!isEn) {
+      var free = [
+        '의상(Outfit): ' + outfit,
+        '장소(Location): ' + location,
+        '조명(Lighting): ' + light.ko,
+        '핵심 동작·표정(Action & Gaze): ' + action
+      ];
+      if (dlgOn) {
+        if (hasLineBeat) free.push('대사(Dialogue): "' + lineShown + '" — ENGINE 타임코드의 대사 비트에서 초당 7~8음절·중간 0.3초 쉼으로 발화.');
+        else free.push('대사(Dialogue): "' + lineShown + '" — 초당 7~8음절, 중간 0.3초 쉼, 입모양·시선은 대사 구간에만 정확히 맞추고 나머지 구간은 입 다묾 유지.');
+      } else {
+        free.push('대사(Dialogue): 없음 — 입은 다문 상태 유지, 자연스러운 호흡과 시선만.');
+      }
+      var eng = ['[' + p.name + '] ' + fmt.ratio + ' ' + fmt.orientKo + ' · ' + fmt.dur + '초 (' + frames + '프레임 · ' + fmt.fps + 'fps) · ' + p.engineKo];
+      beats.forEach(function (b) {
+        var t = (dlgOn || !b.koAlt) ? b.ko : b.koAlt;
+        eng.push(bPad(b.s) + '–' + bPad(b.e) + ' ' + t.split('{line}').join(lineShown));
+      });
+      layers = [
+        { k: 'lock', tag: '[LOCK · 1층 고정]', text: B.lock.ko },
+        { k: 'free', tag: '[FREE · 2층 변수]', text: free.join('\n') },
+        { k: 'engine', tag: '[ENGINE · 3층 기법]', text: eng.join('\n') },
+        { k: 'guard', tag: '[GUARD · 4층 고정]', text: [p.transition.ko].concat(B.guard.ko).join('\n') }
+      ];
+    } else {
+      var freeEn = 'OUTFIT: ' + outfit + ' | LOCATION: ' + location + ' | LIGHT: ' + light.en + ' | ACTION: ' + action + '. ' +
+        (dlgOn
+          ? (hasLineBeat
+              ? 'DIALOGUE: one short Korean line in the dialogue beat of the timeline below — 7-8 syllables per second, 0.3s pause, exact lip sync, gaze on the lens.'
+              : 'DIALOGUE: one short Korean line at 7-8 syllables per second, 0.3s mid pause: "' + lineShown + '" — exact lip sync and lens gaze only during the line, lips closed otherwise.')
+          : 'NO DIALOGUE: lips closed, breathing only.');
+      var engEn = '[' + p.nameEn + '] ' + fmt.ratio + ' ' + fmt.orientEn + ', ' + fmt.dur + '.00s (' + frames + ' frames), ' + fmt.fps + 'fps, ' + p.engineEn + '.';
+      beats.forEach(function (b) {
+        var t = (dlgOn || !b.enAlt) ? b.en : b.enAlt;
+        engEn += ' ' + bPad(b.s) + '-' + bPad(b.e) + 's: ' + t.split('{line}').join(lineShown);
+      });
+      layers = [
+        { k: 'lock', tag: 'LOCK:', text: B.lock.en },
+        { k: 'free', tag: 'FREE:', text: freeEn },
+        { k: 'engine', tag: 'ENGINE:', text: engEn },
+        { k: 'guard', tag: 'GUARD:', text: p.transition.en + ' ' + B.guard.en }
+      ];
+    }
+    var plain = layers.map(function (l) { return l.tag + '\n' + l.text; }).join('\n\n');
+    return { layers: layers, plain: plain };
+  }
+
+  function bRenderPreview() {
+    if (!B) return;
+    var out = bCompose();
+    $('bPreview').innerHTML = out.layers.map(function (l) {
+      return '<span class="lyrow lyrow-' + l.k + '"><span class="lytag">' + esc(l.tag) + '</span>\n' + esc(l.text) + '</span>';
+    }).join('\n\n');
+    bState._plain = out.plain;
+    var isEn = bState.lang === 'en';
+    var fmtNow = bFormatById(bState.formatId);
+    var chars = bCharLen(out.plain);
+    var cap = isEn && fmtNow && fmtNow.dur === 10;
+    var meta = (isEn ? '영문 압축본' : '한글 구조본') + ' · ' + fmtNum(chars) + '자' + (cap ? ' (10초 권장 1,200자 이내)' : '');
+    var metaEl = $('bMeta');
+    metaEl.textContent = meta;
+    metaEl.classList.toggle('is-over', cap && chars > 1200);
+    $('bViewHint').textContent = isEn ? '영문 압축본 · 모델 입력용' : '한글 구조본 · 원리 확인용';
+    $('bLang').textContent = isEn ? '한글 구조본 보기' : '영문 압축본 보기';
+    $('bLang').setAttribute('aria-pressed', isEn ? 'true' : 'false');
+  }
+
+  function bFillControls() {
+    $('bFormat').innerHTML = B.formats.map(function (x) {
+      return '<option value="' + esc(x.id) + '">' + esc(x.label) + '</option>';
+    }).join('');
+    $('bLighting').innerHTML = B.lightings.map(function (x) {
+      return '<option value="' + esc(x.id) + '">' + esc(x.ko) + '</option>';
+    }).join('');
+    if (B.eyebrow) $('bEyebrow').textContent = B.eyebrow;
+    if (B.title) $('bTitle').textContent = B.title;
+    if (B.lede) $('bLede').textContent = B.lede;
+    if (B.note) $('bNoteText').textContent = B.note;
+    if (B.dialogue) {
+      if (B.dialogue.noneLabel) $('bDlgNoneLabel').textContent = B.dialogue.noneLabel;
+      if (B.dialogue.koLabel) $('bDlgKoLabel').textContent = B.dialogue.koLabel;
+      if (B.dialogue.placeholder) $('bLine').placeholder = B.dialogue.placeholder;
+      if (B.dialogue.hint) $('bDlgHint').textContent = B.dialogue.hint;
+    }
+    if (B.fixed) {
+      if (B.fixed.label) $('bFixedLabel').textContent = B.fixed.label;
+      if (B.fixed.note) $('bFixedNote').textContent = B.fixed.note;
+    }
+  }
+
+  function initBuilder(builder) {
+    if (!builder || !Array.isArray(builder.presets) || !builder.presets.length) {
+      $('bErr').hidden = false;
+      return;
+    }
+    B = builder;
+    bState = { presetId: null, lang: 'ko' };
+    bFillControls();
+    bRenderPresets();
+    bRenderChips('bOutfitChips', B.outfitChips, 'outfit');
+    bRenderChips('bLocationChips', B.locationChips, 'location');
+
+    var grid = $('presetGrid');
+    grid.addEventListener('click', function (e) {
+      if (e.target.closest && e.target.closest('video, a')) return;
+      var card = e.target.closest ? e.target.closest('.pcard') : null;
+      if (card) bSelectPreset(card.getAttribute('data-preset'));
+    });
+    grid.addEventListener('keydown', function (e) {
+      var card = e.target.closest ? e.target.closest('.pcard') : null;
+      if (!card) return;
+      var ids = B.presets.map(function (p) { return p.id; });
+      var idx = ids.indexOf(card.getAttribute('data-preset'));
+      if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
+        e.preventDefault();
+        bSelectPreset(ids[idx]);
+      } else if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+        e.preventDefault();
+        var next = ids[(idx + 1) % ids.length];
+        bSelectPreset(next);
+      } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+        e.preventDefault();
+        var prev = ids[(idx - 1 + ids.length) % ids.length];
+        bSelectPreset(prev);
+      } else if (e.key === 'Home' || e.key === 'End') {
+        e.preventDefault();
+        bSelectPreset(e.key === 'Home' ? ids[0] : ids[ids.length - 1]);
+      }
+    });
+
+    $('bFormat').addEventListener('change', function () { bState.formatId = this.value; bRenderPreview(); });
+    $('bLighting').addEventListener('change', function () { bState.lighting = this.value; bRenderPreview(); });
+    $('bOutfit').addEventListener('input', function () { bState.outfit = this.value; bSyncChips(); bRenderPreview(); });
+    $('bLocation').addEventListener('input', function () { bState.location = this.value; bSyncChips(); bRenderPreview(); });
+    $('bAction').addEventListener('input', function () { bState.action = this.value; bRenderPreview(); });
+    Array.prototype.forEach.call(document.querySelectorAll('input[name="bDlgMode"]'), function (r) {
+      r.addEventListener('change', function () {
+        if (!this.checked) return;
+        bState.dlgMode = this.value;
+        bSyncDlgUI();
+        if (bState.dlgMode === 'ko') { try { $('bLine').focus(); } catch (e) {} }
+        bRenderPreview();
+      });
+    });
+    $('bLine').addEventListener('input', function () { bState.line = this.value; bSyncDlgUI(); bRenderPreview(); });
+
+    $('bReset').addEventListener('click', function () {
+      bState.lang = 'ko';
+      bApplyPresetDefaults(bPresetById(bState.presetId));
+      $('bNote').textContent = '기본값으로 되돌렸습니다.';
+      setTimeout(function () { $('bNote').textContent = ''; }, 1600);
+    });
+    $('bLang').addEventListener('click', function () {
+      bState.lang = bState.lang === 'en' ? 'ko' : 'en';
+      bRenderPreview();
+    });
+    $('bCopy').addEventListener('click', function () {
+      var btn = this;
+      var out = bState._plain || '';
+      copyText(out, function (ok) {
+        btn.textContent = ok ? '복사됨 ✓' : '복사 실패';
+        btn.classList.toggle('is-done', ok);
+        $('bNote').textContent = ok
+          ? (bState.lang === 'en' ? '영문 압축본을 복사했습니다.' : '한글 구조본을 복사했습니다.')
+          : '클립보드에 접근하지 못했습니다. 미리보기 창을 길게 눌러 전체를 복사해 주세요.';
+        setTimeout(function () {
+          btn.textContent = '완성 프롬프트 복사';
+          btn.classList.remove('is-done');
+          $('bNote').textContent = '';
+        }, 1800);
+      });
+    });
+
+    bSelectPreset(B.presets[0].id);
+  }
+
   fetch('./data/library-video-core.json', { cache: 'no-cache' })
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (data) {
@@ -644,9 +1171,11 @@
       $('statCats').textContent = String((data.categories || []).length);
       $('statSrc').textContent = String((data.sources || []).length);
       render();
+      initBuilder(data.builder);
     })
     .catch(function (err) {
       $('fwErr').hidden = false;
+      $('bErr').hidden = false;
       statusEl.textContent = '';
       var e = $('empty');
       e.innerHTML = '라이브러리 데이터를 불러오지 못했습니다. 잠시 후 새로고침하거나 <a href="./guides.html">가이드북</a>에서 확인해 주세요.';

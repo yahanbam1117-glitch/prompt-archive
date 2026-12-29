@@ -611,5 +611,509 @@
       "tier": "free",
       "added_at": "2026-12-30"
     }
-  ]
+  ],
+  "builder": {
+    "eyebrow": "Interactive Builder · Variable Assembler",
+    "title": "영상 프롬프트 변수 조립기",
+    "lede": "공통 4층 구조(LOCK·FREE·ENGINE·GUARD)는 그대로 두고, 바꾸고 싶은 변수만 갈아끼우면 완성 프롬프트가 실시간으로 조립됩니다. 기법을 고르고 의상·장소·조명·동작·대사만 입력한 뒤 원클릭으로 복사하세요.",
+    "note": "한글 구조본은 4층 원리를 읽는 용도, 영문 압축본은 모델 입력용입니다. 의상·장소·동작에 입력한 한글 변수는 영문 압축본에도 그대로 들어갑니다.",
+    "formats": [
+      {
+        "id": "9x16-10",
+        "label": "9:16 · 10초 (300프레임)",
+        "ratio": "9:16",
+        "orientKo": "세로",
+        "orientEn": "vertical",
+        "dur": 10,
+        "fps": 30
+      },
+      {
+        "id": "9x16-15",
+        "label": "9:16 · 15초",
+        "ratio": "9:16",
+        "orientKo": "세로",
+        "orientEn": "vertical",
+        "dur": 15,
+        "fps": 30
+      },
+      {
+        "id": "16x9-10",
+        "label": "16:9 · 10초",
+        "ratio": "16:9",
+        "orientKo": "가로",
+        "orientEn": "horizontal",
+        "dur": 10,
+        "fps": 30
+      }
+    ],
+    "outfitChips": [
+      "크림 트위드 크롭 재킷",
+      "블랙 레더 바이커",
+      "세이지 새틴 파자마",
+      "캐멀 롱 울 코트"
+    ],
+    "locationChips": [
+      "성수동 카페 창가",
+      "청담 쇼룸 밤거리",
+      "눈 오는 실내 창가",
+      "달빛 드는 침실 창가"
+    ],
+    "lightings": [
+      {
+        "id": "window-side",
+        "ko": "창가 자연 측광 + 캐치라이트",
+        "en": "soft natural window side light with crisp catchlights"
+      },
+      {
+        "id": "night-street",
+        "ko": "야간 가로등 + 약한 필 플래시",
+        "en": "night street lamp light with a gentle fill flash"
+      },
+      {
+        "id": "warm-indoor",
+        "ko": "따뜻한 실내 간접광",
+        "en": "warm indoor indirect light"
+      },
+      {
+        "id": "moonlight",
+        "ko": "차가운 달빛 측면광",
+        "en": "cold moonlight from the side"
+      },
+      {
+        "id": "overhead",
+        "ko": "밝은 오버헤드 + 반사판",
+        "en": "bright overhead light with a bounce reflector"
+      }
+    ],
+    "dialogue": {
+      "noneLabel": "무대사 (입 다묾 · 호흡만)",
+      "koLabel": "한글 대사 포함",
+      "maxChars": 35,
+      "hint": "초당 7~8음절 · 35자 이내 · 중간 쉼 0.3초 · 영어 약어는 한글 발음 병기 (예: AI → 에이아이)",
+      "placeholder": "한 문장, 35자 이내 — 예: 오늘은… 나만 봐줄 거예요?"
+    },
+    "fixed": {
+      "label": "깨끗한 하드컷 + 셔터음만 (깜빡임 금지)",
+      "note": "고정 규칙 · 모든 프리셋에 자동 적용"
+    },
+    "lock": {
+      "ko": "첨부 이미지 속 인물의 얼굴형·눈매·입술·턱선, 헤어 스타일·가르마, 체형 비율, 실사 피부결(모공·혈색·잔머리)을 첫 프레임부터 마지막 프레임까지 그대로 고정한다. 참조 이미지 = 인물 정체성(R2V) 선언. 눈 초점은 렌즈에 고정하고 또렷한 캐치라이트를 유지한다. 얼굴 드리프트·과도한 피부 윤기·플라스틱/3D 질감을 금지한다.",
+      "en": "Keep the exact face, hair, body proportions and natural skin from the attached reference image in every frame; reference-to-video lock; eyes on lens with crisp catchlights; no face drift, plastic skin or 3D."
+    },
+    "guard": {
+      "ko": [
+        "배경: zero background drift · SPACE LOCK — 좌우와 기준물 위치 고정",
+        "물리: 자연 무게(중력·탄성·반 박자 늦은 관성) · 3단계 페이즈(예비동작 → 피크 → 팔로스루)",
+        "손·구도: 손가락 5개 자연 연결 · 잘린 프레임·추가 팔다리 금지",
+        "네거티브: 얼굴·헤어·의상·장소 변경, 슬로우모션, 자막, 워터마크, 3D 애니메이션·플라스틱 피부, 입술·얼굴 왜곡"
+      ],
+      "en": "zero background drift (SPACE LOCK); natural weight physics; natural fingers, no extra limbs. NEGATIVE: face/hair/outfit/place change, slow-motion, subtitles, watermark, plastic/3D skin, lip warping."
+    },
+    "presets": [
+      {
+        "id": "onetake10",
+        "name": "원테이크 10초 (랙포커스/시선)",
+        "nameEn": "One-Take 10s (Rack Focus & Gaze)",
+        "short": "10초 · 원테이크 · 무컷",
+        "desc": "컷 전환 없이 손목의 자연스러운 흔들림과 랙포커스만으로 시선·호흡·미소를 쌓는 10초 원테이크.",
+        "media": {
+          "type": "video",
+          "src": "images/trendy-shorts/trendy-short-008c-burgundy-satin-corset-preview.mp4",
+          "poster": "images/trendy-shorts/trendy-short-008c-burgundy-satin-corset-poster.jpg",
+          "label": "대표 영상 · TS-008C (10초)",
+          "href": "./trendy-short-008c-burgundy-satin-corset.html",
+          "hrefLabel": "TS-008C 상세 보기 →"
+        },
+        "baseDur": 10,
+        "defaults": {
+          "format": "9x16-10",
+          "outfit": "크림 트위드 크롭 재킷 + 블랙 미니 스커트",
+          "location": "성수동 카페 창가",
+          "lighting": "window-side",
+          "action": "어깨 너머로 시선을 두었다가 렌즈로 천천히 돌아오며 잔잔하게 미소 짓기",
+          "dialogue": "none",
+          "line": ""
+        },
+        "engineKo": "원테이크 · 1x 실시간 · 무컷 · 핸드헬드",
+        "engineEn": "silent one-take, no cuts or zoom",
+        "transition": {
+          "ko": "컷 전환 없음(원테이크) — 페이드아웃·화면 분할 금지. 전환이 필요한 경우에도 깨끗한 하드컷 + 카메라 셔터음만, black flash·white flash·strobe·flicker 금지.",
+          "en": "No cuts (one take); no fade, split screen, flash, strobe or flicker."
+        },
+        "beats": [
+          {
+            "s": 0,
+            "e": 2.5,
+            "ko": "35mm 눈높이, 클로즈 3/4 구도. 렌즈 바로 옆을 보다 숨을 내쉬고 시선이 천천히 렌즈로 들어오며 작은 미소가 시작된다.",
+            "en": "35mm eye-level close 3/4; she looks past the lens, eyes drift in with a small smile."
+          },
+          {
+            "s": 2.5,
+            "e": 5,
+            "ko": "잔머리가 볼을 스치고 귀 뒤로 넘기며 시선을 고정한 채 고개를 살짝 기울인다. 초점이 배경에서 눈동자로 천천히 이동(랙포커스).",
+            "en": "she tucks a loose strand behind her ear, head tilting; slow rack focus from background to eyes."
+          },
+          {
+            "s": 5,
+            "e": 7.5,
+            "ko": "반 걸음 가까이 다가서고 턱을 살짝 들며 배경이 더 부드럽게 번진다.",
+            "en": "half a step closer, chin lifting, background melting softer."
+          },
+          {
+            "s": 7.5,
+            "e": 10,
+            "ko": "정면으로 안정, 눈 맞춤을 유지하며 입꼬리만 살짝 올라가는 미소. 느린 눈깜빡임, 마지막 0.5초 정지.",
+            "en": "eyes locked, faint closed-lip smile; one slow blink; last 0.5s still."
+          }
+        ]
+      },
+      {
+        "id": "jumpcut8",
+        "name": "15초 8컷 점프샷",
+        "nameEn": "15s 8-Shot Jump Cut",
+        "short": "15초 · 8컷 정박 점프컷",
+        "desc": "0.000~15.000초 8컷 타임코드를 고정하고 컷마다 앵글·동작만 바꾸는 점프샷. 박자마다 크리스프 하드컷, 컷 수 고정(COUNT LOCK).",
+        "media": {
+          "type": "slot",
+          "label": "대표 영상 제작 예정 · 슬롯",
+          "note": "아직 등록된 대표 영상이 없습니다"
+        },
+        "baseDur": 15,
+        "defaults": {
+          "format": "9x16-15",
+          "outfit": "블랙 레더 바이커 재킷 + 스트레이트 데님",
+          "location": "청담 쇼룸 밤거리",
+          "lighting": "night-street",
+          "action": "컷마다 앵글을 바꿔 어깨 너머 뒤돌아보기 · 손끝 브이 · 옆모습에서 정면으로 전환",
+          "dialogue": "none",
+          "line": ""
+        },
+        "engineKo": "8컷 정박 타임코드 · 크리스프 하드컷 · COUNT LOCK 8컷",
+        "engineEn": "crisp hard cuts on the beat, COUNT LOCK exactly 8 shots",
+        "transition": {
+          "ko": "모든 컷은 깨끗한 하드컷 + 카메라 셔터음만 — black flash·white flash·strobe·flicker 전면 금지.",
+          "en": "Clean hard cuts with crisp camera shutter clicks only; no flash, strobe or flicker."
+        },
+        "beats": [
+          {
+            "s": 0,
+            "e": 1.75,
+            "ko": "샷 01 오프닝 스탠스 — 24mm 로우앵글 전신, 잔잔한 호흡과 느린 푸시인, 옅은 미소.",
+            "en": "SHOT 01 OPENING STANCE — 24mm low-angle full body, slow push-in, calm faint smile."
+          },
+          {
+            "s": 1.75,
+            "e": 3.25,
+            "ko": "샷 02 시선이 먼저 도착 — 50mm 타이트 3/4 포트레이트, 고개는 옆을 향했다가 눈이 먼저 렌즈로 스냅하고 얼굴이 부드럽게 따라온다.",
+            "en": "SHOT 02 EYES ARRIVE FIRST — 50mm tight 3/4; head turned aside, eyes snap to the lens first, face turning smoothly."
+          },
+          {
+            "s": 3.25,
+            "e": 4.75,
+            "ko": "샷 03 손끝 브이 — 35mm 허리 위, 왼손 검지·중지를 좁은 V로 렌즈 쪽에 올리고 손끝은 포그라운드에서 부드럽게 풀린다. 앞으로 나오는 동작에서 컷.",
+            "en": "SHOT 03 TWO FINGERS TO LENS — 35mm waist-up; left hand raises a narrow V to the lens, fingertips soft in foreground, cut on motion."
+          },
+          {
+            "s": 4.75,
+            "e": 6.75,
+            "ko": "샷 04 로우앵글 스트라이드 — 발목 높이 24mm 와이드, 두 걸음 앞으로, 힐 착지가 또렷하고 머리카락과 옷자락이 걸음에 맞춰 흔들린다.",
+            "en": "SHOT 04 LOW-ANGLE STRIDE — ankle-height 24mm wide; two crisp steps, heels planted, hair and hem swaying."
+          },
+          {
+            "s": 6.75,
+            "e": 8.25,
+            "ko": "샷 05 매치컷 → 드롭 — 의상 원단·하드웨어 질감으로 순간 급접근했다가 비트 드롭에 맞춰 머리~허벅지 35mm 정면으로 스냅, 웜 림라이트가 번진다.",
+            "en": "SHOT 05 MATCH CUT MACRO — rush onto fabric and hardware texture, then snap back on the beat drop to centered head-to-thigh 35mm, warm rim light."
+          },
+          {
+            "s": 8.25,
+            "e": 10.25,
+            "ko": "샷 06 머리 넘기기 & 포즈 전환 — 35mm 미디엄, 왼손 끝으로 귀 뒤 머리카락을 한 번 넘기고 어깨를 대각선으로 틀어 실루엣을 보여준 뒤 시크한 입술에서 옅은 미소로 풀린다.",
+            "en": "SHOT 06 HAIR SWAY & POSE SHIFT — 35mm medium; fingertips behind the ear, shoulders diagonal to show the silhouette, cool pout softening into a half-smile."
+          },
+          {
+            "s": 10.25,
+            "e": 12.5,
+            "ko": "샷 07 180도 피벗 워크 — 24mm 약간 낮은 와이드, 걸어 나가다 멈춰 어깨 너머로 렌즈를 직접 돌아본다.",
+            "en": "SHOT 07 180-DEGREE PIVOT WALK — 24mm low wide; walks away, pauses, glances back over the shoulder into the lens."
+          },
+          {
+            "s": 12.5,
+            "e": 15,
+            "ko": "샷 08 굿바이 & 암전 — 50mm 인티메이트 클로즈업, 오른 손바닥을 렌즈로 들어 미소 짓고, 손바닥이 얼굴을 가로질러 렌즈를 부드럽게 덮으며 마지막에 깨끗한 암전.",
+            "en": "SHOT 08 GOODBYE & BLACKOUT — 50mm close-up; palm rises with a warm smile, crosses her face, fills the lens and cuts to clean black."
+          }
+        ]
+      },
+      {
+        "id": "pov_log",
+        "name": "셀카 POV 브이로그",
+        "nameEn": "Selfie POV Vlog",
+        "short": "15초 · 1인칭 핸드헬드 · 무컷",
+        "desc": "한 손으로 폰을 든 1인칭 셀카 구도. 얼굴 일부에서 시작해 허리선 → 측면 → 얼굴로 돌아오는 손목 회전과 팔 원근만으로 15초를 잇는 브이로그.",
+        "media": {
+          "type": "slot",
+          "label": "대표 영상 제작 예정 · 슬롯",
+          "note": "아직 등록된 대표 영상이 없습니다"
+        },
+        "baseDur": 15,
+        "defaults": {
+          "format": "9x16-15",
+          "outfit": "세이지 새틴 파자마 셋업",
+          "location": "눈 오는 실내 창가",
+          "lighting": "warm-indoor",
+          "action": "한 손으로 폰을 든 1인칭 셀카 — 얼굴 일부에서 시작해 허리선을 스치고 측면을 돌아 얼굴로 복귀, 마지막엔 렌즈에 닿을 듯 가볍게 키스",
+          "dialogue": "none",
+          "line": ""
+        },
+        "engineKo": "원테이크 1인칭 · 손목 회전 · 무컷",
+        "engineEn": "handheld first-person selfie framing, one take, no cuts, wrist rotation and arm parallax only",
+        "transition": {
+          "ko": "컷 전환 없음(원테이크) — 페이드아웃·화면 분할 금지. 전환이 필요한 경우에도 깨끗한 하드컷 + 카메라 셔터음만, black flash·white flash·strobe·flicker 금지.",
+          "en": "No cuts (one take); no fade, split screen, flash, strobe or flicker."
+        },
+        "beats": [
+          {
+            "s": 0,
+            "e": 2,
+            "ko": "화면 왼쪽에 얼굴 일부가 걸린 채 시작, 손목 스냅으로 카메라가 아래로 부드럽게 내려가며 어깨와 상의를 스쳐 허리선으로. 모션 블러가 자연스럽게 생긴다.",
+            "en": "part of her face at the left edge; a wrist snap lowers the camera past her shoulder and top toward the waistline with natural motion blur."
+          },
+          {
+            "s": 2,
+            "e": 4.5,
+            "ko": "반대쪽 손이 의상 허리선에 자연스럽게 닿는 초근접 컷 — 손가락의 미세한 움직임, 옷감 질감과 주름이 사실적으로 보인다.",
+            "en": "extreme close-up as her other hand rests on the waistline; micro finger movement, real fabric texture and folds."
+          },
+          {
+            "s": 4.5,
+            "e": 8.5,
+            "ko": "카메라가 부드러운 호를 그리며 뒤로 물러나 상·하의 전체 핏과 실루엣을 비스듬히 훑는다. 인물이 몸을 살짝 틀어 측면 라인을 보여주고 배경은 시차로 흐른다.",
+            "en": "the camera arcs back slowly to reveal the full fit and silhouette; she turns slightly, background drifting with parallax."
+          },
+          {
+            "s": 8.5,
+            "e": 11.8,
+            "ko": "측면 허리와 어깨선을 따라 카메라가 다시 위로, 낮은 각도에서 얼굴을 되찾고 손목이 살짝 기울며 시선이 렌즈와 마주친다. 머리카락이 자연스럽게 흩날린다.",
+            "en": "the camera rises along her side waist and shoulder line to her face from a low angle; wrist tilts, eyes meet the lens, hair drifts."
+          },
+          {
+            "s": 11.8,
+            "e": 15,
+            "ko": "정면 초근접으로 안정, 부드러운 미소로 천천히 다가와 눈을 가볍게 감거나 웃는 눈매로 입술을 내밀어 렌즈에 닿을 듯 가볍게 키스한다. 자연스러운 아웃포커스로 여운.",
+            "en": "tight frontal close-up, soft smile leaning in, eyes lightly closed, a near-kiss on the lens with natural shallow focus."
+          }
+        ]
+      },
+      {
+        "id": "dance_rhythm",
+        "name": "손동작 댄스/리듬",
+        "nameEn": "Hand-Motion Dance / Rhythm",
+        "short": "15초 · 리듬 원테이크",
+        "desc": "박자에 맞춰 어깨·골반 흔들기, 손하트, 반 바퀴 턴, 스텝을 3~4가지씩 조합하는 리듬 댄스 숏폼.",
+        "media": {
+          "type": "slot",
+          "label": "대표 영상 제작 예정 · 슬롯",
+          "note": "아직 등록된 대표 영상이 없습니다"
+        },
+        "baseDur": 15,
+        "defaults": {
+          "format": "9x16-15",
+          "outfit": "크림 트위드 크롭 재킷 + 하이웨스트 와이드 팬츠",
+          "location": "화이트 톤 댄스 연습실",
+          "lighting": "overhead",
+          "action": "박자에 맞춘 숄더 팝 · 손하트 · 반 바퀴 턴 · 카메라 쪽 스텝, 윙크로 마무리",
+          "dialogue": "none",
+          "line": ""
+        },
+        "engineKo": "리듬 바운스 핸드헬드 · 원테이크",
+        "engineEn": "handheld one-take with a light bounce on the beat, no cuts",
+        "transition": {
+          "ko": "컷 전환 없음(원테이크) — 페이드아웃·화면 분할 금지. 전환이 필요한 경우에도 깨끗한 하드컷 + 카메라 셔터음만, black flash·white flash·strobe·flicker 금지.",
+          "en": "No cuts (one take); no fade, split screen, flash, strobe or flicker."
+        },
+        "beats": [
+          {
+            "s": 0,
+            "e": 2,
+            "ko": "미디엄샷, 무릎을 가볍게 튕기며 박자를 타는 인트로 스텝. 자신감 있는 아이돌 미소.",
+            "en": "medium shot; intro step with a light knee bounce on the beat, confident idol smile."
+          },
+          {
+            "s": 2,
+            "e": 5,
+            "ko": "숄더 팝과 어깨 롤 — 박자마다 어깨를 또렷하게, 한 손은 머리카락을 넘기며 핸드헬드가 리듬에 맞춰 살짝 바운스한다.",
+            "en": "shoulder pops and rolls on each beat, one hand sweeping hair back, handheld bouncing lightly with the rhythm."
+          },
+          {
+            "s": 5,
+            "e": 8,
+            "ko": "손하트 → 손끝 포인트 안무, 카메라 쪽으로 가볍게 윙크. 상반신에서 허리선으로 훑는 팬.",
+            "en": "hand heart into a fingertip point move with a quick wink; camera pans from upper body to waistline."
+          },
+          {
+            "s": 8,
+            "e": 11,
+            "ko": "제자리에서 반 바퀴 턴 — 머리카락과 옷자락이 관성으로 반 박자 늦게 흩날리고, 카메라가 회전을 따라 살짝 옆으로 돌아간다.",
+            "en": "half-turn in place; hair and hem swing half a beat late, camera arcing slightly to follow the turn."
+          },
+          {
+            "s": 11,
+            "e": 13,
+            "ko": "리듬을 타며 카메라 쪽으로 스텝 두 걸음, 장난스러운 눈 흘기기.",
+            "en": "two rhythmic steps toward the camera with a playful glance."
+          },
+          {
+            "s": 13,
+            "e": 15,
+            "ko": "전신 포인트 포즈 + 윙크, 환하게 웃으며 자연스럽게 마무리.",
+            "en": "full-body point pose and wink, bright laugh to finish naturally."
+          }
+        ]
+      },
+      {
+        "id": "cinematic_lookback",
+        "name": "시네마틱 뒤돌아보기",
+        "nameEn": "Cinematic Look-Back",
+        "short": "10초 · 슬로우 팔로우 · 시네마틱",
+        "desc": "등 뒤에서 걸어오는 실루엣을 따라가다 어깨 너머로 천천히 뒤돌아보는 순간을 담는 시네마틱 팔로우.",
+        "media": {
+          "type": "slot",
+          "label": "대표 영상 제작 예정 · 슬롯",
+          "note": "아직 등록된 대표 영상이 없습니다"
+        },
+        "baseDur": 10,
+        "defaults": {
+          "format": "9x16-10",
+          "outfit": "캐멀 롱 울 코트 + 블랙 터틀넥",
+          "location": "청담 쇼룸 밤거리",
+          "lighting": "night-street",
+          "action": "등 뒤에서 걸어오다 어깨 너머로 천천히 뒤돌아보며 눈 맞춤, 코트 자락이 바람에 흔들림",
+          "dialogue": "none",
+          "line": ""
+        },
+        "engineKo": "슬로우 핸드헬드 팔로우 · 시네마틱",
+        "engineEn": "slow handheld follow, cinematic shallow focus, one take",
+        "transition": {
+          "ko": "컷 전환 없음(원테이크) — 페이드아웃·화면 분할 금지. 전환이 필요한 경우에도 깨끗한 하드컷 + 카메라 셔터음만, black flash·white flash·strobe·flicker 금지.",
+          "en": "No cuts (one take); no fade, split screen, flash, strobe or flicker."
+        },
+        "beats": [
+          {
+            "s": 0,
+            "e": 2.5,
+            "ko": "등 뒤에서 걸어오는 실루엣을 부드럽게 팔로우. 느린 핸드헬드, 배경 보케가 흐른다.",
+            "en": "slow handheld follow of her silhouette ahead, bokeh drifting."
+          },
+          {
+            "s": 2.5,
+            "e": 5,
+            "ko": "한 걸음 멈추고 어깨 너머로 턱선이 먼저 돌아온다. 코트 자락이 바람에 늦게 흔들린다.",
+            "en": "she stops after one step; jawline turns back over the shoulder first, coat hem swaying late."
+          },
+          {
+            "s": 5,
+            "e": 7.5,
+            "ko": "얼굴이 완전히 돌아와 렌즈와 눈을 맞춘다. 머리카락이 바람에 흩날리고 눈 초점은 또렷하게 고정된다.",
+            "en": "face turns fully to the lens, eyes locking on, hair blowing across."
+          },
+          {
+            "s": 7.5,
+            "e": 10,
+            "ko": "렌즈로 반 걸음 다가서며 잔잔한 미소. 느린 눈깜빡임 후 마지막 0.5초 정지.",
+            "en": "half a step toward the lens, quiet smile, one slow blink, last 0.5s still."
+          }
+        ]
+      },
+      {
+        "id": "ko_dialogue",
+        "name": "한글 대사 립싱크 15초",
+        "nameEn": "Korean Dialogue Lip-Sync 15s",
+        "short": "15초 · 한글 대사 · 원테이크+점프컷",
+        "desc": "0~5초 클로즈업 원테이크에서 한글 한 문장을 초당 7~8음절·0.3초 쉼으로 말하고, 이후 1~2초 점프컷으로 앵글을 바꾸는 15초.",
+        "media": {
+          "type": "video",
+          "src": "videos/TS-011.mp4",
+          "poster": "images/ts-011/thumbnail.webp",
+          "label": "대표 영상 · TS-011 (한글 대사 15초)",
+          "href": "./trendy-short-011-midnight-navy-satin-line.html",
+          "hrefLabel": "TS-011 상세 보기 →"
+        },
+        "baseDur": 15,
+        "defaults": {
+          "format": "9x16-15",
+          "outfit": "미드나잇 네이비 새틴 슬립 드레스 + 실버 니트 볼레로",
+          "location": "달빛 드는 침실 창가",
+          "lighting": "moonlight",
+          "action": "커튼 사이로 달빛이 흔들리며 렌즈로 천천히 돌아서고, 마지막 음절에 고개를 살짝 기울임",
+          "dialogue": "ko",
+          "line": "오늘은… 나만 봐줄 거예요?"
+        },
+        "engineKo": "클로즈업 원테이크 → 1~2초 점프컷",
+        "engineEn": "close-up one-take opening, then 1-2s jump cuts at varied angles",
+        "transition": {
+          "ko": "0~5초는 컷 없음, 이후 1~2초 점프컷 — 모든 컷은 깨끗한 하드컷 + 카메라 셔터음만, black flash·white flash·strobe·flicker 금지.",
+          "en": "No cuts for the first 5s, then 1-2s jump cuts — clean hard cuts with shutter clicks only; no flash, strobe or flicker."
+        },
+        "beats": [
+          {
+            "s": 0,
+            "e": 1,
+            "ko": "컷 없음. 시어 커튼이 흔들리고 달빛이 볼을 스치며 렌즈로 돌아서는 중, 입술이 살짝 열린다. 익스트림 클로즈업.",
+            "en": "No cut. Sheer curtain stirs, moonlight shifts across her cheek, she finishes turning to the lens, lips parting, extreme close-up."
+          },
+          {
+            "s": 1,
+            "e": 3.4,
+            "ko": "컷 없음. 대사 구간 — \"{line}\"를 초당 7~8음절, 중간 0.3초 쉼으로 또렷하게. 입모양과 시선은 렌즈에 정확히 고정하고 마지막 음절에 고개를 살짝 기울인다.",
+            "en": "No cut. She speaks one short Korean line at 7-8 syllables per second with a 0.3s pause: \"{line}\" — exact mouth movement, gaze locked on the lens, slight head tilt on the last word.",
+            "koAlt": "컷 없음. 대사 없이 입술을 다문 채 숨을 내쉬고, 시선만 렌즈에 고정한 채 고개를 살짝 기울인다.",
+            "enAlt": "No cut. No dialogue — lips closed, one soft breath, gaze locked on the lens, slight head tilt."
+          },
+          {
+            "s": 3.4,
+            "e": 5,
+            "ko": "컷 없음. 입꼬리에서 시작된 미소가 눈으로 번진다. 두 번의 불규칙한 눈깜빡임(빠르게 감고 천천히 뜸), 숨에 어깨가 살짝 올라간다.",
+            "en": "No cut. Smile reaches the mouth corners, then the eyes; two irregular blinks; one breath lifts her shoulders."
+          },
+          {
+            "s": 5,
+            "e": 6.5,
+            "ko": "점프컷 · 로우앵글 — 렌즈 쪽으로 몸을 기울이며 머리카락이 앞으로 쏟아지고, 삐진 입술이 미소로 녹는다.",
+            "en": "Jump cut · low angle — she leans toward the lens, hair falling forward, sulky pout melting into a smile."
+          },
+          {
+            "s": 6.5,
+            "e": 8,
+            "ko": "점프컷 · 사이드 — 볼레로를 어깨 위로 다시 끌어올리며 어깨 너머로 돌아보고 윙크한다.",
+            "en": "Jump cut · side — she pulls the bolero onto her shoulder, looks back over it, wink."
+          },
+          {
+            "s": 8,
+            "e": 9.5,
+            "ko": "점프컷 · 하이앵글 — 양손으로 머리카락을 한쪽으로 모으며 수줍은 눈웃음, 커튼 빛이 얼굴을 가로지른다.",
+            "en": "Jump cut · high angle — both hands gather her hair to one side, shy eye-smile, curtain light crossing her face."
+          },
+          {
+            "s": 9.5,
+            "e": 11,
+            "ko": "점프컷 · 사이드 프로필 → 정면 — 다시 말하려는 듯 입술이 살짝 열렸다가 작은 웃음으로 번진다.",
+            "en": "Jump cut · side profile to front — lips part as if to speak again, then a small laugh."
+          },
+          {
+            "s": 11,
+            "e": 13,
+            "ko": "미디엄 — 제자리에서 천천히 흔들리며 새틴이 달빛을 받아 실제 원단 무게로 주름진다. 시선은 렌즈를 떠나지 않는다.",
+            "en": "Medium shot — slow sway in place, satin catching moonlight with real fabric weight, gaze never leaving the lens."
+          },
+          {
+            "s": 13,
+            "e": 15,
+            "ko": "익스트림 클로즈업 — 말없이 눈을 뜬 채 미소 짓고, 마지막 순간 시선이 커튼 쪽으로 흐르며 첫 장면으로 이어질 듯 끝난다.",
+            "en": "Extreme close-up into her eyes — eyes-open smile; her gaze drifts to the curtain at the very end, looping back."
+          }
+        ]
+      }
+    ]
+  }
 }
