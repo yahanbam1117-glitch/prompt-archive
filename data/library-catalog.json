@@ -1,27 +1,88 @@
 {
   "schema": 1,
   "updated_at": "2026-12-30",
-  "title": "라이브러리",
+  "title": "라이브러리 — 실사 모델 생성부터 숏폼 영상까지 올인원 커리큘럼",
   "membership_note": "모든 강의와 프롬프트는 현재 무료로 공개되며, 목표 수량과 품질을 채운 뒤 부담 없는 구독·소장형 라이브러리로 확장될 예정입니다.",
+  "curriculum": {
+    "label": "본편 6파트 커리큘럼",
+    "summary": "실사 모델 생성부터 10~15초 숏폼 영상 확장까지 순서대로 따라하는 6파트. 강의를 마친 뒤 부록 A/B의 프롬프트 팩을 꺼내 씁니다.",
+    "url": "./library.html#curriculum",
+    "parts": [
+      {
+        "part": "01",
+        "id": "part-01",
+        "title": "왜 AI 티가 나는가",
+        "summary": "일반 프롬프트의 실패 원인(플라스틱 피부·7등신·과한 광택·평평한 조명·빈 배경)과 Gold Seed v1.3 실사 원리를 1:1 비교 표로 정리",
+        "url": "./library.html#part-01",
+        "detail_url": "./library-real-person.html#tab-principles"
+      },
+      {
+        "part": "02",
+        "id": "part-02",
+        "title": "첫 실사 모델 생성 (베이스 모델)",
+        "summary": "순수 프롬프트로 20~21세 · 8.5등신 · 단일 렌즈 기준 컷 1장을 확정",
+        "url": "./library.html#part-02",
+        "detail_url": "./library-real-person.html#core-samples"
+      },
+      {
+        "part": "03",
+        "id": "part-03",
+        "title": "컨셉·의상·배경 변형",
+        "summary": "KEEP IDENTICAL 고정 + NEW CAMERA 가변 분리, 원단 결·가방/신발 위치 유지",
+        "url": "./library.html#part-03",
+        "detail_url": "./library-real-person.html#tab-workflow"
+      },
+      {
+        "part": "04",
+        "id": "part-04",
+        "title": "실사 질감·광원·구도 완성",
+        "summary": "프레임 % 좌표(눈 35%), 단일 광원+캐치라이트, 잔머리, 생활감, 장면별 맞춤 네거티브",
+        "url": "./library.html#part-04",
+        "detail_url": "./library-real-person.html#tab-principles"
+      },
+      {
+        "part": "05",
+        "id": "part-05",
+        "title": "차별화 — 정지 모델 → 10~15초 숏폼 영상 확장",
+        "summary": "4층 구조 LOCK·FREE·ENGINE·GUARD, 한글 대사·립싱크 규칙, 화면 깜빡임 금지·셔터음만",
+        "url": "./library.html#part-05",
+        "detail_url": "./library-video-core.html"
+      },
+      {
+        "part": "06",
+        "id": "part-06",
+        "title": "실패 대응표 & 배포 전 2단계 검수",
+        "summary": "얼굴→체형→손발→의상→화면→표시 체크리스트, 형식·육안 2단계 검수",
+        "url": "./library.html#part-06",
+        "detail_url": "./library-real-person.html#tab-checklist"
+      }
+    ]
+  },
   "tracks": [
     {
       "id": "real-person-100",
       "order": 1,
-      "eyebrow": "Track 01 · Real-Person",
+      "label": "부록 A",
+      "eyebrow": "Appendix A · Real-Person 100",
       "title": "실사 모델 만들기 강의 & 프롬프트 100선",
+      "pack_title": "부록 A · 실사 모델 프롬프트 100선",
       "short_title": "실사 모델 100선",
-      "description": "벤치마킹 5유형과 7대 핵심 원리·5단계 워크플로우로 시작해, 실제 아카이브에서 검증된 프롬프트를 100선까지 쌓는 실사 인물 트랙입니다.",
-      "lecture_note": "강의 3파트 — 7대 핵심 원리 · 5단계 워크플로우 · 10초 자가 점검",
+      "description": "본편 6파트를 보조하는 심화 강의 3파트(7대 핵심 원리·5단계 워크플로우·10초 자가 점검)와 강의 핵심 5유형 샘플, 그리고 실제 아카이브에서 검증된 프롬프트를 100선까지 쌓는 실사 인물 프롬프트 팩입니다.",
+      "lecture_note": "심화 강의 3파트 + 강의 핵심 5유형 샘플(IMG-001~005) + 아카이브 연동 25종",
       "target_count": 100,
       "current_count": 30,
       "status": "expanding",
       "status_label": "확장 중",
       "url": "./library-real-person.html",
+      "appendix_url": "./library-real-person.html#appendix",
+      "cta": "부록 A 열기",
+      "core_url": "./library-real-person.html#core-samples",
+      "core_label": "강의 핵심 5유형 샘플",
       "data_url": "./data/library-real-person.json",
       "tags": [
-        "벤치마킹 5유형",
-        "신규 5종",
-        "PRM 12종",
+        "심화 강의 3파트",
+        "핵심 5유형 샘플",
+        "PRM 아카이브 12종",
         "모델 아카이브 13종"
       ],
       "updated_at": "2026-12-30"
@@ -29,16 +90,22 @@
     {
       "id": "video-core-30",
       "order": 2,
-      "eyebrow": "Track 02 · Video Core",
+      "label": "부록 B",
+      "eyebrow": "Appendix B · Video Core 30",
       "title": "영상 핵심 공통 프롬프트 & 30선",
+      "pack_title": "부록 B · 영상 핵심 공통 프롬프트 30선",
       "short_title": "영상 핵심 30선",
-      "description": "공통 4층 구조(LOCK·FREE·ENGINE·GUARD)와 10초·15초 규격, 한글 대사·셔터음 규칙을 정리하고 15초 팩·공통 모듈·Trendy Shorts의 검증 프롬프트를 30선까지 모읍니다.",
-      "lecture_note": "강의 — 4층 구조 · 규격·대사·셔터음 핵심 정리",
+      "description": "PART 05에서 이어지는 영상 확장 심화 트랙입니다. 공통 4층 구조(LOCK·FREE·ENGINE·GUARD)와 10초·15초 규격, 한글 대사·셔터음 규칙을 정리하고 15초 팩·공통 모듈·Trendy Shorts의 검증 프롬프트를 30선까지 모읍니다.",
+      "lecture_note": "PART 05 · 영상 확장 심화 — 4층 구조 · 규격·대사·셔터음 핵심 정리",
       "target_count": 30,
       "current_count": 18,
       "status": "expanding",
       "status_label": "확장 중",
       "url": "./library-video-core.html",
+      "appendix_url": "./library-video-core.html#appendix",
+      "cta": "부록 B 열기",
+      "core_url": "./library-video-core.html#lecture",
+      "core_label": "PART 05 강의 보기",
       "data_url": "./data/library-video-core.json",
       "tags": [
         "4층 프레임워크",
