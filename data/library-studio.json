@@ -1,0 +1,2276 @@
+{
+ "schema": "relook-studio/v1",
+ "meta": {
+  "version": "v1.0",
+  "stage": "1단계",
+  "title": "실사 모델 조합 스튜디오",
+  "subtitle": "헤어·의상·포즈·5색 색카를 골라 실사 프롬프트를 실시간으로 조립하는 워크벤치",
+  "updated_at": "2026-12-31",
+  "badge": "1단계 · 핵심 조합 4종 · 100% 클린 메타데이터",
+  "counts": {
+   "poses": 23,
+   "costumes": 30,
+   "hairstyles": 25,
+   "palettes": 18,
+   "character_presets": 4
+  },
+  "total_items": 100,
+  "progress": {
+   "percent": 100,
+   "line": "1단계 틀 구축 100% · 대표 컷 매칭 0% — 매일 확장 예정",
+   "next": "매일 +10% 자체 샘플 컷 매칭 → 영상 직결"
+  },
+  "license_note": "외부 이미지 0장 · 자체 보유 클린 메타데이터만 수록(공개 안전 항목만) · AI 사용량 0%",
+  "scope_legend": {
+   "public": "공개 가능 — 공개 룩북·릴스에 그대로 사용"
+  },
+  "defaults": {
+   "free": {
+    "pose": "POSE-01",
+    "angle": "low",
+    "outfit": "OUT-02",
+    "hair": "HAIR-12",
+    "palette": "PAL-02"
+   },
+   "character": {
+    "character": "CH-01",
+    "pose": "POSE-17",
+    "angle": "front",
+    "outfit": "OUT-03",
+    "palette": "PAL-03"
+   },
+   "lighting": "bright-window",
+   "guard": true,
+   "lang": "ko"
+  },
+  "roadmap": [
+   {
+    "step": "01",
+    "label": "1단계 · 틀 구축 완료",
+    "title": "2모드 워크벤치 · 100종 클린 메타데이터",
+    "desc": "포즈 23 · 의상 30 · 헤어 25 · 색카 18 · 캐릭터 시드 4종을 공개 안전 항목만으로 탑재. 외부 이미지 0장, AI 사용량 0%.",
+    "state": "done"
+   },
+   {
+    "step": "02",
+    "label": "2단계 · 매일 +10%",
+    "title": "자체 샘플 컷 매칭",
+    "desc": "조합마다 자체 생성한 대표 샘플 컷을 매일 조금씩 붙여 카드가 실제 결과 미리보기로 바뀝니다.",
+    "state": "next"
+   },
+   {
+    "step": "03",
+    "label": "3단계 · 영상 직결",
+    "title": "조합 → 영상 프롬프트",
+    "desc": "이 설정으로 영상 만들기를 눌러 부록 B 영상 조립기로 의상·조명·무드 요약을 넘기고 10~15초 영상으로 이어 갑니다.",
+    "state": "next"
+   }
+  ]
+ },
+ "poses": [
+  {
+   "id": "POSE-01",
+   "name_ko": "서기 · 콘트라포스토 · 허리에 손 얹기",
+   "name_en": "Standing, contrapposto, hand on hip",
+   "system": "전신 1인·기본 계열",
+   "category": "스탠딩 포즈",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "standing, contrapposto, hand on hip",
+   "scope": "public"
+  },
+  {
+   "id": "POSE-02",
+   "name_ko": "서기 · 양손으로 머리 쓸어 올리기",
+   "name_en": "Standing, hands running through hair",
+   "system": "전신 1인·기본 계열",
+   "category": "스탠딩 포즈",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "standing, hands running through hair",
+   "scope": "public"
+  },
+  {
+   "id": "POSE-03",
+   "name_ko": "서기 · 뒤돌아보며 시선 주기",
+   "name_en": "Standing, looking over shoulder",
+   "system": "전신 1인·기본 계열",
+   "category": "스탠딩 포즈",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "standing, looking over shoulder",
+   "scope": "public"
+  },
+  {
+   "id": "POSE-04",
+   "name_ko": "서기 · 양손 허리에 얹기",
+   "name_en": "Standing, hands on hips",
+   "system": "전신 1인·기본 계열",
+   "category": "스탠딩 포즈",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "standing, hands on hips",
+   "scope": "public"
+  },
+  {
+   "id": "POSE-05",
+   "name_ko": "서기 · 한 손 목에, 한 손 다리에",
+   "name_en": "Standing, one hand at neck, one on thigh",
+   "system": "전신 1인·기본 계열",
+   "category": "스탠딩 포즈",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "standing, one hand at neck, one on thigh",
+   "scope": "public"
+  },
+  {
+   "id": "POSE-06",
+   "name_ko": "서기 · 한 팔 들고 골반 밀기",
+   "name_en": "Standing, one arm raised, hips pushed out",
+   "system": "전신 1인·기본 계열",
+   "category": "스탠딩 포즈",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "standing, one arm raised, hips pushed out",
+   "scope": "public"
+  },
+  {
+   "id": "POSE-07",
+   "name_ko": "서기 · 머리카락 흩날리기",
+   "name_en": "Standing, hair flowing",
+   "system": "전신 1인·기본 계열",
+   "category": "스탠딩 포즈",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "standing, hair flowing",
+   "scope": "public"
+  },
+  {
+   "id": "POSE-08",
+   "name_ko": "서기 · 까치발로 양팔 V자",
+   "name_en": "Standing on tiptoe, arms in a V",
+   "system": "전신 1인·기본 계열",
+   "category": "스탠딩 포즈",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "standing on tiptoe, arms in a V",
+   "scope": "public"
+  },
+  {
+   "id": "POSE-09",
+   "name_ko": "뒤로 기대앉기 · 한쪽 무릎 세우기",
+   "name_en": "Leaning-back sit, one knee up",
+   "system": "전신 1인·기본 계열",
+   "category": "앉은 자세",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "leaning-back sit, one knee up",
+   "scope": "public"
+  },
+  {
+   "id": "POSE-10",
+   "name_ko": "양손 뒤로 짚고 가슴 펴기",
+   "name_en": "Hands behind, chest out",
+   "system": "전신 1인·기본 계열",
+   "category": "앉은 자세",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "hands behind, chest out",
+   "scope": "public"
+  },
+  {
+   "id": "POSE-11",
+   "name_ko": "한쪽 무릎 세우기 · 머리카락 만지기",
+   "name_en": "One knee up, hand in hair",
+   "system": "전신 1인·기본 계열",
+   "category": "앉은 자세",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "one knee up, hand in hair",
+   "scope": "public"
+  },
+  {
+   "id": "POSE-12",
+   "name_ko": "한쪽 무릎 세우기 · 턱 괴기",
+   "name_en": "One knee up, chin on hand",
+   "system": "전신 1인·기본 계열",
+   "category": "앉은 자세",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "one knee up, chin on hand",
+   "scope": "public"
+  },
+  {
+   "id": "POSE-13",
+   "name_ko": "소녀 앉기 · 양손 다리에 얹기",
+   "name_en": "Girl sitting, hands on thighs",
+   "system": "전신 1인·기본 계열",
+   "category": "옆으로 앉기·여성스럽게 앉기",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "girl sitting, hands on thighs",
+   "scope": "public"
+  },
+  {
+   "id": "POSE-14",
+   "name_ko": "옆으로 앉기 · 뺨에 손 대기",
+   "name_en": "Side sitting, hand on cheek",
+   "system": "전신 1인·기본 계열",
+   "category": "옆으로 앉기·여성스럽게 앉기",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "side sitting, hand on cheek",
+   "scope": "public"
+  },
+  {
+   "id": "POSE-15",
+   "name_ko": "바로 눕기 · 양팔 머리 위로",
+   "name_en": "Lying on back, arms overhead",
+   "system": "전신 1인·기본 계열",
+   "category": "엎드린 자세",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "lying on back, arms overhead",
+   "scope": "public"
+  },
+  {
+   "id": "POSE-16",
+   "name_ko": "앞으로 기울임 · 무릎에 손 얹기",
+   "name_en": "Leaning forward, hands on knees",
+   "system": "전신 1인·기본 계열",
+   "category": "앞으로 기울임",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "leaning forward, hands on knees",
+   "scope": "public"
+  },
+  {
+   "id": "POSE-17",
+   "name_ko": "가슴 앞 양손 하트",
+   "name_en": "Hand heart in front of chest",
+   "system": "상반신 1인",
+   "category": "큐트 계열",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "hand heart in front of chest",
+   "scope": "public"
+  },
+  {
+   "id": "POSE-18",
+   "name_ko": "얼굴 옆 손가락 하트",
+   "name_en": "Finger heart beside cheek",
+   "system": "상반신 1인",
+   "category": "큐트 계열",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "finger heart beside cheek",
+   "scope": "public"
+  },
+  {
+   "id": "POSE-19",
+   "name_ko": "쉿(입술에 검지)",
+   "name_en": "Shh - index finger to lips",
+   "system": "상반신 1인",
+   "category": "큐트 계열",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "shh - index finger to lips",
+   "scope": "public"
+  },
+  {
+   "id": "POSE-20",
+   "name_ko": "손 키스",
+   "name_en": "Blowing a kiss",
+   "system": "상반신 1인",
+   "category": "큐트 계열",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "blowing a kiss",
+   "scope": "public"
+  },
+  {
+   "id": "POSE-21",
+   "name_ko": "양손 꽃받침",
+   "name_en": "Both palms supporting chin (flower pose)",
+   "system": "상반신 1인",
+   "category": "큐트 계열",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "both palms supporting chin (flower pose)",
+   "scope": "public"
+  },
+  {
+   "id": "POSE-22",
+   "name_ko": "머리카락 귀 뒤로 넘기기",
+   "name_en": "Tucking hair behind ear",
+   "system": "상반신 1인",
+   "category": "큐트 계열",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "tucking hair behind ear",
+   "scope": "public"
+  },
+  {
+   "id": "POSE-23",
+   "name_ko": "양손으로 얼굴 감싸기",
+   "name_en": "Both hands cupping face",
+   "system": "상반신 1인",
+   "category": "큐트 계열",
+   "angles": [
+    "front",
+    "diag",
+    "side",
+    "high",
+    "low"
+   ],
+   "default_angle": "front",
+   "prompt_en": "both hands cupping face",
+   "scope": "public"
+  }
+ ],
+ "costumes": [
+  {
+   "id": "OUT-01",
+   "name_ko": "블루 리본 시폰 끈 미디 스커트 · 베이지 미니 백 · 초커",
+   "category": "봄 코디",
+   "tags_ko": [
+    "파란색",
+    "리본",
+    "시폰",
+    "캐미솔",
+    "중간 길이",
+    "스커트",
+    "베이지",
+    "미니",
+    "가방",
+    "초커"
+   ],
+   "keywords_en": "blue ribbon chiffon camisole midi skirt beige mini bag choker",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-02",
+   "name_ko": "네이비 카디건 · 데님 진 · 블랙 로퍼 · 가죽 가방 · 실버 목걸이",
+   "category": "봄 코디",
+   "tags_ko": [
+    "네이비색",
+    "카디건",
+    "데님",
+    "청바지",
+    "검은색",
+    "로퍼",
+    "가죽 소재",
+    "가방",
+    "은색",
+    "목걸이"
+   ],
+   "keywords_en": "navy cardigan denim jeans black loafers leather bag silver necklace",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-03",
+   "name_ko": "화이트 프릴 니트 · 민트 미니 치마바지 · 양말 · 운동화",
+   "category": "봄 코디",
+   "tags_ko": [
+    "흰색",
+    "프릴",
+    "니트 소재",
+    "민트 그린",
+    "초록색",
+    "미니",
+    "스커트",
+    "쇼트 팬츠",
+    "양말",
+    "운동화"
+   ],
+   "keywords_en": "white frill knit mint green mini skirt shorts socks sneakers",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-04",
+   "name_ko": "블랙·아이보리 레이스 재킷 · 롱스커트 · 샌들 · 가방 · 골드 벨벳",
+   "category": "봄 코디",
+   "tags_ko": [
+    "검은색",
+    "아이보리",
+    "레이스",
+    "재킷",
+    "롱 기장",
+    "스커트",
+    "샌들",
+    "가방",
+    "금색",
+    "벨벳"
+   ],
+   "keywords_en": "black ivory lace jacket maxi skirt sandals bag gold velvet",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-05",
+   "name_ko": "블랙 코트 · 그레이 터틀넥 · 플리츠 미니스커트 · 스타킹 · 가죽 부츠",
+   "category": "봄 코디",
+   "tags_ko": [
+    "검은색",
+    "코트",
+    "회색",
+    "터틀넥",
+    "플리츠",
+    "미니",
+    "스커트",
+    "스타킹",
+    "가죽 소재",
+    "부츠"
+   ],
+   "keywords_en": "black coat grey turtleneck pleated mini skirt tights leather boots",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-06",
+   "name_ko": "핑크 블라우스 · 리본 · 베이지 데님 팬츠 · 카디건 · 펌프스 · 새틴 목걸이",
+   "category": "봄 코디",
+   "tags_ko": [
+    "핑크색",
+    "블라우스",
+    "리본",
+    "베이지",
+    "데님",
+    "긴바지",
+    "카디건",
+    "펌프스",
+    "새틴",
+    "목걸이"
+   ],
+   "keywords_en": "pink blouse ribbon beige denim pants cardigan pumps satin necklace",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-07",
+   "name_ko": "화이트 메시 셔츠 · 베이지·블랙 가죽 미니 백 · 실버 목걸이",
+   "category": "여름 코디",
+   "tags_ko": [
+    "흰색",
+    "망사",
+    "셔츠",
+    "베이지",
+    "검은색",
+    "가죽 소재",
+    "미니",
+    "가방",
+    "은색",
+    "목걸이"
+   ],
+   "keywords_en": "white mesh shirt beige black leather mini bag silver necklace",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-08",
+   "name_ko": "오렌지 리본 캐미솔 · 핑크 플리츠 미니 치마바지 · 레이스 양말",
+   "category": "여름 코디",
+   "tags_ko": [
+    "오렌지",
+    "리본",
+    "캐미솔",
+    "핑크색",
+    "플리츠",
+    "미니",
+    "스커트",
+    "쇼트 팬츠",
+    "레이스",
+    "양말"
+   ],
+   "keywords_en": "orange ribbon camisole pink pleated mini skirt shorts lace socks",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-09",
+   "name_ko": "네이비 블라우스 · 블루 데님 진 · 블랙 샌들 · 가방 · 골드 목걸이",
+   "category": "여름 코디",
+   "tags_ko": [
+    "네이비색",
+    "블라우스",
+    "파란색",
+    "데님",
+    "청바지",
+    "검은색",
+    "샌들",
+    "가방",
+    "금색",
+    "목걸이"
+   ],
+   "keywords_en": "navy blouse blue denim jeans black sandals bag gold necklace",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-10",
+   "name_ko": "아이보리 니트 조끼 · 네이비 플리츠 시폰 스커트 · 블랙 가죽 미니 백",
+   "category": "여름 코디",
+   "tags_ko": [
+    "아이보리",
+    "니트 소재",
+    "조끼",
+    "네이비색",
+    "플리츠",
+    "시폰",
+    "스커트",
+    "검은색",
+    "가죽 소재",
+    "미니"
+   ],
+   "keywords_en": "ivory knit vest navy pleated chiffon skirt black leather mini",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-11",
+   "name_ko": "블랙 캐미솔 · 카키 팬츠 · 벨트 · 운동화 · 가방 · 실버 초커 · 선글라스",
+   "category": "여름 코디",
+   "tags_ko": [
+    "검은색",
+    "캐미솔",
+    "카키",
+    "긴바지",
+    "벨트",
+    "운동화",
+    "가방",
+    "은색",
+    "초커",
+    "선글라스"
+   ],
+   "keywords_en": "black camisole khaki pants belt sneakers bag silver choker sunglasses",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-12",
+   "name_ko": "브라운 후드티 · 화이트·블랙 레이스 쇼츠 · 스타킹 · 부츠 · 가방 · 실버 주얼리",
+   "category": "여름 코디",
+   "tags_ko": [
+    "브라운",
+    "후드티",
+    "흰색",
+    "검은색",
+    "레이스",
+    "쇼트 팬츠",
+    "스타킹",
+    "부츠",
+    "가방",
+    "은색"
+   ],
+   "keywords_en": "brown hoodie white black lace shorts tights boots bag silver",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-13",
+   "name_ko": "카키 니트 · 네이비 가죽 미니스커트 · 울 코트 · 블랙 스타킹",
+   "category": "가을 코디",
+   "tags_ko": [
+    "카키",
+    "니트 소재",
+    "네이비색",
+    "가죽 소재",
+    "미니",
+    "스커트",
+    "울",
+    "코트",
+    "검은색",
+    "스타킹"
+   ],
+   "keywords_en": "khaki knit navy leather mini skirt wool coat black tights",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-14",
+   "name_ko": "화이트 레이스 캐미솔 · 그레이 울 팬츠 · 실버 리본 · 가방 · 초커",
+   "category": "가을 코디",
+   "tags_ko": [
+    "흰색",
+    "레이스",
+    "캐미솔",
+    "회색",
+    "울",
+    "긴바지",
+    "은색",
+    "리본",
+    "가방",
+    "초커"
+   ],
+   "keywords_en": "white lace camisole grey wool pants silver ribbon bag choker",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-15",
+   "name_ko": "블라우스 · 레드 스웨이드 미니스커트 · 벨트 · 카디건 · 양말 · 부츠 · 브라운 액세서리",
+   "category": "가을 코디",
+   "tags_ko": [
+    "블라우스",
+    "빨간색",
+    "스웨이드",
+    "미니",
+    "스커트",
+    "벨트",
+    "카디건",
+    "양말",
+    "부츠",
+    "브라운"
+   ],
+   "keywords_en": "blouse red suede mini skirt belt cardigan socks boots brown",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-16",
+   "name_ko": "아이보리 터틀넥 니트 · 브라운 조끼 · 베이지·블랙 로퍼 · 가죽 토트백",
+   "category": "가을 코디",
+   "tags_ko": [
+    "아이보리",
+    "터틀넥",
+    "니트 소재",
+    "브라운",
+    "조끼",
+    "베이지",
+    "검은색",
+    "로퍼",
+    "가죽 소재",
+    "토트백"
+   ],
+   "keywords_en": "ivory turtleneck knit brown vest beige black loafers leather tote",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-17",
+   "name_ko": "카키 재킷 · 그레이 후드티 · 데님 진 · 블랙 운동화 · 가방",
+   "category": "가을 코디",
+   "tags_ko": [
+    "카키",
+    "재킷",
+    "회색",
+    "후드티",
+    "데님",
+    "청바지",
+    "검은색",
+    "운동화",
+    "가방"
+   ],
+   "keywords_en": "khaki jacket grey hoodie denim jeans black sneakers bag",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-18",
+   "name_ko": "올리브 그린 미니 셔츠 원피스 · 양말 · 리본 · 브라운 가죽 부츠",
+   "category": "가을 코디",
+   "tags_ko": [
+    "올리브 그린",
+    "초록색",
+    "미니",
+    "셔츠",
+    "원피스",
+    "양말",
+    "리본",
+    "브라운",
+    "가죽 소재",
+    "부츠"
+   ],
+   "keywords_en": "olive green mini shirt dress socks ribbon brown leather boots",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-19",
+   "name_ko": "블랙 니트 스웨터 · 실버 그레이 가죽 미니스커트 · 퍼 재킷",
+   "category": "겨울 코디",
+   "tags_ko": [
+    "검은색",
+    "니트 소재",
+    "스웨터",
+    "은색",
+    "회색",
+    "가죽 소재",
+    "미니",
+    "스커트",
+    "플러시",
+    "재킷"
+   ],
+   "keywords_en": "black knit sweater silver grey leather mini skirt fur jacket",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-20",
+   "name_ko": "레드 벨벳 캐미솔 · 브라운 팬츠 · 퍼 코트 · 리본 · 벨트 · 부츠",
+   "category": "겨울 코디",
+   "tags_ko": [
+    "빨간색",
+    "벨벳",
+    "캐미솔",
+    "브라운",
+    "긴바지",
+    "플러시",
+    "코트",
+    "리본",
+    "벨트",
+    "부츠"
+   ],
+   "keywords_en": "red velvet camisole brown pants fur coat ribbon belt boots",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-21",
+   "name_ko": "아이보리 니트 미니 원피스 · 양말 · 스웨이드 부츠 · 퍼 가방 · 울",
+   "category": "겨울 코디",
+   "tags_ko": [
+    "아이보리",
+    "니트 소재",
+    "미니",
+    "원피스",
+    "양말",
+    "스웨이드",
+    "부츠",
+    "플러시",
+    "가방",
+    "울"
+   ],
+   "keywords_en": "ivory knit mini dress socks suede boots fur bag wool",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-22",
+   "name_ko": "브라운·베이지 셔츠 재킷 · 아이보리 후드티 · 카키 팬츠 · 블랙 운동화",
+   "category": "겨울 코디",
+   "tags_ko": [
+    "브라운",
+    "베이지",
+    "셔츠",
+    "재킷",
+    "아이보리",
+    "후드티",
+    "카키",
+    "긴바지",
+    "검은색",
+    "운동화"
+   ],
+   "keywords_en": "brown beige shirt jacket ivory hoodie khaki pants black sneakers",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-23",
+   "name_ko": "그린 니트 · 네이비 플리츠 미니스커트 · 퍼 재킷 · 브라운 스타킹",
+   "category": "겨울 코디",
+   "tags_ko": [
+    "초록색",
+    "니트 소재",
+    "네이비색",
+    "플리츠",
+    "미니",
+    "스커트",
+    "플러시",
+    "재킷",
+    "브라운",
+    "스타킹"
+   ],
+   "keywords_en": "green knit navy pleated mini skirt fur jacket brown tights",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-24",
+   "name_ko": "크림·골드 퍼 재킷 · 블랙 터틀넥 니트 · 청바지 · 브라운 스웨이드",
+   "category": "겨울 코디",
+   "tags_ko": [
+    "크림색",
+    "금색",
+    "플러시",
+    "재킷",
+    "검은색",
+    "터틀넥",
+    "니트 소재",
+    "청바지",
+    "브라운",
+    "스웨이드"
+   ],
+   "keywords_en": "cream gold fur jacket black turtleneck knit jeans brown suede",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-25",
+   "name_ko": "블루 미니 원피스 · 튈 스커트 · 새틴 장갑 · 하이힐",
+   "category": "파티·드레스",
+   "tags_ko": [
+    "파란색",
+    "미니",
+    "원피스",
+    "얇은 망사",
+    "스커트",
+    "새틴",
+    "장갑",
+    "하이힐"
+   ],
+   "keywords_en": "blue mini dress tulle skirt satin gloves heels",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-26",
+   "name_ko": "레드 레이스 미디 원피스 · 스타킹 · 펌프스 · 목걸이",
+   "category": "파티·드레스",
+   "tags_ko": [
+    "빨간색",
+    "레이스",
+    "중간 길이",
+    "원피스",
+    "스타킹",
+    "펌프스",
+    "목걸이"
+   ],
+   "keywords_en": "red lace midi dress tights pumps necklace",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-27",
+   "name_ko": "핑크 새틴 스커트 · 레이스 캐미솔 · 펌프스 · 미니 백",
+   "category": "파티·드레스",
+   "tags_ko": [
+    "핑크색",
+    "새틴",
+    "스커트",
+    "레이스",
+    "캐미솔",
+    "펌프스",
+    "미니",
+    "가방"
+   ],
+   "keywords_en": "pink satin skirt lace camisole pumps mini bag",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-28",
+   "name_ko": "블랙 벨벳 미니 원피스 · 리본 · 스타킹 · 펌프스",
+   "category": "파티·드레스",
+   "tags_ko": [
+    "검은색",
+    "벨벳",
+    "미니",
+    "원피스",
+    "리본",
+    "스타킹",
+    "펌프스"
+   ],
+   "keywords_en": "black velvet mini dress ribbon tights pumps",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-29",
+   "name_ko": "민트 시폰 미디 원피스 · 리본 · 하이힐",
+   "category": "파티·드레스",
+   "tags_ko": [
+    "민트 그린",
+    "시폰",
+    "중간 길이",
+    "원피스",
+    "리본",
+    "하이힐"
+   ],
+   "keywords_en": "mint chiffon midi dress ribbon heels",
+   "scope": "public"
+  },
+  {
+   "id": "OUT-30",
+   "name_ko": "베이지 미니 원피스 · 튈 스커트 · 새틴 장갑 · 하이힐",
+   "category": "파티·드레스",
+   "tags_ko": [
+    "베이지",
+    "미니",
+    "원피스",
+    "얇은 망사",
+    "스커트",
+    "새틴",
+    "장갑",
+    "하이힐"
+   ],
+   "keywords_en": "beige mini dress tulle skirt satin gloves heels",
+   "scope": "public"
+  }
+ ],
+ "hairstyles": [
+  {
+   "id": "HAIR-01",
+   "name_ko": "허리선 단발 (긴 뒷머리·시스루뱅)",
+   "name_en": "Tapered short cut (long nape, wispy bangs)",
+   "length": "짧은 머리",
+   "keywords_en": "tapered short cut with long nape and wispy see-through bangs, elongated neck line",
+   "features_ko": "뒷목은 길게 살리고 정수리·옆은 짧게 조인 단발 + 시스루뱅. 목선이 길어 보이는 라인.",
+   "mood_ko": "부드럽고 여성스러운 데일리. 39건 전부 정면 얼굴 참고컷.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-02",
+   "name_ko": "짧은 울프컷(미니 울프)",
+   "name_en": "Short wolf cut (mini wolf cut)",
+   "length": "짧은 머리",
+   "keywords_en": "short wolf cut, mini wolf cut with short crown and feathered layers",
+   "features_ko": "정수리는 짧고 층을 넓게, 옆·뒤는 가볍게 치는 미니 늑대머리.",
+   "mood_ko": "힙·개성, 스트릿·Y2K 코디에 잘 맞음.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-03",
+   "name_ko": "밝은 밀크티색 쇼트 보브",
+   "name_en": "Light milk-tea short bob",
+   "length": "짧은 머리",
+   "keywords_en": "light milk-tea brown short bob, bright soft tone",
+   "features_ko": "밝은 밀크티 브라운 컬러의 쇼트 보브.",
+   "mood_ko": "발랄·산뜻, 봄·여름 코디에 어울림.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-04",
+   "name_ko": "머시룸 쇼트커트(긴 앞머리)",
+   "name_en": "Mushroom cut short hair (long bangs)",
+   "length": "짧은 머리",
+   "keywords_en": "mushroom cut short hair, rounded bowl silhouette with long bangs",
+   "features_ko": "둥근 버섯 모양 실루엣에 긴 앞머리.",
+   "mood_ko": "귀엽고 순수한 큐트 무드.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-05",
+   "name_ko": "자연스러운 약웨이브 미니 보브",
+   "name_en": "Natural wavy mini bob",
+   "length": "짧은 머리",
+   "keywords_en": "natural wavy mini bob, soft loose waves",
+   "features_ko": "자연스러운 잔물결을 넣은 미니 보브.",
+   "mood_ko": "러블리·내추럴, 데일리.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-06",
+   "name_ko": "눈썹 위 일자 앞머리 미니 보브",
+   "name_en": "Above-brow blunt-bang mini bob",
+   "length": "짧은 머리",
+   "keywords_en": "above-brow blunt bangs, mini bob, doll-like youthful look",
+   "features_ko": "눈썹 위에서 딱 자른 일자 앞머리 + 미니 보브.",
+   "mood_ko": "인형 같은 동안, 개성 있는 큐트.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-07",
+   "name_ko": "얼굴 보정 레이어드 쇼트 보브",
+   "name_en": "Face-framing layered short bob",
+   "length": "짧은 머리",
+   "keywords_en": "face-framing layered short bob, cheek-contouring layers",
+   "features_ko": "광대·볼을 감싸는 얼굴 보정 레이어드 쇼트 보브.",
+   "mood_ko": "작은 얼굴 보정, 성숙하고 세련된 무드.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-08",
+   "name_ko": "둥근 쇼트 보브 (시스루뱅·다크 브라운)",
+   "name_en": "Rounded short bob (wispy bangs, dark brown)",
+   "length": "짧은 머리",
+   "keywords_en": "rounded short bob in dark brown with wispy see-through bangs",
+   "features_ko": "다크 브라운, 둥근 실루엣에 시스루뱅.",
+   "mood_ko": "청순·가장 무난한 동안 컷.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-09",
+   "name_ko": "원렝스 생머리 보브 (앞머리 없음)",
+   "name_en": "Blunt straight bob (no bangs)",
+   "length": "짧은 머리",
+   "keywords_en": "blunt straight one-length bob, no bangs, sleek finish",
+   "features_ko": "앞머리 없이 한 길이로 떨어지는 직선 보브.",
+   "mood_ko": "시크·도시적, 오피스 코디.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-10",
+   "name_ko": "앞이 긴 다이아몬드형 쇼트 보브 (검은 머리)",
+   "name_en": "Front-long back-short diamond short bob (black hair)",
+   "length": "짧은 머리",
+   "keywords_en": "diamond short bob, front-long back-short line, black hair",
+   "features_ko": "앞은 길고 뒤는 짧은 다이아몬드 라인의 흑발 보브.",
+   "mood_ko": "세련·성숙, 볼륨 보정.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-11",
+   "name_ko": "귀 뒤로 넘긴 시크한 단발 (앞머리 없음)",
+   "name_en": "Ear-tucked cool short hair (no bangs)",
+   "length": "짧은 머리",
+   "keywords_en": "ear-tucked cool short crop, no bangs, sharp clean line",
+   "features_ko": "귀 뒤로 넘긴 시크한 숏컷, 앞머리 없음.",
+   "mood_ko": "중성적·쿨, 스트릿·힙합.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-12",
+   "name_ko": "한국식 태슬 원렝스 보브(커튼 사이드뱅)",
+   "name_en": "Korean blunt bob with curtain side bangs",
+   "length": "짧은 머리",
+   "keywords_en": "Korean blunt tassel bob with curtain side bangs, eight-figure parted bangs",
+   "features_ko": "한국식 태슬(일자) 보브 + 커튼 사이드뱅(8자 앞머리).",
+   "mood_ko": "우아·여신, 인기 높은 라인.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-13",
+   "name_ko": "허리선 보브 (이너 컬러)",
+   "name_en": "Tapered bob (inner highlights)",
+   "length": "중간 머리",
+   "keywords_en": "tapered bob with hidden inner highlights, inner color peek",
+   "features_ko": "허리선 있는 보브 + 안쪽에 숨긴 이너 컬러.",
+   "mood_ko": "포인트·트렌디, 은근한 개성.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-14",
+   "name_ko": "일자 앞머리 스트레이트 중간 머리",
+   "name_en": "Straight medium hair with blunt bangs",
+   "length": "중간 머리",
+   "keywords_en": "straight medium hair with blunt bangs, smooth fall",
+   "features_ko": "일자 앞머리 + 직모 중간 머리.",
+   "mood_ko": "청순·학생 느낌, 동안.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-15",
+   "name_ko": "한국식 가벼운 레이어드컷",
+   "name_en": "Korean light feather-cut layers",
+   "length": "중간 머리",
+   "keywords_en": "Korean light feather-cut layers, airy feathered medium hair",
+   "features_ko": "가볍게 깃털처럼 층을 낸 한국식 레이어드.",
+   "mood_ko": "사랑스럽고 가벼운 무드.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-16",
+   "name_ko": "버터플라이 레이어드컷(헤이즐넛색)",
+   "name_en": "Butterfly cut layered hair (hazelnut)",
+   "length": "중간 머리",
+   "keywords_en": "butterfly cut layered hair with wide face-framing tiers, hazelnut color",
+   "features_ko": "나비 날개처럼 앞뒤로 층을 넓게 낸 버터플라이 컷, 헤이즐넛 컬러.",
+   "mood_ko": "볼륨·여신, 화보용.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-17",
+   "name_ko": "중장 울프컷 웨이브",
+   "name_en": "Medium-long wolf-cut curls",
+   "length": "중간 머리",
+   "keywords_en": "medium-long wolf-cut curls, shaggy wavy layers",
+   "features_ko": "중장발 늑대머리 + 웨이브.",
+   "mood_ko": "빈티지·힙, 개성.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-18",
+   "name_ko": "레이어드 어깨 길이 롱 보브 (민트 베이지)",
+   "name_en": "Layered shoulder-length lob (mint beige)",
+   "length": "중간 머리",
+   "keywords_en": "layered shoulder-length lob in mint beige, fresh tone",
+   "features_ko": "어깨 길이 롱 보브 레이어드, 민트 베이지.",
+   "mood_ko": "산뜻·트렌디.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-19",
+   "name_ko": "원렝스 아웃컬 롱 보브",
+   "name_en": "Blunt flipped-out medium-long bob",
+   "length": "중간 머리",
+   "keywords_en": "blunt flipped-out long bob, straight cut ends flipping outward",
+   "features_ko": "일자로 잘린 끝이 바깥으로 뻗친 롱 보브.",
+   "mood_ko": "시크·파워, 도시적.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-20",
+   "name_ko": "쇄골 길이 롱 레이어드 보브(스모크 그레이 베이지)",
+   "name_en": "Collarbone-length layered bob (ash beige)",
+   "length": "중간 머리",
+   "keywords_en": "collarbone-length layered long bob, smoky ash beige",
+   "features_ko": "쇄골 길이 롱 레이어드 보브, 스모크 그레이 베이지.",
+   "mood_ko": "차분·세련, 데일리.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-21",
+   "name_ko": "S라인 허리 강조 중장발 (투명감 컬러)",
+   "name_en": "S-curl medium-long hair (sheer hair color)",
+   "length": "중장발",
+   "keywords_en": "S-curl semi-long hair with sheer translucent color, graceful S-wave",
+   "features_ko": "S자로 흐르는 중장발, 투명감 있는 밝은 컬러.",
+   "mood_ko": "우아·로맨틱, 화보.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-22",
+   "name_ko": "시스루 일자 앞머리·잔머리 레이어드컷",
+   "name_en": "Airy blunt bangs · choppy layered cut",
+   "length": "중장발",
+   "keywords_en": "airy blunt bangs with choppy layered cut, wispy strands",
+   "features_ko": "시스루 일자 앞머리 + 잔머리 레이어드.",
+   "mood_ko": "청순·자연스러움.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-23",
+   "name_ko": "스트레이트 중장발(앞머리 있음·어두운 헤어 컬러)",
+   "name_en": "Straight semi-long hair (with bangs, dark hair)",
+   "length": "중장발",
+   "keywords_en": "straight semi-long hair with bangs, dark natural color",
+   "features_ko": "앞머리 있는 어두운 직모 중장발.",
+   "mood_ko": "클래식·청순, 가장 안정적.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-24",
+   "name_ko": "얼굴 보정 레이어드 중장발 (밀크티 베이지)",
+   "name_en": "Face-framing layered semi-long hair (milk-tea beige)",
+   "length": "중장발",
+   "keywords_en": "face-framing layered semi-long hair, milk-tea beige",
+   "features_ko": "얼굴 보정 레이어드 중장발, 밀크티 베이지.",
+   "mood_ko": "동안·화사, 얼굴 작아 보임.",
+   "scope": "public"
+  },
+  {
+   "id": "HAIR-25",
+   "name_ko": "원컬 레이어드와 잔머리 (초콜릿 브라운)",
+   "name_en": "Single-curl layered cut with wispy strands (chocolate brown)",
+   "length": "중장발",
+   "keywords_en": "single-curl layered cut with wispy face-framing strands, chocolate brown",
+   "features_ko": "초콜릿 브라운, 원컬 레이어드 + 잔머리.",
+   "mood_ko": "자연스러운 여성미, 데일리.",
+   "scope": "public"
+  }
+ ],
+ "palettes": [
+  {
+   "id": "PAL-01",
+   "name_ko": "모란디 라일락",
+   "category": "한일 데일리",
+   "colors": [
+    {
+     "ko": "그레이 퍼플",
+     "hex": "#7749AB"
+    },
+    {
+     "ko": "밀크 화이트",
+     "hex": "#F5F5F4"
+    },
+    {
+     "ko": "연한 퍼플",
+     "hex": "#9775BD"
+    },
+    {
+     "ko": "브라이트 실버",
+     "hex": "#D9D8D3"
+    },
+    {
+     "ko": "소프트 핑크",
+     "hex": "#FBD5D5"
+    }
+   ],
+   "hex_list": [
+    "#7749AB",
+    "#F5F5F4",
+    "#9775BD",
+    "#D9D8D3",
+    "#FBD5D5"
+   ],
+   "hue_ko": "퍼플·라일락 + 화이트·아이보리 + 그레이 + 핑크·로즈",
+   "mood_ko": "부드럽고 화사한 스위트 데일리",
+   "scope": "public"
+  },
+  {
+   "id": "PAL-02",
+   "name_ko": "세이지 가든",
+   "category": "한일 데일리",
+   "colors": [
+    {
+     "ko": "세이지 그린",
+     "hex": "#378149"
+    },
+    {
+     "ko": "크림 화이트",
+     "hex": "#F5F5F4"
+    },
+    {
+     "ko": "연한 리넨색",
+     "hex": "#F6F5F3"
+    },
+    {
+     "ko": "연노랑",
+     "hex": "#EBE2AD"
+    },
+    {
+     "ko": "연두색",
+     "hex": "#9FCE7E"
+    }
+   ],
+   "hex_list": [
+    "#378149",
+    "#F5F5F4",
+    "#F6F5F3",
+    "#EBE2AD",
+    "#9FCE7E"
+   ],
+   "hue_ko": "그린·카키 + 화이트·아이보리 + 옐로·골드",
+   "mood_ko": "싱그럽고 편안한 자연광 데일리",
+   "scope": "public"
+  },
+  {
+   "id": "PAL-03",
+   "name_ko": "벚꽃 블루",
+   "category": "한일 데일리",
+   "colors": [
+    {
+     "ko": "벚꽃 핑크",
+     "hex": "#FFB7C5"
+    },
+    {
+     "ko": "아주 연한 블루",
+     "hex": "#80A1CB"
+    },
+    {
+     "ko": "흰색",
+     "hex": "#F3F2F2"
+    },
+    {
+     "ko": "투명 핑크",
+     "hex": "#E0AEBE"
+    },
+    {
+     "ko": "연한 밤색 브라운",
+     "hex": "#A87048"
+    }
+   ],
+   "hex_list": [
+    "#FFB7C5",
+    "#80A1CB",
+    "#F3F2F2",
+    "#E0AEBE",
+    "#A87048"
+   ],
+   "hue_ko": "핑크·로즈 + 블루·네이비 + 화이트·아이보리 + 브라운·카멜",
+   "mood_ko": "사랑스럽고 맑은 봄 햇살 무드",
+   "scope": "public"
+  },
+  {
+   "id": "PAL-04",
+   "name_ko": "네이비 오피스",
+   "category": "도시 오피스",
+   "colors": [
+    {
+     "ko": "네이비",
+     "hex": "#18284E"
+    },
+    {
+     "ko": "퓨어 화이트",
+     "hex": "#F5F5F4"
+    },
+    {
+     "ko": "검은색",
+     "hex": "#1D1E20"
+    },
+    {
+     "ko": "진파랑",
+     "hex": "#24448F"
+    },
+    {
+     "ko": "그레이 블루",
+     "hex": "#396BAC"
+    }
+   ],
+   "hex_list": [
+    "#18284E",
+    "#F5F5F4",
+    "#1D1E20",
+    "#24448F",
+    "#396BAC"
+   ],
+   "hue_ko": "블루·네이비 + 화이트·아이보리 + 블랙",
+   "mood_ko": "단정하고 신뢰감 있는 도시 오피스",
+   "scope": "public"
+  },
+  {
+   "id": "PAL-05",
+   "name_ko": "버건디 나이트",
+   "category": "도시 오피스",
+   "colors": [
+    {
+     "ko": "다크 버건디",
+     "hex": "#340E18"
+    },
+    {
+     "ko": "퓨어 블랙",
+     "hex": "#000000"
+    },
+    {
+     "ko": "실버",
+     "hex": "#757575"
+    },
+    {
+     "ko": "체리 레드",
+     "hex": "#B12531"
+    },
+    {
+     "ko": "연한 그레이",
+     "hex": "#ABABAB"
+    }
+   ],
+   "hex_list": [
+    "#340E18",
+    "#000000",
+    "#757575",
+    "#B12531",
+    "#ABABAB"
+   ],
+   "hue_ko": "블랙 + 그레이 + 레드·버건디",
+   "mood_ko": "무게감 있고 시크한 저녁 도시 무드",
+   "scope": "public"
+  },
+  {
+   "id": "PAL-06",
+   "name_ko": "카멜 빈티지",
+   "category": "프렌치 빈티지",
+   "colors": [
+    {
+     "ko": "진한 갈색",
+     "hex": "#815331"
+    },
+    {
+     "ko": "크림색",
+     "hex": "#F3EEE2"
+    },
+    {
+     "ko": "카멜",
+     "hex": "#C9A66B"
+    },
+    {
+     "ko": "캐러멜색",
+     "hex": "#C88541"
+    },
+    {
+     "ko": "웜 베이지",
+     "hex": "#D8C6AC"
+    }
+   ],
+   "hex_list": [
+    "#815331",
+    "#F3EEE2",
+    "#C9A66B",
+    "#C88541",
+    "#D8C6AC"
+   ],
+   "hue_ko": "브라운·카멜 + 화이트·아이보리",
+   "mood_ko": "따뜻하고 클래식한 겨울 산책",
+   "scope": "public"
+  },
+  {
+   "id": "PAL-07",
+   "name_ko": "레트로 레드 앤 크림",
+   "category": "프렌치 빈티지",
+   "colors": [
+    {
+     "ko": "빈티지 레드",
+     "hex": "#B73843"
+    },
+    {
+     "ko": "크림 화이트",
+     "hex": "#F5F5F4"
+    },
+    {
+     "ko": "진주색",
+     "hex": "#E2E1DF"
+    },
+    {
+     "ko": "매트 골드",
+     "hex": "#B89E51"
+    },
+    {
+     "ko": "코랄색",
+     "hex": "#E28778"
+    }
+   ],
+   "hex_list": [
+    "#B73843",
+    "#F5F5F4",
+    "#E2E1DF",
+    "#B89E51",
+    "#E28778"
+   ],
+   "hue_ko": "레드·버건디 + 화이트·아이보리 + 그레이 + 옐로·골드",
+   "mood_ko": "빈티지한 포인트의 레트로 무드",
+   "scope": "public"
+  },
+  {
+   "id": "PAL-08",
+   "name_ko": "잉크 블랙 앤 골드",
+   "category": "드레스·파티",
+   "colors": [
+    {
+     "ko": "잉크 블랙",
+     "hex": "#1D1E20"
+    },
+    {
+     "ko": "딥 쿨 그레이",
+     "hex": "#6A6D71"
+    },
+    {
+     "ko": "크롬 골드",
+     "hex": "#CEA93B"
+    },
+    {
+     "ko": "퓨어 화이트",
+     "hex": "#F5F5F4"
+    },
+    {
+     "ko": "스모키 블루",
+     "hex": "#396BAC"
+    }
+   ],
+   "hex_list": [
+    "#1D1E20",
+    "#6A6D71",
+    "#CEA93B",
+    "#F5F5F4",
+    "#396BAC"
+   ],
+   "hue_ko": "블랙 + 그레이 + 옐로·골드 + 화이트·아이보리 + 블루·네이비",
+   "mood_ko": "고고하고 화려한 이브닝 파티",
+   "scope": "public"
+  },
+  {
+   "id": "PAL-09",
+   "name_ko": "아이스 블루",
+   "category": "드레스·파티",
+   "colors": [
+    {
+     "ko": "아이스 블루",
+     "hex": "#E1EBEE"
+    },
+    {
+     "ko": "실버 그레이",
+     "hex": "#424242"
+    },
+    {
+     "ko": "폴라 화이트",
+     "hex": "#F5F5F4"
+    },
+    {
+     "ko": "딥 스페이스 블루",
+     "hex": "#264E82"
+    },
+    {
+     "ko": "비치는 화이트",
+     "hex": "#F5F5F4"
+    }
+   ],
+   "hex_list": [
+    "#E1EBEE",
+    "#424242",
+    "#F5F5F4",
+    "#264E82",
+    "#F5F5F4"
+   ],
+   "hue_ko": "블루·네이비 + 그레이 + 화이트·아이보리",
+   "mood_ko": "서늘하고 맑은 겨울 파티 무드",
+   "scope": "public"
+  },
+  {
+   "id": "PAL-10",
+   "name_ko": "클래식 세일러 네이비",
+   "category": "학교 교복",
+   "colors": [
+    {
+     "ko": "네이비",
+     "hex": "#18284E"
+    },
+    {
+     "ko": "퓨어 화이트",
+     "hex": "#F5F5F4"
+    },
+    {
+     "ko": "정통 레드",
+     "hex": "#B12531"
+    },
+    {
+     "ko": "차콜 블랙",
+     "hex": "#0D0D0D"
+    },
+    {
+     "ko": "다크 그레이",
+     "hex": "#121212"
+    }
+   ],
+   "hex_list": [
+    "#18284E",
+    "#F5F5F4",
+    "#B12531",
+    "#0D0D0D",
+    "#121212"
+   ],
+   "hue_ko": "블루·네이비 + 화이트·아이보리 + 레드·버건디 + 블랙 + 그레이",
+   "mood_ko": "깔끔하고 단정한 캠퍼스 클래식",
+   "scope": "public"
+  },
+  {
+   "id": "PAL-11",
+   "name_ko": "연꽃 연두",
+   "category": "동양풍 우아함",
+   "colors": [
+    {
+     "ko": "연근 핑크색",
+     "hex": "#E0AEBE"
+    },
+    {
+     "ko": "옅은 녹두색",
+     "hex": "#B4C59B"
+    },
+    {
+     "ko": "월백색",
+     "hex": "#F3F2F2"
+    },
+    {
+     "ko": "연잎 그린",
+     "hex": "#378149"
+    },
+    {
+     "ko": "펄 화이트",
+     "hex": "#F9F3EB"
+    }
+   ],
+   "hex_list": [
+    "#E0AEBE",
+    "#B4C59B",
+    "#F3F2F2",
+    "#378149",
+    "#F9F3EB"
+   ],
+   "hue_ko": "핑크·로즈 + 그린·카키 + 화이트·아이보리",
+   "mood_ko": "차분하고 우아한 동양풍 봄빛",
+   "scope": "public"
+  },
+  {
+   "id": "PAL-12",
+   "name_ko": "연보라 골드",
+   "category": "동양풍 우아함",
+   "colors": [
+    {
+     "ko": "연보랏빛 핑크",
+     "hex": "#E0AEBE"
+    },
+    {
+     "ko": "옅은 퍼플",
+     "hex": "#9C7FBD"
+    },
+    {
+     "ko": "옅은 골드",
+     "hex": "#D5BF7B"
+    },
+    {
+     "ko": "펄 광택 화이트",
+     "hex": "#F6F5F4"
+    },
+    {
+     "ko": "연한 핑크",
+     "hex": "#F0DBE2"
+    }
+   ],
+   "hex_list": [
+    "#E0AEBE",
+    "#9C7FBD",
+    "#D5BF7B",
+    "#F6F5F4",
+    "#F0DBE2"
+   ],
+   "hue_ko": "핑크·로즈 + 퍼플·라일락 + 옐로·골드 + 화이트·아이보리",
+   "mood_ko": "은은하고 고급스러운 동양풍 파스텔",
+   "scope": "public"
+  },
+  {
+   "id": "PAL-13",
+   "name_ko": "버건디 스트리트",
+   "category": "힙한 스트리트",
+   "colors": [
+    {
+     "ko": "버건디",
+     "hex": "#800020"
+    },
+    {
+     "ko": "극야 블랙",
+     "hex": "#1D1E20"
+    },
+    {
+     "ko": "은색",
+     "hex": "#CDCDCB"
+    },
+    {
+     "ko": "다크 차콜 그레이",
+     "hex": "#676B74"
+    },
+    {
+     "ko": "쿨 크롬색",
+     "hex": "#CCCCCC"
+    }
+   ],
+   "hex_list": [
+    "#800020",
+    "#1D1E20",
+    "#CDCDCB",
+    "#676B74",
+    "#CCCCCC"
+   ],
+   "hue_ko": "레드·버건디 + 블랙 + 그레이",
+   "mood_ko": "강렬하고 힙한 스트리트 무드",
+   "scope": "public"
+  },
+  {
+   "id": "PAL-14",
+   "name_ko": "바시티 네이비",
+   "category": "힙한 스트리트",
+   "colors": [
+    {
+     "ko": "네이비",
+     "hex": "#18284E"
+    },
+    {
+     "ko": "오프화이트",
+     "hex": "#E2E2E2"
+    },
+    {
+     "ko": "빈티지 블루",
+     "hex": "#4F79B0"
+    },
+    {
+     "ko": "정통 레드",
+     "hex": "#B12531"
+    },
+    {
+     "ko": "아이보리색",
+     "hex": "#F1EEE4"
+    }
+   ],
+   "hex_list": [
+    "#18284E",
+    "#E2E2E2",
+    "#4F79B0",
+    "#B12531",
+    "#F1EEE4"
+   ],
+   "hue_ko": "블루·네이비 + 화이트·아이보리 + 레드·버건디",
+   "mood_ko": "활기차고 레트로한 아메리칸 캐주얼",
+   "scope": "public"
+  },
+  {
+   "id": "PAL-15",
+   "name_ko": "퓨어 화이트",
+   "category": "스포츠 캐주얼",
+   "colors": [
+    {
+     "ko": "퓨어 화이트",
+     "hex": "#F5F5F4"
+    },
+    {
+     "ko": "유백색",
+     "hex": "#F3F2F2"
+    },
+    {
+     "ko": "연한 그레이",
+     "hex": "#ABABAB"
+    },
+    {
+     "ko": "연한 리넨색",
+     "hex": "#F6F5F3"
+    },
+    {
+     "ko": "옅은 핑크",
+     "hex": "#F2E3E8"
+    }
+   ],
+   "hex_list": [
+    "#F5F5F4",
+    "#F3F2F2",
+    "#ABABAB",
+    "#F6F5F3",
+    "#F2E3E8"
+   ],
+   "hue_ko": "화이트·아이보리 + 그레이",
+   "mood_ko": "깨끗하고 경쾌한 화이트 스포티",
+   "scope": "public"
+  },
+  {
+   "id": "PAL-16",
+   "name_ko": "바이올렛 고딕",
+   "category": "스위트 고딕",
+   "colors": [
+    {
+     "ko": "버건디",
+     "hex": "#800020"
+    },
+    {
+     "ko": "차콜 블랙",
+     "hex": "#0D0D0D"
+    },
+    {
+     "ko": "바이올렛",
+     "hex": "#8C59C0"
+    },
+    {
+     "ko": "앤티크 골드",
+     "hex": "#CEA93B"
+    },
+    {
+     "ko": "실버 화이트",
+     "hex": "#F5F5F4"
+    }
+   ],
+   "hex_list": [
+    "#800020",
+    "#0D0D0D",
+    "#8C59C0",
+    "#CEA93B",
+    "#F5F5F4"
+   ],
+   "hue_ko": "레드·버건디 + 블랙 + 퍼플·라일락 + 옐로·골드 + 화이트·아이보리",
+   "mood_ko": "어둡고 신비로운 스위트 고딕",
+   "scope": "public"
+  },
+  {
+   "id": "PAL-17",
+   "name_ko": "별밤 블루",
+   "category": "판타지 캐릭터 일러스트",
+   "colors": [
+    {
+     "ko": "퓨어 화이트",
+     "hex": "#F5F5F4"
+    },
+    {
+     "ko": "별밤 블루",
+     "hex": "#396BAC"
+    },
+    {
+     "ko": "은빛",
+     "hex": "#D2D2D0"
+    },
+    {
+     "ko": "연한 블루 그레이",
+     "hex": "#ABABAB"
+    },
+    {
+     "ko": "오로라색",
+     "hex": "#B3CDDB"
+    }
+   ],
+   "hex_list": [
+    "#F5F5F4",
+    "#396BAC",
+    "#D2D2D0",
+    "#ABABAB",
+    "#B3CDDB"
+   ],
+   "hue_ko": "화이트·아이보리 + 블루·네이비 + 그레이",
+   "mood_ko": "몽환적인 별빛 판타지",
+   "scope": "public"
+  },
+  {
+   "id": "PAL-18",
+   "name_ko": "스카이 캐러멜",
+   "category": "달콤한 소녀",
+   "colors": [
+    {
+     "ko": "스카이 블루",
+     "hex": "#64B5F6"
+    },
+    {
+     "ko": "캐러멜색",
+     "hex": "#C88541"
+    },
+    {
+     "ko": "순백색",
+     "hex": "#F5F5F5"
+    },
+    {
+     "ko": "골드 브론즈색",
+     "hex": "#A16F36"
+    },
+    {
+     "ko": "호수 블루",
+     "hex": "#396BAC"
+    }
+   ],
+   "hex_list": [
+    "#64B5F6",
+    "#C88541",
+    "#F5F5F5",
+    "#A16F36",
+    "#396BAC"
+   ],
+   "hue_ko": "블루·네이비 + 브라운·카멜 + 화이트·아이보리",
+   "mood_ko": "상큼하고 달콤한 여름 소녀",
+   "scope": "public"
+  }
+ ],
+ "character_presets": [
+  {
+   "id": "CH-01",
+   "name_ko": "봄결",
+   "name_en": "Bomgyeol",
+   "archetype_ko": "청순·투명 사슴상 센터형",
+   "summary_ko": "맑고 둥근 큰 사슴 눈과 투명한 로즈 글로우 립의 첫사랑 무드. 다크 브라운 롱 웨이브 + 시스루뱅이 잘 어울립니다.",
+   "identity_ko": "맑고 둥근 큰 사슴 눈, 일자 소프트 눈썹, 투명한 로즈 글로우 립, 청초한 첫사랑 무드의 20~21세 한국 여성 · 가느다란 V라인 턱선과 작은 코 · 어깨 아래로 길게 흐르는 다크 브라운 소프트 웨이브와 시스루뱅 · 자연 소프트매트 피부, 웜 뉴트럴 언더톤",
+   "identity_en": "20-21 year old Korean woman with a clear first-love visual: large round clear doe eyes, soft straight brows, sheer rosy-glow lips, a slim V-line jaw and small nose, long dark-brown soft waves with wispy see-through bangs, natural soft-matte skin with a warm neutral undertone",
+   "hair_hint_ko": "다크 브라운 롱 웨이브 + 시스루뱅",
+   "palette_hint": "PAL-03",
+   "scope": "public"
+  },
+  {
+   "id": "CH-02",
+   "name_ko": "윤슬",
+   "name_en": "Yunseul",
+   "archetype_ko": "세련·쿨톤 도도 미녀형",
+   "summary_ko": "크고 또렷한 아몬드 눈매와 오똑한 콧대, 뉴트럴 핑크 립의 쿨톤 냉미녀. 앞머리 없는 매끈한 스트레이트 중장발과 잘 맞습니다.",
+   "identity_ko": "크고 또렷한 아몬드형 눈매(눈꼬리는 자연스럽게, 치켜올림 금지), 깔끔한 일자~소프트 아치 눈썹, 오똑한 콧대, 투명한 뉴트럴 핑크 립의 쿨톤 냉미녀 · 앞머리 없는 매끈한 스트레이트 중장발 · 20~21세 한국 여성 · 자연 소프트매트 피부",
+   "identity_en": "20-21 year old Korean woman with a sleek cool-tone chic visual: large defined almond eyes with a soft natural lift, neat straight-to-soft-arch brows, a refined high nose bridge, sheer neutral-pink lips, sleek straight semi-long hair with no bangs, natural soft-matte skin",
+   "hair_hint_ko": "앞머리 없는 스트레이트 중장발",
+   "palette_hint": "PAL-04",
+   "scope": "public"
+  },
+  {
+   "id": "CH-03",
+   "name_ko": "복숭",
+   "name_en": "Boksung",
+   "archetype_ko": "상큼·러블리 과즙 아이돌형",
+   "summary_ko": "크고 맑은 눈과 살짝 웃는 눈매, 생기 있는 피치·로즈 틴트 립의 발랄한 K-pop 걸그룹 비주얼. 밝은 밀크티 브라운 단발과 잘 어울립니다.",
+   "identity_ko": "크고 맑은 눈과 살짝 웃는 듯한 눈매, 생기 있는 피치·로즈 틴트 립, 투명한 피부, 발랄한 K-pop 걸그룹 비주얼 · 밝은 밀크티 브라운 허리선 단발 + 시스루뱅 · 20~21세 한국 여성",
+   "identity_en": "20-21 year old Korean woman with a fresh juicy idol visual: big bright eyes with a soft smiling shape, lively peach-rose tinted lips, clear skin, a bright milk-tea brown tapered bob with wispy see-through bangs, bouncy K-pop girl-group look",
+   "hair_hint_ko": "밝은 밀크티 브라운 단발 + 시스루뱅",
+   "palette_hint": "PAL-18",
+   "scope": "public"
+  },
+  {
+   "id": "CH-04",
+   "name_ko": "여울",
+   "name_en": "Yeoul",
+   "archetype_ko": "고급·우아한 여배우형",
+   "summary_ko": "깊고 또렷한 쌍꺼풀과 단아한 입매, 연한 코랄·누드 립의 차분한 럭셔리 무드. 우아한 S라인 중장발과 잘 맞습니다.",
+   "identity_ko": "깊고 또렷한 쌍꺼풀과 큰 눈, 단아한 입매, 연한 코랄·누드 립의 차분하고 럭셔리한 무드 · 우아한 S라인 중장발, 투명감 있는 어두운 브라운 · 20~21세 한국 여성",
+   "identity_en": "20-21 year old Korean woman with a refined elegant actress visual: deep clear double eyelids and large eyes, a poised delicate mouth, soft coral-nude lips, graceful S-curl semi-long dark brown hair with sheer shine, quiet luxury lookbook presence",
+   "hair_hint_ko": "S라인 중장발 · 어두운 브라운",
+   "palette_hint": "PAL-06",
+   "scope": "public"
+  }
+ ],
+ "templates": {
+  "gold_seed_version": "v1.3",
+  "guard": {
+   "id": "gold-seed-v1.3",
+   "version": "v1.3",
+   "label_ko": "Gold Seed v1.3 가드",
+   "label_en": "Gold Seed v1.3 Guard",
+   "note_ko": "기본 ON — 20대 초반 동안 V라인 · 8.5등신 비율 · 소프트매트 자연 피부결 · 눈동자 tack-sharp 초점 · 아이폰 실사감 · 과도한 보정/CG 배제",
+   "note_en": "Default ON — early-20s V-line · 8.5-head proportions · soft-matte skin · tack-sharp eye focus · iPhone realism · no over-retouching or CG",
+   "persona_ko": "20~21세 한국 여성 · K-pop 탑 비주얼 센터급 미모, 갸름하고 정교한 V라인 턱선, 작고 세련된 코, 또렷하고 빛나는 눈매 · 자연스러운 소프트매트 피부결과 보이는 모공, 건강한 웜 뉴트럴 언더톤(과한 유분·밀랍 스무딩 없음) · 눈동자와 속눈썹에 tack-sharp 초점, 1x 아이폰 메인 카메라 화질(모션 블러·소프트 포커스 없음) · 볼륨 있는 상체와 대비되는 잘록한 허리와 가느다란 팔다리, 가는 쇄골과 긴 목 · 소두 8.5등신 모델 비율, 무릎~힙 높이의 살짝 로우 앵글.",
+   "persona_en": "20-21 year old Korean woman, captivating K-pop top visual-center tier beauty, sharp delicate V-line jawline, refined small nose, expressive luminous eyes; natural soft-matte skin finish with visible micro-pores and a healthy warm-neutral undertone (no oily shine, no wax or plastic smoothing); tack-sharp focus on her eyes and eyelashes, crisp 1x iPhone main camera lens clarity (no motion blur, no soft focus); glamorous voluminous upper body contrasted with an ultra-slim narrow waist and long slender limbs, delicate collarbone and long neck; editorial 8.5-head model proportions, noticeably small head, exceptionally long toned legs, shot from slightly low to hip angle.",
+   "quality_lock_ko": "20~21세 인상 고정 · 실사 소프트매트 피부결(모공 보임) · 눈동자 tack-sharp 초점 · 소두 8.5등신 비율 · K-pop 탑 비주얼 센터급 미모.",
+   "quality_lock_en": "apparent age locked at 20-21; natural soft-matte skin with visible micro-pores; tack-sharp focus on the eyes; 8.5-head editorial proportions with a small head and long legs; K-pop top visual-center tier beauty.",
+   "details_ko": "얼굴선·볼·관자놀이를 감싸는 자연스러운 잔머리, 입술 잔주름과 작은 하이라이트, 눈썹 아래·콧볼 옆·턱 밑의 진짜 그림자, 배경 생활 소품 2~3개와 창틀·벽선 같은 원근 기준선 1~2개, 니트 골지·퍼 털결·시스루 주름의 마이크로 텍스처.",
+   "details_en": "wispy strands framing the face and temples, fine lip lines with a small wet highlight, real shadows under the brows, beside the nose and under the chin, 2-3 lived-in background props with 1-2 perspective reference lines, material micro-texture on knit ribbing, fur fibres and sheer fabric folds.",
+   "guard_ko": "단일 광원 + 자연 반사광(작은 캐치라이트·코끝 하이라이트·머리카락 투과광) · 과한 유분·밀랍 스무딩·3D/CG 느낌·앰버 황변 금지 · 콜라주·그리드·분할 화면 금지 · 읽히는 로고·글자 금지 · 손가락 5개 자연 연결, 추가 팔다리 금지 · 신발 두 짝 분리·바닥 밀착.",
+   "guard_en": "single key light with natural bounce (small window catchlight in the pupils, nose-tip highlight, light through the hair edges); no oily shine, no wax or plastic smoothing, no 3D/CG look, no amber or yellow cast, no collage, grid or split screen, no readable logos or text; natural five-finger hands, no extra limbs; both shoes visible and flat on the floor.",
+   "subject_ko": "20대 한국 여성 · 세로 9:16 인물 사진",
+   "subject_en": "Korean woman in her early 20s",
+   "minimal_guard_ko": "단일 프레임 · 콜라주·분할 화면 금지 · 읽히는 로고·글자 금지.",
+   "minimal_guard_en": "single standalone frame, no collage, no split screen, no readable logos or text."
+  },
+  "angles": [
+   {
+    "id": "front",
+    "ko": "정면",
+    "en": "front view"
+   },
+   {
+    "id": "diag",
+    "ko": "비스듬한 측면(3/4)",
+    "en": "three-quarter view"
+   },
+   {
+    "id": "side",
+    "ko": "측면",
+    "en": "side view"
+   },
+   {
+    "id": "high",
+    "ko": "하이 앵글(위에서)",
+    "en": "high-angle shot looking down"
+   },
+   {
+    "id": "low",
+    "ko": "로우 앵글(아래에서)",
+    "en": "low-angle shot looking up"
+   }
+  ],
+  "lightings": [
+   {
+    "id": "bright-window",
+    "ko": "밝은 창가 자연광 · 파스텔 배경",
+    "en": "bright window natural light, pastel backdrop"
+   },
+   {
+    "id": "cafe-window",
+    "ko": "카페 창가 측광 + 캐치라이트",
+    "en": "cafe window side light with crisp catchlights"
+   },
+   {
+    "id": "street-day",
+    "ko": "거리 자연광 · 생활감 있는 골목",
+    "en": "daylight street with lived-in alleys"
+   },
+   {
+    "id": "golden-hour",
+    "ko": "석양 역광 + 림라이트",
+    "en": "golden-hour backlight with rim light"
+   },
+   {
+    "id": "studio-soft",
+    "ko": "스튜디오 소프트박스 단일광",
+    "en": "single softbox studio light"
+   },
+   {
+    "id": "night-street",
+    "ko": "야간 가로등 + 약한 필 플래시",
+    "en": "night street lamp light with a gentle fill flash"
+   },
+   {
+    "id": "warm-indoor",
+    "ko": "따뜻한 실내 간접광",
+    "en": "warm indoor indirect light"
+   },
+   {
+    "id": "hanok-morning",
+    "ko": "한옥 마당 오전 자연광",
+    "en": "hanok courtyard morning daylight"
+   },
+   {
+    "id": "gallery",
+    "ko": "갤러리 트랙 조명 · 무광 벽",
+    "en": "gallery track lighting, matte walls"
+   },
+   {
+    "id": "night-window",
+    "ko": "밤 창가 달빛 측면광",
+    "en": "moonlight through a night window from the side"
+   }
+  ],
+  "modes": {
+   "free": {
+    "id": "free",
+    "label_ko": "자유 조합",
+    "label_en": "Free Mix",
+    "desc_ko": "헤어 + 의상 + 포즈 + 5색 색카",
+    "slots": [
+     "pose",
+     "outfit",
+     "hair",
+     "palette"
+    ],
+    "blocks": [
+     {
+      "key": "header",
+      "label_ko": "포맷",
+      "label_en": "FORMAT",
+      "text_ko": "세로 9:16 인물 사진 · 단일 프레임 · 아이폰 실사",
+      "text_en": "vertical 9:16 portrait, single standalone frame, raw candid iPhone photo"
+     },
+     {
+      "key": "persona",
+      "guard": true,
+      "label_ko": "페르소나 · Gold Seed v1.3 가드",
+      "label_en": "PERSONA · GOLD SEED v1.3",
+      "text_ko": "{persona_ko}",
+      "text_en": "{persona_en}"
+     },
+     {
+      "key": "subject",
+      "guard_off": true,
+      "label_ko": "라이트 모드",
+      "label_en": "LIGHT MODE",
+      "text_ko": "{subject_ko}",
+      "text_en": "{subject_en}"
+     },
+     {
+      "key": "outfit",
+      "label_ko": "의상",
+      "label_en": "OUTFIT",
+      "text_ko": "{outfit_ko} ({outfit_en})",
+      "text_en": "{outfit_en}"
+     },
+     {
+      "key": "hair",
+      "label_ko": "헤어",
+      "label_en": "HAIR",
+      "text_ko": "{hair_ko} ({hair_en})",
+      "text_en": "{hair_en}"
+     },
+     {
+      "key": "pose",
+      "label_ko": "포즈 · 각도",
+      "label_en": "POSE · ANGLE",
+      "text_ko": "{pose_ko} — {pose_en}, {angle_en} ({angle_ko})",
+      "text_en": "{pose_en}, {angle_en}"
+     },
+     {
+      "key": "palette",
+      "label_ko": "5색 팔레트",
+      "label_en": "PALETTE",
+      "text_ko": "{palette_name} — {palette_colors_ko} / 배색: {palette_hue_ko}",
+      "text_en": "{palette_hex} — color palette anchor (balance outfit tones around these five colors)"
+     },
+     {
+      "key": "lighting",
+      "label_ko": "배경 · 조명",
+      "label_en": "LIGHT · BACKGROUND",
+      "text_ko": "{lighting_ko}",
+      "text_en": "{lighting_en}"
+     },
+     {
+      "key": "details",
+      "guard": true,
+      "label_ko": "실사 디테일",
+      "label_en": "REALISM DETAILS",
+      "text_ko": "{details_ko}",
+      "text_en": "{details_en}"
+     },
+     {
+      "key": "guard",
+      "guard": true,
+      "label_ko": "가드 · 네거티브",
+      "label_en": "GUARD · NEGATIVE",
+      "text_ko": "{guard_ko}",
+      "text_en": "{guard_en}"
+     },
+     {
+      "key": "guard_min",
+      "guard_off": true,
+      "label_ko": "가드",
+      "label_en": "GUARD",
+      "text_ko": "{minimal_guard_ko}",
+      "text_en": "{minimal_guard_en}"
+     }
+    ]
+   },
+   "character": {
+    "id": "character",
+    "label_ko": "캐릭터 고정",
+    "label_en": "Character Lock",
+    "desc_ko": "캐릭터 + 포즈 + 환복",
+    "slots": [
+     "character",
+     "pose",
+     "outfit",
+     "palette"
+    ],
+    "blocks": [
+     {
+      "key": "header",
+      "label_ko": "포맷",
+      "label_en": "FORMAT",
+      "text_ko": "세로 9:16 인물 사진 · 단일 프레임 · 아이폰 실사",
+      "text_en": "vertical 9:16 portrait, single standalone frame, raw candid iPhone photo"
+     },
+     {
+      "key": "character",
+      "label_ko": "캐릭터 고정 · {char_name}",
+      "label_en": "CHARACTER LOCK · {char_name_en}",
+      "text_ko": "{char_identity_ko} — 모든 컷에서 얼굴·헤어·비율을 동일하게 유지(KEEP IDENTICAL).",
+      "text_en": "{char_identity_en} — keep this face, hair and proportions identical in every cut (KEEP IDENTICAL)."
+     },
+     {
+      "key": "quality_lock",
+      "guard": true,
+      "label_ko": "품질 고정 · Gold Seed v1.3",
+      "label_en": "QUALITY LOCK · GOLD SEED v1.3",
+      "text_ko": "{quality_lock_ko}",
+      "text_en": "{quality_lock_en}"
+     },
+     {
+      "key": "outfit",
+      "label_ko": "환복",
+      "label_en": "OUTFIT SWAP",
+      "text_ko": "{outfit_ko} ({outfit_en})",
+      "text_en": "{outfit_en}"
+     },
+     {
+      "key": "pose",
+      "label_ko": "포즈 · 각도",
+      "label_en": "POSE · ANGLE",
+      "text_ko": "{pose_ko} — {pose_en}, {angle_en} ({angle_ko})",
+      "text_en": "{pose_en}, {angle_en}"
+     },
+     {
+      "key": "palette",
+      "label_ko": "5색 팔레트",
+      "label_en": "PALETTE",
+      "text_ko": "{palette_name} — {palette_colors_ko} / 배색: {palette_hue_ko}",
+      "text_en": "{palette_hex} — color palette anchor (balance outfit tones around these five colors)"
+     },
+     {
+      "key": "lighting",
+      "label_ko": "배경 · 조명",
+      "label_en": "LIGHT · BACKGROUND",
+      "text_ko": "{lighting_ko}",
+      "text_en": "{lighting_en}"
+     },
+     {
+      "key": "details",
+      "guard": true,
+      "label_ko": "실사 디테일",
+      "label_en": "REALISM DETAILS",
+      "text_ko": "{details_ko}",
+      "text_en": "{details_en}"
+     },
+     {
+      "key": "guard",
+      "guard": true,
+      "label_ko": "가드 · 네거티브",
+      "label_en": "GUARD · NEGATIVE",
+      "text_ko": "{guard_ko}",
+      "text_en": "{guard_en}"
+     },
+     {
+      "key": "guard_min",
+      "guard_off": true,
+      "label_ko": "가드",
+      "label_en": "GUARD",
+      "text_ko": "{minimal_guard_ko}",
+      "text_en": "{minimal_guard_en}"
+     }
+    ]
+   }
+  }
+ }
+}

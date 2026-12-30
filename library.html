@@ -248,6 +248,20 @@
   .pack-card.is-b .btn:not(.ghost){background:var(--green); border-color:var(--green)}
   .pack-card.is-b .btn:not(.ghost):hover{background:#245a50}
 
+  /* 실사 조합 스튜디오 진입 */
+  .studio-entry{
+    display:flex; align-items:center; justify-content:space-between; gap:10px 18px; flex-wrap:wrap;
+    margin:clamp(12px,1.8vw,18px) 0 0; padding:13px 17px;
+    border:1px solid var(--line); border-left:4px solid var(--green); border-radius:var(--radius);
+    background:var(--card); text-decoration:none; transition:.16s ease;
+  }
+  .studio-entry:hover{border-color:var(--green); box-shadow:0 3px 12px rgba(25,26,28,.06)}
+  .studio-entry-main{display:flex; flex-direction:column; gap:2px; min-width:0}
+  .studio-entry-eyebrow{font-size:10.5px; letter-spacing:.18em; text-transform:uppercase; font-weight:700; color:var(--green)}
+  .studio-entry-main strong{font-size:15.5px; letter-spacing:-.02em; line-height:1.42; color:var(--ink)}
+  .studio-entry-meta{font-size:12px; color:var(--ink-soft); line-height:1.55}
+  .studio-entry-go{flex:none; font-size:12.5px; font-weight:700; color:#fff; background:var(--green); padding:7px 14px; border-radius:4px; white-space:nowrap}
+
   /* 확장 예정 슬롯 — 작고 담백하게 */
   .upcoming{margin:0 0 clamp(24px,3.6vw,36px)}
   .upcoming .sec-head{margin-bottom:10px}
@@ -536,10 +550,20 @@
           <ul>
             <li><a href="./library-real-person.html#appendix">부록 A · 실사 모델 프롬프트 100선</a></li>
             <li><a href="./library-video-core.html#appendix">부록 B · 영상 핵심 공통 프롬프트 30선</a></li>
+            <li><a href="./library-studio.html">실사 조합 스튜디오 · 포즈·의상·헤어·5색 색카 조합기</a></li>
           </ul>
         </div>
       </noscript>
     </div>
+
+    <a class="studio-entry" href="./library-studio.html">
+      <span class="studio-entry-main">
+        <span class="studio-entry-eyebrow">Interactive Studio · 실사 조합 스튜디오 · 1단계</span>
+        <strong>실사 조합 스튜디오 — 포즈·의상·헤어·5색 색카를 골라 프롬프트를 실시간 조립 →</strong>
+        <span class="studio-entry-meta">포즈 23 · 의상 30 · 헤어 25 · 색카 18 · 가상 캐릭터 시드 4종 — 외부 이미지 0장 · AI 사용량 0%</span>
+      </span>
+      <span class="studio-entry-go" aria-hidden="true">열기 →</span>
+    </a>
   </section>
 
   <section class="upcoming" id="upcoming" aria-label="확장 예정 슬롯">
