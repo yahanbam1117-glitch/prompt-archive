@@ -288,3 +288,16 @@ details.legacy-notes[open] > summary { border-bottom: 1px dashed var(--line, #e2
   .legacy-notes .shop-grid { grid-template-columns: 1fr; }
   .legacy-notes .series-strip { grid-template-columns: 1fr; }
 }
+
+/* ── GNB 4링크 한 줄 고정 · 상단 서브 탭(1줄 텍스트 링크) ───────── */
+.masthead .mast-links .mast-nav { flex-wrap: nowrap; }
+.masthead .mast-links .mast-nav a { white-space: nowrap; }
+@media (max-width: 520px) {
+  .masthead .mast-links .mast-nav { gap: 2px; }
+  .masthead .mast-links .mast-nav a { padding: 4px 8px; font-size: 11.5px; letter-spacing: .02em; }
+}
+.subnav { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; margin: -6px 0 clamp(16px, 2.4vw, 24px); font-size: 12px; letter-spacing: .01em; color: var(--ink-faint, #8d8f95); line-height: 1.6; }
+.subnav a { color: var(--ink-soft, #5c5f66); text-decoration: none; padding: 2px 0; border-bottom: 1px solid transparent; }
+.subnav a:hover { color: var(--accent, #a4551f); border-color: var(--accent, #a4551f); }
+.subnav a.is-here { color: var(--ink, #191a1c); font-weight: 700; border-color: var(--ink, #191a1c); }
+.subnav .dot { color: var(--line-strong, #cec7bb); }

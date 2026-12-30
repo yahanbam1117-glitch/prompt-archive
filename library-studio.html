@@ -463,16 +463,19 @@
     <div class="brand"><a href="./index.html">Prompt <span>Archive</span></a></div>
     <div class="mast-links">
       <nav class="mast-nav" aria-label="주요 메뉴">
-        <a href="./index.html">프롬프트</a>
-        <a href="./models.html">모델 아카이브</a>
-        <a href="./trendy-shorts.html">Trendy Shorts</a>
-        <a href="./guides.html">가이드북</a>
-        <a class="is-active" href="./library.html" aria-current="page">라이브러리</a>
-        <a href="./about.html">소개</a>
+        <a class="is-active" href="./library-studio.html" aria-current="page">스튜디오</a>
+        <a href="./library-video-core.html">모션 랩</a>
+        <a href="./index.html">아카이브</a>
+        <a href="./guides.html">가이드</a>
       </nav>
       <div class="mast-note">Library · 실사 조합 스튜디오 · AI 사용량 0%</div>
     </div>
   </header>
+  <nav class="subnav" aria-label="스튜디오 하위 메뉴">
+    <a class="is-here" href="./library-studio.html" aria-current="page">실사 조합 스튜디오</a>
+    <span class="dot" aria-hidden="true">·</span>
+    <a href="./library-real-person.html">실사 모델 레퍼런스</a>
+  </nav>
 
   <!-- ═══════════ 슬림 헤더 ═══════════ -->
   <section class="ws-hero">
@@ -510,7 +513,7 @@
     </div>
     <div class="sumbar-links">
       <a href="./library.html#appendix-pack">← 라이브러리 허브</a>
-      <a href="./library-video-core.html#builder">부록 B · 영상 조립기 →</a>
+      <a href="./library-video-core.html#builder">모션 랩 · 영상 워크벤치 →</a>
     </div>
   </div>
 
@@ -616,7 +619,7 @@
           <a class="btn go" id="videoLink" href="./library-video-core.html#builder">이 설정으로 영상 만들기 →</a>
           <span class="bcopynote" id="copyNote" aria-live="polite"></span>
         </div>
-        <p class="bfield-hint bfoot-hint" id="footHint">한글 보기는 구조를 읽는 용도, English 는 모델 입력용입니다. <b>이 설정으로 영상 만들기</b>를 누르면 선택한 의상·조명·무드 요약이 주소에 함께 실려 부록 B 영상 조립기로 이동합니다.</p>
+        <p class="bfield-hint bfoot-hint" id="footHint">한글 보기는 구조를 읽는 용도, English 는 모델 입력용입니다. <b>이 설정으로 영상 만들기</b>를 누르면 선택한 의상·조명·무드 요약이 주소에 함께 실려 모션 랩 영상 조립기로 이동합니다.</p>
       </div>
       <p class="load-error" id="err" hidden>스튜디오 데이터를 불러오지 못했습니다. 잠시 후 새로고침하거나 <a href="./library.html">라이브러리 허브</a>로 돌아가 주세요.</p>
     </aside>
@@ -641,7 +644,7 @@
     <h2>이 스튜디오에 대하여</h2>
     <p><b>무료 공개 단계입니다.</b> 실사 모델 조합 스튜디오는 헤어·의상·포즈·5색 색카를 골라 실사 이미지 프롬프트를 실시간으로 조립하는 워크벤치입니다. 현재 1단계로, 목표 수량과 품질을 채운 뒤 부담 없는 구독·소장형 라이브러리로 확장될 예정입니다.</p>
     <p><b>100% 클린 메타데이터 · 외부 이미지 0장.</b> 이 화면의 카드에는 외부 이미지가 한 장도 쓰이지 않았습니다. 공개 안전 항목만 골라 담았고, 5색 색카는 다섯 칸 컬러 스와치 바로, 포즈·의상·헤어는 이름·분류·영문 키워드 카드로 정리했습니다. 조합과 미리보기, 복사는 모두 브라우저에서 처리되므로 <b>AI 사용량은 0%</b>입니다.</p>
-    <p><b>쓰는 순서.</b> ① 왼쪽 섹션 탭(포즈 / 의상 / 헤어 / 색카)에서 항목을 고르거나, <b>캐릭터 고정</b> 모드로 대표 가상 캐릭터 시드를 고정하고 포즈·환복만 바꿉니다. ② 오른쪽에서 포즈 각도·배경/조명·Gold Seed v1.3 가드·한/영 보기를 정합니다. ③ <b>완성 프롬프트 복사</b>로 바로 붙여 넣거나, <b>이 설정으로 영상 만들기</b>로 부록 B 영상 조립기에 이어 갑니다. 더 깊은 원리는 <a href="./library.html#curriculum">본편 6파트 커리큘럼</a>과 <a href="./library-real-person.html">부록 A · 실사 프롬프트 100선</a>, <a href="./library-video-core.html#builder">부록 B · 영상 프롬프트 조립기</a>에서 이어집니다.</p>
+    <p><b>쓰는 순서.</b> ① 왼쪽 섹션 탭(포즈 / 의상 / 헤어 / 색카)에서 항목을 고르거나, <b>캐릭터 고정</b> 모드로 대표 가상 캐릭터 시드를 고정하고 포즈·환복만 바꿉니다. ② 오른쪽에서 포즈 각도·배경/조명·Gold Seed v1.3 가드·한/영 보기를 정합니다. ③ <b>완성 프롬프트 복사</b>로 바로 붙여 넣거나, <b>이 설정으로 영상 만들기</b>로 모션 랩 영상 조립기에 이어 갑니다. 더 깊은 원리는 <a href="./library.html#curriculum">본편 6파트 커리큘럼</a>과 <a href="./library-real-person.html">실사 모델 레퍼런스 · 프리셋 100선</a>, <a href="./library-video-core.html#builder">모션 랩 · 영상 프롬프트 조립기</a>에서 이어집니다.</p>
   </section>
 
   <footer class="foot">
@@ -1152,7 +1155,7 @@
     metaEl.classList.toggle('is-off', !state.guard);
 
     $('videoLink').setAttribute('href', videoHref());
-    $('videoLink').setAttribute('title', '의상 · 조명 · 무드 요약을 주소에 담아 부록 B 영상 조립기로 이동');
+    $('videoLink').setAttribute('title', '의상 · 조명 · 무드 요약을 주소에 담아 모션 랩 영상 조립기로 이동');
 
     var order = slotOrder();
     $('minibarCount').textContent = order.length + '/' + order.length;
@@ -1399,7 +1402,7 @@
       return '<article class="rmcard' + (next ? ' is-next' : '') + '">' +
         '<div class="rmtop"><span class="rmstep">STEP ' + esc(r.step) + '</span><span class="rmstate">' + (next ? '예정' : '완료') + '</span></div>' +
         '<h3>' + esc(r.label) + '</h3>' +
-        '<p><b>' + esc(r.title) + '</b> — ' + esc(r.desc) + '</p>' +
+        '<p><b>' + esc(r.title) + '</b> — ' + esc(r.desc).replace('\ubd80\ub85d B ', '모션 랩 ') + '</p>' +
       '</article>';
     }).join('');
     if (data.meta.progress && data.meta.progress.next) {

@@ -1071,6 +1071,19 @@
     body{background:#fff}
     .lightbox, .btn, .controls, .filterbar{display:none !important}
   }
+
+  /* ── GNB 4링크 한 줄 고정 · 상단 서브 탭 ── */
+  .masthead .mast-links .mast-nav{flex-wrap:nowrap}
+  .masthead .mast-links .mast-nav a{white-space:nowrap}
+  @media (max-width:520px){
+    .masthead .mast-links .mast-nav{gap:2px}
+    .masthead .mast-links .mast-nav a{padding:4px 8px; font-size:11.5px; letter-spacing:.02em}
+  }
+  .subnav{display:flex; flex-wrap:wrap; align-items:center; gap:2px 8px; margin:-6px 0 clamp(16px,2.4vw,24px); font-size:12px; letter-spacing:.01em; color:var(--ink-faint); line-height:1.6}
+  .subnav a{color:var(--ink-soft); text-decoration:none; padding:2px 0; border-bottom:1px solid transparent}
+  .subnav a:hover{color:var(--accent); border-color:var(--accent)}
+  .subnav a.is-here{color:var(--ink); font-weight:700; border-color:var(--ink)}
+  .subnav .dot{color:var(--line-strong)}
 </style>
 </head>
 <body>
@@ -1080,16 +1093,19 @@
     <div class="brand"><a href="./index.html">Prompt <span>Archive</span></a></div>
     <div class="mast-links">
       <nav class="mast-nav" aria-label="주요 메뉴">
-        <a href="./index.html">프롬프트</a>
-        <a class="is-active" href="./models.html" aria-current="page">모델 아카이브</a>
-        <a href="./trendy-shorts.html">Trendy Shorts</a>
-        <a href="./guides.html">가이드북</a>
-        <a href="./library.html">라이브러리</a>
-        <a href="./about.html">소개</a>
+        <a href="./library-studio.html">스튜디오</a>
+        <a href="./library-video-core.html">모션 랩</a>
+        <a class="is-active" href="./index.html" aria-current="page">아카이브</a>
+        <a href="./guides.html">가이드</a>
       </nav>
       <div class="mast-note">Model Archive · Editorial Cuts</div>
     </div>
   </header>
+  <nav class="subnav" aria-label="아카이브 하위 메뉴">
+    <a href="./index.html">룩북 프롬프트</a>
+    <span class="dot" aria-hidden="true">·</span>
+    <a class="is-here" href="./models.html" aria-current="page">모델 아카이브</a>
+  </nav>
 
   <!-- ═══════════ 목록 뷰 ═══════════ -->
   <div id="listView">
