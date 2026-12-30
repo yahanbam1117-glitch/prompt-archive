@@ -62,7 +62,7 @@
     "step": "03",
     "label": "3단계 · 영상 직결",
     "title": "조합 → 영상 프롬프트",
-    "desc": "이 설정으로 영상 만들기를 눌러 부록 B 영상 조립기로 의상·조명·무드 요약을 넘기고 10~15초 영상으로 이어 갑니다.",
+    "desc": "이 설정으로 영상 만들기를 눌러 모션 랩 영상 조립기로 의상·조명·무드 요약을 넘기고 10~15초 영상으로 이어 갑니다.",
     "state": "next"
    }
   ]
@@ -83,7 +83,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "standing, contrapposto, hand on hip",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "POSE-02",
@@ -100,7 +103,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "standing, hands running through hair",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "POSE-03",
@@ -117,7 +123,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "standing, looking over shoulder",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "POSE-04",
@@ -134,7 +143,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "standing, hands on hips",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "POSE-05",
@@ -151,7 +163,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "standing, one hand at neck, one on thigh",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "POSE-06",
@@ -168,7 +183,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "standing, one arm raised, hips pushed out",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "POSE-07",
@@ -185,7 +203,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "standing, hair flowing",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "POSE-08",
@@ -202,7 +223,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "standing on tiptoe, arms in a V",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "POSE-09",
@@ -219,7 +243,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "leaning-back sit, one knee up",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "POSE-10",
@@ -236,7 +263,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "hands behind, chest out",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "POSE-11",
@@ -253,7 +283,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "one knee up, hand in hair",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "POSE-12",
@@ -270,7 +303,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "one knee up, chin on hand",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "POSE-13",
@@ -287,7 +323,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "girl sitting, hands on thighs",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "POSE-14",
@@ -304,7 +343,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "side sitting, hand on cheek",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "POSE-15",
@@ -321,7 +363,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "lying on back, arms overhead",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "POSE-16",
@@ -338,7 +383,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "leaning forward, hands on knees",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "POSE-17",
@@ -355,7 +403,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "hand heart in front of chest",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "POSE-18",
@@ -372,7 +423,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "finger heart beside cheek",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "POSE-19",
@@ -389,7 +443,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "shh - index finger to lips",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "POSE-20",
@@ -406,7 +463,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "blowing a kiss",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "POSE-21",
@@ -423,7 +483,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "both palms supporting chin (flower pose)",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "POSE-22",
@@ -440,7 +503,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "tucking hair behind ear",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "POSE-23",
@@ -457,7 +523,10 @@
    ],
    "default_angle": "front",
    "prompt_en": "both hands cupping face",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   }
  ],
  "costumes": [
@@ -478,7 +547,10 @@
     "초커"
    ],
    "keywords_en": "blue ribbon chiffon camisole midi skirt beige mini bag choker",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-02",
@@ -497,7 +569,10 @@
     "목걸이"
    ],
    "keywords_en": "navy cardigan denim jeans black loafers leather bag silver necklace",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-03",
@@ -516,7 +591,10 @@
     "운동화"
    ],
    "keywords_en": "white frill knit mint green mini skirt shorts socks sneakers",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-04",
@@ -535,7 +613,10 @@
     "벨벳"
    ],
    "keywords_en": "black ivory lace jacket maxi skirt sandals bag gold velvet",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-05",
@@ -554,7 +635,10 @@
     "부츠"
    ],
    "keywords_en": "black coat grey turtleneck pleated mini skirt tights leather boots",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-06",
@@ -573,7 +657,10 @@
     "목걸이"
    ],
    "keywords_en": "pink blouse ribbon beige denim pants cardigan pumps satin necklace",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-07",
@@ -592,7 +679,10 @@
     "목걸이"
    ],
    "keywords_en": "white mesh shirt beige black leather mini bag silver necklace",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-08",
@@ -611,7 +701,10 @@
     "양말"
    ],
    "keywords_en": "orange ribbon camisole pink pleated mini skirt shorts lace socks",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-09",
@@ -630,7 +723,10 @@
     "목걸이"
    ],
    "keywords_en": "navy blouse blue denim jeans black sandals bag gold necklace",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-10",
@@ -649,7 +745,10 @@
     "미니"
    ],
    "keywords_en": "ivory knit vest navy pleated chiffon skirt black leather mini",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-11",
@@ -668,7 +767,10 @@
     "선글라스"
    ],
    "keywords_en": "black camisole khaki pants belt sneakers bag silver choker sunglasses",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-12",
@@ -687,7 +789,10 @@
     "은색"
    ],
    "keywords_en": "brown hoodie white black lace shorts tights boots bag silver",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-13",
@@ -706,7 +811,10 @@
     "스타킹"
    ],
    "keywords_en": "khaki knit navy leather mini skirt wool coat black tights",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-14",
@@ -725,7 +833,10 @@
     "초커"
    ],
    "keywords_en": "white lace camisole grey wool pants silver ribbon bag choker",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-15",
@@ -744,7 +855,10 @@
     "브라운"
    ],
    "keywords_en": "blouse red suede mini skirt belt cardigan socks boots brown",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-16",
@@ -763,7 +877,10 @@
     "토트백"
    ],
    "keywords_en": "ivory turtleneck knit brown vest beige black loafers leather tote",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-17",
@@ -781,7 +898,10 @@
     "가방"
    ],
    "keywords_en": "khaki jacket grey hoodie denim jeans black sneakers bag",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-18",
@@ -800,7 +920,10 @@
     "부츠"
    ],
    "keywords_en": "olive green mini shirt dress socks ribbon brown leather boots",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-19",
@@ -819,7 +942,10 @@
     "재킷"
    ],
    "keywords_en": "black knit sweater silver grey leather mini skirt fur jacket",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-20",
@@ -838,7 +964,10 @@
     "부츠"
    ],
    "keywords_en": "red velvet camisole brown pants fur coat ribbon belt boots",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-21",
@@ -857,7 +986,10 @@
     "울"
    ],
    "keywords_en": "ivory knit mini dress socks suede boots fur bag wool",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-22",
@@ -876,7 +1008,10 @@
     "운동화"
    ],
    "keywords_en": "brown beige shirt jacket ivory hoodie khaki pants black sneakers",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-23",
@@ -895,7 +1030,10 @@
     "스타킹"
    ],
    "keywords_en": "green knit navy pleated mini skirt fur jacket brown tights",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-24",
@@ -914,7 +1052,10 @@
     "스웨이드"
    ],
    "keywords_en": "cream gold fur jacket black turtleneck knit jeans brown suede",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-25",
@@ -931,7 +1072,10 @@
     "하이힐"
    ],
    "keywords_en": "blue mini dress tulle skirt satin gloves heels",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-26",
@@ -947,7 +1091,10 @@
     "목걸이"
    ],
    "keywords_en": "red lace midi dress tights pumps necklace",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-27",
@@ -964,7 +1111,10 @@
     "가방"
    ],
    "keywords_en": "pink satin skirt lace camisole pumps mini bag",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-28",
@@ -980,7 +1130,10 @@
     "펌프스"
    ],
    "keywords_en": "black velvet mini dress ribbon tights pumps",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-29",
@@ -995,7 +1148,10 @@
     "하이힐"
    ],
    "keywords_en": "mint chiffon midi dress ribbon heels",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "OUT-30",
@@ -1012,7 +1168,10 @@
     "하이힐"
    ],
    "keywords_en": "beige mini dress tulle skirt satin gloves heels",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   }
  ],
  "hairstyles": [
@@ -1024,7 +1183,10 @@
    "keywords_en": "tapered short cut with long nape and wispy see-through bangs, elongated neck line",
    "features_ko": "뒷목은 길게 살리고 정수리·옆은 짧게 조인 단발 + 시스루뱅. 목선이 길어 보이는 라인.",
    "mood_ko": "부드럽고 여성스러운 데일리. 39건 전부 정면 얼굴 참고컷.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-02",
@@ -1034,7 +1196,10 @@
    "keywords_en": "short wolf cut, mini wolf cut with short crown and feathered layers",
    "features_ko": "정수리는 짧고 층을 넓게, 옆·뒤는 가볍게 치는 미니 늑대머리.",
    "mood_ko": "힙·개성, 스트릿·Y2K 코디에 잘 맞음.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-03",
@@ -1044,7 +1209,10 @@
    "keywords_en": "light milk-tea brown short bob, bright soft tone",
    "features_ko": "밝은 밀크티 브라운 컬러의 쇼트 보브.",
    "mood_ko": "발랄·산뜻, 봄·여름 코디에 어울림.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-04",
@@ -1054,7 +1222,10 @@
    "keywords_en": "mushroom cut short hair, rounded bowl silhouette with long bangs",
    "features_ko": "둥근 버섯 모양 실루엣에 긴 앞머리.",
    "mood_ko": "귀엽고 순수한 큐트 무드.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-05",
@@ -1064,7 +1235,10 @@
    "keywords_en": "natural wavy mini bob, soft loose waves",
    "features_ko": "자연스러운 잔물결을 넣은 미니 보브.",
    "mood_ko": "러블리·내추럴, 데일리.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-06",
@@ -1074,7 +1248,10 @@
    "keywords_en": "above-brow blunt bangs, mini bob, doll-like youthful look",
    "features_ko": "눈썹 위에서 딱 자른 일자 앞머리 + 미니 보브.",
    "mood_ko": "인형 같은 동안, 개성 있는 큐트.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-07",
@@ -1084,7 +1261,10 @@
    "keywords_en": "face-framing layered short bob, cheek-contouring layers",
    "features_ko": "광대·볼을 감싸는 얼굴 보정 레이어드 쇼트 보브.",
    "mood_ko": "작은 얼굴 보정, 성숙하고 세련된 무드.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-08",
@@ -1094,7 +1274,10 @@
    "keywords_en": "rounded short bob in dark brown with wispy see-through bangs",
    "features_ko": "다크 브라운, 둥근 실루엣에 시스루뱅.",
    "mood_ko": "청순·가장 무난한 동안 컷.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-09",
@@ -1104,7 +1287,10 @@
    "keywords_en": "blunt straight one-length bob, no bangs, sleek finish",
    "features_ko": "앞머리 없이 한 길이로 떨어지는 직선 보브.",
    "mood_ko": "시크·도시적, 오피스 코디.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-10",
@@ -1114,7 +1300,10 @@
    "keywords_en": "diamond short bob, front-long back-short line, black hair",
    "features_ko": "앞은 길고 뒤는 짧은 다이아몬드 라인의 흑발 보브.",
    "mood_ko": "세련·성숙, 볼륨 보정.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-11",
@@ -1124,7 +1313,10 @@
    "keywords_en": "ear-tucked cool short crop, no bangs, sharp clean line",
    "features_ko": "귀 뒤로 넘긴 시크한 숏컷, 앞머리 없음.",
    "mood_ko": "중성적·쿨, 스트릿·힙합.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-12",
@@ -1134,7 +1326,10 @@
    "keywords_en": "Korean blunt tassel bob with curtain side bangs, eight-figure parted bangs",
    "features_ko": "한국식 태슬(일자) 보브 + 커튼 사이드뱅(8자 앞머리).",
    "mood_ko": "우아·여신, 인기 높은 라인.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-13",
@@ -1144,7 +1339,10 @@
    "keywords_en": "tapered bob with hidden inner highlights, inner color peek",
    "features_ko": "허리선 있는 보브 + 안쪽에 숨긴 이너 컬러.",
    "mood_ko": "포인트·트렌디, 은근한 개성.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-14",
@@ -1154,7 +1352,10 @@
    "keywords_en": "straight medium hair with blunt bangs, smooth fall",
    "features_ko": "일자 앞머리 + 직모 중간 머리.",
    "mood_ko": "청순·학생 느낌, 동안.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-15",
@@ -1164,7 +1365,10 @@
    "keywords_en": "Korean light feather-cut layers, airy feathered medium hair",
    "features_ko": "가볍게 깃털처럼 층을 낸 한국식 레이어드.",
    "mood_ko": "사랑스럽고 가벼운 무드.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-16",
@@ -1174,7 +1378,10 @@
    "keywords_en": "butterfly cut layered hair with wide face-framing tiers, hazelnut color",
    "features_ko": "나비 날개처럼 앞뒤로 층을 넓게 낸 버터플라이 컷, 헤이즐넛 컬러.",
    "mood_ko": "볼륨·여신, 화보용.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-17",
@@ -1184,7 +1391,10 @@
    "keywords_en": "medium-long wolf-cut curls, shaggy wavy layers",
    "features_ko": "중장발 늑대머리 + 웨이브.",
    "mood_ko": "빈티지·힙, 개성.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-18",
@@ -1194,7 +1404,10 @@
    "keywords_en": "layered shoulder-length lob in mint beige, fresh tone",
    "features_ko": "어깨 길이 롱 보브 레이어드, 민트 베이지.",
    "mood_ko": "산뜻·트렌디.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-19",
@@ -1204,7 +1417,10 @@
    "keywords_en": "blunt flipped-out long bob, straight cut ends flipping outward",
    "features_ko": "일자로 잘린 끝이 바깥으로 뻗친 롱 보브.",
    "mood_ko": "시크·파워, 도시적.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-20",
@@ -1214,7 +1430,10 @@
    "keywords_en": "collarbone-length layered long bob, smoky ash beige",
    "features_ko": "쇄골 길이 롱 레이어드 보브, 스모크 그레이 베이지.",
    "mood_ko": "차분·세련, 데일리.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-21",
@@ -1224,7 +1443,10 @@
    "keywords_en": "S-curl semi-long hair with sheer translucent color, graceful S-wave",
    "features_ko": "S자로 흐르는 중장발, 투명감 있는 밝은 컬러.",
    "mood_ko": "우아·로맨틱, 화보.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-22",
@@ -1234,7 +1456,10 @@
    "keywords_en": "airy blunt bangs with choppy layered cut, wispy strands",
    "features_ko": "시스루 일자 앞머리 + 잔머리 레이어드.",
    "mood_ko": "청순·자연스러움.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-23",
@@ -1244,7 +1469,10 @@
    "keywords_en": "straight semi-long hair with bangs, dark natural color",
    "features_ko": "앞머리 있는 어두운 직모 중장발.",
    "mood_ko": "클래식·청순, 가장 안정적.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-24",
@@ -1254,7 +1482,10 @@
    "keywords_en": "face-framing layered semi-long hair, milk-tea beige",
    "features_ko": "얼굴 보정 레이어드 중장발, 밀크티 베이지.",
    "mood_ko": "동안·화사, 얼굴 작아 보임.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "HAIR-25",
@@ -1264,7 +1495,10 @@
    "keywords_en": "single-curl layered cut with wispy face-framing strands, chocolate brown",
    "features_ko": "초콜릿 브라운, 원컬 레이어드 + 잔머리.",
    "mood_ko": "자연스러운 여성미, 데일리.",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   }
  ],
  "palettes": [
@@ -1303,7 +1537,10 @@
    ],
    "hue_ko": "퍼플·라일락 + 화이트·아이보리 + 그레이 + 핑크·로즈",
    "mood_ko": "부드럽고 화사한 스위트 데일리",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "PAL-02",
@@ -1340,7 +1577,10 @@
    ],
    "hue_ko": "그린·카키 + 화이트·아이보리 + 옐로·골드",
    "mood_ko": "싱그럽고 편안한 자연광 데일리",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "PAL-03",
@@ -1377,7 +1617,10 @@
    ],
    "hue_ko": "핑크·로즈 + 블루·네이비 + 화이트·아이보리 + 브라운·카멜",
    "mood_ko": "사랑스럽고 맑은 봄 햇살 무드",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "PAL-04",
@@ -1414,7 +1657,10 @@
    ],
    "hue_ko": "블루·네이비 + 화이트·아이보리 + 블랙",
    "mood_ko": "단정하고 신뢰감 있는 도시 오피스",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "PAL-05",
@@ -1451,7 +1697,10 @@
    ],
    "hue_ko": "블랙 + 그레이 + 레드·버건디",
    "mood_ko": "무게감 있고 시크한 저녁 도시 무드",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "PAL-06",
@@ -1488,7 +1737,10 @@
    ],
    "hue_ko": "브라운·카멜 + 화이트·아이보리",
    "mood_ko": "따뜻하고 클래식한 겨울 산책",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "PAL-07",
@@ -1525,7 +1777,10 @@
    ],
    "hue_ko": "레드·버건디 + 화이트·아이보리 + 그레이 + 옐로·골드",
    "mood_ko": "빈티지한 포인트의 레트로 무드",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "PAL-08",
@@ -1562,7 +1817,10 @@
    ],
    "hue_ko": "블랙 + 그레이 + 옐로·골드 + 화이트·아이보리 + 블루·네이비",
    "mood_ko": "고고하고 화려한 이브닝 파티",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "PAL-09",
@@ -1599,7 +1857,10 @@
    ],
    "hue_ko": "블루·네이비 + 그레이 + 화이트·아이보리",
    "mood_ko": "서늘하고 맑은 겨울 파티 무드",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "PAL-10",
@@ -1636,7 +1897,10 @@
    ],
    "hue_ko": "블루·네이비 + 화이트·아이보리 + 레드·버건디 + 블랙 + 그레이",
    "mood_ko": "깔끔하고 단정한 캠퍼스 클래식",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "PAL-11",
@@ -1673,7 +1937,10 @@
    ],
    "hue_ko": "핑크·로즈 + 그린·카키 + 화이트·아이보리",
    "mood_ko": "차분하고 우아한 동양풍 봄빛",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "PAL-12",
@@ -1710,7 +1977,10 @@
    ],
    "hue_ko": "핑크·로즈 + 퍼플·라일락 + 옐로·골드 + 화이트·아이보리",
    "mood_ko": "은은하고 고급스러운 동양풍 파스텔",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "PAL-13",
@@ -1747,7 +2017,10 @@
    ],
    "hue_ko": "레드·버건디 + 블랙 + 그레이",
    "mood_ko": "강렬하고 힙한 스트리트 무드",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "PAL-14",
@@ -1784,7 +2057,10 @@
    ],
    "hue_ko": "블루·네이비 + 화이트·아이보리 + 레드·버건디",
    "mood_ko": "활기차고 레트로한 아메리칸 캐주얼",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "PAL-15",
@@ -1821,7 +2097,10 @@
    ],
    "hue_ko": "화이트·아이보리 + 그레이",
    "mood_ko": "깨끗하고 경쾌한 화이트 스포티",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "PAL-16",
@@ -1858,7 +2137,10 @@
    ],
    "hue_ko": "레드·버건디 + 블랙 + 퍼플·라일락 + 옐로·골드 + 화이트·아이보리",
    "mood_ko": "어둡고 신비로운 스위트 고딕",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "PAL-17",
@@ -1895,7 +2177,10 @@
    ],
    "hue_ko": "화이트·아이보리 + 블루·네이비 + 그레이",
    "mood_ko": "몽환적인 별빛 판타지",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "PAL-18",
@@ -1932,7 +2217,10 @@
    ],
    "hue_ko": "블루·네이비 + 브라운·카멜 + 화이트·아이보리",
    "mood_ko": "상큼하고 달콤한 여름 소녀",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   }
  ],
  "character_presets": [
@@ -1946,7 +2234,10 @@
    "identity_en": "20-21 year old Korean woman with a clear first-love visual: large round clear doe eyes, soft straight brows, sheer rosy-glow lips, a slim V-line jaw and small nose, long dark-brown soft waves with wispy see-through bangs, natural soft-matte skin with a warm neutral undertone",
    "hair_hint_ko": "다크 브라운 롱 웨이브 + 시스루뱅",
    "palette_hint": "PAL-03",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "CH-02",
@@ -1958,7 +2249,10 @@
    "identity_en": "20-21 year old Korean woman with a sleek cool-tone chic visual: large defined almond eyes with a soft natural lift, neat straight-to-soft-arch brows, a refined high nose bridge, sheer neutral-pink lips, sleek straight semi-long hair with no bangs, natural soft-matte skin",
    "hair_hint_ko": "앞머리 없는 스트레이트 중장발",
    "palette_hint": "PAL-04",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "CH-03",
@@ -1970,7 +2264,10 @@
    "identity_en": "20-21 year old Korean woman with a fresh juicy idol visual: big bright eyes with a soft smiling shape, lively peach-rose tinted lips, clear skin, a bright milk-tea brown tapered bob with wispy see-through bangs, bouncy K-pop girl-group look",
    "hair_hint_ko": "밝은 밀크티 브라운 단발 + 시스루뱅",
    "palette_hint": "PAL-18",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   },
   {
    "id": "CH-04",
@@ -1982,7 +2279,10 @@
    "identity_en": "20-21 year old Korean woman with a refined elegant actress visual: deep clear double eyelids and large eyes, a poised delicate mouth, soft coral-nude lips, graceful S-curl semi-long dark brown hair with sheer shine, quiet luxury lookbook presence",
    "hair_hint_ko": "S라인 중장발 · 어두운 브라운",
    "palette_hint": "PAL-06",
-   "scope": "public"
+   "scope": "public",
+   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
   }
  ],
  "templates": {
@@ -2272,5 +2572,15 @@
     ]
    }
   }
+ },
+ "membership": {
+  "enabled": false,
+  "tiers": [
+   "free",
+   "monthly_3000",
+   "onetime_30000"
+  ],
+  "checkoutUrl": "",
+  "note": "유료화 자리 — 결제창 없음, 비활성 스위치만 둡니다. enabled 를 true 로 켜고 항목 access 를 \"member\" 로 바꾸면 해당 항목이 유료 대상이 됩니다. 지금은 전 항목 access \"free\"."
  }
 }

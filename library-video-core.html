@@ -388,6 +388,38 @@
   .bcopynote{font-size:10.8px; color:var(--accent); font-weight:600; margin-left:2px}
   .bfoot-hint{margin:6px 0 0; padding-bottom:12px}
 
+  /* ── P1: 스튜디오 불러오기 칩 바 · 배지 · Fallback ── */
+  .studio-import{display:flex; align-items:center; gap:5px 6px; flex-wrap:wrap; margin:8px 14px 0; padding:7px 9px 7px 11px; border:1px solid #e3c28f; border-radius:6px; background:linear-gradient(180deg,#fff7e8,#fffdf9)}
+  .studio-import[hidden]{display:none}
+  .studio-import-label{font-size:9.8px; letter-spacing:.14em; font-weight:800; color:#8a5a12; text-transform:uppercase; flex:none}
+  .imp-chip{display:inline-block; max-width:100%; font-size:11px; font-weight:700; color:#3a2a12; background:#fff; border:1px solid #ecd7b4; border-radius:999px; padding:1px 9px; line-height:1.65; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .imp-chip[hidden]{display:none}
+  .imp-chip.imp-guard-on{color:#fff; background:#a56a12; border-color:#7f5310}
+  .imp-chip.imp-guard-off{color:#8d8f95; background:#f1ece3; border-color:#d8d3c9}
+  .studio-import-reset{margin-left:auto; appearance:none; border:1px solid #d9b886; background:#fff; color:#7a4a0f; font:inherit; font-size:10.6px; font-weight:800; padding:2px 10px; border-radius:999px; cursor:pointer; line-height:1.6; white-space:nowrap; flex:none}
+  .studio-import-reset:hover{background:#fff0d6}
+  .from-studio{display:inline-flex; align-items:center; gap:3px; font-size:9.2px; font-weight:800; letter-spacing:.01em; color:#7a4a0f; background:#fff3df; border:1px solid #e9c99a; border-radius:999px; padding:0 7px; line-height:1.75; white-space:nowrap}
+  .from-studio::before{content:"↳"; font-weight:700}
+  .from-studio[hidden]{display:none}
+  .bfield-wide{grid-column:1 / -1}
+  .fallback{margin:10px 0 0; padding:14px; border:1px dashed var(--line-strong); border-radius:8px; background:var(--card)}
+  .fallback[hidden]{display:none}
+  .fb-lead{display:flex; align-items:center; justify-content:space-between; gap:6px 10px; flex-wrap:wrap; margin:0 0 6px}
+  .fb-lead h3{margin:0; font-size:13.6px; letter-spacing:-.01em}
+  .fb-tag{font-size:9.6px; font-weight:800; letter-spacing:.08em; color:var(--accent); text-transform:uppercase}
+  .fb-note{margin:0 0 10px; font-size:12px; color:var(--ink-soft); line-height:1.6}
+  .fb-cards{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px}
+  .fb-card{border:1px solid var(--line); border-radius:6px; background:#fff; padding:9px 10px 10px; display:flex; flex-direction:column; gap:4px; min-width:0}
+  .fb-card h4{margin:0; font-size:12.8px; line-height:1.4; letter-spacing:-.01em}
+  .fb-card p{margin:0; font-size:11px; color:var(--ink-soft); line-height:1.55}
+  .fb-card .fb-meta{font-size:10.4px; color:var(--ink-faint); letter-spacing:.01em}
+  .fb-card .fb-prompt{font-family:var(--mono); font-size:10.2px; color:#2a2b2e; background:var(--code-bg); border:1px solid var(--line); border-radius:4px; padding:6px 7px; white-space:pre-wrap; overflow-wrap:anywhere; line-height:1.55; margin-top:2px}
+  .fb-card .fb-copy{align-self:flex-start; margin-top:2px; padding:4px 9px; font-size:10.8px}
+  .fb-acts{display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-top:10px}
+  .fb-retry{background:var(--accent); border-color:var(--accent)}
+  .fb-retry:hover{background:#245a50}
+  .fb-retry:disabled{opacity:.6; cursor:wait}
+
   /* ── 모바일 미니 바 · 바텀 시트 ──────────────────── */
   .minibar{display:none}
   .sheet-backdrop{display:none}
@@ -428,6 +460,8 @@
       visibility:hidden; margin:0;
     }
     .studio .panel.is-open{transform:translateY(0); visibility:visible}
+    .studio[data-mode="builder"] .panel{position:fixed; max-height:88vh; max-height:88dvh; overflow-y:auto}
+    .studio[data-mode="builder"] .panel .bactions{position:sticky; bottom:0}
     .studio .panel .bactions{position:sticky; bottom:0}
     .panel-top{position:sticky; top:0; z-index:3; background:var(--card); padding-top:11px; padding-bottom:2px}
     .sheet-close{display:inline-flex}
@@ -455,6 +489,7 @@
     .reset-btn{margin-left:0}
     .listview.grid--card{grid-template-columns:repeat(2,minmax(0,1fr))}
     .bpreview{max-height:320px; font-size:10.9px}
+    .fb-cards{grid-template-columns:1fr}
   }
   @media (max-width:640px){
     body{font-size:14.5px}
@@ -626,6 +661,20 @@
         <div class="listview" id="grid" aria-live="polite"></div>
         <p class="empty" id="empty">조건에 맞는 항목이 없습니다. 다른 키워드나 필터로 찾아보세요.</p>
 
+        <!-- 데이터 로딩 실패·지연·빈 응답 시 기본 추천 프리셋 (인라인) -->
+        <section class="fallback" id="fallback" hidden aria-live="polite" aria-label="기본 추천 프리셋">
+          <div class="fb-lead">
+            <h3>기본 추천 프리셋으로 먼저 시작</h3>
+            <span class="fb-tag">Fallback · Offline Presets</span>
+          </div>
+          <p class="fb-note" id="fbNote">데이터를 불러오지 못했어요. 기본 추천 프리셋으로 먼저 시작하거나 다시 시도해 보세요.</p>
+          <div class="fb-cards" id="fbCards"></div>
+          <div class="fb-acts">
+            <button class="btn fb-retry" id="fbRetry" type="button">다시 불러오기</button>
+            <span class="bcopynote" id="fbCopyNote" aria-live="polite"></span>
+          </div>
+        </section>
+
         <noscript>
           <div class="noscript-list">이 목록은 JavaScript 로 렌더링됩니다. <a href="./data/library-video-core.json">library-video-core.json</a> 데이터에서 전체 항목을 확인할 수 있습니다.</div>
         </noscript>
@@ -644,6 +693,17 @@
       </div>
       <p class="panel-lede" id="bLede">공통 4층 구조는 그대로 두고, 바꾸고 싶은 변수만 갈아끼우면 완성 프롬프트가 실시간으로 조립됩니다.</p>
 
+      <!-- 스튜디오에서 불러온 룩 요약 칩 바 (from=studio 일 때만 표시) -->
+      <div class="studio-import" id="studioImport" hidden role="region" aria-label="스튜디오에서 불러온 룩 요약">
+        <span class="studio-import-label">불러온 룩</span>
+        <span class="imp-chip" id="impOutfit" hidden></span>
+        <span class="imp-chip" id="impExtra" hidden></span>
+        <span class="imp-chip" id="impAngle" hidden></span>
+        <span class="imp-chip" id="impLight" hidden></span>
+        <span class="imp-chip" id="impGuard" hidden></span>
+        <button type="button" class="studio-import-reset" id="impReset">초기화</button>
+      </div>
+
       <!-- 현재 선택된 항목 -->
       <div class="loaded" id="loaded">
         <div class="loaded-head">
@@ -658,23 +718,27 @@
         </div>
       </div>
 
-      <!-- 핵심 변수 4개 -->
+      <!-- 핵심 변수 5개 -->
       <div class="corevars">
         <div class="bfield">
-          <label class="bfield-label" for="bOutfit">의상 <span class="ben">Outfit</span></label>
+          <label class="bfield-label" for="bOutfit">의상 <span class="ben">Outfit</span> <span class="from-studio" id="fsOutfit" hidden>스튜디오에서 불러옴</span></label>
           <input class="binput" id="bOutfit" type="text" autocomplete="off" placeholder="예: 크림 트위드 크롭 재킷 + 블랙 미니 스커트">
           <div class="bchips" id="bOutfitChips" role="group" aria-label="의상 추천 칩"></div>
         </div>
         <div class="bfield">
-          <label class="bfield-label" for="bLocation">장소 <span class="ben">Location</span></label>
+          <label class="bfield-label" for="bLocation">장소 <span class="ben">Location</span> <span class="from-studio" id="fsLocation" hidden>스튜디오에서 불러옴</span></label>
           <input class="binput" id="bLocation" type="text" autocomplete="off" placeholder="예: 성수동 카페 창가">
           <div class="bchips" id="bLocationChips" role="group" aria-label="장소 추천 칩"></div>
         </div>
         <div class="bfield">
-          <label class="bfield-label" for="bLighting">조명 <span class="ben">Lighting</span></label>
+          <label class="bfield-label" for="bLighting">조명 <span class="ben">Lighting</span> <span class="from-studio" id="fsLighting" hidden>스튜디오에서 불러옴</span></label>
           <select class="binput" id="bLighting"></select>
         </div>
         <div class="bfield">
+          <label class="bfield-label" for="bMood">무드 · 팔레트 <span class="ben">Mood &amp; Palette</span> <span class="from-studio" id="fsMood" hidden>스튜디오에서 불러옴</span></label>
+          <input class="binput" id="bMood" type="text" autocomplete="off" placeholder="예: 세이지 가든 · 싱그럽고 편안한 자연광 데일리">
+        </div>
+        <div class="bfield bfield-wide">
           <span class="bfield-label" id="bDlgLabel">대사 모드 <span class="ben">Dialogue</span></span>
           <div class="bseg" role="radiogroup" aria-labelledby="bDlgLabel">
             <label class="bseg-opt"><input type="radio" name="bDlgMode" value="none" checked><span id="bDlgNoneLabel">무대사 (입 다묾 · 호흡만)</span></label>
@@ -698,7 +762,7 @@
             <p class="bfield-hint" id="bFormatHint">타임코드와 프레임 수는 선택한 길이에 맞춰 자동으로 스케일됩니다.</p>
           </div>
           <div class="bfield">
-            <label class="bfield-label" for="bAction">핵심 동작·표정 <span class="ben">Action &amp; Gaze</span></label>
+            <label class="bfield-label" for="bAction">핵심 동작·표정 <span class="ben">Action &amp; Gaze</span> <span class="from-studio" id="fsAction" hidden>스튜디오에서 불러옴</span></label>
             <textarea class="binput" id="bAction" rows="2" placeholder="선택한 항목/기법의 기본 동작이 자동으로 채워집니다"></textarea>
             <p class="bfield-hint">항목을 바꾸면 기본값이 다시 채워집니다. 비워 두면 기본 동작을 사용합니다.</p>
           </div>
@@ -820,7 +884,7 @@
     '점프컷·멀티앵글': '점프컷'
   };
   var state = { mode: 'studio', view: 'list', cat: 'all', dlg: 'all', q: '', selectedItemId: null, openOrig: {}, sheetOpen: false };
-  var bState = { itemId: null, presetId: null, templateMode: false, lang: 'ko', formatId: null, outfit: '', location: '', lighting: '', action: '', dlgMode: 'none', line: '', defaults: null, _plain: '' };
+  var bState = { itemId: null, presetId: null, templateMode: false, lang: 'ko', formatId: null, outfit: '', location: '', lighting: '', mood: '', action: '', dlgMode: 'none', line: '', defaults: null, _plain: '' };
 
   try { var sv = localStorage.getItem('vcore_view'); if (sv === 'list' || sv === 'card') state.view = sv; } catch (e) {}
 
@@ -1100,6 +1164,7 @@
     bState.location = d.location || '';
     bState.lighting = d.lighting || (B.lightings[0] && B.lightings[0].id);
     if (!lightingById(bState.lighting)) bState.lighting = B.lightings[0].id;
+    bState.mood = d.mood || '';
     bState.action = d.action || '';
     bState.dlgMode = d.dialogue === 'ko' ? 'ko' : 'none';
     bState.line = d.line || '';
@@ -1108,6 +1173,7 @@
     $('bLighting').value = bState.lighting;
     $('bOutfit').value = bState.outfit;
     $('bLocation').value = bState.location;
+    $('bMood').value = bState.mood;
     $('bAction').value = bState.action;
     Array.prototype.forEach.call(document.querySelectorAll('input[name="bDlgMode"]'), function (r) {
       r.checked = (r.value === bState.dlgMode);
@@ -1178,6 +1244,7 @@
     return {
       outfit: trim(bState.outfit) || d.outfit || '',
       location: trim(bState.location) || d.location || '',
+      mood: trim(bState.mood) || d.mood || '',
       action: trim(bState.action) || d.action || '',
       light: light,
       dlgOn: bState.dlgMode === 'ko',
@@ -1188,9 +1255,10 @@
     var free = [
       '의상(Outfit): ' + v.outfit,
       '장소(Location): ' + v.location,
-      '조명(Lighting): ' + v.light.ko,
-      '핵심 동작·표정(Action & Gaze): ' + v.action
+      '조명(Lighting): ' + v.light.ko
     ];
+    if (v.mood) free.push('무드·팔레트(Mood & Palette): ' + v.mood);
+    free.push('핵심 동작·표정(Action & Gaze): ' + v.action);
     if (dlgOn) {
       if (hasLineBeat) free.push('대사(Dialogue): "' + lineShown + '" — ENGINE 타임코드의 대사 비트에서 초당 7~8음절·중간 0.3초 쉼으로 발화.');
       else free.push('대사(Dialogue): "' + lineShown + '" — 초당 7~8음절, 중간 0.3초 쉼, 입모양·시선은 대사 구간에만 정확히 맞추고 나머지 구간은 입 다묾 유지.');
@@ -1225,7 +1293,7 @@
         { k: 'guard', tag: '[GUARD · 4층 고정]', text: [p.transition.ko].concat(B.guard.ko).join('\n') }
       ];
     } else {
-      var freeEn = 'OUTFIT: ' + v.outfit + ' | LOCATION: ' + v.location + ' | LIGHT: ' + v.light.en + ' | ACTION: ' + v.action + '. ' +
+      var freeEn = 'OUTFIT: ' + v.outfit + ' | LOCATION: ' + v.location + ' | LIGHT: ' + v.light.en + (v.mood ? ' | MOOD: ' + v.mood : '') + ' | ACTION: ' + v.action + '. ' +
         (dlgOn
           ? (hasLineBeat
               ? 'DIALOGUE: one short Korean line in the dialogue beat of the timeline below — 7-8 syllables per second, 0.3s pause, exact lip sync, gaze on the lens.'
@@ -1258,7 +1326,7 @@
     var dlgOn = v.dlgOn;
     var lineShown = v.line || '[한글 대사 한 문장]';
     var t = it.template || { lock: '', engine: it.prompt || '', guard: '' };
-    var ctx = { outfit: v.outfit, location: v.location, lighting: v.light.ko, action: v.action, line: lineShown };
+    var ctx = { outfit: v.outfit, location: v.location, lighting: v.light.ko, mood: v.mood, action: v.action, line: lineShown };
     var layers = [
       { k: 'lock', tag: '[LOCK · 1층 고정]', text: substSlots(t.lock || '', ctx) },
       { k: 'free', tag: '[FREE · 2층 변수]', text: freeKoLines(v, dlgOn, lineShown, false) },
@@ -1336,6 +1404,7 @@
       bState.defaults = it.slots || {};
     }
     applyDefaults();
+    if (studioImport) applyImportValues(studioImport);
     renderBuilderAll();
     syncSelectedUI();
     if (opts.openSheet && isMobile()) openSheet();
@@ -1446,6 +1515,7 @@
       if (!btn) return;
       bState[field] = btn.getAttribute('data-val');
       $(inputId).value = bState[field];
+      markFieldEdited(field);
       syncChips();
       renderPreview();
     });
@@ -1482,10 +1552,11 @@
     });
 
     $('bFormat').addEventListener('change', function () { bState.formatId = this.value; renderPreview(); });
-    $('bLighting').addEventListener('change', function () { bState.lighting = this.value; renderPreview(); });
-    $('bOutfit').addEventListener('input', function () { bState.outfit = this.value; syncChips(); renderPreview(); });
-    $('bLocation').addEventListener('input', function () { bState.location = this.value; syncChips(); renderPreview(); });
-    $('bAction').addEventListener('input', function () { bState.action = this.value; renderPreview(); });
+    $('bLighting').addEventListener('change', function () { bState.lighting = this.value; markFieldEdited('lighting'); renderPreview(); });
+    $('bOutfit').addEventListener('input', function () { bState.outfit = this.value; markFieldEdited('outfit'); syncChips(); renderPreview(); });
+    $('bLocation').addEventListener('input', function () { bState.location = this.value; markFieldEdited('location'); syncChips(); renderPreview(); });
+    $('bMood').addEventListener('input', function () { bState.mood = this.value; markFieldEdited('mood'); renderPreview(); });
+    $('bAction').addEventListener('input', function () { bState.action = this.value; markFieldEdited('action'); renderPreview(); });
     Array.prototype.forEach.call(document.querySelectorAll('input[name="bDlgMode"]'), function (r) {
       r.addEventListener('change', function () {
         if (!this.checked) return;
@@ -1499,6 +1570,7 @@
 
     $('bReset').addEventListener('click', function () {
       bState.lang = 'ko';
+      if (studioImport) clearStudioImport(true);
       applyDefaults();
       renderPreview();
       var n = $('bNote');
@@ -1622,38 +1694,267 @@
     }, 120);
   });
 
-  /* ── 부트: 데이터 로드 ─────────────────────────────── */
-  fetch('./data/library-video-core.json', { cache: 'no-cache' })
-    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-    .then(function (data) {
-      DATA = data;
-      renderFramework(data.framework);
-      items = Array.isArray(data.items) ? data.items : [];
-      items.forEach(function (it) { it._hay = hay(it); byId[it.id] = it; });
-      buildChips(data);
-      bindGroup('catChips', 'data-cat', 'cat');
-      bindGroup('dlgChips', 'data-dlg', 'dlg');
-      $('statHave').textContent = String(items.length);
-      $('countNow').textContent = String(items.length);
-      var bc = $('badgeCount'); if (bc) bc.textContent = String(items.length);
-      $('statCats').textContent = String((data.categories || []).length);
-      $('statSrc').textContent = String((data.sources || []).length);
-      initBuilder(data.builder);
-      render();
-      if (items.length) loadItem(items[0].id);
-      $('minibar').hidden = false;
-      updateMinibar();
-      applyHash();
-    })
-    .catch(function (err) {
-      $('fwErr').hidden = false;
-      $('bErr').hidden = false;
-      statusEl.textContent = '';
-      var e = $('empty');
-      e.innerHTML = '라이브러리 데이터를 불러오지 못했습니다. 잠시 후 새로고침하거나 <a href="./guides.html">가이드북</a>에서 확인해 주세요.';
-      e.classList.add('is-on');
-      $('bPreview').textContent = '라이브러리 데이터를 불러오지 못했습니다.';
+  /* ── 스튜디오 → 모션 랩 자동 채움 (from=studio) ────── */
+  var STUDIO_LIGHTING_MAP = {
+    'bright-window': 'window-side', 'cafe-window': 'window-side', 'street-day': 'window-side',
+    'golden-hour': 'ref', 'studio-soft': 'overhead', 'night-street': 'night-street',
+    'warm-indoor': 'warm-indoor', 'hanok-morning': 'window-side', 'gallery': 'overhead',
+    'night-window': 'moonlight'
+  };
+  var IMPORT_BADGES = { outfit: 'fsOutfit', location: 'fsLocation', lighting: 'fsLighting', action: 'fsAction', mood: 'fsMood' };
+  var studioImport = null;
+
+  function hasLightingId(id) {
+    if (!B || !B.lightings || !id) return false;
+    for (var i = 0; i < B.lightings.length; i++) if (B.lightings[i].id === id) return true;
+    return false;
+  }
+  function readStudioParams() {
+    var q;
+    try { q = new URLSearchParams(location.search || ''); } catch (e) { return null; }
+    if (q.get('from') !== 'studio') return null;
+    function g(k) { var v = q.get(k); return v == null ? '' : String(v).trim(); }
+    return {
+      outfit: g('outfit'), outfitKo: g('outfit_ko'), location: g('location'), lighting: g('lighting'),
+      mood: g('mood'), palette: g('palette'), pose: g('pose'), angle: g('angle'),
+      guard: g('guard'), hair: g('hair'), character: g('character'), mode: g('mode')
+    };
+  }
+  function applyImportValues(imp) {
+    if (!imp || !imp.fields) return;
+    Object.keys(imp.fields).forEach(function (k) {
+      var f = imp.fields[k];
+      if (f.edited) return;
+      if (k === 'outfit') { bState.outfit = f.value; $('bOutfit').value = f.value; }
+      else if (k === 'location') { bState.location = f.value; $('bLocation').value = f.value; }
+      else if (k === 'lighting') { bState.lighting = f.value; $('bLighting').value = f.value; }
+      else if (k === 'action') { bState.action = f.value; $('bAction').value = f.value; }
+      else if (k === 'mood') { bState.mood = f.value; $('bMood').value = f.value; }
     });
+  }
+  function syncImportBadges(imp) {
+    Object.keys(IMPORT_BADGES).forEach(function (k) {
+      var el = $(IMPORT_BADGES[k]);
+      if (!el) return;
+      var on = !!(imp && imp.fields && imp.fields[k] && !imp.fields[k].edited);
+      el.hidden = !on;
+    });
+  }
+  function markFieldEdited(k) {
+    if (!studioImport || !studioImport.fields || !studioImport.fields[k]) return;
+    if (studioImport.fields[k].edited) return;
+    studioImport.fields[k].edited = true;
+    syncImportBadges(studioImport);
+  }
+  function setImportChip(id, text, cls) {
+    var el = $(id);
+    if (!el) return;
+    if (!text) { el.hidden = true; el.textContent = ''; return; }
+    el.hidden = false;
+    el.textContent = text;
+    el.title = text;
+    el.className = 'imp-chip' + (cls ? ' ' + cls : '');
+  }
+  function renderImportBar(imp) {
+    var p = imp.params;
+    var guardTxt = p.guard === 'v1.3' ? 'Gold Seed v1.3 ON' : (p.guard === 'off' ? 'Gold Seed v1.3 OFF' : '');
+    var extra = p.character ? ('캐릭터 · ' + p.character) : (p.hair ? ('헤어 · ' + p.hair) : '');
+    setImportChip('impOutfit', p.outfitKo || p.outfit, '');
+    setImportChip('impExtra', extra, '');
+    setImportChip('impAngle', p.angle, '');
+    setImportChip('impLight', p.location, '');
+    setImportChip('impGuard', guardTxt, p.guard === 'v1.3' ? 'imp-guard-on' : (p.guard === 'off' ? 'imp-guard-off' : ''));
+    $('studioImport').hidden = false;
+  }
+  function applyStudioImport() {
+    var p = readStudioParams();
+    if (!p || !B) return false;
+    var fields = {};
+    var outfitVal = p.outfit || p.outfitKo;
+    if (outfitVal) fields.outfit = { value: outfitVal, edited: false };
+    if (p.location) fields.location = { value: p.location, edited: false };
+    var lid = STUDIO_LIGHTING_MAP[p.lighting] || (hasLightingId(p.lighting) ? p.lighting : '');
+    if (!lid && p.location) {
+      if (/야간|가로등/.test(p.location)) lid = 'night-street';
+      else if (/달빛|밤 창가/.test(p.location)) lid = 'moonlight';
+    }
+    if (!lid && p.lighting) lid = 'ref';
+    if (lid) fields.lighting = { value: lid, edited: false };
+    if (p.pose) fields.action = { value: p.pose, edited: false };
+    var moodVal = [p.mood, p.palette].filter(function (x) { return !!x; }).join(' · ');
+    if (moodVal) fields.mood = { value: moodVal, edited: false };
+    var imp = { params: p, fields: fields };
+    studioImport = imp;
+    applyImportValues(imp);
+    syncChips();
+    renderImportBar(imp);
+    syncImportBadges(imp);
+    renderPreview();
+    return true;
+  }
+  function clearStudioImport(skipReset) {
+    studioImport = null;
+    var bar = $('studioImport');
+    if (bar) bar.hidden = true;
+    syncImportBadges(null);
+    if (!skipReset && B) {
+      bState.lang = 'ko';
+      applyDefaults();
+      renderPreview();
+    }
+    try { history.replaceState(null, '', location.pathname + location.hash); } catch (e) {}
+  }
+  $('impReset').addEventListener('click', function () {
+    clearStudioImport(false);
+    var n = $('bNote');
+    if (n) {
+      n.textContent = '스튜디오에서 불러온 값을 초기화하고 기본값으로 되돌렸습니다.';
+      setTimeout(function () { if (n.textContent === '스튜디오에서 불러온 값을 초기화하고 기본값으로 되돌렸습니다.') n.textContent = ''; }, 1900);
+    }
+  });
+
+  /* ── Fallback: 인라인 기본 추천 프리셋 (로딩 실패·지연·빈 응답) ── */
+  var FALLBACK_PRESETS = [
+    {
+      tag: '기본 추천 01 · 원테이크 10초',
+      title: '원테이크 10초 (랙포커스/시선)',
+      meta: '9:16 · 10초 · 30fps · 무대사',
+      desc: '손목 회전만으로 10초를 이어 가는 1인칭 셀카. 어깨 너머 시선이 초점으로 돌아옵니다.',
+      prompt: '[LOCK · 1층 고정] 첨부한 이미지의 인물 얼굴·헤어·의상·배경을 10초 내내 그대로 유지한다.\n[FREE · 2층 변수] 의상: 크림 트위드 크롭 재킷 + 블랙 미니 스커트 / 장소: 성수동 카페 창가 / 조명: 창가 자연 측광 + 캐치라이트 / 무드: 밝고 단정한 데일리\n[ENGINE · 3층 기법] 9:16 세로 · 10초(300프레임) · 30fps. 00.00~03.00 어깨 너머로 시선을 두다가 → 03.00~07.00 랙포커스로 배경에서 얼굴로 초점이 옮겨가고 → 07.00~10.00 렌즈로 천천히 돌아오며 잔잔하게 미소 짓는다.\n[GUARD · 4층 고정] 컷 전환·화면 깜빡임 금지, 깨끗한 하드컷과 셔터음만. 손가락·얼굴 왜곡, 자막, 워터마크 없음.'
+    },
+    {
+      tag: '기본 추천 02 · 15초 8컷 점프샷',
+      title: '15초 8컷 점프샷',
+      meta: '9:16 · 15초 · 30fps · 무대사',
+      desc: '컷마다 앵글과 동작을 바꿔 8컷을 릴레이로 잇는 멀티앵글 템플릿.',
+      prompt: '[LOCK · 1층 고정] 첨부한 이미지의 인물 얼굴·헤어·의상을 8컷 내내 동일하게 유지한다.\n[FREE · 2층 변수] 의상: 블랙 레더 바이커 재킷 + 스트레이트 데님 / 장소: 청담 쇼룸 밤거리 / 조명: 야간 가로등 + 약한 필 플래시 / 무드: 시크한 나이트 스트릿\n[ENGINE · 3층 기법] 9:16 세로 · 15초 · 30fps · 8컷. 00.00~02.00 어깨 너머 뒤돌아보기 → 02.00~04.00 손끝 브이 → 04.00~06.00 옆모습에서 정면으로 → 06.00~08.00 머리카락 넘기기 → 08.00~10.00 윙크 → 10.00~12.00 한 걸음 다가오기 → 12.00~14.00 미소 → 14.00~15.00 클로즈업 엔딩. 컷 사이는 깨끗한 하드컷으로만 잇는다.\n[GUARD · 4층 고정] 화면 깜빡임·플래시 전환 금지, 셔터음만. 손가락·얼굴 왜곡, 자막, 워터마크 없음.'
+    },
+    {
+      tag: '기본 추천 03 · 한글 대사 15초',
+      title: '한글 대사 립싱크 15초',
+      meta: '9:16 · 15초 · 30fps · 한글 대사',
+      desc: '35자 이내 한 문장을 초당 7~8음절로 정확히 입모양을 맞추는 대사 템플릿.',
+      prompt: '[LOCK · 1층 고정] 첨부한 이미지의 인물 얼굴·헤어·의상을 15초 내내 그대로 유지한다.\n[FREE · 2층 변수] 의상: 미드나잇 네이비 새틴 슬립 드레스 + 실버 니트 볼레로 / 장소: 달빛 드는 침실 창가 / 조명: 차가운 달빛 측면광 / 대사: "오늘은… 나만 봐줄 거예요?" (35자 이내 · 초당 7~8음절 · 중간 0.3초 쉼)\n[ENGINE · 3층 기법] 9:16 세로 · 15초 · 30fps. 00.00~04.00 커튼 사이 달빛 속 측면 → 04.00~09.00 렌즈로 천천히 돌아서며 대사 비트에서만 입모양·시선을 정확히 맞춤 → 09.00~15.00 마지막 음절에 고개를 살짝 기울이며 여운.\n[GUARD · 4층 고정] 대사 구간 밖은 입 다묾 유지, 화면 깜빡임 금지·셔터음만. 손가락·얼굴 왜곡, 자막, 워터마크 없음.'
+    }
+  ];
+
+  var dataLoaded = false, loadTimer = null, loadSeq = 0;
+
+  function renderFallback() {
+    var box = $('fbCards');
+    if (!box || box.getAttribute('data-ready') === '1') return;
+    box.innerHTML = FALLBACK_PRESETS.map(function (f, i) {
+      return '<article class="fb-card">' +
+        '<span class="fb-tag">' + esc(f.tag) + '</span>' +
+        '<h4>' + esc(f.title) + '</h4>' +
+        '<p class="fb-meta">' + esc(f.meta) + '</p>' +
+        '<p>' + esc(f.desc) + '</p>' +
+        '<p class="fb-prompt">' + esc(f.prompt) + '</p>' +
+        '<button type="button" class="btn ghost fb-copy" data-fb-copy="' + i + '">예시 프롬프트 복사</button>' +
+      '</article>';
+    }).join('');
+    box.setAttribute('data-ready', '1');
+  }
+  function showFallback(reason) {
+    renderFallback();
+    var fb = $('fallback');
+    if (fb) fb.hidden = false;
+    emptyEl.classList.remove('is-on');
+    $('fwErr').hidden = false;
+    $('bErr').hidden = false;
+    var note = $('fbNote');
+    if (note) {
+      note.textContent = reason === 'empty'
+        ? '데이터가 비어 있어요. 기본 추천 프리셋으로 먼저 시작하거나 다시 시도해 보세요.'
+        : (reason === 'slow'
+          ? '데이터를 불러오는 데 시간이 걸리고 있어요. 기본 추천 프리셋으로 먼저 시작하거나 다시 시도해 보세요.'
+          : '데이터를 불러오지 못했어요. 기본 추천 프리셋으로 먼저 시작하거나 다시 시도해 보세요.');
+    }
+  }
+  function hideFallback() {
+    var fb = $('fallback');
+    if (fb) fb.hidden = true;
+    $('fwErr').hidden = true;
+    $('bErr').hidden = true;
+  }
+  function setRetryBusy(busy) {
+    var btn = $('fbRetry');
+    if (!btn) return;
+    btn.disabled = !!busy;
+    btn.textContent = busy ? '불러오는 중…' : '다시 불러오기';
+  }
+  $('fbCards').addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('[data-fb-copy]') : null;
+    if (!b) return;
+    var f = FALLBACK_PRESETS[Number(b.getAttribute('data-fb-copy'))];
+    if (!f) return;
+    var lbl = b.textContent;
+    copyText(f.prompt, function (ok) {
+      b.textContent = ok ? '복사됨 ✓' : '복사 실패';
+      b.classList.toggle('is-done', ok);
+      setTimeout(function () { b.textContent = lbl; b.classList.remove('is-done'); }, 1500);
+    });
+  });
+  $('fbRetry').addEventListener('click', function () { loadData(true); });
+
+  /* ── 부트: 데이터 로드 ─────────────────────────────── */
+  function initPage(data) {
+    DATA = data;
+    renderFramework(data.framework);
+    items = Array.isArray(data.items) ? data.items : [];
+    items.forEach(function (it) { it._hay = hay(it); byId[it.id] = it; });
+    buildChips(data);
+    bindGroup('catChips', 'data-cat', 'cat');
+    bindGroup('dlgChips', 'data-dlg', 'dlg');
+    $('statHave').textContent = String(items.length);
+    $('countNow').textContent = String(items.length);
+    var bc = $('badgeCount'); if (bc) bc.textContent = String(items.length);
+    $('statCats').textContent = String((data.categories || []).length);
+    $('statSrc').textContent = String((data.sources || []).length);
+    initBuilder(data.builder);
+    render();
+    if (items.length) loadItem(items[0].id);
+    applyStudioImport();
+    $('minibar').hidden = false;
+    updateMinibar();
+    applyHash();
+  }
+
+  function loadData(isRetry) {
+    var seq = ++loadSeq;
+    if (isRetry) setRetryBusy(true);
+    clearTimeout(loadTimer);
+    loadTimer = setTimeout(function () {
+      if (seq === loadSeq && !dataLoaded) showFallback('slow');
+    }, 7000);
+    fetch('./data/library-video-core.json', { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (data) {
+        if (seq !== loadSeq) return;
+        clearTimeout(loadTimer);
+        var list = Array.isArray(data && data.items) ? data.items : [];
+        if (!data || !list.length || !data.builder || !Array.isArray(data.builder.presets) || !data.builder.presets.length) {
+          setRetryBusy(false);
+          statusEl.textContent = '';
+          showFallback('empty');
+          return;
+        }
+        dataLoaded = true;
+        setRetryBusy(false);
+        hideFallback();
+        initPage(data);
+      })
+      .catch(function (err) {
+        if (seq !== loadSeq) return;
+        clearTimeout(loadTimer);
+        setRetryBusy(false);
+        statusEl.textContent = '';
+        showFallback('error');
+        if (!dataLoaded) $('bPreview').textContent = '라이브러리 데이터를 불러오지 못했습니다. 기본 추천 프리셋을 먼저 확인해 주세요.';
+      });
+  }
+
+  loadData(false);
 })();
 </script>
 </body>

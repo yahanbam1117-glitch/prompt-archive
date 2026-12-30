@@ -342,6 +342,45 @@
   .bcopynote{font-size:10.8px; color:var(--accent); font-weight:600; margin-left:2px}
   .bfoot-hint{margin:6px 0 0; padding-bottom:12px}
 
+  /* ── P1: Primary CTA · 가드 ON 배지 · 썸네일 슬롯 · Fallback ── */
+  .btn.go#videoLink{
+    order:-1; flex:1 1 100%;
+    padding:10px 16px; font-size:13px; font-weight:800; letter-spacing:-.01em;
+    background:linear-gradient(135deg,#2f6f63 0%,#1b544a 100%); border:1px solid #15453c; border-radius:6px;
+    box-shadow:0 3px 12px rgba(31,107,88,.30), inset 0 1px 0 rgba(255,255,255,.18);
+  }
+  .btn.go#videoLink:hover{background:linear-gradient(135deg,#286156 0%,#14453c 100%); box-shadow:0 4px 16px rgba(31,107,88,.38)}
+  .btn.go#videoLink:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+  .guard-state{
+    display:inline-flex; align-items:center; gap:4px; font-size:9.6px; font-weight:800; letter-spacing:.08em;
+    padding:0 8px 0 7px; border-radius:999px; line-height:1.75; border:1px solid; white-space:nowrap;
+  }
+  .guard-state::before{content:""; width:6px; height:6px; border-radius:50%; background:currentColor; flex:none}
+  .guard-state.is-on{color:#fff; background:#a56a12; border-color:#7f5310; box-shadow:0 0 0 2px rgba(165,106,18,.18)}
+  .guard-state.is-on::before{background:#ffd76a}
+  .guard-state.is-off{color:#8d8f95; background:#f1ece3; border-color:#d8d3c9; box-shadow:none}
+  #guardText.is-on{color:#8a580d; font-weight:700}
+  #guardText.is-off{color:var(--ink-faint)}
+  .pc-thumb{margin:0 0 5px; border-radius:6px; overflow:hidden; aspect-ratio:16/10; background:#1c1d1f; border:1px solid rgba(25,26,28,.10)}
+  .pc-thumb img{width:100%; height:100%; object-fit:cover; object-position:50% 22%; display:block}
+  .fallback{margin:10px 0 0; padding:14px; border:1px dashed var(--line-strong); border-radius:8px; background:var(--card)}
+  .fallback[hidden]{display:none}
+  .fb-lead{display:flex; align-items:center; justify-content:space-between; gap:6px 10px; flex-wrap:wrap; margin:0 0 6px}
+  .fb-lead h3{margin:0; font-size:13.6px; letter-spacing:-.01em}
+  .fb-tag{font-size:9.6px; font-weight:800; letter-spacing:.08em; color:var(--accent); text-transform:uppercase}
+  .fb-note{margin:0 0 10px; font-size:12px; color:var(--ink-soft); line-height:1.6}
+  .fb-cards{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px}
+  .fb-card{border:1px solid var(--line); border-radius:6px; background:#fff; padding:9px 10px 10px; display:flex; flex-direction:column; gap:4px; min-width:0}
+  .fb-card h4{margin:0; font-size:12.8px; line-height:1.4; letter-spacing:-.01em}
+  .fb-card p{margin:0; font-size:11px; color:var(--ink-soft); line-height:1.55}
+  .fb-card .fb-meta{font-size:10.4px; color:var(--ink-faint); letter-spacing:.01em}
+  .fb-card .fb-prompt{font-family:var(--mono); font-size:10.2px; color:#2a2b2e; background:var(--code-bg); border:1px solid var(--line); border-radius:4px; padding:6px 7px; white-space:pre-wrap; overflow-wrap:anywhere; line-height:1.55; margin-top:2px}
+  .fb-card .fb-copy{align-self:flex-start; margin-top:2px; padding:4px 9px; font-size:10.8px}
+  .fb-acts{display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-top:10px}
+  .fb-retry{background:var(--accent); border-color:var(--accent)}
+  .fb-retry:hover{background:#245a50}
+  .fb-retry:disabled{opacity:.6; cursor:wait}
+
   /* ── 확장 로드맵 접이식 ──────────────────────────── */
   .fw-accordion{border:1px solid var(--line); background:var(--card); border-radius:6px; margin:16px 0 0; overflow:hidden}
   .fw-accordion > summary{list-style:none; cursor:pointer; display:flex; align-items:center; gap:4px 12px; flex-wrap:wrap; padding:10px 13px; font-size:12.4px; color:var(--ink-soft)}
@@ -429,6 +468,8 @@
     .listview.grid--card{grid-template-columns:repeat(2,minmax(0,1fr))}
     .bpreview{max-height:330px}
     .optgrid{grid-template-columns:1fr}
+    .fb-cards{grid-template-columns:1fr}
+    .btn.go#videoLink{padding:9px 12px; font-size:12.4px}
   }
   @media (max-width:640px){
     body{font-size:14.5px}
@@ -561,6 +602,20 @@
       <div class="listview grid--card" id="grid" aria-live="polite"></div>
       <p class="empty" id="empty">조건에 맞는 항목이 없습니다. 다른 키워드나 필터로 찾아보세요.</p>
 
+      <!-- 데이터 로딩 실패·지연·빈 응답 시 기본 추천 프리셋 (인라인) -->
+      <section class="fallback" id="fallback" hidden aria-live="polite" aria-label="기본 추천 프리셋">
+        <div class="fb-lead">
+          <h3>기본 추천 프리셋으로 먼저 시작</h3>
+          <span class="fb-tag">Fallback · Offline Presets</span>
+        </div>
+        <p class="fb-note" id="fbNote">데이터를 불러오지 못했어요. 기본 추천 프리셋으로 먼저 시작하거나 다시 시도해 보세요.</p>
+        <div class="fb-cards" id="fbCards"></div>
+        <div class="fb-acts">
+          <button class="btn fb-retry" id="fbRetry" type="button">다시 불러오기</button>
+          <span class="bcopynote" id="fbCopyNote" aria-live="polite"></span>
+        </div>
+      </section>
+
       <noscript>
         <div class="noscript-list">이 목록은 JavaScript 로 렌더링됩니다. <a href="./data/library-studio.json">library-studio.json</a> 데이터에서 전체 항목을 확인할 수 있습니다.</div>
       </noscript>
@@ -593,7 +648,7 @@
           <select class="binput" id="lightingSelect"></select>
         </label>
         <div class="bfield">
-          <span class="bfield-label" id="guardLabel">Gold Seed v1.3 가드 <span class="ben">Guard</span></span>
+          <span class="bfield-label" id="guardLabel">Gold Seed v1.3 가드 <span class="ben">Guard</span> <span class="guard-state is-on" id="guardBadge" aria-live="polite">ON</span></span>
           <label class="switch" for="guardToggle">
             <input type="checkbox" id="guardToggle" checked>
             <span class="switch-track" aria-hidden="true"></span>
@@ -829,6 +884,18 @@
     var lum = 0.2126 * r + 0.7152 * g + 0.0722 * b;
     return lum > 150 ? '#1b1b1d' : '#ffffff';
   }
+  /* 자체 대표 썸네일 슬롯: JSON 항목의 thumb 값이 비어 있으면 기존 타이포/컬러칩 카드 유지 */
+  function thumbSrc(t) {
+    t = String(t == null ? '' : t).trim();
+    if (!t) return '';
+    if (/^(https?:)?\/\//.test(t) || t.charAt(0) === '/' || t.indexOf('./') === 0 || t.indexOf('../') === 0) return t;
+    return './' + t;
+  }
+  function cardThumb(it) {
+    var src = thumbSrc(it && it.thumb);
+    if (!src) return '';
+    return '<div class="pc-thumb"><img src="' + esc(src) + '" loading="lazy" decoding="async" alt="' + esc((it.name_ko || it.id || '') + ' 대표 컷') + '"></div>';
+  }
 
   /* ── 섹션 탭 렌더 ──────────────────────────────────── */
   function renderTabs() {
@@ -883,6 +950,7 @@
   function poseCard(it, seld) {
     var ang = (it.angles || []).map(function (a) { return angleById(a).ko; }).join(' · ');
     return '<article class="pick-card' + (seld ? ' is-selected' : '') + '" role="button" tabindex="0" aria-pressed="' + seld + '" data-pick="' + esc(it.id) + '">' +
+      cardThumb(it) +
       '<div class="pc-top"><span class="pc-id">' + esc(it.id) + '</span><span class="b-cat">' + esc(it.category) + '</span><span class="b-sys">' + esc(it.system) + '</span><span class="pc-pick">' + pickLabel(seld) + '</span></div>' +
       '<h3 class="pc-title">' + esc(it.name_ko) + '</h3>' +
       '<p class="pc-en">' + esc(it.prompt_en) + '</p>' +
@@ -899,6 +967,7 @@
   function outfitCard(it, seld) {
     var tags = (it.tags_ko || []).slice(0, 6).map(function (t) { return '<span>' + esc(t) + '</span>'; }).join('');
     return '<article class="pick-card' + (seld ? ' is-selected' : '') + '" role="button" tabindex="0" aria-pressed="' + seld + '" data-pick="' + esc(it.id) + '">' +
+      cardThumb(it) +
       '<div class="pc-top"><span class="pc-id">' + esc(it.id) + '</span><span class="b-cat">' + esc(it.category) + '</span><span class="pc-pick">' + pickLabel(seld) + '</span></div>' +
       '<h3 class="pc-title">' + esc(it.name_ko) + '</h3>' +
       (tags ? '<div class="pc-tags">' + tags + '</div>' : '') +
@@ -914,6 +983,7 @@
   }
   function hairCard(it, seld) {
     return '<article class="pick-card' + (seld ? ' is-selected' : '') + '" role="button" tabindex="0" aria-pressed="' + seld + '" data-pick="' + esc(it.id) + '">' +
+      cardThumb(it) +
       '<div class="pc-top"><span class="pc-id">' + esc(it.id) + '</span><span class="b-cat">' + esc(it.length) + '</span><span class="pc-pick">' + pickLabel(seld) + '</span></div>' +
       '<h3 class="pc-title">' + esc(it.name_ko) + '</h3>' +
       '<p class="pc-mood">' + esc(it.mood_ko) + '</p>' +
@@ -936,6 +1006,7 @@
   function paletteCard(it, seld) {
     var names = (it.colors || []).map(function (c) { return c.ko; }).join(' · ');
     return '<article class="pick-card' + (seld ? ' is-selected' : '') + '" role="button" tabindex="0" aria-pressed="' + seld + '" data-pick="' + esc(it.id) + '">' +
+      cardThumb(it) +
       '<div class="pc-top"><span class="pc-id">' + esc(it.id) + '</span><span class="b-cat">' + esc(it.category) + '</span><span class="pc-pick">' + pickLabel(seld) + '</span></div>' +
       swatchBar(it.colors) +
       '<h3 class="pc-title">' + esc(it.name_ko) + '</h3>' +
@@ -954,6 +1025,7 @@
   }
   function charCard(it, seld) {
     return '<article class="pick-card' + (seld ? ' is-selected' : '') + '" role="button" tabindex="0" aria-pressed="' + seld + '" data-pick="' + esc(it.id) + '">' +
+      cardThumb(it) +
       '<div class="pc-top"><span class="pc-id">' + esc(it.id) + '</span><span class="b-cat">' + esc(it.archetype_ko) + '</span><span class="pc-pick">' + pickLabel(seld) + '</span></div>' +
       '<h3 class="pc-title">' + esc(it.name_ko) + ' <span style="font-weight:500;color:var(--ink-faint)">· ' + esc(it.name_en) + '</span></h3>' +
       '<p class="pc-mood">' + esc(it.summary_ko) + '</p>' +
@@ -1114,9 +1186,12 @@
     p.set('from', 'studio');
     p.set('mode', mode);
     p.set('outfit', outfit ? outfit.keywords_en : '');
+    p.set('outfit_ko', outfit ? outfit.name_ko : '');
     p.set('location', light.ko);
+    p.set('lighting', light.id);
     p.set('mood', (palette ? palette.name_ko + ' · ' + palette.mood_ko : ''));
     p.set('pose', (pose ? pose.name_ko : '') + ' · ' + ang.ko);
+    p.set('angle', ang.ko);
     p.set('palette', palette ? palette.hex_list.join(' ') : '');
     if (mode === 'free' && idx.hair[sel.free.hair]) p.set('hair', idx.hair[sel.free.hair].name_ko);
     if (mode === 'character' && idx.character[sel.character.character]) {
@@ -1135,6 +1210,15 @@
     $('lightingSelect').value = state.lighting;
     $('guardToggle').checked = state.guard;
     $('guardText').textContent = state.guard ? '켜짐 · 자동 가드 적용' : '꺼짐 · 라이트 모드';
+    $('guardText').classList.toggle('is-on', state.guard);
+    $('guardText').classList.toggle('is-off', !state.guard);
+    var gb = $('guardBadge');
+    if (gb) {
+      gb.textContent = state.guard ? 'ON' : 'OFF';
+      gb.classList.toggle('is-on', state.guard);
+      gb.classList.toggle('is-off', !state.guard);
+      gb.setAttribute('title', state.guard ? 'Gold Seed v1.3 가드 ON — 자동 가드 문장이 프롬프트에 포함됩니다' : 'Gold Seed v1.3 가드 OFF — 선택 블록과 최소 가드만 조립됩니다');
+    }
     $('guardHint').textContent = state.guard
       ? DATA.templates.guard.note_ko
       : '가드 꺼짐 — 선택한 포즈·의상·헤어·색카 블록과 최소 가드 문장만 조립합니다.';
@@ -1362,8 +1446,89 @@
     }, 120);
   });
 
+  /* ── Fallback: 인라인 기본 추천 프리셋 (로딩 실패·지연·빈 응답) ── */
+  var FALLBACK_PRESETS = [
+    {
+      tag: '기본 추천 01 · 포즈',
+      title: '서기 · 콘트라포스토 · 허리에 손 얹기',
+      meta: 'POSE-01 · 정면 각도',
+      desc: '전신 1인 기본 스탠딩. 살짝 로우 앵글과 함께 쓰면 8.5등신 다리 라인이 살아납니다.',
+      prompt: '20-21 year old Korean woman, K-pop top visual-center tier beauty, slim V-line jaw, soft-matte natural skin with visible micro-pores, tack-sharp eye focus, 1x iPhone photo realism, 8.5-head editorial proportions — standing, contrapposto, hand on hip, front view, bright window natural light, pastel backdrop.'
+    },
+    {
+      tag: '기본 추천 02 · 의상',
+      title: '네이비 카디건 · 데님 진 · 블랙 로퍼',
+      meta: 'OUT-02 · 봄 코디',
+      desc: '가죽 가방과 실버 목걸이까지 포함한 담백한 데일리 조합.',
+      prompt: 'outfit: navy cardigan, denim jeans, black loafers, leather bag, silver necklace — clean daily styling, natural fabric folds, no logos.'
+    },
+    {
+      tag: '기본 추천 03 · 5색 색카',
+      title: '세이지 가든',
+      meta: 'PAL-02 · 싱그럽고 편안한 자연광 데일리',
+      desc: '세이지 그린 중심의 차분한 5색 배색. 창가 자연광과 잘 맞습니다.',
+      prompt: 'color palette: sage garden — sage green #378149, cream white #F5F5F4, light linen #F6F5F3, soft yellow #EBE2AD, light green #9FCE7E; natural window light.'
+    }
+  ];
+
+  var dataLoaded = false, loadTimer = null, loadSeq = 0;
+
+  function renderFallback() {
+    var box = $('fbCards');
+    if (!box || box.getAttribute('data-ready') === '1') return;
+    box.innerHTML = FALLBACK_PRESETS.map(function (f, i) {
+      return '<article class="fb-card">' +
+        '<span class="fb-tag">' + esc(f.tag) + '</span>' +
+        '<h4>' + esc(f.title) + '</h4>' +
+        '<p class="fb-meta">' + esc(f.meta) + '</p>' +
+        '<p>' + esc(f.desc) + '</p>' +
+        '<p class="fb-prompt">' + esc(f.prompt) + '</p>' +
+        '<button type="button" class="btn ghost fb-copy" data-fb-copy="' + i + '">예시 프롬프트 복사</button>' +
+      '</article>';
+    }).join('');
+    box.setAttribute('data-ready', '1');
+  }
+  function showFallback(reason) {
+    renderFallback();
+    var fb = $('fallback');
+    if (fb) fb.hidden = false;
+    emptyEl.classList.remove('is-on');
+    var note = $('fbNote');
+    if (note) {
+      note.textContent = reason === 'empty'
+        ? '데이터가 비어 있어요. 기본 추천 프리셋으로 먼저 시작하거나 다시 시도해 보세요.'
+        : (reason === 'slow'
+          ? '데이터를 불러오는 데 시간이 걸리고 있어요. 기본 추천 프리셋으로 먼저 시작하거나 다시 시도해 보세요.'
+          : '데이터를 불러오지 못했어요. 기본 추천 프리셋으로 먼저 시작하거나 다시 시도해 보세요.');
+    }
+  }
+  function hideFallback() {
+    var fb = $('fallback');
+    if (fb) fb.hidden = true;
+  }
+  function setRetryBusy(busy) {
+    var btn = $('fbRetry');
+    if (!btn) return;
+    btn.disabled = !!busy;
+    btn.textContent = busy ? '불러오는 중…' : '다시 불러오기';
+  }
+
+  $('fbCards').addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('[data-fb-copy]') : null;
+    if (!b) return;
+    var f = FALLBACK_PRESETS[Number(b.getAttribute('data-fb-copy'))];
+    if (!f) return;
+    var lbl = b.textContent;
+    copyText(f.prompt, function (ok) {
+      b.textContent = ok ? '복사됨 ✓' : '복사 실패';
+      b.classList.toggle('is-done', ok);
+      setTimeout(function () { b.textContent = lbl; b.classList.remove('is-done'); }, 1500);
+    });
+  });
+  $('fbRetry').addEventListener('click', function () { loadData(true); });
+
   /* ── 부트 ──────────────────────────────────────────── */
-  getJSON('./data/library-studio.json').then(function (data) {
+  function initStudio(data) {
     DATA = data;
     idx.pose = {}; idx.outfit = {}; idx.hair = {}; idx.palette = {}; idx.character = {};
     (data.poses || []).forEach(function (x) { idx.pose[x.id] = x; });
@@ -1402,7 +1567,7 @@
       return '<article class="rmcard' + (next ? ' is-next' : '') + '">' +
         '<div class="rmtop"><span class="rmstep">STEP ' + esc(r.step) + '</span><span class="rmstate">' + (next ? '예정' : '완료') + '</span></div>' +
         '<h3>' + esc(r.label) + '</h3>' +
-        '<p><b>' + esc(r.title) + '</b> — ' + esc(r.desc).replace('\ubd80\ub85d B ', '모션 랩 ') + '</p>' +
+        '<p><b>' + esc(r.title) + '</b> — ' + esc(r.desc) + '</p>' +
       '</article>';
     }).join('');
     if (data.meta.progress && data.meta.progress.next) {
@@ -1413,13 +1578,41 @@
     setMode('free');
     $('minibar').hidden = false;
     syncAds();
-  }).catch(function (err) {
-    $('err').hidden = false;
-    $('preview').textContent = '스튜디오 데이터를 불러오지 못했습니다.';
-    statusEl.textContent = '';
-    emptyEl.textContent = '스튜디오 데이터를 불러오지 못했습니다. 잠시 후 새로고침해 주세요.';
-    emptyEl.classList.add('is-on');
-  });
+  }
+
+  function loadData(isRetry) {
+    var seq = ++loadSeq;
+    if (isRetry) setRetryBusy(true);
+    clearTimeout(loadTimer);
+    loadTimer = setTimeout(function () {
+      if (seq === loadSeq && !dataLoaded) showFallback('slow');
+    }, 7000);
+    getJSON('./data/library-studio.json').then(function (data) {
+      if (seq !== loadSeq) return;
+      clearTimeout(loadTimer);
+      var total = (data && data.meta && data.meta.total_items) || 0;
+      if (!data || !(data.poses || []).length || !(data.costumes || []).length || !total) {
+        setRetryBusy(false);
+        statusEl.textContent = '';
+        showFallback('empty');
+        return;
+      }
+      dataLoaded = true;
+      hideFallback();
+      setRetryBusy(false);
+      $('err').hidden = true;
+      initStudio(data);
+    }).catch(function (err) {
+      if (seq !== loadSeq) return;
+      clearTimeout(loadTimer);
+      setRetryBusy(false);
+      statusEl.textContent = '';
+      showFallback('error');
+      if (!dataLoaded) $('preview').textContent = '스튜디오 데이터를 불러오지 못했습니다. 기본 추천 프리셋을 먼저 확인해 주세요.';
+    });
+  }
+
+  loadData(false);
 })();
 </script>
 </body>

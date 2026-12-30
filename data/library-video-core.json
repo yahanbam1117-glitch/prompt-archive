@@ -170,7 +170,9 @@
     "action": "한 손으로 폰을 든 1인칭 셀카 — 얼굴 일부에서 시작해 허리선을 스치고 측면을 돌아 얼굴로 복귀, 마지막엔 렌즈에 닿을 듯 가볍게 키스",
     "dialogue": "none",
     "line": ""
-   }
+   },
+   "access": "free",
+   "thumb_source": ""
   },
   {
    "id": "VID-002",
@@ -217,7 +219,9 @@
     "action": "미소·수줍·삐짐·갸웃 표정과 잔머리 넘기기·어깨 틀기·카메라에 다가오기를 즉흥적으로 3~4가지 조합",
     "dialogue": "none",
     "line": ""
-   }
+   },
+   "access": "free",
+   "thumb_source": ""
   },
   {
    "id": "VID-003",
@@ -264,7 +268,9 @@
     "action": "박자에 맞춘 숄더 팝 · 손하트 · 반 바퀴 턴 · 카메라 쪽 스텝, 윙크로 마무리",
     "dialogue": "none",
     "line": ""
-   }
+   },
+   "access": "free",
+   "thumb_source": ""
   },
   {
    "id": "VID-004",
@@ -311,7 +317,9 @@
     "action": "수줍은 미소·머리카락 넘기기·손짓으로 빌드업 후, 후반 3~4초에 렌즈로 훅 다가와 키스",
     "dialogue": "none",
     "line": ""
-   }
+   },
+   "access": "free",
+   "thumb_source": ""
   },
   {
    "id": "VID-005",
@@ -358,7 +366,9 @@
     "action": "놀라 웃기·손바닥으로 렌즈 가리기·삐진 척·눈 흘기기를 즉흥적으로 3~4가지 조합",
     "dialogue": "none",
     "line": ""
-   }
+   },
+   "access": "free",
+   "thumb_source": ""
   },
   {
    "id": "VID-006",
@@ -405,7 +415,9 @@
     "action": "등 뒤에서 걸어오다 어깨 너머로 천천히 뒤돌아보며 눈 맞춤, 코트 자락이 바람에 흔들림",
     "dialogue": "none",
     "line": ""
-   }
+   },
+   "access": "free",
+   "thumb_source": ""
   },
   {
    "id": "VID-007",
@@ -452,7 +464,9 @@
     "action": "나른하고 도도한 눈빛, 턱을 살짝 들고 내려다보기, 머리카락 쓸어 넘기기, 어깨선 틀기",
     "dialogue": "none",
     "line": ""
-   }
+   },
+   "access": "free",
+   "thumb_source": ""
   },
   {
    "id": "VID-008",
@@ -499,7 +513,9 @@
     "action": "가로등 보케 속에서 돌아보며 부드러운 미소, 밤바람에 흩날리는 머리카락 정리하기",
     "dialogue": "none",
     "line": ""
-   }
+   },
+   "access": "free",
+   "thumb_source": ""
   },
   {
    "id": "VID-009",
@@ -546,7 +562,9 @@
     "action": "바스트샷~얼굴 클로즈업에서 미소·눈웃음·윙크·삐진 입술 등 미세 표정 변화에 집중",
     "dialogue": "none",
     "line": ""
-   }
+   },
+   "access": "free",
+   "thumb_source": ""
   },
   {
    "id": "VID-010",
@@ -593,7 +611,9 @@
     "action": "고정 카메라 앞 리액션 — 숄더 팝·어깨 롤·볼 하트·손하트·윙크를 즉흥적으로 펼치고 가까이 다가와 키스 또는 손인사",
     "dialogue": "none",
     "line": ""
-   }
+   },
+   "access": "free",
+   "thumb_source": ""
   },
   {
    "id": "VID-011",
@@ -640,7 +660,9 @@
     "action": "미디엄·전신·허리 라인·얼굴 초근접을 매번 다른 순서로 오가며 시크·수줍 미소·어깨 틀기 조합",
     "dialogue": "none",
     "line": ""
-   }
+   },
+   "access": "free",
+   "thumb_source": ""
   },
   {
    "id": "VID-012",
@@ -687,7 +709,9 @@
     "action": "표정 풀(미소·수줍음·도도함·삐짐·윙크)과 행동 풀(머리 넘기기·어깨 리듬·볼 하트·가까이 다가오기)을 매번 다른 순서로 조합",
     "dialogue": "none",
     "line": ""
-   }
+   },
+   "access": "free",
+   "thumb_source": ""
   },
   {
    "id": "VID-013",
@@ -734,7 +758,9 @@
     "action": "컷마다 앵글을 바꿔 어깨 너머 뒤돌아보기 · 손끝 브이 · 옆모습에서 정면으로 전환",
     "dialogue": "none",
     "line": ""
-   }
+   },
+   "access": "free",
+   "thumb_source": ""
   },
   {
    "id": "VID-014",
@@ -781,7 +807,9 @@
     "action": "컷마다 앵글을 바꿔 어깨 너머 뒤돌아보기 · 손끝 브이 · 옆모습에서 정면으로 전환",
     "dialogue": "none",
     "line": ""
-   }
+   },
+   "access": "free",
+   "thumb_source": ""
   },
   {
    "id": "VID-015",
@@ -828,7 +856,9 @@
     "action": "어깨 너머로 시선을 두었다가 렌즈로 천천히 돌아오며 잔잔하게 미소 짓기",
     "dialogue": "none",
     "line": ""
-   }
+   },
+   "access": "free",
+   "thumb_source": ""
   },
   {
    "id": "VID-016",
@@ -875,7 +905,9 @@
     "action": "컷마다 앵글을 바꿔 어깨 너머 뒤돌아보기 · 손끝 브이 · 옆모습에서 정면으로 전환",
     "dialogue": "none",
     "line": ""
-   }
+   },
+   "access": "free",
+   "thumb_source": ""
   },
   {
    "id": "VID-017",
@@ -927,7 +959,9 @@
     "action": "샴페인 쿠프를 렌즈로 내밀었다가 머리카락을 넘기고 어깨를 드러내며 윙크로 마무리",
     "dialogue": "none",
     "line": ""
-   }
+   },
+   "access": "free",
+   "thumb_source": ""
   },
   {
    "id": "VID-018",
@@ -979,7 +1013,9 @@
     "action": "커튼 사이로 달빛이 흔들리며 렌즈로 천천히 돌아서고, 마지막 음절에 고개를 살짝 기울임",
     "dialogue": "ko",
     "line": "오늘은… 나만 봐줄 거예요?"
-   }
+   },
+   "access": "free",
+   "thumb_source": ""
   }
  ],
  "builder": {
@@ -1497,5 +1533,15 @@
    }
   ]
  },
- "schema_version": 2
+ "schema_version": 2,
+ "membership": {
+  "enabled": false,
+  "tiers": [
+   "free",
+   "monthly_3000",
+   "onetime_30000"
+  ],
+  "checkoutUrl": "",
+  "note": "유료화 자리 — 결제창 없음, 비활성 스위치만 둡니다. enabled 를 true 로 켜고 항목 access 를 \"member\" 로 바꾸면 해당 항목이 유료 대상이 됩니다. 지금은 전 항목 access \"free\"."
+ }
 }
