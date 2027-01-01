@@ -1,12 +1,12 @@
 {
  "schema": "relook-studio/v2",
  "meta": {
-  "version": "v2.0",
-  "stage": "1단계 개편",
+  "version": "v2.1",
+  "stage": "2단계 · 샘플 썸네일 1차 매칭",
   "title": "실사 모델 조합 스튜디오",
   "subtitle": "포즈·헤어·의상·5색 색카를 골라 실사 프롬프트를 실시간으로 조립하는 무료 실전 도구",
   "updated_at": "2027-01-01",
-  "badge": "무료 실전 도구 · 포즈 87 · 헤어 51+컬러 16 · 100% 클린 메타데이터",
+  "badge": "무료 실전 도구 · 포즈 87 · 헤어 51+컬러 16 · 샘플 30컷",
   "counts": {
    "poses": 87,
    "costumes": 30,
@@ -16,10 +16,89 @@
    "character_presets": 4
   },
   "total_items": 206,
+  "thumb_stats": {
+   "updated_at": "2027-01-01",
+   "assets_dir": "assets/studio-thumbs",
+   "asset_count": 30,
+   "poses": {
+    "total": 87,
+    "matched": 10,
+    "missing": 77,
+    "by_category": {
+     "스탠딩": {
+      "total": 13,
+      "matched": 4,
+      "missing": 9
+     },
+     "앉기": {
+      "total": 20,
+      "matched": 3,
+      "missing": 17
+     },
+     "쪼그려 앉기": {
+      "total": 4,
+      "matched": 0,
+      "missing": 4
+     },
+     "무릎·바닥": {
+      "total": 8,
+      "matched": 0,
+      "missing": 8
+     },
+     "눕기·기울임": {
+      "total": 12,
+      "matched": 1,
+      "missing": 11
+     },
+     "뒤돌아보기·비틀기": {
+      "total": 5,
+      "matched": 1,
+      "missing": 4
+     },
+     "상반신·손동작": {
+      "total": 25,
+      "matched": 1,
+      "missing": 24
+     }
+    }
+   },
+   "hairstyles": {
+    "total": 51,
+    "matched": 20,
+    "missing": 31,
+    "by_group": {
+     "숏·단발": {
+      "total": 16,
+      "matched": 3,
+      "missing": 13
+     },
+     "중단발": {
+      "total": 13,
+      "matched": 1,
+      "missing": 12
+     },
+     "롱": {
+      "total": 12,
+      "matched": 8,
+      "missing": 4
+     },
+     "묶음·업스타일": {
+      "total": 5,
+      "matched": 5,
+      "missing": 0
+     },
+     "특수·트렌드": {
+      "total": 5,
+      "matched": 3,
+      "missing": 2
+     }
+    }
+   }
+  },
   "progress": {
    "percent": 100,
-   "line": "1단계 개편 완료 · 포즈 87 · 헤어 51+컬러 16 · 의상 30 · 색카 18 · 캐릭터 4",
-   "next": "자체 대표 샘플 컷 매칭 → 영상 직결"
+   "line": "2단계 완료 · 샘플 썸네일 30컷 연결 (포즈 10/87 · 헤어 20/51)",
+   "next": "빈 슬롯 샘플 추가 생성 → 영상 직결"
   },
   "license_note": "외부 이미지 0장 · 자체 보유 클린 메타데이터만 수록(공개 안전 항목만) · AI 사용량 0% · 로그인·결제 없음",
   "free_notice": "누구나 무료로 쓰는 실전 프롬프트 스튜디오입니다. 로그인·결제·가입 절차가 없습니다.",
@@ -63,9 +142,16 @@
    },
    {
     "step": "03",
-    "label": "다음 단계 · 샘플 컷 매칭",
-    "title": "자체 대표 샘플 컷 · 영상 직결",
-    "desc": "조합마다 자체 생성한 대표 샘플 컷을 카드에 붙이고 영상 프롬프트 조립기로 이어 갑니다.",
+    "label": "2단계 · 샘플 썸네일 1차 매칭",
+    "title": "자체 모델 아카이브 30컷 연결 · 크게 보기",
+    "desc": "자체 보유 모델 아카이브 컷에서 포즈 10·헤어 20에 맞는 대표 샘플을 골라 가벼운 WebP 썸네일로 연결했습니다. 샘플 있는 카드만 모아 보기와 크게 보기(라이트박스)를 지원합니다.",
+    "state": "done"
+   },
+   {
+    "step": "04",
+    "label": "다음 단계 · 빈 슬롯 추가 생성",
+    "title": "미연결 슬롯 샘플 보강 · 영상 직결",
+    "desc": "아직 샘플이 없는 포즈·헤어 슬롯에 자체 대표 컷을 이어 붙이고, 모션 랩 영상 프롬프트 조립기로 이어 갑니다.",
     "state": "next"
    }
   ]
@@ -216,8 +302,8 @@
    "frame": "전신",
    "icon": "standing",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-04.webp",
+   "thumb_source": "model-archive:CP-20261228-B002-04"
   },
   {
    "id": "POSE-05",
@@ -364,8 +450,8 @@
    "frame": "전신",
    "icon": "standing",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-08.webp",
+   "thumb_source": "model-archive:CP-20261229-B002-04"
   },
   {
    "id": "POSE-09",
@@ -438,8 +524,8 @@
    "frame": "전신",
    "icon": "standing",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-10.webp",
+   "thumb_source": "model-archive:CP-20261230-B002-01"
   },
   {
    "id": "POSE-11",
@@ -512,8 +598,8 @@
    "frame": "전신",
    "icon": "standing",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-12.webp",
+   "thumb_source": "model-archive:CP-20270101-B001-04"
   },
   {
    "id": "POSE-13",
@@ -919,8 +1005,8 @@
    "frame": "전신",
    "icon": "sitting",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-23.webp",
+   "thumb_source": "model-archive:CP-20261229-B003-01"
   },
   {
    "id": "POSE-24",
@@ -1067,8 +1153,8 @@
    "frame": "전신",
    "icon": "sitting",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-27.webp",
+   "thumb_source": "model-archive:CP-20261231-B003-01"
   },
   {
    "id": "POSE-28",
@@ -1252,8 +1338,8 @@
    "frame": "전신",
    "icon": "sitting",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-32.webp",
+   "thumb_source": "model-archive:CP-20261229-B004-04"
   },
   {
    "id": "POSE-33",
@@ -1955,8 +2041,8 @@
    "frame": "전신",
    "icon": "recline",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-51.webp",
+   "thumb_source": "model-archive:CP-20261231-B004-04"
   },
   {
    "id": "POSE-52",
@@ -2214,8 +2300,8 @@
    "frame": "전신",
    "icon": "lookback",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-58.webp",
+   "thumb_source": "model-archive:CP-20261227-B004-03"
   },
   {
    "id": "POSE-59",
@@ -3065,8 +3151,8 @@
    "frame": "상반신",
    "icon": "hands",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-81.webp",
+   "thumb_source": "model-archive:CP-20261229-B001-02"
   },
   {
    "id": "POSE-82",
@@ -4024,8 +4110,8 @@
    "prompt_en": "above-brow blunt bangs, mini bob, doll-like youthful look",
    "icon": "hair-short",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-08.webp",
+   "thumb_source": "model-archive:CP-20261226-B001-03"
   },
   {
    "id": "HAIR-09",
@@ -4039,8 +4125,8 @@
    "prompt_en": "face-framing layered short bob, cheek-contouring layers",
    "icon": "hair-short",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-09.webp",
+   "thumb_source": "model-archive:CP-20261227-B005-04"
   },
   {
    "id": "HAIR-10",
@@ -4084,8 +4170,8 @@
    "prompt_en": "blunt straight one-length bob, no bangs, sleek finish",
    "icon": "hair-short",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-12.webp",
+   "thumb_source": "model-archive:CP-20261227-B002-01"
   },
   {
    "id": "HAIR-13",
@@ -4339,8 +4425,8 @@
    "prompt_en": "collarbone-length layered long bob, smoky ash beige",
    "icon": "hair-medium",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-29.webp",
+   "thumb_source": "model-archive:CP-20261227-B001-01"
   },
   {
    "id": "HAIR-30",
@@ -4354,8 +4440,8 @@
    "prompt_en": "two-way bangs with Korean layered semi-long hair",
    "icon": "hair-long",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-30.webp",
+   "thumb_source": "model-archive:CP-20261229-B001-02"
   },
   {
    "id": "HAIR-31",
@@ -4369,8 +4455,8 @@
    "prompt_en": "S-curl semi-long hair with sheer translucent color, graceful S-wave",
    "icon": "hair-long",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-31.webp",
+   "thumb_source": "model-archive:CP-20270101-B002-02"
   },
   {
    "id": "HAIR-32",
@@ -4384,8 +4470,8 @@
    "prompt_en": "high-layer cut semi-long hair, lavender ash beige, voluminous tiers",
    "icon": "hair-long",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-32.webp",
+   "thumb_source": "model-archive:CP-20261231-B002-03"
   },
   {
    "id": "HAIR-33",
@@ -4399,8 +4485,8 @@
    "prompt_en": "airy blunt bangs with choppy layered cut, wispy strands",
    "icon": "hair-long",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-33.webp",
+   "thumb_source": "model-archive:CP-20270101-B001-02"
   },
   {
    "id": "HAIR-34",
@@ -4444,8 +4530,8 @@
    "prompt_en": "face-framing layered semi-long hair, milk-tea beige",
    "icon": "hair-long",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-36.webp",
+   "thumb_source": "model-archive:CP-20270101-B001-04"
   },
   {
    "id": "HAIR-37",
@@ -4489,8 +4575,8 @@
    "prompt_en": "Korean light feather-cut layers in ash beige, airy texture",
    "icon": "hair-long",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-39.webp",
+   "thumb_source": "model-archive:CP-20270101-B003-03"
   },
   {
    "id": "HAIR-40",
@@ -4504,8 +4590,8 @@
    "prompt_en": "single-curl layered cut with wispy face-framing strands, chocolate brown",
    "icon": "hair-long",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-40.webp",
+   "thumb_source": "model-archive:CP-20270101-B005-01"
   },
   {
    "id": "HAIR-41",
@@ -4519,8 +4605,8 @@
    "prompt_en": "side-swept bangs with airy curls, soft romantic waves",
    "icon": "hair-long",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-41.webp",
+   "thumb_source": "model-archive:CP-20270101-B002-03"
   },
   {
    "id": "HAIR-42",
@@ -4534,8 +4620,8 @@
    "prompt_en": "high bun updo with all hair gathered on top of the head, soft face-framing baby hairs",
    "icon": "hair-updo",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-42.webp",
+   "thumb_source": "model-archive:CP-20261229-B004-04"
   },
   {
    "id": "HAIR-43",
@@ -4549,8 +4635,8 @@
    "prompt_en": "elegant low bun updo at the nape with loose face-framing strands",
    "icon": "hair-updo",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-43.webp",
+   "thumb_source": "model-archive:CP-20261228-B003-02"
   },
   {
    "id": "HAIR-44",
@@ -4564,8 +4650,8 @@
    "prompt_en": "half-up half-down hairstyle with the top section pinned back and the rest flowing loose",
    "icon": "hair-updo",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-44.webp",
+   "thumb_source": "model-archive:CP-20261231-B001-02"
   },
   {
    "id": "HAIR-45",
@@ -4579,8 +4665,8 @@
    "prompt_en": "sleek high ponytail tied at the crown, bouncy long tail, clean neck line",
    "icon": "hair-updo",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-45.webp",
+   "thumb_source": "model-archive:CP-20270101-B002-01"
   },
   {
    "id": "HAIR-46",
@@ -4594,8 +4680,8 @@
    "prompt_en": "low twin tails tied into two pigtails draping over the shoulders, soft wispy strands",
    "icon": "hair-updo",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-46.webp",
+   "thumb_source": "model-archive:CP-20261226-B002-01"
   },
   {
    "id": "HAIR-47",
@@ -4609,8 +4695,8 @@
    "prompt_en": "short wolf cut, mini wolf cut with short crown and feathered layers",
    "icon": "hair-trend",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-47.webp",
+   "thumb_source": "model-archive:CP-20261226-B001-04"
   },
   {
    "id": "HAIR-48",
@@ -4624,8 +4710,8 @@
    "prompt_en": "butterfly cut layered hair with wide face-framing tiers, hazelnut color",
    "icon": "hair-trend",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-48.webp",
+   "thumb_source": "model-archive:CP-20261228-B001-04"
   },
   {
    "id": "HAIR-49",
@@ -4639,8 +4725,8 @@
    "prompt_en": "medium-long wolf cut in cherry red, shaggy layered ends",
    "icon": "hair-trend",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-49.webp",
+   "thumb_source": "model-archive:CP-20261227-B003-01"
   },
   {
    "id": "HAIR-50",
