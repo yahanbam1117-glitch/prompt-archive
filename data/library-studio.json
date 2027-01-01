@@ -1,12 +1,12 @@
 {
  "schema": "relook-studio/v2",
  "meta": {
-  "version": "v2.3",
-  "stage": "2단계 · 샘플 썸네일 매칭 (108컷)",
+  "version": "v2.4",
+  "stage": "2단계 · 샘플 썸네일 매칭 (112컷)",
   "title": "실사 모델 조합 스튜디오",
   "subtitle": "포즈·헤어·의상·5색 색카를 골라 실사 프롬프트를 실시간으로 조립하는 무료 실전 도구",
   "updated_at": "2027-01-02",
-  "badge": "무료 실전 도구 · 포즈 87 · 헤어 51+컬러 16 · 샘플 108컷",
+  "badge": "무료 실전 도구 · 포즈 87 · 헤어 51+컬러 16 · 샘플 112컷",
   "counts": {
    "poses": 87,
    "costumes": 30,
@@ -19,11 +19,11 @@
   "thumb_stats": {
    "updated_at": "2027-01-02",
    "assets_dir": "assets/studio-thumbs",
-   "asset_count": 108,
+   "asset_count": 112,
    "poses": {
     "total": 87,
-    "matched": 58,
-    "missing": 29,
+    "matched": 62,
+    "missing": 25,
     "by_category": {
      "스탠딩": {
       "total": 13,
@@ -32,8 +32,8 @@
      },
      "앉기": {
       "total": 20,
-      "matched": 10,
-      "missing": 10
+      "matched": 11,
+      "missing": 9
      },
      "쪼그려 앉기": {
       "total": 4,
@@ -42,8 +42,8 @@
      },
      "무릎·바닥": {
       "total": 8,
-      "matched": 6,
-      "missing": 2
+      "matched": 7,
+      "missing": 1
      },
      "눕기·기울임": {
       "total": 12,
@@ -52,13 +52,13 @@
      },
      "뒤돌아보기·비틀기": {
       "total": 5,
-      "matched": 2,
-      "missing": 3
+      "matched": 3,
+      "missing": 2
      },
      "상반신·손동작": {
       "total": 25,
-      "matched": 17,
-      "missing": 8
+      "matched": 18,
+      "missing": 7
      }
     }
    },
@@ -97,7 +97,7 @@
   },
   "progress": {
    "percent": 100,
-   "line": "2단계 진행 · 샘플 썸네일 108컷 연결 (포즈 58/87 · 헤어 50/51)",
+   "line": "2단계 진행 · 샘플 썸네일 112컷 연결 (포즈 62/87 · 헤어 50/51)",
    "next": "빈 슬롯 샘플 추가 생성 → 영상 직결"
   },
   "license_note": "외부 이미지 0장 · 자체 보유 클린 메타데이터만 수록(공개 안전 항목만) · AI 사용량 0% · 로그인·결제 없음",
@@ -143,8 +143,8 @@
    {
     "step": "03",
     "label": "2단계 · 샘플 썸네일 1차 매칭",
-    "title": "자체 모델 아카이브 108컷 연결 · 크게 보기",
-    "desc": "자체 보유 모델 아카이브 컷에서 포즈 58·헤어 50에 맞는 대표 샘플 108컷을 골라 가벼운 WebP 썸네일로 연결했습니다. 샘플 있는 카드만 모아 보기와 크게 보기(라이트박스)를 지원합니다.",
+    "title": "자체 모델 아카이브 112컷 연결 · 크게 보기",
+    "desc": "자체 보유 모델 아카이브 컷에서 포즈 62·헤어 50에 맞는 대표 샘플 112컷을 골라 가벼운 WebP 썸네일로 연결했습니다. 샘플 있는 카드만 모아 보기와 크게 보기(라이트박스)를 지원합니다.",
     "state": "done"
    },
    {
@@ -1264,8 +1264,8 @@
    "frame": "전신",
    "icon": "sitting",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-30.webp",
+   "thumb_source": "model-archive:CP-20270102-B017-03"
   },
   {
    "id": "POSE-31",
@@ -1819,8 +1819,8 @@
    "frame": "전신",
    "icon": "kneel",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-45.webp",
+   "thumb_source": "model-archive:CP-20270102-B019-03"
   },
   {
    "id": "POSE-46",
@@ -2448,8 +2448,8 @@
    "frame": "전신",
    "icon": "lookback",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-62.webp",
+   "thumb_source": "model-archive:CP-20270102-B021-04"
   },
   {
    "id": "POSE-63",
@@ -3003,8 +3003,8 @@
    "frame": "상반신",
    "icon": "hands",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-77.webp",
+   "thumb_source": "model-archive:CP-20270102-B022-03"
   },
   {
    "id": "POSE-78",
