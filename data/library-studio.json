@@ -5978,7 +5978,7 @@
   "provider": "auto-api-with-fallback",
   "endpoint": "/api/analyze-outfit",
   "status": "endpoint-ready",
-  "model_default": "gemini-2.5-flash",
+  "model_default": "gemini-3.5-flash-lite",
   "image_max_side": 768,
   "image_quality": 0.8,
   "max_image_bytes": 4194304,
@@ -5986,6 +5986,10 @@
   "max_colors": 5,
   "min_colors": 3,
   "question_template_ko": "아래에 첨부한 의상 사진을 패션 스타일리스트처럼 정밀 분석해 주세요.\n사진 속 인물의 옷차림 전체를 보고, 실제 이미지 생성 프롬프트에 바로 쓸 수 있게 묘사해 주세요.\n\n{color_hints}꼭 확인할 항목: 아우터 / 상의 / 하의 / 소재(원단·질감) / 핏(실루엣) / 디테일(단추·지퍼·프릴·패턴·로고 유무) / 신발·가방·액세서리 / 전체 무드.\n읽히는 브랜드 로고나 글자는 추측하지 말고 \"no logos\"로 적어 주세요.\n\n출력은 아래 형식 그대로, 설명이나 인사말 없이 두 블록만 주세요.\n\n[KO]\n아우터: \n상의: \n하의: \n소재: \n핏: \n디테일: \n신발·가방: \n전체 무드: \n\n[EN]\nouterwear: \ntop: \nbottom: \nfabric: \nfit: \ndetails: \nshoes & bag: \noverall mood: ",
-  "question_template_en": "Analyze the attached outfit photo like a fashion stylist. Describe it so it can be used directly in an image-generation prompt.\nCover: outerwear / top / bottom / fabric / fit / details / shoes & bag / accessories / overall mood. Do not guess brand logos or text; write \"no logos\".\n\n{color_hints}Return only these two blocks, exactly in this format:\n\n[KO]\n아우터: \n상의: \n하의: \n소재: \n핏: \n디테일: \n신발·가방: \n전체 무드: \n\n[EN]\nouterwear: \ntop: \nbottom: \nfabric: \nfit: \ndetails: \nshoes & bag: \noverall mood: "
+  "question_template_en": "Analyze the attached outfit photo like a fashion stylist. Describe it so it can be used directly in an image-generation prompt.\nCover: outerwear / top / bottom / fabric / fit / details / shoes & bag / accessories / overall mood. Do not guess brand logos or text; write \"no logos\".\n\n{color_hints}Return only these two blocks, exactly in this format:\n\n[KO]\n아우터: \n상의: \n하의: \n소재: \n핏: \n디테일: \n신발·가방: \n전체 무드: \n\n[EN]\nouterwear: \ntop: \nbottom: \nfabric: \nfit: \ndetails: \nshoes & bag: \noverall mood: ",
+  "model_fallbacks": [
+   "gemini-3.1-flash-lite",
+   "gemini-flash-lite-latest"
+  ]
  }
 }

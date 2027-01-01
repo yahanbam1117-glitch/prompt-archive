@@ -32,7 +32,9 @@ const ALLOWED_ORIGINS = [
 const ALLOWED_MIME = ['image/jpeg', 'image/png', 'image/webp', 'image/gif'];
 const MAX_DECODED_BYTES = 4 * 1024 * 1024;
 const MAX_BASE64_CHARS = Math.ceil(MAX_DECODED_BYTES / 3) * 4;
-const DEFAULT_MODEL = 'gemini-2.5-flash';
+const DEFAULT_MODEL = 'gemini-3.5-flash-lite';
+// 기본/지정 모델이 제공 종료(NOT_FOUND)되면 이 순서로 대체 모델을 시도한다.
+const FALLBACK_MODELS = ['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-flash-lite-latest'];
 const GEMINI_TIMEOUT_MS = 25000;
 
 function isAllowedOrigin(origin) {
@@ -218,67 +220,89 @@ export async function onRequestPost(context) {
     return jsonFail('invalid_image', '이미지 데이터가 너무 작습니다.', 400, origin);
   }
 
-  const model = (typeof env.GEMINI_MODEL === 'string' && env.GEMINI_MODEL.trim()) || DEFAULT_MODEL;
-  const endpoint = 'https://generativelanguage.googleapis.com/v1beta/models/' +
-    encodeURIComponent(model) + ':generateContent?key=' + encodeURIComponent(apiKey);
+  const userPromptText = buildUserPrompt(buildColorHintText(raw.colorHints));
+  const preferredModel = (typeof env.GEMINI_MODEL === 'string' && env.GEMINI_MODEL.trim()) || DEFAULT_MODEL;
+  const models = [preferredModel];
+  FALLBACK_MODELS.forEach(function (m) { if (models.indexOf(m) === -1) models.push(m); });
 
-  const generationConfig = {
-    temperature: 0.3,
-    maxOutputTokens: 512,
-    responseMimeType: 'application/json'
-  };
-  // gemini-2.5 계열은 thinking 토큰이 maxOutputTokens를 잡아먹지 않도록 thinking을 끈다.
-  if (/2\.5/.test(model)) generationConfig.thinkingConfig = { thinkingBudget: 0 };
-
-  const geminiBody = {
-    systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
-    contents: [{
-      role: 'user',
-      parts: [
-        { text: buildUserPrompt(buildColorHintText(raw.colorHints)) },
-        { inlineData: { mimeType: mimeType, data: b64 } }
-      ]
-    }],
-    generationConfig: generationConfig
-  };
-
-  const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
-  const timer = controller ? setTimeout(function () { controller.abort(); }, GEMINI_TIMEOUT_MS) : null;
-
-  let upstreamRes;
-  try {
-    upstreamRes = await fetch(endpoint, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(geminiBody),
-      signal: controller ? controller.signal : undefined
-    });
-  } catch (e) {
-    if (timer) clearTimeout(timer);
-    const aborted = e && (e.name === 'AbortError' || e.name === 'TimeoutError');
-    return jsonFail(
-      aborted ? 'timeout' : 'upstream_unreachable',
-      aborted ? '의상 분석이 오래 걸려 중단했습니다. 잠시 후 다시 시도해 주세요.' : '의상 분석 서비스에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요.',
-      504,
-      origin
-    );
-  }
-  if (timer) clearTimeout(timer);
-
+  let upstreamRes = null;
   let upstreamText = '';
-  try { upstreamText = await upstreamRes.text(); } catch (e) { upstreamText = ''; }
+  let usedModel = preferredModel;
 
-  if (!upstreamRes.ok) {
+  for (let mi = 0; mi < models.length; mi++) {
+    const model = models[mi];
+    const endpoint = 'https://generativelanguage.googleapis.com/v1beta/models/' +
+      encodeURIComponent(model) + ':generateContent?key=' + encodeURIComponent(apiKey);
+
+    const generationConfig = {
+      temperature: 0.3,
+      maxOutputTokens: 512,
+      responseMimeType: 'application/json'
+    };
+    // gemini-2.5 계열은 thinking 토큰이 maxOutputTokens를 잡아먹지 않도록 thinking을 끈다.
+    if (/2\.5/.test(model)) generationConfig.thinkingConfig = { thinkingBudget: 0 };
+
+    const geminiBody = {
+      systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
+      contents: [{
+        role: 'user',
+        parts: [
+          { text: userPromptText },
+          { inlineData: { mimeType: mimeType, data: b64 } }
+        ]
+      }],
+      generationConfig: generationConfig
+    };
+
+    const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+    const timer = controller ? setTimeout(function () { controller.abort(); }, GEMINI_TIMEOUT_MS) : null;
+
+    try {
+      upstreamRes = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(geminiBody),
+        signal: controller ? controller.signal : undefined
+      });
+    } catch (e) {
+      if (timer) clearTimeout(timer);
+      const aborted = e && (e.name === 'AbortError' || e.name === 'TimeoutError');
+      return jsonFail(
+        aborted ? 'timeout' : 'upstream_unreachable',
+        aborted ? '의상 분석이 오래 걸려 중단했습니다. 잠시 후 다시 시도해 주세요.' : '의상 분석 서비스에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요.',
+        504,
+        origin
+      );
+    }
+    if (timer) clearTimeout(timer);
+
+    try { upstreamText = await upstreamRes.text(); } catch (e) { upstreamText = ''; }
+    if (upstreamRes.ok) { usedModel = model; break; }
+
+    // 이 모델이 제공 종료(404 NOT_FOUND)면 다음 대체 모델로 넘어간다.
+    let notFound = upstreamRes.status === 404;
+    if (!notFound) {
+      try {
+        const errJson = JSON.parse(upstreamText);
+        if (errJson && errJson.error && errJson.error.status === 'NOT_FOUND') notFound = true;
+      } catch (e) {}
+    }
+    if (notFound && mi < models.length - 1) continue;
+    break;
+  }
+
+  if (!upstreamRes || !upstreamRes.ok) {
     let upstreamStatus = '';
     try {
       const errJson = JSON.parse(upstreamText);
       upstreamStatus = (errJson && errJson.error && errJson.error.status) || '';
     } catch (e) {}
-    const isQuota = upstreamRes.status === 429 || upstreamStatus === 'RESOURCE_EXHAUSTED';
+    const status = upstreamRes ? upstreamRes.status : 502;
+    const isQuota = status === 429 || upstreamStatus === 'RESOURCE_EXHAUSTED';
     if (isQuota) {
       return jsonFail('rate_limited', 'AI 분석 요청이 잠시 몰렸습니다. 잠시 후 다시 시도해 주세요.', 429, origin);
     }
-    if (upstreamRes.status === 400 || upstreamRes.status === 401 || upstreamRes.status === 403) {
+    if (status === 400 || status === 401 || status === 403) {
       // 키 값이나 업스트림 원문은 절대 응답에 넣지 않는다.
       return jsonFail('upstream_auth_error', '의상 분석 API 설정을 확인해 주세요.', 502, origin);
     }
@@ -332,7 +356,7 @@ export async function onRequestPost(context) {
     en: en,
     items_ko: items,
     summary_ko: summary,
-    model: model
+    model: usedModel
   }, 200, origin);
 }
 
