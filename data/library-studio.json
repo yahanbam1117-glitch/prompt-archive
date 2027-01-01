@@ -1,40 +1,43 @@
 {
- "schema": "relook-studio/v1",
+ "schema": "relook-studio/v2",
  "meta": {
-  "version": "v1.0",
-  "stage": "1단계",
+  "version": "v2.0",
+  "stage": "1단계 개편",
   "title": "실사 모델 조합 스튜디오",
-  "subtitle": "헤어·의상·포즈·5색 색카를 골라 실사 프롬프트를 실시간으로 조립하는 워크벤치",
-  "updated_at": "2026-12-31",
-  "badge": "1단계 · 핵심 조합 4종 · 100% 클린 메타데이터",
+  "subtitle": "포즈·헤어·의상·5색 색카를 골라 실사 프롬프트를 실시간으로 조립하는 무료 실전 도구",
+  "updated_at": "2027-01-01",
+  "badge": "무료 실전 도구 · 포즈 87 · 헤어 51+컬러 16 · 100% 클린 메타데이터",
   "counts": {
-   "poses": 23,
+   "poses": 87,
    "costumes": 30,
-   "hairstyles": 25,
+   "hairstyles": 51,
+   "hair_colors": 16,
    "palettes": 18,
    "character_presets": 4
   },
-  "total_items": 100,
+  "total_items": 206,
   "progress": {
    "percent": 100,
-   "line": "1단계 틀 구축 100% · 대표 컷 매칭 0% — 매일 확장 예정",
-   "next": "매일 +10% 자체 샘플 컷 매칭 → 영상 직결"
+   "line": "1단계 개편 완료 · 포즈 87 · 헤어 51+컬러 16 · 의상 30 · 색카 18 · 캐릭터 4",
+   "next": "자체 대표 샘플 컷 매칭 → 영상 직결"
   },
-  "license_note": "외부 이미지 0장 · 자체 보유 클린 메타데이터만 수록(공개 안전 항목만) · AI 사용량 0%",
+  "license_note": "외부 이미지 0장 · 자체 보유 클린 메타데이터만 수록(공개 안전 항목만) · AI 사용량 0% · 로그인·결제 없음",
+  "free_notice": "누구나 무료로 쓰는 실전 프롬프트 스튜디오입니다. 로그인·결제·가입 절차가 없습니다.",
   "scope_legend": {
    "public": "공개 가능 — 공개 룩북·릴스에 그대로 사용"
   },
   "defaults": {
    "free": {
     "pose": "POSE-01",
-    "angle": "low",
+    "angle": "front",
     "outfit": "OUT-02",
-    "hair": "HAIR-12",
+    "hair": "HAIR-01",
+    "hair_color": "HC-02",
     "palette": "PAL-02"
    },
    "character": {
     "character": "CH-01",
-    "pose": "POSE-17",
+    "pose": "POSE-14",
     "angle": "front",
     "outfit": "OUT-03",
     "palette": "PAL-03"
@@ -47,22 +50,22 @@
    {
     "step": "01",
     "label": "1단계 · 틀 구축 완료",
-    "title": "2모드 워크벤치 · 100종 클린 메타데이터",
-    "desc": "포즈 23 · 의상 30 · 헤어 25 · 색카 18 · 캐릭터 시드 4종을 공개 안전 항목만으로 탑재. 외부 이미지 0장, AI 사용량 0%.",
+    "title": "2모드 워크벤치 · 클린 메타데이터",
+    "desc": "포즈·헤어·컬러·의상·색카·캐릭터 시드를 공개 안전 항목만으로 탑재. 외부 이미지 0장, AI 사용량 0%.",
     "state": "done"
    },
    {
     "step": "02",
-    "label": "2단계 · 매일 +10%",
-    "title": "자체 샘플 컷 매칭",
-    "desc": "조합마다 자체 생성한 대표 샘플 컷을 매일 조금씩 붙여 카드가 실제 결과 미리보기로 바뀝니다.",
-    "state": "next"
+    "label": "1단계 개편 · 포즈·헤어 확장",
+    "title": "포즈 87 · 헤어 51 + 컬러 16 · 의상 사진 첨부",
+    "desc": "유형별 포즈와 각도 스위치, 헤어 스타일+컬러 칩, 의상 사진 첨부(브라우저 내부 처리)로 한/영/한+영 프롬프트를 직접 수정해 복사합니다.",
+    "state": "done"
    },
    {
     "step": "03",
-    "label": "3단계 · 영상 직결",
-    "title": "조합 → 영상 프롬프트",
-    "desc": "이 설정으로 영상 만들기를 눌러 모션 랩 영상 조립기로 의상·조명·무드 요약을 넘기고 10~15초 영상으로 이어 갑니다.",
+    "label": "다음 단계 · 샘플 컷 매칭",
+    "title": "자체 대표 샘플 컷 · 영상 직결",
+    "desc": "조합마다 자체 생성한 대표 샘플 컷을 카드에 붙이고 영상 프롬프트 조립기로 이어 갑니다.",
     "state": "next"
    }
   ]
@@ -70,461 +73,3220 @@
  "poses": [
   {
    "id": "POSE-01",
-   "name_ko": "서기 · 콘트라포스토 · 허리에 손 얹기",
-   "name_en": "Standing, contrapposto, hand on hip",
-   "system": "전신 1인·기본 계열",
-   "category": "스탠딩 포즈",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
-   "default_angle": "front",
+   "category": "스탠딩",
+   "title_ko": "서기 · 콘트라포스토 · 허리에 손 얹기",
+   "title_en": "Standing, contrapposto, hand on hip",
+   "desc_ko": "전신이 보이도록 서서 취하는 포즈 — 서기, 콘트라포스토, 허리에 손 얹기.",
+   "prompt_ko": "서기, 콘트라포스토, 허리에 손 얹기",
    "prompt_en": "standing, contrapposto, hand on hip",
+   "angles": {
+    "front": {
+     "ko": "서기, 콘트라포스토, 허리에 손 얹기 — 정면",
+     "en": "standing, contrapposto, hand on hip, front view"
+    },
+    "quarter": {
+     "ko": "서기, 콘트라포스토, 허리에 손 얹기 — 반측면(3/4)",
+     "en": "standing, contrapposto, hand on hip, three-quarter view"
+    },
+    "side": {
+     "ko": "서기, 콘트라포스토, 허리에 손 얹기 — 측면",
+     "en": "standing, contrapposto, hand on hip, side view"
+    },
+    "back": {
+     "ko": "서기, 콘트라포스토, 허리에 손 얹기 — 후면(뒷모습)",
+     "en": "standing, contrapposto, hand on hip, back view, seen from behind"
+    },
+    "high": {
+     "ko": "서기, 콘트라포스토, 허리에 손 얹기 — 부감(위에서)",
+     "en": "standing, contrapposto, hand on hip, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "standing",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "POSE-02",
-   "name_ko": "서기 · 양손으로 머리 쓸어 올리기",
-   "name_en": "Standing, hands running through hair",
-   "system": "전신 1인·기본 계열",
-   "category": "스탠딩 포즈",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
-   "default_angle": "front",
+   "category": "스탠딩",
+   "title_ko": "서기 · 양손으로 머리 쓸어 올리기",
+   "title_en": "Standing, hands running through hair",
+   "desc_ko": "전신이 보이도록 서서 취하는 포즈 — 서기, 양손으로 머리 쓸어 올리기.",
+   "prompt_ko": "서기, 양손으로 머리 쓸어 올리기",
    "prompt_en": "standing, hands running through hair",
+   "angles": {
+    "front": {
+     "ko": "서기, 양손으로 머리 쓸어 올리기 — 정면",
+     "en": "standing, hands running through hair, front view"
+    },
+    "quarter": {
+     "ko": "서기, 양손으로 머리 쓸어 올리기 — 반측면(3/4)",
+     "en": "standing, hands running through hair, three-quarter view"
+    },
+    "side": {
+     "ko": "서기, 양손으로 머리 쓸어 올리기 — 측면",
+     "en": "standing, hands running through hair, side view"
+    },
+    "back": {
+     "ko": "서기, 양손으로 머리 쓸어 올리기 — 후면(뒷모습)",
+     "en": "standing, hands running through hair, back view, seen from behind"
+    },
+    "high": {
+     "ko": "서기, 양손으로 머리 쓸어 올리기 — 부감(위에서)",
+     "en": "standing, hands running through hair, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "standing",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "POSE-03",
-   "name_ko": "서기 · 뒤돌아보며 시선 주기",
-   "name_en": "Standing, looking over shoulder",
-   "system": "전신 1인·기본 계열",
-   "category": "스탠딩 포즈",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
+   "category": "스탠딩",
+   "title_ko": "서기 · 양손 허리에 얹기",
+   "title_en": "Standing, hands on hips",
+   "desc_ko": "전신이 보이도록 서서 취하는 포즈 — 서기, 양손 허리에 얹기.",
+   "prompt_ko": "서기, 양손 허리에 얹기",
+   "prompt_en": "standing, hands on hips",
+   "angles": {
+    "front": {
+     "ko": "서기, 양손 허리에 얹기 — 정면",
+     "en": "standing, hands on hips, front view"
+    },
+    "quarter": {
+     "ko": "서기, 양손 허리에 얹기 — 반측면(3/4)",
+     "en": "standing, hands on hips, three-quarter view"
+    },
+    "side": {
+     "ko": "서기, 양손 허리에 얹기 — 측면",
+     "en": "standing, hands on hips, side view"
+    },
+    "back": {
+     "ko": "서기, 양손 허리에 얹기 — 후면(뒷모습)",
+     "en": "standing, hands on hips, back view, seen from behind"
+    },
+    "high": {
+     "ko": "서기, 양손 허리에 얹기 — 부감(위에서)",
+     "en": "standing, hands on hips, high-angle shot looking down"
+    }
+   },
    "default_angle": "front",
-   "prompt_en": "standing, looking over shoulder",
+   "frame": "전신",
+   "icon": "standing",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "POSE-04",
-   "name_ko": "서기 · 양손 허리에 얹기",
-   "name_en": "Standing, hands on hips",
-   "system": "전신 1인·기본 계열",
-   "category": "스탠딩 포즈",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
+   "category": "스탠딩",
+   "title_ko": "서기 · 양팔 위로 뻗기",
+   "title_en": "Standing, arms stretched overhead",
+   "desc_ko": "전신이 보이도록 서서 취하는 포즈 — 서기, 양팔 위로 뻗기.",
+   "prompt_ko": "서기, 양팔 위로 뻗기",
+   "prompt_en": "standing, arms stretched overhead",
+   "angles": {
+    "front": {
+     "ko": "서기, 양팔 위로 뻗기 — 정면",
+     "en": "standing, arms stretched overhead, front view"
+    },
+    "quarter": {
+     "ko": "서기, 양팔 위로 뻗기 — 반측면(3/4)",
+     "en": "standing, arms stretched overhead, three-quarter view"
+    },
+    "side": {
+     "ko": "서기, 양팔 위로 뻗기 — 측면",
+     "en": "standing, arms stretched overhead, side view"
+    },
+    "back": {
+     "ko": "서기, 양팔 위로 뻗기 — 후면(뒷모습)",
+     "en": "standing, arms stretched overhead, back view, seen from behind"
+    },
+    "high": {
+     "ko": "서기, 양팔 위로 뻗기 — 부감(위에서)",
+     "en": "standing, arms stretched overhead, high-angle shot looking down"
+    }
+   },
    "default_angle": "front",
-   "prompt_en": "standing, hands on hips",
+   "frame": "전신",
+   "icon": "standing",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "POSE-05",
-   "name_ko": "서기 · 한 손 목에, 한 손 다리에",
-   "name_en": "Standing, one hand at neck, one on thigh",
-   "system": "전신 1인·기본 계열",
-   "category": "스탠딩 포즈",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
+   "category": "스탠딩",
+   "title_ko": "서기 · 한 손 뒤통수에 대기",
+   "title_en": "Standing, one hand behind head",
+   "desc_ko": "전신이 보이도록 서서 취하는 포즈 — 서기, 한 손 뒤통수에 대기.",
+   "prompt_ko": "서기, 한 손 뒤통수에 대기",
+   "prompt_en": "standing, one hand behind head",
+   "angles": {
+    "front": {
+     "ko": "서기, 한 손 뒤통수에 대기 — 정면",
+     "en": "standing, one hand behind head, front view"
+    },
+    "quarter": {
+     "ko": "서기, 한 손 뒤통수에 대기 — 반측면(3/4)",
+     "en": "standing, one hand behind head, three-quarter view"
+    },
+    "side": {
+     "ko": "서기, 한 손 뒤통수에 대기 — 측면",
+     "en": "standing, one hand behind head, side view"
+    },
+    "back": {
+     "ko": "서기, 한 손 뒤통수에 대기 — 후면(뒷모습)",
+     "en": "standing, one hand behind head, back view, seen from behind"
+    },
+    "high": {
+     "ko": "서기, 한 손 뒤통수에 대기 — 부감(위에서)",
+     "en": "standing, one hand behind head, high-angle shot looking down"
+    }
+   },
    "default_angle": "front",
-   "prompt_en": "standing, one hand at neck, one on thigh",
+   "frame": "전신",
+   "icon": "standing",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "POSE-06",
-   "name_ko": "서기 · 한 팔 들고 골반 밀기",
-   "name_en": "Standing, one arm raised, hips pushed out",
-   "system": "전신 1인·기본 계열",
-   "category": "스탠딩 포즈",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
+   "category": "스탠딩",
+   "title_ko": "서기 · 한 손 목에, 한 손 다리에",
+   "title_en": "Standing, one hand at neck, one on thigh",
+   "desc_ko": "전신이 보이도록 서서 취하는 포즈 — 서기, 한 손 목에, 한 손 다리에.",
+   "prompt_ko": "서기, 한 손 목에, 한 손 다리에",
+   "prompt_en": "standing, one hand at neck, one on thigh",
+   "angles": {
+    "front": {
+     "ko": "서기, 한 손 목에, 한 손 다리에 — 정면",
+     "en": "standing, one hand at neck, one on thigh, front view"
+    },
+    "quarter": {
+     "ko": "서기, 한 손 목에, 한 손 다리에 — 반측면(3/4)",
+     "en": "standing, one hand at neck, one on thigh, three-quarter view"
+    },
+    "side": {
+     "ko": "서기, 한 손 목에, 한 손 다리에 — 측면",
+     "en": "standing, one hand at neck, one on thigh, side view"
+    },
+    "back": {
+     "ko": "서기, 한 손 목에, 한 손 다리에 — 후면(뒷모습)",
+     "en": "standing, one hand at neck, one on thigh, back view, seen from behind"
+    },
+    "high": {
+     "ko": "서기, 한 손 목에, 한 손 다리에 — 부감(위에서)",
+     "en": "standing, one hand at neck, one on thigh, high-angle shot looking down"
+    }
+   },
    "default_angle": "front",
-   "prompt_en": "standing, one arm raised, hips pushed out",
+   "frame": "전신",
+   "icon": "standing",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "POSE-07",
-   "name_ko": "서기 · 머리카락 흩날리기",
-   "name_en": "Standing, hair flowing",
-   "system": "전신 1인·기본 계열",
-   "category": "스탠딩 포즈",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
+   "category": "스탠딩",
+   "title_ko": "서기 · 양팔 뒤로 뻗고 가슴 펴기",
+   "title_en": "Standing, arms back, chest out",
+   "desc_ko": "전신이 보이도록 서서 취하는 포즈 — 서기, 양팔 뒤로 뻗고 가슴 펴기.",
+   "prompt_ko": "서기, 양팔 뒤로 뻗고 가슴 펴기",
+   "prompt_en": "standing, arms back, chest out",
+   "angles": {
+    "front": {
+     "ko": "서기, 양팔 뒤로 뻗고 가슴 펴기 — 정면",
+     "en": "standing, arms back, chest out, front view"
+    },
+    "quarter": {
+     "ko": "서기, 양팔 뒤로 뻗고 가슴 펴기 — 반측면(3/4)",
+     "en": "standing, arms back, chest out, three-quarter view"
+    },
+    "side": {
+     "ko": "서기, 양팔 뒤로 뻗고 가슴 펴기 — 측면",
+     "en": "standing, arms back, chest out, side view"
+    },
+    "back": {
+     "ko": "서기, 양팔 뒤로 뻗고 가슴 펴기 — 후면(뒷모습)",
+     "en": "standing, arms back, chest out, back view, seen from behind"
+    },
+    "high": {
+     "ko": "서기, 양팔 뒤로 뻗고 가슴 펴기 — 부감(위에서)",
+     "en": "standing, arms back, chest out, high-angle shot looking down"
+    }
+   },
    "default_angle": "front",
-   "prompt_en": "standing, hair flowing",
+   "frame": "전신",
+   "icon": "standing",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "POSE-08",
-   "name_ko": "서기 · 까치발로 양팔 V자",
-   "name_en": "Standing on tiptoe, arms in a V",
-   "system": "전신 1인·기본 계열",
-   "category": "스탠딩 포즈",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
+   "category": "스탠딩",
+   "title_ko": "서기 · 한 다리 뒤로 들기",
+   "title_en": "Standing, one leg raised behind",
+   "desc_ko": "전신이 보이도록 서서 취하는 포즈 — 서기, 한 다리 뒤로 들기.",
+   "prompt_ko": "서기, 한 다리 뒤로 들기",
+   "prompt_en": "standing, one leg raised behind",
+   "angles": {
+    "front": {
+     "ko": "서기, 한 다리 뒤로 들기 — 정면",
+     "en": "standing, one leg raised behind, front view"
+    },
+    "quarter": {
+     "ko": "서기, 한 다리 뒤로 들기 — 반측면(3/4)",
+     "en": "standing, one leg raised behind, three-quarter view"
+    },
+    "side": {
+     "ko": "서기, 한 다리 뒤로 들기 — 측면",
+     "en": "standing, one leg raised behind, side view"
+    },
+    "back": {
+     "ko": "서기, 한 다리 뒤로 들기 — 후면(뒷모습)",
+     "en": "standing, one leg raised behind, back view, seen from behind"
+    },
+    "high": {
+     "ko": "서기, 한 다리 뒤로 들기 — 부감(위에서)",
+     "en": "standing, one leg raised behind, high-angle shot looking down"
+    }
+   },
    "default_angle": "front",
-   "prompt_en": "standing on tiptoe, arms in a V",
+   "frame": "전신",
+   "icon": "standing",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "POSE-09",
-   "name_ko": "뒤로 기대앉기 · 한쪽 무릎 세우기",
-   "name_en": "Leaning-back sit, one knee up",
-   "system": "전신 1인·기본 계열",
-   "category": "앉은 자세",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
+   "category": "스탠딩",
+   "title_ko": "서기 · 다리 벌리고 양손 허리에",
+   "title_en": "Standing, legs apart, hands on hips",
+   "desc_ko": "전신이 보이도록 서서 취하는 포즈 — 서기, 다리 벌리고 양손 허리에.",
+   "prompt_ko": "서기, 다리 벌리고 양손 허리에",
+   "prompt_en": "standing, legs apart, hands on hips",
+   "angles": {
+    "front": {
+     "ko": "서기, 다리 벌리고 양손 허리에 — 정면",
+     "en": "standing, legs apart, hands on hips, front view"
+    },
+    "quarter": {
+     "ko": "서기, 다리 벌리고 양손 허리에 — 반측면(3/4)",
+     "en": "standing, legs apart, hands on hips, three-quarter view"
+    },
+    "side": {
+     "ko": "서기, 다리 벌리고 양손 허리에 — 측면",
+     "en": "standing, legs apart, hands on hips, side view"
+    },
+    "back": {
+     "ko": "서기, 다리 벌리고 양손 허리에 — 후면(뒷모습)",
+     "en": "standing, legs apart, hands on hips, back view, seen from behind"
+    },
+    "high": {
+     "ko": "서기, 다리 벌리고 양손 허리에 — 부감(위에서)",
+     "en": "standing, legs apart, hands on hips, high-angle shot looking down"
+    }
+   },
    "default_angle": "front",
-   "prompt_en": "leaning-back sit, one knee up",
+   "frame": "전신",
+   "icon": "standing",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "POSE-10",
-   "name_ko": "양손 뒤로 짚고 가슴 펴기",
-   "name_en": "Hands behind, chest out",
-   "system": "전신 1인·기본 계열",
-   "category": "앉은 자세",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
+   "category": "스탠딩",
+   "title_ko": "서기 · 한 팔 들고 골반 밀기",
+   "title_en": "Standing, one arm raised, hips pushed out",
+   "desc_ko": "전신이 보이도록 서서 취하는 포즈 — 서기, 한 팔 들고 골반 밀기.",
+   "prompt_ko": "서기, 한 팔 들고 골반 밀기",
+   "prompt_en": "standing, one arm raised, hips pushed out",
+   "angles": {
+    "front": {
+     "ko": "서기, 한 팔 들고 골반 밀기 — 정면",
+     "en": "standing, one arm raised, hips pushed out, front view"
+    },
+    "quarter": {
+     "ko": "서기, 한 팔 들고 골반 밀기 — 반측면(3/4)",
+     "en": "standing, one arm raised, hips pushed out, three-quarter view"
+    },
+    "side": {
+     "ko": "서기, 한 팔 들고 골반 밀기 — 측면",
+     "en": "standing, one arm raised, hips pushed out, side view"
+    },
+    "back": {
+     "ko": "서기, 한 팔 들고 골반 밀기 — 후면(뒷모습)",
+     "en": "standing, one arm raised, hips pushed out, back view, seen from behind"
+    },
+    "high": {
+     "ko": "서기, 한 팔 들고 골반 밀기 — 부감(위에서)",
+     "en": "standing, one arm raised, hips pushed out, high-angle shot looking down"
+    }
+   },
    "default_angle": "front",
-   "prompt_en": "hands behind, chest out",
+   "frame": "전신",
+   "icon": "standing",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "POSE-11",
-   "name_ko": "한쪽 무릎 세우기 · 머리카락 만지기",
-   "name_en": "One knee up, hand in hair",
-   "system": "전신 1인·기본 계열",
-   "category": "앉은 자세",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
+   "category": "스탠딩",
+   "title_ko": "서기 · 양손 뒷목에 대기",
+   "title_en": "Standing, both hands at nape",
+   "desc_ko": "전신이 보이도록 서서 취하는 포즈 — 서기, 양손 뒷목에 대기.",
+   "prompt_ko": "서기, 양손 뒷목에 대기",
+   "prompt_en": "standing, both hands at nape",
+   "angles": {
+    "front": {
+     "ko": "서기, 양손 뒷목에 대기 — 정면",
+     "en": "standing, both hands at nape, front view"
+    },
+    "quarter": {
+     "ko": "서기, 양손 뒷목에 대기 — 반측면(3/4)",
+     "en": "standing, both hands at nape, three-quarter view"
+    },
+    "side": {
+     "ko": "서기, 양손 뒷목에 대기 — 측면",
+     "en": "standing, both hands at nape, side view"
+    },
+    "back": {
+     "ko": "서기, 양손 뒷목에 대기 — 후면(뒷모습)",
+     "en": "standing, both hands at nape, back view, seen from behind"
+    },
+    "high": {
+     "ko": "서기, 양손 뒷목에 대기 — 부감(위에서)",
+     "en": "standing, both hands at nape, high-angle shot looking down"
+    }
+   },
    "default_angle": "front",
-   "prompt_en": "one knee up, hand in hair",
+   "frame": "전신",
+   "icon": "standing",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "POSE-12",
-   "name_ko": "한쪽 무릎 세우기 · 턱 괴기",
-   "name_en": "One knee up, chin on hand",
-   "system": "전신 1인·기본 계열",
-   "category": "앉은 자세",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
+   "category": "스탠딩",
+   "title_ko": "서기 · 머리카락 흩날리기",
+   "title_en": "Standing, hair flowing",
+   "desc_ko": "전신이 보이도록 서서 취하는 포즈 — 서기, 머리카락 흩날리기.",
+   "prompt_ko": "서기, 머리카락 흩날리기",
+   "prompt_en": "standing, hair flowing",
+   "angles": {
+    "front": {
+     "ko": "서기, 머리카락 흩날리기 — 정면",
+     "en": "standing, hair flowing, front view"
+    },
+    "quarter": {
+     "ko": "서기, 머리카락 흩날리기 — 반측면(3/4)",
+     "en": "standing, hair flowing, three-quarter view"
+    },
+    "side": {
+     "ko": "서기, 머리카락 흩날리기 — 측면",
+     "en": "standing, hair flowing, side view"
+    },
+    "back": {
+     "ko": "서기, 머리카락 흩날리기 — 후면(뒷모습)",
+     "en": "standing, hair flowing, back view, seen from behind"
+    },
+    "high": {
+     "ko": "서기, 머리카락 흩날리기 — 부감(위에서)",
+     "en": "standing, hair flowing, high-angle shot looking down"
+    }
+   },
    "default_angle": "front",
-   "prompt_en": "one knee up, chin on hand",
+   "frame": "전신",
+   "icon": "standing",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "POSE-13",
-   "name_ko": "소녀 앉기 · 양손 다리에 얹기",
-   "name_en": "Girl sitting, hands on thighs",
-   "system": "전신 1인·기본 계열",
-   "category": "옆으로 앉기·여성스럽게 앉기",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
+   "category": "스탠딩",
+   "title_ko": "서기 · 까치발로 양팔 V자",
+   "title_en": "Standing on tiptoe, arms in a V",
+   "desc_ko": "전신이 보이도록 서서 취하는 포즈 — 서기, 까치발로 양팔 V자.",
+   "prompt_ko": "서기, 까치발로 양팔 V자",
+   "prompt_en": "standing on tiptoe, arms in a V",
+   "angles": {
+    "front": {
+     "ko": "서기, 까치발로 양팔 V자 — 정면",
+     "en": "standing on tiptoe, arms in a V, front view"
+    },
+    "quarter": {
+     "ko": "서기, 까치발로 양팔 V자 — 반측면(3/4)",
+     "en": "standing on tiptoe, arms in a V, three-quarter view"
+    },
+    "side": {
+     "ko": "서기, 까치발로 양팔 V자 — 측면",
+     "en": "standing on tiptoe, arms in a V, side view"
+    },
+    "back": {
+     "ko": "서기, 까치발로 양팔 V자 — 후면(뒷모습)",
+     "en": "standing on tiptoe, arms in a V, back view, seen from behind"
+    },
+    "high": {
+     "ko": "서기, 까치발로 양팔 V자 — 부감(위에서)",
+     "en": "standing on tiptoe, arms in a V, high-angle shot looking down"
+    }
+   },
    "default_angle": "front",
-   "prompt_en": "girl sitting, hands on thighs",
+   "frame": "전신",
+   "icon": "standing",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "POSE-14",
-   "name_ko": "옆으로 앉기 · 뺨에 손 대기",
-   "name_en": "Side sitting, hand on cheek",
-   "system": "전신 1인·기본 계열",
-   "category": "옆으로 앉기·여성스럽게 앉기",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
+   "category": "앉기",
+   "title_ko": "뒤로 기대앉기 · 한쪽 무릎 세우기",
+   "title_en": "Leaning-back sit, one knee up",
+   "desc_ko": "바닥이나 의자에 앉아 취하는 포즈 — 뒤로 기대앉기, 한쪽 무릎 세우기.",
+   "prompt_ko": "뒤로 기대앉기, 한쪽 무릎 세우기",
+   "prompt_en": "leaning-back sit, one knee up",
+   "angles": {
+    "front": {
+     "ko": "뒤로 기대앉기, 한쪽 무릎 세우기 — 정면",
+     "en": "leaning-back sit, one knee up, front view"
+    },
+    "quarter": {
+     "ko": "뒤로 기대앉기, 한쪽 무릎 세우기 — 반측면(3/4)",
+     "en": "leaning-back sit, one knee up, three-quarter view"
+    },
+    "side": {
+     "ko": "뒤로 기대앉기, 한쪽 무릎 세우기 — 측면",
+     "en": "leaning-back sit, one knee up, side view"
+    },
+    "back": {
+     "ko": "뒤로 기대앉기, 한쪽 무릎 세우기 — 후면(뒷모습)",
+     "en": "leaning-back sit, one knee up, back view, seen from behind"
+    },
+    "high": {
+     "ko": "뒤로 기대앉기, 한쪽 무릎 세우기 — 부감(위에서)",
+     "en": "leaning-back sit, one knee up, high-angle shot looking down"
+    }
+   },
    "default_angle": "front",
-   "prompt_en": "side sitting, hand on cheek",
+   "frame": "전신",
+   "icon": "sitting",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "POSE-15",
-   "name_ko": "바로 눕기 · 양팔 머리 위로",
-   "name_en": "Lying on back, arms overhead",
-   "system": "전신 1인·기본 계열",
-   "category": "엎드린 자세",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
+   "category": "앉기",
+   "title_ko": "한 손 짚기 · 양다리 비스듬히 앞으로 뻗기",
+   "title_en": "One-hand support, legs angled forward",
+   "desc_ko": "바닥이나 의자에 앉아 취하는 포즈 — 한 손 짚기, 양다리 비스듬히 앞으로 뻗기.",
+   "prompt_ko": "한 손 짚기, 양다리 비스듬히 앞으로 뻗기",
+   "prompt_en": "one-hand support, legs angled forward",
+   "angles": {
+    "front": {
+     "ko": "한 손 짚기, 양다리 비스듬히 앞으로 뻗기 — 정면",
+     "en": "one-hand support, legs angled forward, front view"
+    },
+    "quarter": {
+     "ko": "한 손 짚기, 양다리 비스듬히 앞으로 뻗기 — 반측면(3/4)",
+     "en": "one-hand support, legs angled forward, three-quarter view"
+    },
+    "side": {
+     "ko": "한 손 짚기, 양다리 비스듬히 앞으로 뻗기 — 측면",
+     "en": "one-hand support, legs angled forward, side view"
+    },
+    "back": {
+     "ko": "한 손 짚기, 양다리 비스듬히 앞으로 뻗기 — 후면(뒷모습)",
+     "en": "one-hand support, legs angled forward, back view, seen from behind"
+    },
+    "high": {
+     "ko": "한 손 짚기, 양다리 비스듬히 앞으로 뻗기 — 부감(위에서)",
+     "en": "one-hand support, legs angled forward, high-angle shot looking down"
+    }
+   },
    "default_angle": "front",
-   "prompt_en": "lying on back, arms overhead",
+   "frame": "전신",
+   "icon": "sitting",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "POSE-16",
-   "name_ko": "앞으로 기울임 · 무릎에 손 얹기",
-   "name_en": "Leaning forward, hands on knees",
-   "system": "전신 1인·기본 계열",
-   "category": "앞으로 기울임",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
+   "category": "앉기",
+   "title_ko": "양손 뒤로 짚고 가슴 펴기",
+   "title_en": "Hands behind, chest out",
+   "desc_ko": "바닥이나 의자에 앉아 취하는 포즈 — 양손 뒤로 짚고 가슴 펴기.",
+   "prompt_ko": "양손 뒤로 짚고 가슴 펴기",
+   "prompt_en": "hands behind, chest out",
+   "angles": {
+    "front": {
+     "ko": "양손 뒤로 짚고 가슴 펴기 — 정면",
+     "en": "hands behind, chest out, front view"
+    },
+    "quarter": {
+     "ko": "양손 뒤로 짚고 가슴 펴기 — 반측면(3/4)",
+     "en": "hands behind, chest out, three-quarter view"
+    },
+    "side": {
+     "ko": "양손 뒤로 짚고 가슴 펴기 — 측면",
+     "en": "hands behind, chest out, side view"
+    },
+    "back": {
+     "ko": "양손 뒤로 짚고 가슴 펴기 — 후면(뒷모습)",
+     "en": "hands behind, chest out, back view, seen from behind"
+    },
+    "high": {
+     "ko": "양손 뒤로 짚고 가슴 펴기 — 부감(위에서)",
+     "en": "hands behind, chest out, high-angle shot looking down"
+    }
+   },
    "default_angle": "front",
-   "prompt_en": "leaning forward, hands on knees",
+   "frame": "전신",
+   "icon": "sitting",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "POSE-17",
-   "name_ko": "가슴 앞 양손 하트",
-   "name_en": "Hand heart in front of chest",
-   "system": "상반신 1인",
-   "category": "큐트 계열",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
+   "category": "앉기",
+   "title_ko": "삼각 앉기 · 양 무릎 왼쪽으로 기울이기",
+   "title_en": "Triangle sit, knees tilted left",
+   "desc_ko": "바닥이나 의자에 앉아 취하는 포즈 — 삼각 앉기, 양 무릎 왼쪽으로 기울이기.",
+   "prompt_ko": "삼각 앉기, 양 무릎 왼쪽으로 기울이기",
+   "prompt_en": "triangle sit, knees tilted left",
+   "angles": {
+    "front": {
+     "ko": "삼각 앉기, 양 무릎 왼쪽으로 기울이기 — 정면",
+     "en": "triangle sit, knees tilted left, front view"
+    },
+    "quarter": {
+     "ko": "삼각 앉기, 양 무릎 왼쪽으로 기울이기 — 반측면(3/4)",
+     "en": "triangle sit, knees tilted left, three-quarter view"
+    },
+    "side": {
+     "ko": "삼각 앉기, 양 무릎 왼쪽으로 기울이기 — 측면",
+     "en": "triangle sit, knees tilted left, side view"
+    },
+    "back": {
+     "ko": "삼각 앉기, 양 무릎 왼쪽으로 기울이기 — 후면(뒷모습)",
+     "en": "triangle sit, knees tilted left, back view, seen from behind"
+    },
+    "high": {
+     "ko": "삼각 앉기, 양 무릎 왼쪽으로 기울이기 — 부감(위에서)",
+     "en": "triangle sit, knees tilted left, high-angle shot looking down"
+    }
+   },
    "default_angle": "front",
-   "prompt_en": "hand heart in front of chest",
+   "frame": "전신",
+   "icon": "sitting",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "POSE-18",
-   "name_ko": "얼굴 옆 손가락 하트",
-   "name_en": "Finger heart beside cheek",
-   "system": "상반신 1인",
-   "category": "큐트 계열",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
+   "category": "앉기",
+   "title_ko": "한쪽 무릎 세우기 · 머리카락 만지기",
+   "title_en": "One knee up, hand in hair",
+   "desc_ko": "바닥이나 의자에 앉아 취하는 포즈 — 한쪽 무릎 세우기, 머리카락 만지기.",
+   "prompt_ko": "한쪽 무릎 세우기, 머리카락 만지기",
+   "prompt_en": "one knee up, hand in hair",
+   "angles": {
+    "front": {
+     "ko": "한쪽 무릎 세우기, 머리카락 만지기 — 정면",
+     "en": "one knee up, hand in hair, front view"
+    },
+    "quarter": {
+     "ko": "한쪽 무릎 세우기, 머리카락 만지기 — 반측면(3/4)",
+     "en": "one knee up, hand in hair, three-quarter view"
+    },
+    "side": {
+     "ko": "한쪽 무릎 세우기, 머리카락 만지기 — 측면",
+     "en": "one knee up, hand in hair, side view"
+    },
+    "back": {
+     "ko": "한쪽 무릎 세우기, 머리카락 만지기 — 후면(뒷모습)",
+     "en": "one knee up, hand in hair, back view, seen from behind"
+    },
+    "high": {
+     "ko": "한쪽 무릎 세우기, 머리카락 만지기 — 부감(위에서)",
+     "en": "one knee up, hand in hair, high-angle shot looking down"
+    }
+   },
    "default_angle": "front",
-   "prompt_en": "finger heart beside cheek",
+   "frame": "전신",
+   "icon": "sitting",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "POSE-19",
-   "name_ko": "쉿(입술에 검지)",
-   "name_en": "Shh - index finger to lips",
-   "system": "상반신 1인",
-   "category": "큐트 계열",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
+   "category": "앉기",
+   "title_ko": "양다리 비스듬히 뻗기 · 허리에 손 얹기",
+   "title_en": "Legs angled out, hand on hip",
+   "desc_ko": "바닥이나 의자에 앉아 취하는 포즈 — 양다리 비스듬히 뻗기, 허리에 손 얹기.",
+   "prompt_ko": "양다리 비스듬히 뻗기, 허리에 손 얹기",
+   "prompt_en": "legs angled out, hand on hip",
+   "angles": {
+    "front": {
+     "ko": "양다리 비스듬히 뻗기, 허리에 손 얹기 — 정면",
+     "en": "legs angled out, hand on hip, front view"
+    },
+    "quarter": {
+     "ko": "양다리 비스듬히 뻗기, 허리에 손 얹기 — 반측면(3/4)",
+     "en": "legs angled out, hand on hip, three-quarter view"
+    },
+    "side": {
+     "ko": "양다리 비스듬히 뻗기, 허리에 손 얹기 — 측면",
+     "en": "legs angled out, hand on hip, side view"
+    },
+    "back": {
+     "ko": "양다리 비스듬히 뻗기, 허리에 손 얹기 — 후면(뒷모습)",
+     "en": "legs angled out, hand on hip, back view, seen from behind"
+    },
+    "high": {
+     "ko": "양다리 비스듬히 뻗기, 허리에 손 얹기 — 부감(위에서)",
+     "en": "legs angled out, hand on hip, high-angle shot looking down"
+    }
+   },
    "default_angle": "front",
-   "prompt_en": "shh - index finger to lips",
+   "frame": "전신",
+   "icon": "sitting",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "POSE-20",
-   "name_ko": "손 키스",
-   "name_en": "Blowing a kiss",
-   "system": "상반신 1인",
-   "category": "큐트 계열",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
+   "category": "앉기",
+   "title_ko": "양 팔꿈치 짚고 비스듬히 앉기",
+   "title_en": "Reclining on both elbows",
+   "desc_ko": "바닥이나 의자에 앉아 취하는 포즈 — 양 팔꿈치 짚고 비스듬히 앉기.",
+   "prompt_ko": "양 팔꿈치 짚고 비스듬히 앉기",
+   "prompt_en": "reclining on both elbows",
+   "angles": {
+    "front": {
+     "ko": "양 팔꿈치 짚고 비스듬히 앉기 — 정면",
+     "en": "reclining on both elbows, front view"
+    },
+    "quarter": {
+     "ko": "양 팔꿈치 짚고 비스듬히 앉기 — 반측면(3/4)",
+     "en": "reclining on both elbows, three-quarter view"
+    },
+    "side": {
+     "ko": "양 팔꿈치 짚고 비스듬히 앉기 — 측면",
+     "en": "reclining on both elbows, side view"
+    },
+    "back": {
+     "ko": "양 팔꿈치 짚고 비스듬히 앉기 — 후면(뒷모습)",
+     "en": "reclining on both elbows, back view, seen from behind"
+    },
+    "high": {
+     "ko": "양 팔꿈치 짚고 비스듬히 앉기 — 부감(위에서)",
+     "en": "reclining on both elbows, high-angle shot looking down"
+    }
+   },
    "default_angle": "front",
-   "prompt_en": "blowing a kiss",
+   "frame": "전신",
+   "icon": "sitting",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "POSE-21",
-   "name_ko": "양손 꽃받침",
-   "name_en": "Both palms supporting chin (flower pose)",
-   "system": "상반신 1인",
-   "category": "큐트 계열",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
+   "category": "앉기",
+   "title_ko": "한쪽 무릎 세우기 · 양손 머리 뒤로",
+   "title_en": "Knee up, hands behind head",
+   "desc_ko": "바닥이나 의자에 앉아 취하는 포즈 — 한쪽 무릎 세우기, 양손 머리 뒤로.",
+   "prompt_ko": "한쪽 무릎 세우기, 양손 머리 뒤로",
+   "prompt_en": "knee up, hands behind head",
+   "angles": {
+    "front": {
+     "ko": "한쪽 무릎 세우기, 양손 머리 뒤로 — 정면",
+     "en": "knee up, hands behind head, front view"
+    },
+    "quarter": {
+     "ko": "한쪽 무릎 세우기, 양손 머리 뒤로 — 반측면(3/4)",
+     "en": "knee up, hands behind head, three-quarter view"
+    },
+    "side": {
+     "ko": "한쪽 무릎 세우기, 양손 머리 뒤로 — 측면",
+     "en": "knee up, hands behind head, side view"
+    },
+    "back": {
+     "ko": "한쪽 무릎 세우기, 양손 머리 뒤로 — 후면(뒷모습)",
+     "en": "knee up, hands behind head, back view, seen from behind"
+    },
+    "high": {
+     "ko": "한쪽 무릎 세우기, 양손 머리 뒤로 — 부감(위에서)",
+     "en": "knee up, hands behind head, high-angle shot looking down"
+    }
+   },
    "default_angle": "front",
-   "prompt_en": "both palms supporting chin (flower pose)",
+   "frame": "전신",
+   "icon": "sitting",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "POSE-22",
-   "name_ko": "머리카락 귀 뒤로 넘기기",
-   "name_en": "Tucking hair behind ear",
-   "system": "상반신 1인",
-   "category": "큐트 계열",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
+   "category": "앉기",
+   "title_ko": "오른쪽으로 기울이기 · 팔꿈치 짚기",
+   "title_en": "Leaning right, propped on elbow",
+   "desc_ko": "바닥이나 의자에 앉아 취하는 포즈 — 오른쪽으로 기울이기, 팔꿈치 짚기.",
+   "prompt_ko": "오른쪽으로 기울이기, 팔꿈치 짚기",
+   "prompt_en": "leaning right, propped on elbow",
+   "angles": {
+    "front": {
+     "ko": "오른쪽으로 기울이기, 팔꿈치 짚기 — 정면",
+     "en": "leaning right, propped on elbow, front view"
+    },
+    "quarter": {
+     "ko": "오른쪽으로 기울이기, 팔꿈치 짚기 — 반측면(3/4)",
+     "en": "leaning right, propped on elbow, three-quarter view"
+    },
+    "side": {
+     "ko": "오른쪽으로 기울이기, 팔꿈치 짚기 — 측면",
+     "en": "leaning right, propped on elbow, side view"
+    },
+    "back": {
+     "ko": "오른쪽으로 기울이기, 팔꿈치 짚기 — 후면(뒷모습)",
+     "en": "leaning right, propped on elbow, back view, seen from behind"
+    },
+    "high": {
+     "ko": "오른쪽으로 기울이기, 팔꿈치 짚기 — 부감(위에서)",
+     "en": "leaning right, propped on elbow, high-angle shot looking down"
+    }
+   },
    "default_angle": "front",
-   "prompt_en": "tucking hair behind ear",
+   "frame": "전신",
+   "icon": "sitting",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "POSE-23",
-   "name_ko": "양손으로 얼굴 감싸기",
-   "name_en": "Both hands cupping face",
-   "system": "상반신 1인",
-   "category": "큐트 계열",
-   "angles": [
-    "front",
-    "diag",
-    "side",
-    "high",
-    "low"
-   ],
+   "category": "앉기",
+   "title_ko": "발목 만지기",
+   "title_en": "Hand on ankle",
+   "desc_ko": "바닥이나 의자에 앉아 취하는 포즈 — 발목 만지기.",
+   "prompt_ko": "발목 만지기",
+   "prompt_en": "hand on ankle",
+   "angles": {
+    "front": {
+     "ko": "발목 만지기 — 정면",
+     "en": "hand on ankle, front view"
+    },
+    "quarter": {
+     "ko": "발목 만지기 — 반측면(3/4)",
+     "en": "hand on ankle, three-quarter view"
+    },
+    "side": {
+     "ko": "발목 만지기 — 측면",
+     "en": "hand on ankle, side view"
+    },
+    "back": {
+     "ko": "발목 만지기 — 후면(뒷모습)",
+     "en": "hand on ankle, back view, seen from behind"
+    },
+    "high": {
+     "ko": "발목 만지기 — 부감(위에서)",
+     "en": "hand on ankle, high-angle shot looking down"
+    }
+   },
    "default_angle": "front",
-   "prompt_en": "both hands cupping face",
+   "frame": "전신",
+   "icon": "sitting",
    "scope": "public",
-   "access": "free",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-24",
+   "category": "앉기",
+   "title_ko": "양손으로 머리 감싸기 · 가슴 펴고 뒤로 젖히기",
+   "title_en": "Hands behind head, chest arched back",
+   "desc_ko": "바닥이나 의자에 앉아 취하는 포즈 — 양손으로 머리 감싸기, 가슴 펴고 뒤로 젖히기.",
+   "prompt_ko": "양손으로 머리 감싸기, 가슴 펴고 뒤로 젖히기",
+   "prompt_en": "hands behind head, chest arched back",
+   "angles": {
+    "front": {
+     "ko": "양손으로 머리 감싸기, 가슴 펴고 뒤로 젖히기 — 정면",
+     "en": "hands behind head, chest arched back, front view"
+    },
+    "quarter": {
+     "ko": "양손으로 머리 감싸기, 가슴 펴고 뒤로 젖히기 — 반측면(3/4)",
+     "en": "hands behind head, chest arched back, three-quarter view"
+    },
+    "side": {
+     "ko": "양손으로 머리 감싸기, 가슴 펴고 뒤로 젖히기 — 측면",
+     "en": "hands behind head, chest arched back, side view"
+    },
+    "back": {
+     "ko": "양손으로 머리 감싸기, 가슴 펴고 뒤로 젖히기 — 후면(뒷모습)",
+     "en": "hands behind head, chest arched back, back view, seen from behind"
+    },
+    "high": {
+     "ko": "양손으로 머리 감싸기, 가슴 펴고 뒤로 젖히기 — 부감(위에서)",
+     "en": "hands behind head, chest arched back, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "sitting",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-25",
+   "category": "앉기",
+   "title_ko": "한쪽 무릎 세우기 · 턱 괴기",
+   "title_en": "One knee up, chin on hand",
+   "desc_ko": "바닥이나 의자에 앉아 취하는 포즈 — 한쪽 무릎 세우기, 턱 괴기.",
+   "prompt_ko": "한쪽 무릎 세우기, 턱 괴기",
+   "prompt_en": "one knee up, chin on hand",
+   "angles": {
+    "front": {
+     "ko": "한쪽 무릎 세우기, 턱 괴기 — 정면",
+     "en": "one knee up, chin on hand, front view"
+    },
+    "quarter": {
+     "ko": "한쪽 무릎 세우기, 턱 괴기 — 반측면(3/4)",
+     "en": "one knee up, chin on hand, three-quarter view"
+    },
+    "side": {
+     "ko": "한쪽 무릎 세우기, 턱 괴기 — 측면",
+     "en": "one knee up, chin on hand, side view"
+    },
+    "back": {
+     "ko": "한쪽 무릎 세우기, 턱 괴기 — 후면(뒷모습)",
+     "en": "one knee up, chin on hand, back view, seen from behind"
+    },
+    "high": {
+     "ko": "한쪽 무릎 세우기, 턱 괴기 — 부감(위에서)",
+     "en": "one knee up, chin on hand, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "sitting",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-26",
+   "category": "앉기",
+   "title_ko": "양다리 띄우고 뒤로 기대기",
+   "title_en": "Leaning back with legs off the ground",
+   "desc_ko": "바닥이나 의자에 앉아 취하는 포즈 — 양다리 띄우고 뒤로 기대기.",
+   "prompt_ko": "양다리 띄우고 뒤로 기대기",
+   "prompt_en": "leaning back with legs off the ground",
+   "angles": {
+    "front": {
+     "ko": "양다리 띄우고 뒤로 기대기 — 정면",
+     "en": "leaning back with legs off the ground, front view"
+    },
+    "quarter": {
+     "ko": "양다리 띄우고 뒤로 기대기 — 반측면(3/4)",
+     "en": "leaning back with legs off the ground, three-quarter view"
+    },
+    "side": {
+     "ko": "양다리 띄우고 뒤로 기대기 — 측면",
+     "en": "leaning back with legs off the ground, side view"
+    },
+    "back": {
+     "ko": "양다리 띄우고 뒤로 기대기 — 후면(뒷모습)",
+     "en": "leaning back with legs off the ground, back view, seen from behind"
+    },
+    "high": {
+     "ko": "양다리 띄우고 뒤로 기대기 — 부감(위에서)",
+     "en": "leaning back with legs off the ground, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "sitting",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-27",
+   "category": "앉기",
+   "title_ko": "발목 쥐기 · 한쪽 무릎 세우기",
+   "title_en": "Holding ankle, one knee up",
+   "desc_ko": "바닥이나 의자에 앉아 취하는 포즈 — 발목 쥐기, 한쪽 무릎 세우기.",
+   "prompt_ko": "발목 쥐기, 한쪽 무릎 세우기",
+   "prompt_en": "holding ankle, one knee up",
+   "angles": {
+    "front": {
+     "ko": "발목 쥐기, 한쪽 무릎 세우기 — 정면",
+     "en": "holding ankle, one knee up, front view"
+    },
+    "quarter": {
+     "ko": "발목 쥐기, 한쪽 무릎 세우기 — 반측면(3/4)",
+     "en": "holding ankle, one knee up, three-quarter view"
+    },
+    "side": {
+     "ko": "발목 쥐기, 한쪽 무릎 세우기 — 측면",
+     "en": "holding ankle, one knee up, side view"
+    },
+    "back": {
+     "ko": "발목 쥐기, 한쪽 무릎 세우기 — 후면(뒷모습)",
+     "en": "holding ankle, one knee up, back view, seen from behind"
+    },
+    "high": {
+     "ko": "발목 쥐기, 한쪽 무릎 세우기 — 부감(위에서)",
+     "en": "holding ankle, one knee up, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "sitting",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-28",
+   "category": "앉기",
+   "title_ko": "소녀 앉기 · 양손 다리에 얹기",
+   "title_en": "Girl sitting, hands on thighs",
+   "desc_ko": "바닥이나 의자에 앉아 취하는 포즈 — 소녀 앉기, 양손 다리에 얹기.",
+   "prompt_ko": "소녀 앉기, 양손 다리에 얹기",
+   "prompt_en": "girl sitting, hands on thighs",
+   "angles": {
+    "front": {
+     "ko": "소녀 앉기, 양손 다리에 얹기 — 정면",
+     "en": "girl sitting, hands on thighs, front view"
+    },
+    "quarter": {
+     "ko": "소녀 앉기, 양손 다리에 얹기 — 반측면(3/4)",
+     "en": "girl sitting, hands on thighs, three-quarter view"
+    },
+    "side": {
+     "ko": "소녀 앉기, 양손 다리에 얹기 — 측면",
+     "en": "girl sitting, hands on thighs, side view"
+    },
+    "back": {
+     "ko": "소녀 앉기, 양손 다리에 얹기 — 후면(뒷모습)",
+     "en": "girl sitting, hands on thighs, back view, seen from behind"
+    },
+    "high": {
+     "ko": "소녀 앉기, 양손 다리에 얹기 — 부감(위에서)",
+     "en": "girl sitting, hands on thighs, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "sitting",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-29",
+   "category": "앉기",
+   "title_ko": "소녀 앉기 · 양손 앞으로 짚기",
+   "title_en": "Girl sitting, hands planted in front",
+   "desc_ko": "바닥이나 의자에 앉아 취하는 포즈 — 소녀 앉기, 양손 앞으로 짚기.",
+   "prompt_ko": "소녀 앉기, 양손 앞으로 짚기",
+   "prompt_en": "girl sitting, hands planted in front",
+   "angles": {
+    "front": {
+     "ko": "소녀 앉기, 양손 앞으로 짚기 — 정면",
+     "en": "girl sitting, hands planted in front, front view"
+    },
+    "quarter": {
+     "ko": "소녀 앉기, 양손 앞으로 짚기 — 반측면(3/4)",
+     "en": "girl sitting, hands planted in front, three-quarter view"
+    },
+    "side": {
+     "ko": "소녀 앉기, 양손 앞으로 짚기 — 측면",
+     "en": "girl sitting, hands planted in front, side view"
+    },
+    "back": {
+     "ko": "소녀 앉기, 양손 앞으로 짚기 — 후면(뒷모습)",
+     "en": "girl sitting, hands planted in front, back view, seen from behind"
+    },
+    "high": {
+     "ko": "소녀 앉기, 양손 앞으로 짚기 — 부감(위에서)",
+     "en": "girl sitting, hands planted in front, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "sitting",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-30",
+   "category": "앉기",
+   "title_ko": "옆으로 앉기 · 양다리 오른쪽으로 비스듬히",
+   "title_en": "Side sitting, legs angled right",
+   "desc_ko": "바닥이나 의자에 앉아 취하는 포즈 — 옆으로 앉기, 양다리 오른쪽으로 비스듬히.",
+   "prompt_ko": "옆으로 앉기, 양다리 오른쪽으로 비스듬히",
+   "prompt_en": "side sitting, legs angled right",
+   "angles": {
+    "front": {
+     "ko": "옆으로 앉기, 양다리 오른쪽으로 비스듬히 — 정면",
+     "en": "side sitting, legs angled right, front view"
+    },
+    "quarter": {
+     "ko": "옆으로 앉기, 양다리 오른쪽으로 비스듬히 — 반측면(3/4)",
+     "en": "side sitting, legs angled right, three-quarter view"
+    },
+    "side": {
+     "ko": "옆으로 앉기, 양다리 오른쪽으로 비스듬히 — 측면",
+     "en": "side sitting, legs angled right, side view"
+    },
+    "back": {
+     "ko": "옆으로 앉기, 양다리 오른쪽으로 비스듬히 — 후면(뒷모습)",
+     "en": "side sitting, legs angled right, back view, seen from behind"
+    },
+    "high": {
+     "ko": "옆으로 앉기, 양다리 오른쪽으로 비스듬히 — 부감(위에서)",
+     "en": "side sitting, legs angled right, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "sitting",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-31",
+   "category": "앉기",
+   "title_ko": "옆으로 앉기 · 뺨에 손 대기",
+   "title_en": "Side sitting, hand on cheek",
+   "desc_ko": "바닥이나 의자에 앉아 취하는 포즈 — 옆으로 앉기, 뺨에 손 대기.",
+   "prompt_ko": "옆으로 앉기, 뺨에 손 대기",
+   "prompt_en": "side sitting, hand on cheek",
+   "angles": {
+    "front": {
+     "ko": "옆으로 앉기, 뺨에 손 대기 — 정면",
+     "en": "side sitting, hand on cheek, front view"
+    },
+    "quarter": {
+     "ko": "옆으로 앉기, 뺨에 손 대기 — 반측면(3/4)",
+     "en": "side sitting, hand on cheek, three-quarter view"
+    },
+    "side": {
+     "ko": "옆으로 앉기, 뺨에 손 대기 — 측면",
+     "en": "side sitting, hand on cheek, side view"
+    },
+    "back": {
+     "ko": "옆으로 앉기, 뺨에 손 대기 — 후면(뒷모습)",
+     "en": "side sitting, hand on cheek, back view, seen from behind"
+    },
+    "high": {
+     "ko": "옆으로 앉기, 뺨에 손 대기 — 부감(위에서)",
+     "en": "side sitting, hand on cheek, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "sitting",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-32",
+   "category": "앉기",
+   "title_ko": "옆으로 앉기 · 한 팔 위로 뻗기",
+   "title_en": "Side sitting, one arm raised",
+   "desc_ko": "바닥이나 의자에 앉아 취하는 포즈 — 옆으로 앉기, 한 팔 위로 뻗기.",
+   "prompt_ko": "옆으로 앉기, 한 팔 위로 뻗기",
+   "prompt_en": "side sitting, one arm raised",
+   "angles": {
+    "front": {
+     "ko": "옆으로 앉기, 한 팔 위로 뻗기 — 정면",
+     "en": "side sitting, one arm raised, front view"
+    },
+    "quarter": {
+     "ko": "옆으로 앉기, 한 팔 위로 뻗기 — 반측면(3/4)",
+     "en": "side sitting, one arm raised, three-quarter view"
+    },
+    "side": {
+     "ko": "옆으로 앉기, 한 팔 위로 뻗기 — 측면",
+     "en": "side sitting, one arm raised, side view"
+    },
+    "back": {
+     "ko": "옆으로 앉기, 한 팔 위로 뻗기 — 후면(뒷모습)",
+     "en": "side sitting, one arm raised, back view, seen from behind"
+    },
+    "high": {
+     "ko": "옆으로 앉기, 한 팔 위로 뻗기 — 부감(위에서)",
+     "en": "side sitting, one arm raised, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "sitting",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-33",
+   "category": "앉기",
+   "title_ko": "소녀 앉기 · 목 옆 만지기",
+   "title_en": "Girl sitting, hand at neck",
+   "desc_ko": "바닥이나 의자에 앉아 취하는 포즈 — 소녀 앉기, 목 옆 만지기.",
+   "prompt_ko": "소녀 앉기, 목 옆 만지기",
+   "prompt_en": "girl sitting, hand at neck",
+   "angles": {
+    "front": {
+     "ko": "소녀 앉기, 목 옆 만지기 — 정면",
+     "en": "girl sitting, hand at neck, front view"
+    },
+    "quarter": {
+     "ko": "소녀 앉기, 목 옆 만지기 — 반측면(3/4)",
+     "en": "girl sitting, hand at neck, three-quarter view"
+    },
+    "side": {
+     "ko": "소녀 앉기, 목 옆 만지기 — 측면",
+     "en": "girl sitting, hand at neck, side view"
+    },
+    "back": {
+     "ko": "소녀 앉기, 목 옆 만지기 — 후면(뒷모습)",
+     "en": "girl sitting, hand at neck, back view, seen from behind"
+    },
+    "high": {
+     "ko": "소녀 앉기, 목 옆 만지기 — 부감(위에서)",
+     "en": "girl sitting, hand at neck, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "sitting",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-34",
+   "category": "쪼그려 앉기",
+   "title_ko": "쪼그려 앉은 자세 · 무릎에 손 얹기",
+   "title_en": "Squatting, hands on knees",
+   "desc_ko": "무릎을 굽히고 낮게 몸을 내린 포즈 — 쪼그려 앉은 자세, 무릎에 손 얹기.",
+   "prompt_ko": "쪼그려 앉은 자세, 무릎에 손 얹기",
+   "prompt_en": "squatting, hands on knees",
+   "angles": {
+    "front": {
+     "ko": "쪼그려 앉은 자세, 무릎에 손 얹기 — 정면",
+     "en": "squatting, hands on knees, front view"
+    },
+    "quarter": {
+     "ko": "쪼그려 앉은 자세, 무릎에 손 얹기 — 반측면(3/4)",
+     "en": "squatting, hands on knees, three-quarter view"
+    },
+    "side": {
+     "ko": "쪼그려 앉은 자세, 무릎에 손 얹기 — 측면",
+     "en": "squatting, hands on knees, side view"
+    },
+    "back": {
+     "ko": "쪼그려 앉은 자세, 무릎에 손 얹기 — 후면(뒷모습)",
+     "en": "squatting, hands on knees, back view, seen from behind"
+    },
+    "high": {
+     "ko": "쪼그려 앉은 자세, 무릎에 손 얹기 — 부감(위에서)",
+     "en": "squatting, hands on knees, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "squat",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-35",
+   "category": "쪼그려 앉기",
+   "title_ko": "쪼그려 앉은 자세 · 한 손 바닥에 대기",
+   "title_en": "Squatting, one hand on floor",
+   "desc_ko": "무릎을 굽히고 낮게 몸을 내린 포즈 — 쪼그려 앉은 자세, 한 손 바닥에 대기.",
+   "prompt_ko": "쪼그려 앉은 자세, 한 손 바닥에 대기",
+   "prompt_en": "squatting, one hand on floor",
+   "angles": {
+    "front": {
+     "ko": "쪼그려 앉은 자세, 한 손 바닥에 대기 — 정면",
+     "en": "squatting, one hand on floor, front view"
+    },
+    "quarter": {
+     "ko": "쪼그려 앉은 자세, 한 손 바닥에 대기 — 반측면(3/4)",
+     "en": "squatting, one hand on floor, three-quarter view"
+    },
+    "side": {
+     "ko": "쪼그려 앉은 자세, 한 손 바닥에 대기 — 측면",
+     "en": "squatting, one hand on floor, side view"
+    },
+    "back": {
+     "ko": "쪼그려 앉은 자세, 한 손 바닥에 대기 — 후면(뒷모습)",
+     "en": "squatting, one hand on floor, back view, seen from behind"
+    },
+    "high": {
+     "ko": "쪼그려 앉은 자세, 한 손 바닥에 대기 — 부감(위에서)",
+     "en": "squatting, one hand on floor, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "squat",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-36",
+   "category": "쪼그려 앉기",
+   "title_ko": "쪼그려 앉은 자세 · 턱 괴기",
+   "title_en": "Squatting, head propped on hand",
+   "desc_ko": "무릎을 굽히고 낮게 몸을 내린 포즈 — 쪼그려 앉은 자세, 턱 괴기.",
+   "prompt_ko": "쪼그려 앉은 자세, 턱 괴기",
+   "prompt_en": "squatting, head propped on hand",
+   "angles": {
+    "front": {
+     "ko": "쪼그려 앉은 자세, 턱 괴기 — 정면",
+     "en": "squatting, head propped on hand, front view"
+    },
+    "quarter": {
+     "ko": "쪼그려 앉은 자세, 턱 괴기 — 반측면(3/4)",
+     "en": "squatting, head propped on hand, three-quarter view"
+    },
+    "side": {
+     "ko": "쪼그려 앉은 자세, 턱 괴기 — 측면",
+     "en": "squatting, head propped on hand, side view"
+    },
+    "back": {
+     "ko": "쪼그려 앉은 자세, 턱 괴기 — 후면(뒷모습)",
+     "en": "squatting, head propped on hand, back view, seen from behind"
+    },
+    "high": {
+     "ko": "쪼그려 앉은 자세, 턱 괴기 — 부감(위에서)",
+     "en": "squatting, head propped on hand, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "squat",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-37",
+   "category": "쪼그려 앉기",
+   "title_ko": "쪼그려 앉은 자세 · 머리카락 만지기",
+   "title_en": "Squatting, hand in hair",
+   "desc_ko": "무릎을 굽히고 낮게 몸을 내린 포즈 — 쪼그려 앉은 자세, 머리카락 만지기.",
+   "prompt_ko": "쪼그려 앉은 자세, 머리카락 만지기",
+   "prompt_en": "squatting, hand in hair",
+   "angles": {
+    "front": {
+     "ko": "쪼그려 앉은 자세, 머리카락 만지기 — 정면",
+     "en": "squatting, hand in hair, front view"
+    },
+    "quarter": {
+     "ko": "쪼그려 앉은 자세, 머리카락 만지기 — 반측면(3/4)",
+     "en": "squatting, hand in hair, three-quarter view"
+    },
+    "side": {
+     "ko": "쪼그려 앉은 자세, 머리카락 만지기 — 측면",
+     "en": "squatting, hand in hair, side view"
+    },
+    "back": {
+     "ko": "쪼그려 앉은 자세, 머리카락 만지기 — 후면(뒷모습)",
+     "en": "squatting, hand in hair, back view, seen from behind"
+    },
+    "high": {
+     "ko": "쪼그려 앉은 자세, 머리카락 만지기 — 부감(위에서)",
+     "en": "squatting, hand in hair, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "squat",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-38",
+   "category": "무릎·바닥",
+   "title_ko": "무릎 서기 · 양손 다리에 얹기",
+   "title_en": "Kneeling, hands on thighs",
+   "desc_ko": "무릎을 바닥에 대고 취하는 포즈 — 무릎 서기, 양손 다리에 얹기.",
+   "prompt_ko": "무릎 서기, 양손 다리에 얹기",
+   "prompt_en": "kneeling, hands on thighs",
+   "angles": {
+    "front": {
+     "ko": "무릎 서기, 양손 다리에 얹기 — 정면",
+     "en": "kneeling, hands on thighs, front view"
+    },
+    "quarter": {
+     "ko": "무릎 서기, 양손 다리에 얹기 — 반측면(3/4)",
+     "en": "kneeling, hands on thighs, three-quarter view"
+    },
+    "side": {
+     "ko": "무릎 서기, 양손 다리에 얹기 — 측면",
+     "en": "kneeling, hands on thighs, side view"
+    },
+    "back": {
+     "ko": "무릎 서기, 양손 다리에 얹기 — 후면(뒷모습)",
+     "en": "kneeling, hands on thighs, back view, seen from behind"
+    },
+    "high": {
+     "ko": "무릎 서기, 양손 다리에 얹기 — 부감(위에서)",
+     "en": "kneeling, hands on thighs, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "kneel",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-39",
+   "category": "무릎·바닥",
+   "title_ko": "무릎 서기 · 양손 머리 뒤로",
+   "title_en": "Kneeling, hands behind head",
+   "desc_ko": "무릎을 바닥에 대고 취하는 포즈 — 무릎 서기, 양손 머리 뒤로.",
+   "prompt_ko": "무릎 서기, 양손 머리 뒤로",
+   "prompt_en": "kneeling, hands behind head",
+   "angles": {
+    "front": {
+     "ko": "무릎 서기, 양손 머리 뒤로 — 정면",
+     "en": "kneeling, hands behind head, front view"
+    },
+    "quarter": {
+     "ko": "무릎 서기, 양손 머리 뒤로 — 반측면(3/4)",
+     "en": "kneeling, hands behind head, three-quarter view"
+    },
+    "side": {
+     "ko": "무릎 서기, 양손 머리 뒤로 — 측면",
+     "en": "kneeling, hands behind head, side view"
+    },
+    "back": {
+     "ko": "무릎 서기, 양손 머리 뒤로 — 후면(뒷모습)",
+     "en": "kneeling, hands behind head, back view, seen from behind"
+    },
+    "high": {
+     "ko": "무릎 서기, 양손 머리 뒤로 — 부감(위에서)",
+     "en": "kneeling, hands behind head, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "kneel",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-40",
+   "category": "무릎·바닥",
+   "title_ko": "한쪽 무릎 꿇기 · 무릎에 손 얹기",
+   "title_en": "One knee down, hand on knee",
+   "desc_ko": "무릎을 바닥에 대고 취하는 포즈 — 한쪽 무릎 꿇기, 무릎에 손 얹기.",
+   "prompt_ko": "한쪽 무릎 꿇기, 무릎에 손 얹기",
+   "prompt_en": "one knee down, hand on knee",
+   "angles": {
+    "front": {
+     "ko": "한쪽 무릎 꿇기, 무릎에 손 얹기 — 정면",
+     "en": "one knee down, hand on knee, front view"
+    },
+    "quarter": {
+     "ko": "한쪽 무릎 꿇기, 무릎에 손 얹기 — 반측면(3/4)",
+     "en": "one knee down, hand on knee, three-quarter view"
+    },
+    "side": {
+     "ko": "한쪽 무릎 꿇기, 무릎에 손 얹기 — 측면",
+     "en": "one knee down, hand on knee, side view"
+    },
+    "back": {
+     "ko": "한쪽 무릎 꿇기, 무릎에 손 얹기 — 후면(뒷모습)",
+     "en": "one knee down, hand on knee, back view, seen from behind"
+    },
+    "high": {
+     "ko": "한쪽 무릎 꿇기, 무릎에 손 얹기 — 부감(위에서)",
+     "en": "one knee down, hand on knee, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "kneel",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-41",
+   "category": "무릎·바닥",
+   "title_ko": "무릎 서기 · 상체 뒤로 젖히기",
+   "title_en": "Kneeling, torso arched back",
+   "desc_ko": "무릎을 바닥에 대고 취하는 포즈 — 무릎 서기, 상체 뒤로 젖히기.",
+   "prompt_ko": "무릎 서기, 상체 뒤로 젖히기",
+   "prompt_en": "kneeling, torso arched back",
+   "angles": {
+    "front": {
+     "ko": "무릎 서기, 상체 뒤로 젖히기 — 정면",
+     "en": "kneeling, torso arched back, front view"
+    },
+    "quarter": {
+     "ko": "무릎 서기, 상체 뒤로 젖히기 — 반측면(3/4)",
+     "en": "kneeling, torso arched back, three-quarter view"
+    },
+    "side": {
+     "ko": "무릎 서기, 상체 뒤로 젖히기 — 측면",
+     "en": "kneeling, torso arched back, side view"
+    },
+    "back": {
+     "ko": "무릎 서기, 상체 뒤로 젖히기 — 후면(뒷모습)",
+     "en": "kneeling, torso arched back, back view, seen from behind"
+    },
+    "high": {
+     "ko": "무릎 서기, 상체 뒤로 젖히기 — 부감(위에서)",
+     "en": "kneeling, torso arched back, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "kneel",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-42",
+   "category": "무릎·바닥",
+   "title_ko": "무릎 서기 · 양팔 위로 들기",
+   "title_en": "Kneeling, arms raised",
+   "desc_ko": "무릎을 바닥에 대고 취하는 포즈 — 무릎 서기, 양팔 위로 들기.",
+   "prompt_ko": "무릎 서기, 양팔 위로 들기",
+   "prompt_en": "kneeling, arms raised",
+   "angles": {
+    "front": {
+     "ko": "무릎 서기, 양팔 위로 들기 — 정면",
+     "en": "kneeling, arms raised, front view"
+    },
+    "quarter": {
+     "ko": "무릎 서기, 양팔 위로 들기 — 반측면(3/4)",
+     "en": "kneeling, arms raised, three-quarter view"
+    },
+    "side": {
+     "ko": "무릎 서기, 양팔 위로 들기 — 측면",
+     "en": "kneeling, arms raised, side view"
+    },
+    "back": {
+     "ko": "무릎 서기, 양팔 위로 들기 — 후면(뒷모습)",
+     "en": "kneeling, arms raised, back view, seen from behind"
+    },
+    "high": {
+     "ko": "무릎 서기, 양팔 위로 들기 — 부감(위에서)",
+     "en": "kneeling, arms raised, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "kneel",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-43",
+   "category": "무릎·바닥",
+   "title_ko": "무릎 서기 · 한 손 머리 쓸어 올리고 한 손 허리에",
+   "title_en": "Kneeling, one hand in hair, one on hip",
+   "desc_ko": "무릎을 바닥에 대고 취하는 포즈 — 무릎 서기, 한 손 머리 쓸어 올리고 한 손 허리에.",
+   "prompt_ko": "무릎 서기, 한 손 머리 쓸어 올리고 한 손 허리에",
+   "prompt_en": "kneeling, one hand in hair, one on hip",
+   "angles": {
+    "front": {
+     "ko": "무릎 서기, 한 손 머리 쓸어 올리고 한 손 허리에 — 정면",
+     "en": "kneeling, one hand in hair, one on hip, front view"
+    },
+    "quarter": {
+     "ko": "무릎 서기, 한 손 머리 쓸어 올리고 한 손 허리에 — 반측면(3/4)",
+     "en": "kneeling, one hand in hair, one on hip, three-quarter view"
+    },
+    "side": {
+     "ko": "무릎 서기, 한 손 머리 쓸어 올리고 한 손 허리에 — 측면",
+     "en": "kneeling, one hand in hair, one on hip, side view"
+    },
+    "back": {
+     "ko": "무릎 서기, 한 손 머리 쓸어 올리고 한 손 허리에 — 후면(뒷모습)",
+     "en": "kneeling, one hand in hair, one on hip, back view, seen from behind"
+    },
+    "high": {
+     "ko": "무릎 서기, 한 손 머리 쓸어 올리고 한 손 허리에 — 부감(위에서)",
+     "en": "kneeling, one hand in hair, one on hip, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "kneel",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-44",
+   "category": "무릎·바닥",
+   "title_ko": "한쪽 무릎 꿇기 · 위 올려다보기",
+   "title_en": "One knee down, looking up",
+   "desc_ko": "무릎을 바닥에 대고 취하는 포즈 — 한쪽 무릎 꿇기, 위 올려다보기.",
+   "prompt_ko": "한쪽 무릎 꿇기, 위 올려다보기",
+   "prompt_en": "one knee down, looking up",
+   "angles": {
+    "front": {
+     "ko": "한쪽 무릎 꿇기, 위 올려다보기 — 정면",
+     "en": "one knee down, looking up, front view"
+    },
+    "quarter": {
+     "ko": "한쪽 무릎 꿇기, 위 올려다보기 — 반측면(3/4)",
+     "en": "one knee down, looking up, three-quarter view"
+    },
+    "side": {
+     "ko": "한쪽 무릎 꿇기, 위 올려다보기 — 측면",
+     "en": "one knee down, looking up, side view"
+    },
+    "back": {
+     "ko": "한쪽 무릎 꿇기, 위 올려다보기 — 후면(뒷모습)",
+     "en": "one knee down, looking up, back view, seen from behind"
+    },
+    "high": {
+     "ko": "한쪽 무릎 꿇기, 위 올려다보기 — 부감(위에서)",
+     "en": "one knee down, looking up, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "kneel",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-45",
+   "category": "무릎·바닥",
+   "title_ko": "무릎 서기 · 옆으로 기울이기 · 바닥에 손 대기",
+   "title_en": "Kneeling, leaning to the side, hand on floor",
+   "desc_ko": "무릎을 바닥에 대고 취하는 포즈 — 무릎 서기, 옆으로 기울이기, 바닥에 손 대기.",
+   "prompt_ko": "무릎 서기, 옆으로 기울이기, 바닥에 손 대기",
+   "prompt_en": "kneeling, leaning to the side, hand on floor",
+   "angles": {
+    "front": {
+     "ko": "무릎 서기, 옆으로 기울이기, 바닥에 손 대기 — 정면",
+     "en": "kneeling, leaning to the side, hand on floor, front view"
+    },
+    "quarter": {
+     "ko": "무릎 서기, 옆으로 기울이기, 바닥에 손 대기 — 반측면(3/4)",
+     "en": "kneeling, leaning to the side, hand on floor, three-quarter view"
+    },
+    "side": {
+     "ko": "무릎 서기, 옆으로 기울이기, 바닥에 손 대기 — 측면",
+     "en": "kneeling, leaning to the side, hand on floor, side view"
+    },
+    "back": {
+     "ko": "무릎 서기, 옆으로 기울이기, 바닥에 손 대기 — 후면(뒷모습)",
+     "en": "kneeling, leaning to the side, hand on floor, back view, seen from behind"
+    },
+    "high": {
+     "ko": "무릎 서기, 옆으로 기울이기, 바닥에 손 대기 — 부감(위에서)",
+     "en": "kneeling, leaning to the side, hand on floor, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "kneel",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-46",
+   "category": "눕기·기울임",
+   "title_ko": "바로 눕기 · 양팔 머리 위로",
+   "title_en": "Lying on back, arms overhead",
+   "desc_ko": "몸을 눕히거나 기울여 릴랙스한 포즈 — 바로 눕기, 양팔 머리 위로.",
+   "prompt_ko": "바로 눕기, 양팔 머리 위로",
+   "prompt_en": "lying on back, arms overhead",
+   "angles": {
+    "front": {
+     "ko": "바로 눕기, 양팔 머리 위로 — 정면",
+     "en": "lying on back, arms overhead, front view"
+    },
+    "quarter": {
+     "ko": "바로 눕기, 양팔 머리 위로 — 반측면(3/4)",
+     "en": "lying on back, arms overhead, three-quarter view"
+    },
+    "side": {
+     "ko": "바로 눕기, 양팔 머리 위로 — 측면",
+     "en": "lying on back, arms overhead, side view"
+    },
+    "back": {
+     "ko": "바로 눕기, 양팔 머리 위로 — 후면(뒷모습)",
+     "en": "lying on back, arms overhead, back view, seen from behind"
+    },
+    "high": {
+     "ko": "바로 눕기, 양팔 머리 위로 — 부감(위에서)",
+     "en": "lying on back, arms overhead, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "recline",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-47",
+   "category": "눕기·기울임",
+   "title_ko": "옆으로 눕기 · 턱 괴기",
+   "title_en": "Lying on side, head propped on hand",
+   "desc_ko": "몸을 눕히거나 기울여 릴랙스한 포즈 — 옆으로 눕기, 턱 괴기.",
+   "prompt_ko": "옆으로 눕기, 턱 괴기",
+   "prompt_en": "lying on side, head propped on hand",
+   "angles": {
+    "front": {
+     "ko": "옆으로 눕기, 턱 괴기 — 정면",
+     "en": "lying on side, head propped on hand, front view"
+    },
+    "quarter": {
+     "ko": "옆으로 눕기, 턱 괴기 — 반측면(3/4)",
+     "en": "lying on side, head propped on hand, three-quarter view"
+    },
+    "side": {
+     "ko": "옆으로 눕기, 턱 괴기 — 측면",
+     "en": "lying on side, head propped on hand, side view"
+    },
+    "back": {
+     "ko": "옆으로 눕기, 턱 괴기 — 후면(뒷모습)",
+     "en": "lying on side, head propped on hand, back view, seen from behind"
+    },
+    "high": {
+     "ko": "옆으로 눕기, 턱 괴기 — 부감(위에서)",
+     "en": "lying on side, head propped on hand, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "recline",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-48",
+   "category": "눕기·기울임",
+   "title_ko": "바로 눕기 · 한쪽 무릎 세우기",
+   "title_en": "Lying on back, one knee bent up",
+   "desc_ko": "몸을 눕히거나 기울여 릴랙스한 포즈 — 바로 눕기, 한쪽 무릎 세우기.",
+   "prompt_ko": "바로 눕기, 한쪽 무릎 세우기",
+   "prompt_en": "lying on back, one knee bent up",
+   "angles": {
+    "front": {
+     "ko": "바로 눕기, 한쪽 무릎 세우기 — 정면",
+     "en": "lying on back, one knee bent up, front view"
+    },
+    "quarter": {
+     "ko": "바로 눕기, 한쪽 무릎 세우기 — 반측면(3/4)",
+     "en": "lying on back, one knee bent up, three-quarter view"
+    },
+    "side": {
+     "ko": "바로 눕기, 한쪽 무릎 세우기 — 측면",
+     "en": "lying on back, one knee bent up, side view"
+    },
+    "back": {
+     "ko": "바로 눕기, 한쪽 무릎 세우기 — 후면(뒷모습)",
+     "en": "lying on back, one knee bent up, back view, seen from behind"
+    },
+    "high": {
+     "ko": "바로 눕기, 한쪽 무릎 세우기 — 부감(위에서)",
+     "en": "lying on back, one knee bent up, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "recline",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-49",
+   "category": "눕기·기울임",
+   "title_ko": "옆으로 눕기 · 한 팔 머리 위로",
+   "title_en": "Lying on side, one arm overhead",
+   "desc_ko": "몸을 눕히거나 기울여 릴랙스한 포즈 — 옆으로 눕기, 한 팔 머리 위로.",
+   "prompt_ko": "옆으로 눕기, 한 팔 머리 위로",
+   "prompt_en": "lying on side, one arm overhead",
+   "angles": {
+    "front": {
+     "ko": "옆으로 눕기, 한 팔 머리 위로 — 정면",
+     "en": "lying on side, one arm overhead, front view"
+    },
+    "quarter": {
+     "ko": "옆으로 눕기, 한 팔 머리 위로 — 반측면(3/4)",
+     "en": "lying on side, one arm overhead, three-quarter view"
+    },
+    "side": {
+     "ko": "옆으로 눕기, 한 팔 머리 위로 — 측면",
+     "en": "lying on side, one arm overhead, side view"
+    },
+    "back": {
+     "ko": "옆으로 눕기, 한 팔 머리 위로 — 후면(뒷모습)",
+     "en": "lying on side, one arm overhead, back view, seen from behind"
+    },
+    "high": {
+     "ko": "옆으로 눕기, 한 팔 머리 위로 — 부감(위에서)",
+     "en": "lying on side, one arm overhead, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "recline",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-50",
+   "category": "눕기·기울임",
+   "title_ko": "엎드리기 · 팔베개",
+   "title_en": "Lying face down, head on arm",
+   "desc_ko": "몸을 눕히거나 기울여 릴랙스한 포즈 — 엎드리기, 팔베개.",
+   "prompt_ko": "엎드리기, 팔베개",
+   "prompt_en": "lying face down, head on arm",
+   "angles": {
+    "front": {
+     "ko": "엎드리기, 팔베개 — 정면",
+     "en": "lying face down, head on arm, front view"
+    },
+    "quarter": {
+     "ko": "엎드리기, 팔베개 — 반측면(3/4)",
+     "en": "lying face down, head on arm, three-quarter view"
+    },
+    "side": {
+     "ko": "엎드리기, 팔베개 — 측면",
+     "en": "lying face down, head on arm, side view"
+    },
+    "back": {
+     "ko": "엎드리기, 팔베개 — 후면(뒷모습)",
+     "en": "lying face down, head on arm, back view, seen from behind"
+    },
+    "high": {
+     "ko": "엎드리기, 팔베개 — 부감(위에서)",
+     "en": "lying face down, head on arm, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "recline",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-51",
+   "category": "눕기·기울임",
+   "title_ko": "앞으로 기울임 · 무릎에 손 얹기",
+   "title_en": "Leaning forward, hands on knees",
+   "desc_ko": "몸을 눕히거나 기울여 릴랙스한 포즈 — 앞으로 기울임, 무릎에 손 얹기.",
+   "prompt_ko": "앞으로 기울임, 무릎에 손 얹기",
+   "prompt_en": "leaning forward, hands on knees",
+   "angles": {
+    "front": {
+     "ko": "앞으로 기울임, 무릎에 손 얹기 — 정면",
+     "en": "leaning forward, hands on knees, front view"
+    },
+    "quarter": {
+     "ko": "앞으로 기울임, 무릎에 손 얹기 — 반측면(3/4)",
+     "en": "leaning forward, hands on knees, three-quarter view"
+    },
+    "side": {
+     "ko": "앞으로 기울임, 무릎에 손 얹기 — 측면",
+     "en": "leaning forward, hands on knees, side view"
+    },
+    "back": {
+     "ko": "앞으로 기울임, 무릎에 손 얹기 — 후면(뒷모습)",
+     "en": "leaning forward, hands on knees, back view, seen from behind"
+    },
+    "high": {
+     "ko": "앞으로 기울임, 무릎에 손 얹기 — 부감(위에서)",
+     "en": "leaning forward, hands on knees, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "recline",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-52",
+   "category": "눕기·기울임",
+   "title_ko": "앞으로 기울임 · 종아리에 손 대기",
+   "title_en": "Leaning forward, touching shin",
+   "desc_ko": "몸을 눕히거나 기울여 릴랙스한 포즈 — 앞으로 기울임, 종아리에 손 대기.",
+   "prompt_ko": "앞으로 기울임, 종아리에 손 대기",
+   "prompt_en": "leaning forward, touching shin",
+   "angles": {
+    "front": {
+     "ko": "앞으로 기울임, 종아리에 손 대기 — 정면",
+     "en": "leaning forward, touching shin, front view"
+    },
+    "quarter": {
+     "ko": "앞으로 기울임, 종아리에 손 대기 — 반측면(3/4)",
+     "en": "leaning forward, touching shin, three-quarter view"
+    },
+    "side": {
+     "ko": "앞으로 기울임, 종아리에 손 대기 — 측면",
+     "en": "leaning forward, touching shin, side view"
+    },
+    "back": {
+     "ko": "앞으로 기울임, 종아리에 손 대기 — 후면(뒷모습)",
+     "en": "leaning forward, touching shin, back view, seen from behind"
+    },
+    "high": {
+     "ko": "앞으로 기울임, 종아리에 손 대기 — 부감(위에서)",
+     "en": "leaning forward, touching shin, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "recline",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-53",
+   "category": "눕기·기울임",
+   "title_ko": "앞으로 기울임 · 한 손 허리에 얹기 · 위 올려다보기",
+   "title_en": "Leaning forward, one hand on hip, looking up",
+   "desc_ko": "몸을 눕히거나 기울여 릴랙스한 포즈 — 앞으로 기울임, 한 손 허리에 얹기, 위 올려다보기.",
+   "prompt_ko": "앞으로 기울임, 한 손 허리에 얹기, 위 올려다보기",
+   "prompt_en": "leaning forward, one hand on hip, looking up",
+   "angles": {
+    "front": {
+     "ko": "앞으로 기울임, 한 손 허리에 얹기, 위 올려다보기 — 정면",
+     "en": "leaning forward, one hand on hip, looking up, front view"
+    },
+    "quarter": {
+     "ko": "앞으로 기울임, 한 손 허리에 얹기, 위 올려다보기 — 반측면(3/4)",
+     "en": "leaning forward, one hand on hip, looking up, three-quarter view"
+    },
+    "side": {
+     "ko": "앞으로 기울임, 한 손 허리에 얹기, 위 올려다보기 — 측면",
+     "en": "leaning forward, one hand on hip, looking up, side view"
+    },
+    "back": {
+     "ko": "앞으로 기울임, 한 손 허리에 얹기, 위 올려다보기 — 후면(뒷모습)",
+     "en": "leaning forward, one hand on hip, looking up, back view, seen from behind"
+    },
+    "high": {
+     "ko": "앞으로 기울임, 한 손 허리에 얹기, 위 올려다보기 — 부감(위에서)",
+     "en": "leaning forward, one hand on hip, looking up, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "recline",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-54",
+   "category": "눕기·기울임",
+   "title_ko": "앞으로 기울임 · 양팔 자연스럽게 내리기",
+   "title_en": "Leaning forward, arms hanging loose",
+   "desc_ko": "몸을 눕히거나 기울여 릴랙스한 포즈 — 앞으로 기울임, 양팔 자연스럽게 내리기.",
+   "prompt_ko": "앞으로 기울임, 양팔 자연스럽게 내리기",
+   "prompt_en": "leaning forward, arms hanging loose",
+   "angles": {
+    "front": {
+     "ko": "앞으로 기울임, 양팔 자연스럽게 내리기 — 정면",
+     "en": "leaning forward, arms hanging loose, front view"
+    },
+    "quarter": {
+     "ko": "앞으로 기울임, 양팔 자연스럽게 내리기 — 반측면(3/4)",
+     "en": "leaning forward, arms hanging loose, three-quarter view"
+    },
+    "side": {
+     "ko": "앞으로 기울임, 양팔 자연스럽게 내리기 — 측면",
+     "en": "leaning forward, arms hanging loose, side view"
+    },
+    "back": {
+     "ko": "앞으로 기울임, 양팔 자연스럽게 내리기 — 후면(뒷모습)",
+     "en": "leaning forward, arms hanging loose, back view, seen from behind"
+    },
+    "high": {
+     "ko": "앞으로 기울임, 양팔 자연스럽게 내리기 — 부감(위에서)",
+     "en": "leaning forward, arms hanging loose, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "recline",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-55",
+   "category": "눕기·기울임",
+   "title_ko": "앞으로 기울임 · 한 다리 뒤로 들기",
+   "title_en": "Leaning forward, one leg raised behind",
+   "desc_ko": "몸을 눕히거나 기울여 릴랙스한 포즈 — 앞으로 기울임, 한 다리 뒤로 들기.",
+   "prompt_ko": "앞으로 기울임, 한 다리 뒤로 들기",
+   "prompt_en": "leaning forward, one leg raised behind",
+   "angles": {
+    "front": {
+     "ko": "앞으로 기울임, 한 다리 뒤로 들기 — 정면",
+     "en": "leaning forward, one leg raised behind, front view"
+    },
+    "quarter": {
+     "ko": "앞으로 기울임, 한 다리 뒤로 들기 — 반측면(3/4)",
+     "en": "leaning forward, one leg raised behind, three-quarter view"
+    },
+    "side": {
+     "ko": "앞으로 기울임, 한 다리 뒤로 들기 — 측면",
+     "en": "leaning forward, one leg raised behind, side view"
+    },
+    "back": {
+     "ko": "앞으로 기울임, 한 다리 뒤로 들기 — 후면(뒷모습)",
+     "en": "leaning forward, one leg raised behind, back view, seen from behind"
+    },
+    "high": {
+     "ko": "앞으로 기울임, 한 다리 뒤로 들기 — 부감(위에서)",
+     "en": "leaning forward, one leg raised behind, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "recline",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-56",
+   "category": "눕기·기울임",
+   "title_ko": "뒤로 젖히기 · 서서 등 펴기",
+   "title_en": "Leaning back, standing with back arched",
+   "desc_ko": "몸을 눕히거나 기울여 릴랙스한 포즈 — 뒤로 젖히기, 서서 등 펴기.",
+   "prompt_ko": "뒤로 젖히기, 서서 등 펴기",
+   "prompt_en": "leaning back, standing with back arched",
+   "angles": {
+    "front": {
+     "ko": "뒤로 젖히기, 서서 등 펴기 — 정면",
+     "en": "leaning back, standing with back arched, front view"
+    },
+    "quarter": {
+     "ko": "뒤로 젖히기, 서서 등 펴기 — 반측면(3/4)",
+     "en": "leaning back, standing with back arched, three-quarter view"
+    },
+    "side": {
+     "ko": "뒤로 젖히기, 서서 등 펴기 — 측면",
+     "en": "leaning back, standing with back arched, side view"
+    },
+    "back": {
+     "ko": "뒤로 젖히기, 서서 등 펴기 — 후면(뒷모습)",
+     "en": "leaning back, standing with back arched, back view, seen from behind"
+    },
+    "high": {
+     "ko": "뒤로 젖히기, 서서 등 펴기 — 부감(위에서)",
+     "en": "leaning back, standing with back arched, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "recline",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-57",
+   "category": "눕기·기울임",
+   "title_ko": "뒤로 젖히기 · 양팔 들고 몸 펴기",
+   "title_en": "Leaning back, arms raised, body arched",
+   "desc_ko": "몸을 눕히거나 기울여 릴랙스한 포즈 — 뒤로 젖히기, 양팔 들고 몸 펴기.",
+   "prompt_ko": "뒤로 젖히기, 양팔 들고 몸 펴기",
+   "prompt_en": "leaning back, arms raised, body arched",
+   "angles": {
+    "front": {
+     "ko": "뒤로 젖히기, 양팔 들고 몸 펴기 — 정면",
+     "en": "leaning back, arms raised, body arched, front view"
+    },
+    "quarter": {
+     "ko": "뒤로 젖히기, 양팔 들고 몸 펴기 — 반측면(3/4)",
+     "en": "leaning back, arms raised, body arched, three-quarter view"
+    },
+    "side": {
+     "ko": "뒤로 젖히기, 양팔 들고 몸 펴기 — 측면",
+     "en": "leaning back, arms raised, body arched, side view"
+    },
+    "back": {
+     "ko": "뒤로 젖히기, 양팔 들고 몸 펴기 — 후면(뒷모습)",
+     "en": "leaning back, arms raised, body arched, back view, seen from behind"
+    },
+    "high": {
+     "ko": "뒤로 젖히기, 양팔 들고 몸 펴기 — 부감(위에서)",
+     "en": "leaning back, arms raised, body arched, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "recline",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-58",
+   "category": "뒤돌아보기·비틀기",
+   "title_ko": "서기 · 뒤돌아보며 시선 주기",
+   "title_en": "Standing, looking over shoulder",
+   "desc_ko": "고개나 상체를 돌려 시선을 주는 포즈 — 서기, 뒤돌아보며 시선 주기.",
+   "prompt_ko": "서기, 뒤돌아보며 시선 주기",
+   "prompt_en": "standing, looking over shoulder",
+   "angles": {
+    "front": {
+     "ko": "서기, 뒤돌아보며 시선 주기 — 정면",
+     "en": "standing, looking over shoulder, front view"
+    },
+    "quarter": {
+     "ko": "서기, 뒤돌아보며 시선 주기 — 반측면(3/4)",
+     "en": "standing, looking over shoulder, three-quarter view"
+    },
+    "side": {
+     "ko": "서기, 뒤돌아보며 시선 주기 — 측면",
+     "en": "standing, looking over shoulder, side view"
+    },
+    "back": {
+     "ko": "서기, 뒤돌아보며 시선 주기 — 후면(뒷모습)",
+     "en": "standing, looking over shoulder, back view, seen from behind"
+    },
+    "high": {
+     "ko": "서기, 뒤돌아보며 시선 주기 — 부감(위에서)",
+     "en": "standing, looking over shoulder, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "lookback",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-59",
+   "category": "뒤돌아보기·비틀기",
+   "title_ko": "쪼그려 앉은 자세 · 뒤돌아보기",
+   "title_en": "Squatting, looking back",
+   "desc_ko": "고개나 상체를 돌려 시선을 주는 포즈 — 쪼그려 앉은 자세, 뒤돌아보기.",
+   "prompt_ko": "쪼그려 앉은 자세, 뒤돌아보기",
+   "prompt_en": "squatting, looking back",
+   "angles": {
+    "front": {
+     "ko": "쪼그려 앉은 자세, 뒤돌아보기 — 정면",
+     "en": "squatting, looking back, front view"
+    },
+    "quarter": {
+     "ko": "쪼그려 앉은 자세, 뒤돌아보기 — 반측면(3/4)",
+     "en": "squatting, looking back, three-quarter view"
+    },
+    "side": {
+     "ko": "쪼그려 앉은 자세, 뒤돌아보기 — 측면",
+     "en": "squatting, looking back, side view"
+    },
+    "back": {
+     "ko": "쪼그려 앉은 자세, 뒤돌아보기 — 후면(뒷모습)",
+     "en": "squatting, looking back, back view, seen from behind"
+    },
+    "high": {
+     "ko": "쪼그려 앉은 자세, 뒤돌아보기 — 부감(위에서)",
+     "en": "squatting, looking back, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "lookback",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-60",
+   "category": "뒤돌아보기·비틀기",
+   "title_ko": "몸 비틀기 · 서서 팔 벌리기",
+   "title_en": "Twist - standing with arms spread",
+   "desc_ko": "고개나 상체를 돌려 시선을 주는 포즈 — 몸 비틀기, 서서 팔 벌리기.",
+   "prompt_ko": "몸 비틀기, 서서 팔 벌리기",
+   "prompt_en": "twist - standing with arms spread",
+   "angles": {
+    "front": {
+     "ko": "몸 비틀기, 서서 팔 벌리기 — 정면",
+     "en": "twist - standing with arms spread, front view"
+    },
+    "quarter": {
+     "ko": "몸 비틀기, 서서 팔 벌리기 — 반측면(3/4)",
+     "en": "twist - standing with arms spread, three-quarter view"
+    },
+    "side": {
+     "ko": "몸 비틀기, 서서 팔 벌리기 — 측면",
+     "en": "twist - standing with arms spread, side view"
+    },
+    "back": {
+     "ko": "몸 비틀기, 서서 팔 벌리기 — 후면(뒷모습)",
+     "en": "twist - standing with arms spread, back view, seen from behind"
+    },
+    "high": {
+     "ko": "몸 비틀기, 서서 팔 벌리기 — 부감(위에서)",
+     "en": "twist - standing with arms spread, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "lookback",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-61",
+   "category": "뒤돌아보기·비틀기",
+   "title_ko": "몸 비틀기 · 무릎 서서 돌아보기",
+   "title_en": "Twist - kneeling and looking back",
+   "desc_ko": "고개나 상체를 돌려 시선을 주는 포즈 — 몸 비틀기, 무릎 서서 돌아보기.",
+   "prompt_ko": "몸 비틀기, 무릎 서서 돌아보기",
+   "prompt_en": "twist - kneeling and looking back",
+   "angles": {
+    "front": {
+     "ko": "몸 비틀기, 무릎 서서 돌아보기 — 정면",
+     "en": "twist - kneeling and looking back, front view"
+    },
+    "quarter": {
+     "ko": "몸 비틀기, 무릎 서서 돌아보기 — 반측면(3/4)",
+     "en": "twist - kneeling and looking back, three-quarter view"
+    },
+    "side": {
+     "ko": "몸 비틀기, 무릎 서서 돌아보기 — 측면",
+     "en": "twist - kneeling and looking back, side view"
+    },
+    "back": {
+     "ko": "몸 비틀기, 무릎 서서 돌아보기 — 후면(뒷모습)",
+     "en": "twist - kneeling and looking back, back view, seen from behind"
+    },
+    "high": {
+     "ko": "몸 비틀기, 무릎 서서 돌아보기 — 부감(위에서)",
+     "en": "twist - kneeling and looking back, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "lookback",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-62",
+   "category": "뒤돌아보기·비틀기",
+   "title_ko": "몸 비틀기 · 앉아서 상체 비틀기",
+   "title_en": "Twist - seated torso twist",
+   "desc_ko": "고개나 상체를 돌려 시선을 주는 포즈 — 몸 비틀기, 앉아서 상체 비틀기.",
+   "prompt_ko": "몸 비틀기, 앉아서 상체 비틀기",
+   "prompt_en": "twist - seated torso twist",
+   "angles": {
+    "front": {
+     "ko": "몸 비틀기, 앉아서 상체 비틀기 — 정면",
+     "en": "twist - seated torso twist, front view"
+    },
+    "quarter": {
+     "ko": "몸 비틀기, 앉아서 상체 비틀기 — 반측면(3/4)",
+     "en": "twist - seated torso twist, three-quarter view"
+    },
+    "side": {
+     "ko": "몸 비틀기, 앉아서 상체 비틀기 — 측면",
+     "en": "twist - seated torso twist, side view"
+    },
+    "back": {
+     "ko": "몸 비틀기, 앉아서 상체 비틀기 — 후면(뒷모습)",
+     "en": "twist - seated torso twist, back view, seen from behind"
+    },
+    "high": {
+     "ko": "몸 비틀기, 앉아서 상체 비틀기 — 부감(위에서)",
+     "en": "twist - seated torso twist, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "전신",
+   "icon": "lookback",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-63",
+   "category": "상반신·손동작",
+   "title_ko": "가슴 앞 양손 하트",
+   "title_en": "Hand heart in front of chest",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 가슴 앞 양손 하트.",
+   "prompt_ko": "가슴 앞 양손 하트",
+   "prompt_en": "hand heart in front of chest",
+   "angles": {
+    "front": {
+     "ko": "가슴 앞 양손 하트 — 정면",
+     "en": "hand heart in front of chest, front view"
+    },
+    "quarter": {
+     "ko": "가슴 앞 양손 하트 — 반측면(3/4)",
+     "en": "hand heart in front of chest, three-quarter view"
+    },
+    "side": {
+     "ko": "가슴 앞 양손 하트 — 측면",
+     "en": "hand heart in front of chest, side view"
+    },
+    "back": {
+     "ko": "가슴 앞 양손 하트 — 후면(뒷모습)",
+     "en": "hand heart in front of chest, back view, seen from behind"
+    },
+    "high": {
+     "ko": "가슴 앞 양손 하트 — 부감(위에서)",
+     "en": "hand heart in front of chest, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-64",
+   "category": "상반신·손동작",
+   "title_ko": "머리 위 양팔 하트",
+   "title_en": "Arms forming a heart above head",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 머리 위 양팔 하트.",
+   "prompt_ko": "머리 위 양팔 하트",
+   "prompt_en": "arms forming a heart above head",
+   "angles": {
+    "front": {
+     "ko": "머리 위 양팔 하트 — 정면",
+     "en": "arms forming a heart above head, front view"
+    },
+    "quarter": {
+     "ko": "머리 위 양팔 하트 — 반측면(3/4)",
+     "en": "arms forming a heart above head, three-quarter view"
+    },
+    "side": {
+     "ko": "머리 위 양팔 하트 — 측면",
+     "en": "arms forming a heart above head, side view"
+    },
+    "back": {
+     "ko": "머리 위 양팔 하트 — 후면(뒷모습)",
+     "en": "arms forming a heart above head, back view, seen from behind"
+    },
+    "high": {
+     "ko": "머리 위 양팔 하트 — 부감(위에서)",
+     "en": "arms forming a heart above head, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-65",
+   "category": "상반신·손동작",
+   "title_ko": "얼굴 옆 손가락 하트",
+   "title_en": "Finger heart beside cheek",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 얼굴 옆 손가락 하트.",
+   "prompt_ko": "얼굴 옆 손가락 하트",
+   "prompt_en": "finger heart beside cheek",
+   "angles": {
+    "front": {
+     "ko": "얼굴 옆 손가락 하트 — 정면",
+     "en": "finger heart beside cheek, front view"
+    },
+    "quarter": {
+     "ko": "얼굴 옆 손가락 하트 — 반측면(3/4)",
+     "en": "finger heart beside cheek, three-quarter view"
+    },
+    "side": {
+     "ko": "얼굴 옆 손가락 하트 — 측면",
+     "en": "finger heart beside cheek, side view"
+    },
+    "back": {
+     "ko": "얼굴 옆 손가락 하트 — 후면(뒷모습)",
+     "en": "finger heart beside cheek, back view, seen from behind"
+    },
+    "high": {
+     "ko": "얼굴 옆 손가락 하트 — 부감(위에서)",
+     "en": "finger heart beside cheek, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-66",
+   "category": "상반신·손동작",
+   "title_ko": "턱 아래 더블 브이",
+   "title_en": "Double peace sign under chin",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 턱 아래 더블 브이.",
+   "prompt_ko": "턱 아래 더블 브이",
+   "prompt_en": "double peace sign under chin",
+   "angles": {
+    "front": {
+     "ko": "턱 아래 더블 브이 — 정면",
+     "en": "double peace sign under chin, front view"
+    },
+    "quarter": {
+     "ko": "턱 아래 더블 브이 — 반측면(3/4)",
+     "en": "double peace sign under chin, three-quarter view"
+    },
+    "side": {
+     "ko": "턱 아래 더블 브이 — 측면",
+     "en": "double peace sign under chin, side view"
+    },
+    "back": {
+     "ko": "턱 아래 더블 브이 — 후면(뒷모습)",
+     "en": "double peace sign under chin, back view, seen from behind"
+    },
+    "high": {
+     "ko": "턱 아래 더블 브이 — 부감(위에서)",
+     "en": "double peace sign under chin, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-67",
+   "category": "상반신·손동작",
+   "title_ko": "갸루 피스(손등을 바깥으로 한 브이)",
+   "title_en": "Gyaru peace sign (back of hand outward)",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 갸루 피스(손등을 바깥으로 한 브이).",
+   "prompt_ko": "갸루 피스(손등을 바깥으로 한 브이)",
+   "prompt_en": "gyaru peace sign (back of hand outward)",
+   "angles": {
+    "front": {
+     "ko": "갸루 피스(손등을 바깥으로 한 브이) — 정면",
+     "en": "gyaru peace sign (back of hand outward), front view"
+    },
+    "quarter": {
+     "ko": "갸루 피스(손등을 바깥으로 한 브이) — 반측면(3/4)",
+     "en": "gyaru peace sign (back of hand outward), three-quarter view"
+    },
+    "side": {
+     "ko": "갸루 피스(손등을 바깥으로 한 브이) — 측면",
+     "en": "gyaru peace sign (back of hand outward), side view"
+    },
+    "back": {
+     "ko": "갸루 피스(손등을 바깥으로 한 브이) — 후면(뒷모습)",
+     "en": "gyaru peace sign (back of hand outward), back view, seen from behind"
+    },
+    "high": {
+     "ko": "갸루 피스(손등을 바깥으로 한 브이) — 부감(위에서)",
+     "en": "gyaru peace sign (back of hand outward), high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-68",
+   "category": "상반신·손동작",
+   "title_ko": "주먹 얼굴에 대기(애교)",
+   "title_en": "Closed fist to cheek (coy pose)",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 주먹 얼굴에 대기(애교).",
+   "prompt_ko": "주먹 얼굴에 대기(애교)",
+   "prompt_en": "closed fist to cheek (coy pose)",
+   "angles": {
+    "front": {
+     "ko": "주먹 얼굴에 대기(애교) — 정면",
+     "en": "closed fist to cheek (coy pose), front view"
+    },
+    "quarter": {
+     "ko": "주먹 얼굴에 대기(애교) — 반측면(3/4)",
+     "en": "closed fist to cheek (coy pose), three-quarter view"
+    },
+    "side": {
+     "ko": "주먹 얼굴에 대기(애교) — 측면",
+     "en": "closed fist to cheek (coy pose), side view"
+    },
+    "back": {
+     "ko": "주먹 얼굴에 대기(애교) — 후면(뒷모습)",
+     "en": "closed fist to cheek (coy pose), back view, seen from behind"
+    },
+    "high": {
+     "ko": "주먹 얼굴에 대기(애교) — 부감(위에서)",
+     "en": "closed fist to cheek (coy pose), high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-69",
+   "category": "상반신·손동작",
+   "title_ko": "토끼 귀 손동작",
+   "title_en": "Bunny ear gesture",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 토끼 귀 손동작.",
+   "prompt_ko": "토끼 귀 손동작",
+   "prompt_en": "bunny ear gesture",
+   "angles": {
+    "front": {
+     "ko": "토끼 귀 손동작 — 정면",
+     "en": "bunny ear gesture, front view"
+    },
+    "quarter": {
+     "ko": "토끼 귀 손동작 — 반측면(3/4)",
+     "en": "bunny ear gesture, three-quarter view"
+    },
+    "side": {
+     "ko": "토끼 귀 손동작 — 측면",
+     "en": "bunny ear gesture, side view"
+    },
+    "back": {
+     "ko": "토끼 귀 손동작 — 후면(뒷모습)",
+     "en": "bunny ear gesture, back view, seen from behind"
+    },
+    "high": {
+     "ko": "토끼 귀 손동작 — 부감(위에서)",
+     "en": "bunny ear gesture, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-70",
+   "category": "상반신·손동작",
+   "title_ko": "마네키네코 고양이 발 손동작",
+   "title_en": "Beckoning cat paw gesture",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 마네키네코 고양이 발 손동작.",
+   "prompt_ko": "마네키네코 고양이 발 손동작",
+   "prompt_en": "beckoning cat paw gesture",
+   "angles": {
+    "front": {
+     "ko": "마네키네코 고양이 발 손동작 — 정면",
+     "en": "beckoning cat paw gesture, front view"
+    },
+    "quarter": {
+     "ko": "마네키네코 고양이 발 손동작 — 반측면(3/4)",
+     "en": "beckoning cat paw gesture, three-quarter view"
+    },
+    "side": {
+     "ko": "마네키네코 고양이 발 손동작 — 측면",
+     "en": "beckoning cat paw gesture, side view"
+    },
+    "back": {
+     "ko": "마네키네코 고양이 발 손동작 — 후면(뒷모습)",
+     "en": "beckoning cat paw gesture, back view, seen from behind"
+    },
+    "high": {
+     "ko": "마네키네코 고양이 발 손동작 — 부감(위에서)",
+     "en": "beckoning cat paw gesture, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-71",
+   "category": "상반신·손동작",
+   "title_ko": "으르렁 손동작(어흥)",
+   "title_en": "Roar gesture (rawr)",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 으르렁 손동작(어흥).",
+   "prompt_ko": "으르렁 손동작(어흥)",
+   "prompt_en": "roar gesture (rawr)",
+   "angles": {
+    "front": {
+     "ko": "으르렁 손동작(어흥) — 정면",
+     "en": "roar gesture (rawr), front view"
+    },
+    "quarter": {
+     "ko": "으르렁 손동작(어흥) — 반측면(3/4)",
+     "en": "roar gesture (rawr), three-quarter view"
+    },
+    "side": {
+     "ko": "으르렁 손동작(어흥) — 측면",
+     "en": "roar gesture (rawr), side view"
+    },
+    "back": {
+     "ko": "으르렁 손동작(어흥) — 후면(뒷모습)",
+     "en": "roar gesture (rawr), back view, seen from behind"
+    },
+    "high": {
+     "ko": "으르렁 손동작(어흥) — 부감(위에서)",
+     "en": "roar gesture (rawr), high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-72",
+   "category": "상반신·손동작",
+   "title_ko": "쉿(입술에 검지)",
+   "title_en": "Shh - index finger to lips",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 쉿(입술에 검지).",
+   "prompt_ko": "쉿(입술에 검지)",
+   "prompt_en": "shh - index finger to lips",
+   "angles": {
+    "front": {
+     "ko": "쉿(입술에 검지) — 정면",
+     "en": "shh - index finger to lips, front view"
+    },
+    "quarter": {
+     "ko": "쉿(입술에 검지) — 반측면(3/4)",
+     "en": "shh - index finger to lips, three-quarter view"
+    },
+    "side": {
+     "ko": "쉿(입술에 검지) — 측면",
+     "en": "shh - index finger to lips, side view"
+    },
+    "back": {
+     "ko": "쉿(입술에 검지) — 후면(뒷모습)",
+     "en": "shh - index finger to lips, back view, seen from behind"
+    },
+    "high": {
+     "ko": "쉿(입술에 검지) — 부감(위에서)",
+     "en": "shh - index finger to lips, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-73",
+   "category": "상반신·손동작",
+   "title_ko": "고개 갸웃하기 + 한쪽 눈 가리기(윙크풍)",
+   "title_en": "Head tilt with hand over one eye (wink style)",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 고개 갸웃하기 + 한쪽 눈 가리기(윙크풍).",
+   "prompt_ko": "고개 갸웃하기 + 한쪽 눈 가리기(윙크풍)",
+   "prompt_en": "head tilt with hand over one eye (wink style)",
+   "angles": {
+    "front": {
+     "ko": "고개 갸웃하기 + 한쪽 눈 가리기(윙크풍) — 정면",
+     "en": "head tilt with hand over one eye (wink style), front view"
+    },
+    "quarter": {
+     "ko": "고개 갸웃하기 + 한쪽 눈 가리기(윙크풍) — 반측면(3/4)",
+     "en": "head tilt with hand over one eye (wink style), three-quarter view"
+    },
+    "side": {
+     "ko": "고개 갸웃하기 + 한쪽 눈 가리기(윙크풍) — 측면",
+     "en": "head tilt with hand over one eye (wink style), side view"
+    },
+    "back": {
+     "ko": "고개 갸웃하기 + 한쪽 눈 가리기(윙크풍) — 후면(뒷모습)",
+     "en": "head tilt with hand over one eye (wink style), back view, seen from behind"
+    },
+    "high": {
+     "ko": "고개 갸웃하기 + 한쪽 눈 가리기(윙크풍) — 부감(위에서)",
+     "en": "head tilt with hand over one eye (wink style), high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-74",
+   "category": "상반신·손동작",
+   "title_ko": "손 키스",
+   "title_en": "Blowing a kiss",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 손 키스.",
+   "prompt_ko": "손 키스",
+   "prompt_en": "blowing a kiss",
+   "angles": {
+    "front": {
+     "ko": "손 키스 — 정면",
+     "en": "blowing a kiss, front view"
+    },
+    "quarter": {
+     "ko": "손 키스 — 반측면(3/4)",
+     "en": "blowing a kiss, three-quarter view"
+    },
+    "side": {
+     "ko": "손 키스 — 측면",
+     "en": "blowing a kiss, side view"
+    },
+    "back": {
+     "ko": "손 키스 — 후면(뒷모습)",
+     "en": "blowing a kiss, back view, seen from behind"
+    },
+    "high": {
+     "ko": "손 키스 — 부감(위에서)",
+     "en": "blowing a kiss, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-75",
+   "category": "상반신·손동작",
+   "title_ko": "양손 꽃받침",
+   "title_en": "Both palms supporting chin (flower pose)",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 양손 꽃받침.",
+   "prompt_ko": "양손 꽃받침",
+   "prompt_en": "both palms supporting chin (flower pose)",
+   "angles": {
+    "front": {
+     "ko": "양손 꽃받침 — 정면",
+     "en": "both palms supporting chin (flower pose), front view"
+    },
+    "quarter": {
+     "ko": "양손 꽃받침 — 반측면(3/4)",
+     "en": "both palms supporting chin (flower pose), three-quarter view"
+    },
+    "side": {
+     "ko": "양손 꽃받침 — 측면",
+     "en": "both palms supporting chin (flower pose), side view"
+    },
+    "back": {
+     "ko": "양손 꽃받침 — 후면(뒷모습)",
+     "en": "both palms supporting chin (flower pose), back view, seen from behind"
+    },
+    "high": {
+     "ko": "양손 꽃받침 — 부감(위에서)",
+     "en": "both palms supporting chin (flower pose), high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-76",
+   "category": "상반신·손동작",
+   "title_ko": "검지로 볼 찌르기",
+   "title_en": "Index finger poking cheek",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 검지로 볼 찌르기.",
+   "prompt_ko": "검지로 볼 찌르기",
+   "prompt_en": "index finger poking cheek",
+   "angles": {
+    "front": {
+     "ko": "검지로 볼 찌르기 — 정면",
+     "en": "index finger poking cheek, front view"
+    },
+    "quarter": {
+     "ko": "검지로 볼 찌르기 — 반측면(3/4)",
+     "en": "index finger poking cheek, three-quarter view"
+    },
+    "side": {
+     "ko": "검지로 볼 찌르기 — 측면",
+     "en": "index finger poking cheek, side view"
+    },
+    "back": {
+     "ko": "검지로 볼 찌르기 — 후면(뒷모습)",
+     "en": "index finger poking cheek, back view, seen from behind"
+    },
+    "high": {
+     "ko": "검지로 볼 찌르기 — 부감(위에서)",
+     "en": "index finger poking cheek, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-77",
+   "category": "상반신·손동작",
+   "title_ko": "소매로 손 덮기 · 양손으로 입 가리기",
+   "title_en": "Sleeves-over-hands style, both hands covering mouth",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 소매로 손 덮기, 양손으로 입 가리기.",
+   "prompt_ko": "소매로 손 덮기, 양손으로 입 가리기",
+   "prompt_en": "sleeves-over-hands style, both hands covering mouth",
+   "angles": {
+    "front": {
+     "ko": "소매로 손 덮기, 양손으로 입 가리기 — 정면",
+     "en": "sleeves-over-hands style, both hands covering mouth, front view"
+    },
+    "quarter": {
+     "ko": "소매로 손 덮기, 양손으로 입 가리기 — 반측면(3/4)",
+     "en": "sleeves-over-hands style, both hands covering mouth, three-quarter view"
+    },
+    "side": {
+     "ko": "소매로 손 덮기, 양손으로 입 가리기 — 측면",
+     "en": "sleeves-over-hands style, both hands covering mouth, side view"
+    },
+    "back": {
+     "ko": "소매로 손 덮기, 양손으로 입 가리기 — 후면(뒷모습)",
+     "en": "sleeves-over-hands style, both hands covering mouth, back view, seen from behind"
+    },
+    "high": {
+     "ko": "소매로 손 덮기, 양손으로 입 가리기 — 부감(위에서)",
+     "en": "sleeves-over-hands style, both hands covering mouth, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-78",
+   "category": "상반신·손동작",
+   "title_ko": "부탁 손동작(두 손 모으기)",
+   "title_en": "Pleading gesture (palms together)",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 부탁 손동작(두 손 모으기).",
+   "prompt_ko": "부탁 손동작(두 손 모으기)",
+   "prompt_en": "pleading gesture (palms together)",
+   "angles": {
+    "front": {
+     "ko": "부탁 손동작(두 손 모으기) — 정면",
+     "en": "pleading gesture (palms together), front view"
+    },
+    "quarter": {
+     "ko": "부탁 손동작(두 손 모으기) — 반측면(3/4)",
+     "en": "pleading gesture (palms together), three-quarter view"
+    },
+    "side": {
+     "ko": "부탁 손동작(두 손 모으기) — 측면",
+     "en": "pleading gesture (palms together), side view"
+    },
+    "back": {
+     "ko": "부탁 손동작(두 손 모으기) — 후면(뒷모습)",
+     "en": "pleading gesture (palms together), back view, seen from behind"
+    },
+    "high": {
+     "ko": "부탁 손동작(두 손 모으기) — 부감(위에서)",
+     "en": "pleading gesture (palms together), high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-79",
+   "category": "상반신·손동작",
+   "title_ko": "자기 몸 껴안기 · 수줍은 포즈",
+   "title_en": "Hugging oneself (shy pose)",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 자기 몸 껴안기, 수줍은 포즈.",
+   "prompt_ko": "자기 몸 껴안기, 수줍은 포즈",
+   "prompt_en": "hugging oneself (shy pose)",
+   "angles": {
+    "front": {
+     "ko": "자기 몸 껴안기, 수줍은 포즈 — 정면",
+     "en": "hugging oneself (shy pose), front view"
+    },
+    "quarter": {
+     "ko": "자기 몸 껴안기, 수줍은 포즈 — 반측면(3/4)",
+     "en": "hugging oneself (shy pose), three-quarter view"
+    },
+    "side": {
+     "ko": "자기 몸 껴안기, 수줍은 포즈 — 측면",
+     "en": "hugging oneself (shy pose), side view"
+    },
+    "back": {
+     "ko": "자기 몸 껴안기, 수줍은 포즈 — 후면(뒷모습)",
+     "en": "hugging oneself (shy pose), back view, seen from behind"
+    },
+    "high": {
+     "ko": "자기 몸 껴안기, 수줍은 포즈 — 부감(위에서)",
+     "en": "hugging oneself (shy pose), high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-80",
+   "category": "상반신·손동작",
+   "title_ko": "손가락 프레임",
+   "title_en": "Finger frame",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 손가락 프레임.",
+   "prompt_ko": "손가락 프레임",
+   "prompt_en": "finger frame",
+   "angles": {
+    "front": {
+     "ko": "손가락 프레임 — 정면",
+     "en": "finger frame, front view"
+    },
+    "quarter": {
+     "ko": "손가락 프레임 — 반측면(3/4)",
+     "en": "finger frame, three-quarter view"
+    },
+    "side": {
+     "ko": "손가락 프레임 — 측면",
+     "en": "finger frame, side view"
+    },
+    "back": {
+     "ko": "손가락 프레임 — 후면(뒷모습)",
+     "en": "finger frame, back view, seen from behind"
+    },
+    "high": {
+     "ko": "손가락 프레임 — 부감(위에서)",
+     "en": "finger frame, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-81",
+   "category": "상반신·손동작",
+   "title_ko": "머리카락 귀 뒤로 넘기기",
+   "title_en": "Tucking hair behind ear",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 머리카락 귀 뒤로 넘기기.",
+   "prompt_ko": "머리카락 귀 뒤로 넘기기",
+   "prompt_en": "tucking hair behind ear",
+   "angles": {
+    "front": {
+     "ko": "머리카락 귀 뒤로 넘기기 — 정면",
+     "en": "tucking hair behind ear, front view"
+    },
+    "quarter": {
+     "ko": "머리카락 귀 뒤로 넘기기 — 반측면(3/4)",
+     "en": "tucking hair behind ear, three-quarter view"
+    },
+    "side": {
+     "ko": "머리카락 귀 뒤로 넘기기 — 측면",
+     "en": "tucking hair behind ear, side view"
+    },
+    "back": {
+     "ko": "머리카락 귀 뒤로 넘기기 — 후면(뒷모습)",
+     "en": "tucking hair behind ear, back view, seen from behind"
+    },
+    "high": {
+     "ko": "머리카락 귀 뒤로 넘기기 — 부감(위에서)",
+     "en": "tucking hair behind ear, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-82",
+   "category": "상반신·손동작",
+   "title_ko": "양손으로 얼굴 감싸기",
+   "title_en": "Both hands cupping face",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 양손으로 얼굴 감싸기.",
+   "prompt_ko": "양손으로 얼굴 감싸기",
+   "prompt_en": "both hands cupping face",
+   "angles": {
+    "front": {
+     "ko": "양손으로 얼굴 감싸기 — 정면",
+     "en": "both hands cupping face, front view"
+    },
+    "quarter": {
+     "ko": "양손으로 얼굴 감싸기 — 반측면(3/4)",
+     "en": "both hands cupping face, three-quarter view"
+    },
+    "side": {
+     "ko": "양손으로 얼굴 감싸기 — 측면",
+     "en": "both hands cupping face, side view"
+    },
+    "back": {
+     "ko": "양손으로 얼굴 감싸기 — 후면(뒷모습)",
+     "en": "both hands cupping face, back view, seen from behind"
+    },
+    "high": {
+     "ko": "양손으로 얼굴 감싸기 — 부감(위에서)",
+     "en": "both hands cupping face, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-83",
+   "category": "상반신·손동작",
+   "title_ko": "경례 포즈",
+   "title_en": "Salute pose",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 경례 포즈.",
+   "prompt_ko": "경례 포즈",
+   "prompt_en": "salute pose",
+   "angles": {
+    "front": {
+     "ko": "경례 포즈 — 정면",
+     "en": "salute pose, front view"
+    },
+    "quarter": {
+     "ko": "경례 포즈 — 반측면(3/4)",
+     "en": "salute pose, three-quarter view"
+    },
+    "side": {
+     "ko": "경례 포즈 — 측면",
+     "en": "salute pose, side view"
+    },
+    "back": {
+     "ko": "경례 포즈 — 후면(뒷모습)",
+     "en": "salute pose, back view, seen from behind"
+    },
+    "high": {
+     "ko": "경례 포즈 — 부감(위에서)",
+     "en": "salute pose, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-84",
+   "category": "상반신·손동작",
+   "title_ko": "카메라 가리키기",
+   "title_en": "Pointing at camera",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 카메라 가리키기.",
+   "prompt_ko": "카메라 가리키기",
+   "prompt_en": "pointing at camera",
+   "angles": {
+    "front": {
+     "ko": "카메라 가리키기 — 정면",
+     "en": "pointing at camera, front view"
+    },
+    "quarter": {
+     "ko": "카메라 가리키기 — 반측면(3/4)",
+     "en": "pointing at camera, three-quarter view"
+    },
+    "side": {
+     "ko": "카메라 가리키기 — 측면",
+     "en": "pointing at camera, side view"
+    },
+    "back": {
+     "ko": "카메라 가리키기 — 후면(뒷모습)",
+     "en": "pointing at camera, back view, seen from behind"
+    },
+    "high": {
+     "ko": "카메라 가리키기 — 부감(위에서)",
+     "en": "pointing at camera, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-85",
+   "category": "상반신·손동작",
+   "title_ko": "하품하며 기지개(한 손으로 입 가리기)",
+   "title_en": "Yawning and stretching (one hand over mouth)",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 하품하며 기지개(한 손으로 입 가리기).",
+   "prompt_ko": "하품하며 기지개(한 손으로 입 가리기)",
+   "prompt_en": "yawning and stretching (one hand over mouth)",
+   "angles": {
+    "front": {
+     "ko": "하품하며 기지개(한 손으로 입 가리기) — 정면",
+     "en": "yawning and stretching (one hand over mouth), front view"
+    },
+    "quarter": {
+     "ko": "하품하며 기지개(한 손으로 입 가리기) — 반측면(3/4)",
+     "en": "yawning and stretching (one hand over mouth), three-quarter view"
+    },
+    "side": {
+     "ko": "하품하며 기지개(한 손으로 입 가리기) — 측면",
+     "en": "yawning and stretching (one hand over mouth), side view"
+    },
+    "back": {
+     "ko": "하품하며 기지개(한 손으로 입 가리기) — 후면(뒷모습)",
+     "en": "yawning and stretching (one hand over mouth), back view, seen from behind"
+    },
+    "high": {
+     "ko": "하품하며 기지개(한 손으로 입 가리기) — 부감(위에서)",
+     "en": "yawning and stretching (one hand over mouth), high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-86",
+   "category": "상반신·손동작",
+   "title_ko": "한 손 하트 + 다른 손 가슴에 얹기",
+   "title_en": "One-handed heart + other hand on chest",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 한 손 하트 + 다른 손 가슴에 얹기.",
+   "prompt_ko": "한 손 하트 + 다른 손 가슴에 얹기",
+   "prompt_en": "one-handed heart + other hand on chest",
+   "angles": {
+    "front": {
+     "ko": "한 손 하트 + 다른 손 가슴에 얹기 — 정면",
+     "en": "one-handed heart + other hand on chest, front view"
+    },
+    "quarter": {
+     "ko": "한 손 하트 + 다른 손 가슴에 얹기 — 반측면(3/4)",
+     "en": "one-handed heart + other hand on chest, three-quarter view"
+    },
+    "side": {
+     "ko": "한 손 하트 + 다른 손 가슴에 얹기 — 측면",
+     "en": "one-handed heart + other hand on chest, side view"
+    },
+    "back": {
+     "ko": "한 손 하트 + 다른 손 가슴에 얹기 — 후면(뒷모습)",
+     "en": "one-handed heart + other hand on chest, back view, seen from behind"
+    },
+    "high": {
+     "ko": "한 손 하트 + 다른 손 가슴에 얹기 — 부감(위에서)",
+     "en": "one-handed heart + other hand on chest, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "POSE-87",
+   "category": "상반신·손동작",
+   "title_ko": "양손 손가락 사이로 엿보기",
+   "title_en": "Peeking through fingers of both hands",
+   "desc_ko": "상반신 중심으로 손 제스처를 활용하는 포즈 — 양손 손가락 사이로 엿보기.",
+   "prompt_ko": "양손 손가락 사이로 엿보기",
+   "prompt_en": "peeking through fingers of both hands",
+   "angles": {
+    "front": {
+     "ko": "양손 손가락 사이로 엿보기 — 정면",
+     "en": "peeking through fingers of both hands, front view"
+    },
+    "quarter": {
+     "ko": "양손 손가락 사이로 엿보기 — 반측면(3/4)",
+     "en": "peeking through fingers of both hands, three-quarter view"
+    },
+    "side": {
+     "ko": "양손 손가락 사이로 엿보기 — 측면",
+     "en": "peeking through fingers of both hands, side view"
+    },
+    "back": {
+     "ko": "양손 손가락 사이로 엿보기 — 후면(뒷모습)",
+     "en": "peeking through fingers of both hands, back view, seen from behind"
+    },
+    "high": {
+     "ko": "양손 손가락 사이로 엿보기 — 부감(위에서)",
+     "en": "peeking through fingers of both hands, high-angle shot looking down"
+    }
+   },
+   "default_angle": "front",
+   "frame": "상반신",
+   "icon": "hands",
+   "scope": "public",
    "thumb": "",
    "thumb_source": ""
   }
@@ -548,7 +3310,6 @@
    ],
    "keywords_en": "blue ribbon chiffon camisole midi skirt beige mini bag choker",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -570,7 +3331,6 @@
    ],
    "keywords_en": "navy cardigan denim jeans black loafers leather bag silver necklace",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -592,7 +3352,6 @@
    ],
    "keywords_en": "white frill knit mint green mini skirt shorts socks sneakers",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -614,7 +3373,6 @@
    ],
    "keywords_en": "black ivory lace jacket maxi skirt sandals bag gold velvet",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -636,7 +3394,6 @@
    ],
    "keywords_en": "black coat grey turtleneck pleated mini skirt tights leather boots",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -658,7 +3415,6 @@
    ],
    "keywords_en": "pink blouse ribbon beige denim pants cardigan pumps satin necklace",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -680,7 +3436,6 @@
    ],
    "keywords_en": "white mesh shirt beige black leather mini bag silver necklace",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -702,7 +3457,6 @@
    ],
    "keywords_en": "orange ribbon camisole pink pleated mini skirt shorts lace socks",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -724,7 +3478,6 @@
    ],
    "keywords_en": "navy blouse blue denim jeans black sandals bag gold necklace",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -746,7 +3499,6 @@
    ],
    "keywords_en": "ivory knit vest navy pleated chiffon skirt black leather mini",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -768,7 +3520,6 @@
    ],
    "keywords_en": "black camisole khaki pants belt sneakers bag silver choker sunglasses",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -790,7 +3541,6 @@
    ],
    "keywords_en": "brown hoodie white black lace shorts tights boots bag silver",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -812,7 +3562,6 @@
    ],
    "keywords_en": "khaki knit navy leather mini skirt wool coat black tights",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -834,7 +3583,6 @@
    ],
    "keywords_en": "white lace camisole grey wool pants silver ribbon bag choker",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -856,7 +3604,6 @@
    ],
    "keywords_en": "blouse red suede mini skirt belt cardigan socks boots brown",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -878,7 +3625,6 @@
    ],
    "keywords_en": "ivory turtleneck knit brown vest beige black loafers leather tote",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -899,7 +3645,6 @@
    ],
    "keywords_en": "khaki jacket grey hoodie denim jeans black sneakers bag",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -921,7 +3666,6 @@
    ],
    "keywords_en": "olive green mini shirt dress socks ribbon brown leather boots",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -943,7 +3687,6 @@
    ],
    "keywords_en": "black knit sweater silver grey leather mini skirt fur jacket",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -965,7 +3708,6 @@
    ],
    "keywords_en": "red velvet camisole brown pants fur coat ribbon belt boots",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -987,7 +3729,6 @@
    ],
    "keywords_en": "ivory knit mini dress socks suede boots fur bag wool",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -1009,7 +3750,6 @@
    ],
    "keywords_en": "brown beige shirt jacket ivory hoodie khaki pants black sneakers",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -1031,7 +3771,6 @@
    ],
    "keywords_en": "green knit navy pleated mini skirt fur jacket brown tights",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -1053,7 +3792,6 @@
    ],
    "keywords_en": "cream gold fur jacket black turtleneck knit jeans brown suede",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -1073,7 +3811,6 @@
    ],
    "keywords_en": "blue mini dress tulle skirt satin gloves heels",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -1092,7 +3829,6 @@
    ],
    "keywords_en": "red lace midi dress tights pumps necklace",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -1112,7 +3848,6 @@
    ],
    "keywords_en": "pink satin skirt lace camisole pumps mini bag",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -1131,7 +3866,6 @@
    ],
    "keywords_en": "black velvet mini dress ribbon tights pumps",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -1149,7 +3883,6 @@
    ],
    "keywords_en": "mint chiffon midi dress ribbon heels",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -1169,7 +3902,6 @@
    ],
    "keywords_en": "beige mini dress tulle skirt satin gloves heels",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   }
@@ -1177,328 +3909,933 @@
  "hairstyles": [
   {
    "id": "HAIR-01",
-   "name_ko": "허리선 단발 (긴 뒷머리·시스루뱅)",
-   "name_en": "Tapered short cut (long nape, wispy bangs)",
+   "group": "숏·단발",
    "length": "짧은 머리",
-   "keywords_en": "tapered short cut with long nape and wispy see-through bangs, elongated neck line",
-   "features_ko": "뒷목은 길게 살리고 정수리·옆은 짧게 조인 단발 + 시스루뱅. 목선이 길어 보이는 라인.",
-   "mood_ko": "부드럽고 여성스러운 데일리. 39건 전부 정면 얼굴 참고컷.",
+   "title_ko": "허리선 단발 (긴 뒷머리·시스루뱅)",
+   "title_en": "Tapered short cut (long nape, wispy bangs)",
+   "desc_ko": "뒷목은 길게 살리고 정수리·옆은 짧게 조인 단발 + 시스루뱅. 목선이 길어 보이는 라인.",
+   "mood_ko": "부드럽고 여성스러운 데일리.",
+   "prompt_ko": "허리선 단발 (긴 뒷머리·시스루뱅) — 뒷목은 길게 살리고 정수리·옆은 짧게 조인 단발 + 시스루뱅. 목선이 길어 보이는 라인",
+   "prompt_en": "tapered short cut with long nape and wispy see-through bangs, elongated neck line",
+   "icon": "hair-short",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-02",
-   "name_ko": "짧은 울프컷(미니 울프)",
-   "name_en": "Short wolf cut (mini wolf cut)",
+   "group": "숏·단발",
    "length": "짧은 머리",
-   "keywords_en": "short wolf cut, mini wolf cut with short crown and feathered layers",
-   "features_ko": "정수리는 짧고 층을 넓게, 옆·뒤는 가볍게 치는 미니 늑대머리.",
-   "mood_ko": "힙·개성, 스트릿·Y2K 코디에 잘 맞음.",
+   "title_ko": "웻 헤어 느낌의 긴 앞머리 쇼트 보브",
+   "title_en": "Wet-look long-bang short bob",
+   "desc_ko": "젖은 듯 광택과 갈라진 결을 살린 쇼트 보브, 긴 앞머리.",
+   "mood_ko": "그루비·시크 무드, 볼드한 포인트 컷.",
+   "prompt_ko": "웻 헤어 느낌의 긴 앞머리 쇼트 보브 — 젖은 듯 광택과 갈라진 결을 살린 쇼트 보브, 긴 앞머리",
+   "prompt_en": "wet-look short bob with glossy separated strands and long bangs",
+   "icon": "hair-short",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-03",
-   "name_ko": "밝은 밀크티색 쇼트 보브",
-   "name_en": "Light milk-tea short bob",
+   "group": "숏·단발",
    "length": "짧은 머리",
-   "keywords_en": "light milk-tea brown short bob, bright soft tone",
-   "features_ko": "밝은 밀크티 브라운 컬러의 쇼트 보브.",
-   "mood_ko": "발랄·산뜻, 봄·여름 코디에 어울림.",
+   "title_ko": "스파이럴 펌 쇼트 보브(흑발)",
+   "title_en": "Spiral perm short bob (black hair)",
+   "desc_ko": "가늘게 꼬아 말아 올린 스파이럴 펌 쇼트 보브, 흑발.",
+   "mood_ko": "복고·팝, 개성이 강한 무드.",
+   "prompt_ko": "스파이럴 펌 쇼트 보브(흑발) — 가늘게 꼬아 말아 올린 스파이럴 펌 쇼트 보브, 흑발",
+   "prompt_en": "spiral perm short bob, tight twisted curls, black hair",
+   "icon": "hair-short",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-04",
-   "name_ko": "머시룸 쇼트커트(긴 앞머리)",
-   "name_en": "Mushroom cut short hair (long bangs)",
+   "group": "숏·단발",
    "length": "짧은 머리",
-   "keywords_en": "mushroom cut short hair, rounded bowl silhouette with long bangs",
-   "features_ko": "둥근 버섯 모양 실루엣에 긴 앞머리.",
-   "mood_ko": "귀엽고 순수한 큐트 무드.",
+   "title_ko": "밝은 밀크티색 쇼트 보브",
+   "title_en": "Light milk-tea short bob",
+   "desc_ko": "밝은 밀크티 브라운 컬러의 쇼트 보브.",
+   "mood_ko": "발랄·산뜻, 봄·여름 코디에 어울림.",
+   "prompt_ko": "밝은 밀크티색 쇼트 보브 — 밝은 밀크티 브라운 컬러의 쇼트 보브",
+   "prompt_en": "light milk-tea brown short bob, bright soft tone",
+   "icon": "hair-short",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-05",
-   "name_ko": "자연스러운 약웨이브 미니 보브",
-   "name_en": "Natural wavy mini bob",
+   "group": "숏·단발",
    "length": "짧은 머리",
-   "keywords_en": "natural wavy mini bob, soft loose waves",
-   "features_ko": "자연스러운 잔물결을 넣은 미니 보브.",
-   "mood_ko": "러블리·내추럴, 데일리.",
+   "title_ko": "하이라이트 염색 둥근 단발",
+   "title_en": "Highlighted rounded short hair",
+   "desc_ko": "둥근 실루엣에 밝은 하이라이트를 넣은 단발.",
+   "mood_ko": "트렌디한 포인트, 스트릿·데일리 모두.",
+   "prompt_ko": "하이라이트 염색 둥근 단발 — 둥근 실루엣에 밝은 하이라이트를 넣은 단발",
+   "prompt_en": "rounded short hair with bright highlights, soft round silhouette",
+   "icon": "hair-short",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-06",
-   "name_ko": "눈썹 위 일자 앞머리 미니 보브",
-   "name_en": "Above-brow blunt-bang mini bob",
+   "group": "숏·단발",
    "length": "짧은 머리",
-   "keywords_en": "above-brow blunt bangs, mini bob, doll-like youthful look",
-   "features_ko": "눈썹 위에서 딱 자른 일자 앞머리 + 미니 보브.",
-   "mood_ko": "인형 같은 동안, 개성 있는 큐트.",
+   "title_ko": "머시룸 쇼트커트(긴 앞머리)",
+   "title_en": "Mushroom cut short hair (long bangs)",
+   "desc_ko": "둥근 버섯 모양 실루엣에 긴 앞머리.",
+   "mood_ko": "귀엽고 순수한 큐트 무드.",
+   "prompt_ko": "머시룸 쇼트커트(긴 앞머리) — 둥근 버섯 모양 실루엣에 긴 앞머리",
+   "prompt_en": "mushroom cut short hair, rounded bowl silhouette with long bangs",
+   "icon": "hair-short",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-07",
-   "name_ko": "얼굴 보정 레이어드 쇼트 보브",
-   "name_en": "Face-framing layered short bob",
+   "group": "숏·단발",
    "length": "짧은 머리",
-   "keywords_en": "face-framing layered short bob, cheek-contouring layers",
-   "features_ko": "광대·볼을 감싸는 얼굴 보정 레이어드 쇼트 보브.",
-   "mood_ko": "작은 얼굴 보정, 성숙하고 세련된 무드.",
+   "title_ko": "자연스러운 약웨이브 미니 보브",
+   "title_en": "Natural wavy mini bob",
+   "desc_ko": "자연스러운 잔물결을 넣은 미니 보브.",
+   "mood_ko": "러블리·내추럴, 데일리.",
+   "prompt_ko": "자연스러운 약웨이브 미니 보브 — 자연스러운 잔물결을 넣은 미니 보브",
+   "prompt_en": "natural wavy mini bob, soft loose waves",
+   "icon": "hair-short",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-08",
-   "name_ko": "둥근 쇼트 보브 (시스루뱅·다크 브라운)",
-   "name_en": "Rounded short bob (wispy bangs, dark brown)",
+   "group": "숏·단발",
    "length": "짧은 머리",
-   "keywords_en": "rounded short bob in dark brown with wispy see-through bangs",
-   "features_ko": "다크 브라운, 둥근 실루엣에 시스루뱅.",
-   "mood_ko": "청순·가장 무난한 동안 컷.",
+   "title_ko": "눈썹 위 일자 앞머리 미니 보브",
+   "title_en": "Above-brow blunt-bang mini bob",
+   "desc_ko": "눈썹 위에서 딱 자른 일자 앞머리 + 미니 보브.",
+   "mood_ko": "인형 같은 동안, 개성 있는 큐트.",
+   "prompt_ko": "눈썹 위 일자 앞머리 미니 보브 — 눈썹 위에서 딱 자른 일자 앞머리 + 미니 보브",
+   "prompt_en": "above-brow blunt bangs, mini bob, doll-like youthful look",
+   "icon": "hair-short",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-09",
-   "name_ko": "원렝스 생머리 보브 (앞머리 없음)",
-   "name_en": "Blunt straight bob (no bangs)",
+   "group": "숏·단발",
    "length": "짧은 머리",
-   "keywords_en": "blunt straight one-length bob, no bangs, sleek finish",
-   "features_ko": "앞머리 없이 한 길이로 떨어지는 직선 보브.",
-   "mood_ko": "시크·도시적, 오피스 코디.",
+   "title_ko": "얼굴 보정 레이어드 쇼트 보브",
+   "title_en": "Face-framing layered short bob",
+   "desc_ko": "광대·볼을 감싸는 얼굴 보정 레이어드 쇼트 보브.",
+   "mood_ko": "작은 얼굴 보정, 성숙하고 세련된 무드.",
+   "prompt_ko": "얼굴 보정 레이어드 쇼트 보브 — 광대·볼을 감싸는 얼굴 보정 레이어드 쇼트 보브",
+   "prompt_en": "face-framing layered short bob, cheek-contouring layers",
+   "icon": "hair-short",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-10",
-   "name_ko": "앞이 긴 다이아몬드형 쇼트 보브 (검은 머리)",
-   "name_en": "Front-long back-short diamond short bob (black hair)",
+   "group": "숏·단발",
    "length": "짧은 머리",
-   "keywords_en": "diamond short bob, front-long back-short line, black hair",
-   "features_ko": "앞은 길고 뒤는 짧은 다이아몬드 라인의 흑발 보브.",
-   "mood_ko": "세련·성숙, 볼륨 보정.",
+   "title_ko": "둥근 쇼트 보브 (시스루뱅·다크 브라운)",
+   "title_en": "Rounded short bob (wispy bangs, dark brown)",
+   "desc_ko": "다크 브라운, 둥근 실루엣에 시스루뱅.",
+   "mood_ko": "청순·가장 무난한 동안 컷.",
+   "prompt_ko": "둥근 쇼트 보브 (시스루뱅·다크 브라운) — 다크 브라운, 둥근 실루엣에 시스루뱅",
+   "prompt_en": "rounded short bob in dark brown with wispy see-through bangs",
+   "icon": "hair-short",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-11",
-   "name_ko": "귀 뒤로 넘긴 시크한 단발 (앞머리 없음)",
-   "name_en": "Ear-tucked cool short hair (no bangs)",
+   "group": "숏·단발",
    "length": "짧은 머리",
-   "keywords_en": "ear-tucked cool short crop, no bangs, sharp clean line",
-   "features_ko": "귀 뒤로 넘긴 시크한 숏컷, 앞머리 없음.",
-   "mood_ko": "중성적·쿨, 스트릿·힙합.",
+   "title_ko": "안말음 원컬 보브 (라벤더 그레이)",
+   "title_en": "Inward-curl bob (lavender gray)",
+   "desc_ko": "끝을 안으로 말린 원컬 보브, 라벤더 그레이 컬러.",
+   "mood_ko": "쿨톤·판타지 무드, 개성 포인트.",
+   "prompt_ko": "안말음 원컬 보브 (라벤더 그레이) — 끝을 안으로 말린 원컬 보브, 라벤더 그레이 컬러",
+   "prompt_en": "inward-curl single-curl bob in lavender gray",
+   "icon": "hair-short",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-12",
-   "name_ko": "한국식 태슬 원렝스 보브(커튼 사이드뱅)",
-   "name_en": "Korean blunt bob with curtain side bangs",
+   "group": "숏·단발",
    "length": "짧은 머리",
-   "keywords_en": "Korean blunt tassel bob with curtain side bangs, eight-figure parted bangs",
-   "features_ko": "한국식 태슬(일자) 보브 + 커튼 사이드뱅(8자 앞머리).",
-   "mood_ko": "우아·여신, 인기 높은 라인.",
+   "title_ko": "원렝스 생머리 보브 (앞머리 없음)",
+   "title_en": "Blunt straight bob (no bangs)",
+   "desc_ko": "앞머리 없이 한 길이로 떨어지는 직선 보브.",
+   "mood_ko": "시크·도시적, 오피스 코디.",
+   "prompt_ko": "원렝스 생머리 보브 (앞머리 없음) — 앞머리 없이 한 길이로 떨어지는 직선 보브",
+   "prompt_en": "blunt straight one-length bob, no bangs, sleek finish",
+   "icon": "hair-short",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-13",
-   "name_ko": "허리선 보브 (이너 컬러)",
-   "name_en": "Tapered bob (inner highlights)",
-   "length": "중간 머리",
-   "keywords_en": "tapered bob with hidden inner highlights, inner color peek",
-   "features_ko": "허리선 있는 보브 + 안쪽에 숨긴 이너 컬러.",
-   "mood_ko": "포인트·트렌디, 은근한 개성.",
+   "group": "숏·단발",
+   "length": "짧은 머리",
+   "title_ko": "앞이 긴 다이아몬드형 쇼트 보브 (검은 머리)",
+   "title_en": "Front-long back-short diamond short bob (black hair)",
+   "desc_ko": "앞은 길고 뒤는 짧은 다이아몬드 라인의 흑발 보브.",
+   "mood_ko": "세련·성숙, 볼륨 보정.",
+   "prompt_ko": "앞이 긴 다이아몬드형 쇼트 보브 (검은 머리) — 앞은 길고 뒤는 짧은 다이아몬드 라인의 흑발 보브",
+   "prompt_en": "diamond short bob, front-long back-short line, black hair",
+   "icon": "hair-short",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-14",
-   "name_ko": "일자 앞머리 스트레이트 중간 머리",
-   "name_en": "Straight medium hair with blunt bangs",
-   "length": "중간 머리",
-   "keywords_en": "straight medium hair with blunt bangs, smooth fall",
-   "features_ko": "일자 앞머리 + 직모 중간 머리.",
-   "mood_ko": "청순·학생 느낌, 동안.",
+   "group": "숏·단발",
+   "length": "짧은 머리",
+   "title_ko": "아웃컬 보브 (어두운 머리색)",
+   "title_en": "Flipped-out bob (dark hair)",
+   "desc_ko": "끝이 바깥으로 말린 아웃컬 보브, 어두운 컬러.",
+   "mood_ko": "발랄·통통 튀는 무드.",
+   "prompt_ko": "아웃컬 보브 (어두운 머리색) — 끝이 바깥으로 말린 아웃컬 보브, 어두운 컬러",
+   "prompt_en": "flipped-out bob with outward-curled ends, dark hair",
+   "icon": "hair-short",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-15",
-   "name_ko": "한국식 가벼운 레이어드컷",
-   "name_en": "Korean light feather-cut layers",
-   "length": "중간 머리",
-   "keywords_en": "Korean light feather-cut layers, airy feathered medium hair",
-   "features_ko": "가볍게 깃털처럼 층을 낸 한국식 레이어드.",
-   "mood_ko": "사랑스럽고 가벼운 무드.",
+   "group": "숏·단발",
+   "length": "짧은 머리",
+   "title_ko": "귀 뒤로 넘긴 시크한 단발 (앞머리 없음)",
+   "title_en": "Ear-tucked cool short hair (no bangs)",
+   "desc_ko": "귀 뒤로 넘긴 시크한 숏컷, 앞머리 없음.",
+   "mood_ko": "중성적·쿨, 스트릿·힙합.",
+   "prompt_ko": "귀 뒤로 넘긴 시크한 단발 (앞머리 없음) — 귀 뒤로 넘긴 시크한 숏컷, 앞머리 없음",
+   "prompt_en": "ear-tucked cool short crop, no bangs, sharp clean line",
+   "icon": "hair-short",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-16",
-   "name_ko": "버터플라이 레이어드컷(헤이즐넛색)",
-   "name_en": "Butterfly cut layered hair (hazelnut)",
-   "length": "중간 머리",
-   "keywords_en": "butterfly cut layered hair with wide face-framing tiers, hazelnut color",
-   "features_ko": "나비 날개처럼 앞뒤로 층을 넓게 낸 버터플라이 컷, 헤이즐넛 컬러.",
-   "mood_ko": "볼륨·여신, 화보용.",
+   "group": "숏·단발",
+   "length": "짧은 머리",
+   "title_ko": "한국식 태슬 원렝스 보브(커튼 사이드뱅)",
+   "title_en": "Korean blunt bob with curtain side bangs",
+   "desc_ko": "한국식 태슬(일자) 보브 + 커튼 사이드뱅(8자 앞머리).",
+   "mood_ko": "우아·여신, 인기 높은 라인.",
+   "prompt_ko": "한국식 태슬 원렝스 보브(커튼 사이드뱅) — 한국식 태슬(일자) 보브 + 커튼 사이드뱅(8자 앞머리)",
+   "prompt_en": "Korean blunt tassel bob with curtain side bangs, eight-figure parted bangs",
+   "icon": "hair-short",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-17",
-   "name_ko": "중장 울프컷 웨이브",
-   "name_en": "Medium-long wolf-cut curls",
+   "group": "중단발",
    "length": "중간 머리",
-   "keywords_en": "medium-long wolf-cut curls, shaggy wavy layers",
-   "features_ko": "중장발 늑대머리 + 웨이브.",
-   "mood_ko": "빈티지·힙, 개성.",
+   "title_ko": "투웨이 앞머리·원컬 미디엄 보브",
+   "title_en": "Two-way bangs · one-curl medium bob",
+   "desc_ko": "가르면 앞머리·내리면 앞머리인 투웨이 앞머리 + 원컬 미디엄 보브.",
+   "mood_ko": "데일리·여성스러움.",
+   "prompt_ko": "투웨이 앞머리·원컬 미디엄 보브 — 가르면 앞머리·내리면 앞머리인 투웨이 앞머리 + 원컬 미디엄 보브",
+   "prompt_en": "two-way bangs, single-curl medium bob, medium length between chin and shoulder",
+   "icon": "hair-medium",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-18",
-   "name_ko": "레이어드 어깨 길이 롱 보브 (민트 베이지)",
-   "name_en": "Layered shoulder-length lob (mint beige)",
+   "group": "중단발",
    "length": "중간 머리",
-   "keywords_en": "layered shoulder-length lob in mint beige, fresh tone",
-   "features_ko": "어깨 길이 롱 보브 레이어드, 민트 베이지.",
-   "mood_ko": "산뜻·트렌디.",
+   "title_ko": "허리선 보브 (이너 컬러)",
+   "title_en": "Tapered bob (inner highlights)",
+   "desc_ko": "허리선 있는 보브 + 안쪽에 숨긴 이너 컬러.",
+   "mood_ko": "포인트·트렌디, 은근한 개성.",
+   "prompt_ko": "허리선 보브 (이너 컬러) — 허리선 있는 보브 + 안쪽에 숨긴 이너 컬러",
+   "prompt_en": "tapered bob with hidden inner highlights, inner color peek",
+   "icon": "hair-medium",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-19",
-   "name_ko": "원렝스 아웃컬 롱 보브",
-   "name_en": "Blunt flipped-out medium-long bob",
+   "group": "중단발",
    "length": "중간 머리",
-   "keywords_en": "blunt flipped-out long bob, straight cut ends flipping outward",
-   "features_ko": "일자로 잘린 끝이 바깥으로 뻗친 롱 보브.",
-   "mood_ko": "시크·파워, 도시적.",
+   "title_ko": "일자 앞머리 스트레이트 중간 머리",
+   "title_en": "Straight medium hair with blunt bangs",
+   "desc_ko": "일자 앞머리 + 직모 중간 머리.",
+   "mood_ko": "청순·학생 느낌, 동안.",
+   "prompt_ko": "일자 앞머리 스트레이트 중간 머리 — 일자 앞머리 + 직모 중간 머리",
+   "prompt_en": "straight medium hair with blunt bangs, smooth fall",
+   "icon": "hair-medium",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-20",
-   "name_ko": "쇄골 길이 롱 레이어드 보브(스모크 그레이 베이지)",
-   "name_en": "Collarbone-length layered bob (ash beige)",
+   "group": "중단발",
    "length": "중간 머리",
-   "keywords_en": "collarbone-length layered long bob, smoky ash beige",
-   "features_ko": "쇄골 길이 롱 레이어드 보브, 스모크 그레이 베이지.",
-   "mood_ko": "차분·세련, 데일리.",
+   "title_ko": "밝은 밀크티 그레이지 중간 머리",
+   "title_en": "Light milk-tea gray-beige medium hair",
+   "desc_ko": "밝은 밀크티 그레이지 베이지 중간 머리.",
+   "mood_ko": "쿨톤·세련, 화사한 무드.",
+   "prompt_ko": "밝은 밀크티 그레이지 중간 머리 — 밝은 밀크티 그레이지 베이지 중간 머리",
+   "prompt_en": "light milk-tea gray-beige medium hair, ash-toned brightness",
+   "icon": "hair-medium",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-21",
-   "name_ko": "S라인 허리 강조 중장발 (투명감 컬러)",
-   "name_en": "S-curl medium-long hair (sheer hair color)",
-   "length": "중장발",
-   "keywords_en": "S-curl semi-long hair with sheer translucent color, graceful S-wave",
-   "features_ko": "S자로 흐르는 중장발, 투명감 있는 밝은 컬러.",
-   "mood_ko": "우아·로맨틱, 화보.",
+   "group": "중단발",
+   "length": "중간 머리",
+   "title_ko": "버건디색 가벼운 레이어드 헤어",
+   "title_en": "Burgundy airy layered hair",
+   "desc_ko": "버건디 컬러의 가볍고 바람 잘 통하는 레이어드.",
+   "mood_ko": "성숙·와인 무드, 가을·겨울.",
+   "prompt_ko": "버건디색 가벼운 레이어드 헤어 — 버건디 컬러의 가볍고 바람 잘 통하는 레이어드",
+   "prompt_en": "burgundy airy layered hair, light see-through layers",
+   "icon": "hair-medium",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-22",
-   "name_ko": "시스루 일자 앞머리·잔머리 레이어드컷",
-   "name_en": "Airy blunt bangs · choppy layered cut",
-   "length": "중장발",
-   "keywords_en": "airy blunt bangs with choppy layered cut, wispy strands",
-   "features_ko": "시스루 일자 앞머리 + 잔머리 레이어드.",
-   "mood_ko": "청순·자연스러움.",
+   "group": "중단발",
+   "length": "중간 머리",
+   "title_ko": "자연스러운 약웨이브 중간 머리(고데기 스타일)",
+   "title_en": "Natural wavy medium hair (curling iron)",
+   "desc_ko": "고데기로 말아 올린 자연스러운 웨이브 중간 머리.",
+   "mood_ko": "데이트·러블리.",
+   "prompt_ko": "자연스러운 약웨이브 중간 머리(고데기 스타일) — 고데기로 말아 올린 자연스러운 웨이브 중간 머리",
+   "prompt_en": "natural wavy medium hair styled with curling iron, soft loose curls",
+   "icon": "hair-medium",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-23",
-   "name_ko": "스트레이트 중장발(앞머리 있음·어두운 헤어 컬러)",
-   "name_en": "Straight semi-long hair (with bangs, dark hair)",
-   "length": "중장발",
-   "keywords_en": "straight semi-long hair with bangs, dark natural color",
-   "features_ko": "앞머리 있는 어두운 직모 중장발.",
-   "mood_ko": "클래식·청순, 가장 안정적.",
+   "group": "중단발",
+   "length": "중간 머리",
+   "title_ko": "안말음 원컬 레이어드 중간 머리 (소프트 베이지)",
+   "title_en": "Inward-curl layered medium hair (soft beige)",
+   "desc_ko": "소프트 베이지, 끝을 안으로 말린 원컬 레이어드.",
+   "mood_ko": "우아·단정, 오피스.",
+   "prompt_ko": "안말음 원컬 레이어드 중간 머리 (소프트 베이지) — 소프트 베이지, 끝을 안으로 말린 원컬 레이어드",
+   "prompt_en": "inward-curl layered medium hair, soft beige, one-curl ends",
+   "icon": "hair-medium",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-24",
-   "name_ko": "얼굴 보정 레이어드 중장발 (밀크티 베이지)",
-   "name_en": "Face-framing layered semi-long hair (milk-tea beige)",
-   "length": "중장발",
-   "keywords_en": "face-framing layered semi-long hair, milk-tea beige",
-   "features_ko": "얼굴 보정 레이어드 중장발, 밀크티 베이지.",
-   "mood_ko": "동안·화사, 얼굴 작아 보임.",
+   "group": "중단발",
+   "length": "중간 머리",
+   "title_ko": "레이어드 어깨 길이 롱 보브 (민트 베이지)",
+   "title_en": "Layered shoulder-length lob (mint beige)",
+   "desc_ko": "어깨 길이 롱 보브 레이어드, 민트 베이지.",
+   "mood_ko": "산뜻·트렌디.",
+   "prompt_ko": "레이어드 어깨 길이 롱 보브 (민트 베이지) — 어깨 길이 롱 보브 레이어드, 민트 베이지",
+   "prompt_en": "layered shoulder-length lob in mint beige, fresh tone",
+   "icon": "hair-medium",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
   {
    "id": "HAIR-25",
-   "name_ko": "원컬 레이어드와 잔머리 (초콜릿 브라운)",
-   "name_en": "Single-curl layered cut with wispy strands (chocolate brown)",
-   "length": "중장발",
-   "keywords_en": "single-curl layered cut with wispy face-framing strands, chocolate brown",
-   "features_ko": "초콜릿 브라운, 원컬 레이어드 + 잔머리.",
-   "mood_ko": "자연스러운 여성미, 데일리.",
+   "group": "중단발",
+   "length": "중간 머리",
+   "title_ko": "원렝스 아웃컬 롱 보브",
+   "title_en": "Blunt flipped-out medium-long bob",
+   "desc_ko": "일자로 잘린 끝이 바깥으로 뻗친 롱 보브.",
+   "mood_ko": "시크·파워, 도시적.",
+   "prompt_ko": "원렝스 아웃컬 롱 보브 — 일자로 잘린 끝이 바깥으로 뻗친 롱 보브",
+   "prompt_en": "blunt flipped-out long bob, straight cut ends flipping outward",
+   "icon": "hair-medium",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
+  },
+  {
+   "id": "HAIR-26",
+   "group": "중단발",
+   "length": "중간 머리",
+   "title_ko": "앞이 긴 A라인 미디엄 보브 (마론 베이지)",
+   "title_en": "Long-front short-back medium bob (chestnut beige)",
+   "desc_ko": "앞이 길고 뒤가 짧은 A라인 미디엄 보브, 체스트넛 베이지.",
+   "mood_ko": "얼굴 보정·부드러움.",
+   "prompt_ko": "앞이 긴 A라인 미디엄 보브 (마론 베이지) — 앞이 길고 뒤가 짧은 A라인 미디엄 보브, 체스트넛 베이지",
+   "prompt_en": "A-line medium bob, front-long back-short, chestnut beige",
+   "icon": "hair-medium",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-27",
+   "group": "중단발",
+   "length": "중간 머리",
+   "title_ko": "윤기 있는 생머리 미디엄 보브 (앞머리 없음)",
+   "title_en": "Smooth glossy straight medium bob (no bangs)",
+   "desc_ko": "앞머리 없는 윤기 있는 생머리 미디엄 보브.",
+   "mood_ko": "단아·고급.",
+   "prompt_ko": "윤기 있는 생머리 미디엄 보브 (앞머리 없음) — 앞머리 없는 윤기 있는 생머리 미디엄 보브",
+   "prompt_en": "smooth glossy straight medium bob, no bangs, silky shine",
+   "icon": "hair-medium",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-28",
+   "group": "중단발",
+   "length": "중간 머리",
+   "title_ko": "무게감 있는 레이어드 중간 머리 (발레아주)",
+   "title_en": "Heavy layered medium hair (French balayage)",
+   "desc_ko": "무게감 있는 레이어드 + 프렌치 발레아주 염색.",
+   "mood_ko": "럭셔리·에디토리얼.",
+   "prompt_ko": "무게감 있는 레이어드 중간 머리 (발레아주) — 무게감 있는 레이어드 + 프렌치 발레아주 염색",
+   "prompt_en": "heavy layered medium hair with French balayage highlights",
+   "icon": "hair-medium",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-29",
+   "group": "중단발",
+   "length": "중간 머리",
+   "title_ko": "쇄골 길이 롱 레이어드 보브(스모크 그레이 베이지)",
+   "title_en": "Collarbone-length layered bob (ash beige)",
+   "desc_ko": "쇄골 길이 롱 레이어드 보브, 스모크 그레이 베이지.",
+   "mood_ko": "차분·세련, 데일리.",
+   "prompt_ko": "쇄골 길이 롱 레이어드 보브(스모크 그레이 베이지) — 쇄골 길이 롱 레이어드 보브, 스모크 그레이 베이지",
+   "prompt_en": "collarbone-length layered long bob, smoky ash beige",
+   "icon": "hair-medium",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-30",
+   "group": "롱",
+   "length": "중장발",
+   "title_ko": "투웨이 앞머리·한국식 레이어드",
+   "title_en": "Two-way bangs · Korean layered hair",
+   "desc_ko": "투웨이 앞머리 + 한국식 레이어드 중장발.",
+   "mood_ko": "데일리·부드러운 인상.",
+   "prompt_ko": "투웨이 앞머리·한국식 레이어드 — 투웨이 앞머리 + 한국식 레이어드 중장발",
+   "prompt_en": "two-way bangs with Korean layered semi-long hair",
+   "icon": "hair-long",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-31",
+   "group": "롱",
+   "length": "중장발",
+   "title_ko": "S라인 허리 강조 중장발 (투명감 컬러)",
+   "title_en": "S-curl medium-long hair (sheer hair color)",
+   "desc_ko": "S자로 흐르는 중장발, 투명감 있는 밝은 컬러.",
+   "mood_ko": "우아·로맨틱, 화보.",
+   "prompt_ko": "S라인 허리 강조 중장발 (투명감 컬러) — S자로 흐르는 중장발, 투명감 있는 밝은 컬러",
+   "prompt_en": "S-curl semi-long hair with sheer translucent color, graceful S-wave",
+   "icon": "hair-long",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-32",
+   "group": "롱",
+   "length": "중장발",
+   "title_ko": "하이 레이어드컷(라벤더 그레이 베이지)",
+   "title_en": "High-layer cut (lavender ash beige)",
+   "desc_ko": "층을 높게 낸 하이 레이어드 컷으로 얼굴선을 살린 중장발, 라벤더 애쉬 베이지.",
+   "mood_ko": "트렌디·볼륨, 쿨톤.",
+   "prompt_ko": "하이 레이어드컷(라벤더 그레이 베이지) — 층을 높게 낸 하이 레이어드 컷으로 얼굴선을 살린 중장발, 라벤더 애쉬 베이지",
+   "prompt_en": "high-layer cut semi-long hair, lavender ash beige, voluminous tiers",
+   "icon": "hair-long",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-33",
+   "group": "롱",
+   "length": "중장발",
+   "title_ko": "시스루 일자 앞머리·잔머리 레이어드컷",
+   "title_en": "Airy blunt bangs · choppy layered cut",
+   "desc_ko": "시스루 일자 앞머리 + 잔머리 레이어드.",
+   "mood_ko": "청순·자연스러움.",
+   "prompt_ko": "시스루 일자 앞머리·잔머리 레이어드컷 — 시스루 일자 앞머리 + 잔머리 레이어드",
+   "prompt_en": "airy blunt bangs with choppy layered cut, wispy strands",
+   "icon": "hair-long",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-34",
+   "group": "롱",
+   "length": "중장발",
+   "title_ko": "스파이럴 펌 한국식 중장발",
+   "title_en": "Spiral perm Korean-style semi-long hair",
+   "desc_ko": "스파이럴 펌을 넣은 한국식 중장발.",
+   "mood_ko": "복고·사랑스러움.",
+   "prompt_ko": "스파이럴 펌 한국식 중장발 — 스파이럴 펌을 넣은 한국식 중장발",
+   "prompt_en": "Korean spiral perm semi-long hair, tight twisted curls",
+   "icon": "hair-long",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-35",
+   "group": "롱",
+   "length": "중장발",
+   "title_ko": "스트레이트 중장발(앞머리 있음·어두운 헤어 컬러)",
+   "title_en": "Straight semi-long hair (with bangs, dark hair)",
+   "desc_ko": "앞머리 있는 어두운 직모 중장발.",
+   "mood_ko": "클래식·청순, 가장 안정적.",
+   "prompt_ko": "스트레이트 중장발(앞머리 있음·어두운 헤어 컬러) — 앞머리 있는 어두운 직모 중장발",
+   "prompt_en": "straight semi-long hair with bangs, dark natural color",
+   "icon": "hair-long",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-36",
+   "group": "롱",
+   "length": "중장발",
+   "title_ko": "얼굴 보정 레이어드 중장발 (밀크티 베이지)",
+   "title_en": "Face-framing layered semi-long hair (milk-tea beige)",
+   "desc_ko": "얼굴 보정 레이어드 중장발, 밀크티 베이지.",
+   "mood_ko": "동안·화사, 얼굴 작아 보임.",
+   "prompt_ko": "얼굴 보정 레이어드 중장발 (밀크티 베이지) — 얼굴 보정 레이어드 중장발, 밀크티 베이지",
+   "prompt_en": "face-framing layered semi-long hair, milk-tea beige",
+   "icon": "hair-long",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-37",
+   "group": "롱",
+   "length": "중장발",
+   "title_ko": "윤기 있는 흑발 레이어드 중장발",
+   "title_en": "Glossy black layered semi-long hair",
+   "desc_ko": "윤기 나는 흑발 레이어드 중장발.",
+   "mood_ko": "고급·도시적, 클래식.",
+   "prompt_ko": "윤기 있는 흑발 레이어드 중장발 — 윤기 나는 흑발 레이어드 중장발",
+   "prompt_en": "glossy black layered semi-long hair, sleek shine",
+   "icon": "hair-long",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-38",
+   "group": "롱",
+   "length": "중장발",
+   "title_ko": "하이 레이어드컷×끝부분 염색(금발)",
+   "title_en": "High-layer cut with dyed ends (blonde)",
+   "desc_ko": "하이레이어드 컷 + 끝부분 금발 염색(옴브레).",
+   "mood_ko": "개성·스트릿, 강한 컬러 포인트.",
+   "prompt_ko": "하이 레이어드컷×끝부분 염색(금발) — 하이레이어드 컷 + 끝부분 금발 염색(옴브레)",
+   "prompt_en": "high-layer cut semi-long hair with blonde dyed ends, ombre tips",
+   "icon": "hair-long",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-39",
+   "group": "롱",
+   "length": "중장발",
+   "title_ko": "한국식 가벼운 레이어드컷(그레이 베이지)",
+   "title_en": "Korean light feather-cut layers (ash beige)",
+   "desc_ko": "가벼운 레이어드컷, 애쉬 베이지.",
+   "mood_ko": "차분·부드러움.",
+   "prompt_ko": "한국식 가벼운 레이어드컷(그레이 베이지) — 가벼운 레이어드컷, 애쉬 베이지",
+   "prompt_en": "Korean light feather-cut layers in ash beige, airy texture",
+   "icon": "hair-long",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-40",
+   "group": "롱",
+   "length": "중장발",
+   "title_ko": "원컬 레이어드와 잔머리 (초콜릿 브라운)",
+   "title_en": "Single-curl layered cut with wispy strands (chocolate brown)",
+   "desc_ko": "초콜릿 브라운, 원컬 레이어드 + 잔머리.",
+   "mood_ko": "자연스러운 여성미, 데일리.",
+   "prompt_ko": "원컬 레이어드와 잔머리 (초콜릿 브라운) — 초콜릿 브라운, 원컬 레이어드 + 잔머리",
+   "prompt_en": "single-curl layered cut with wispy face-framing strands, chocolate brown",
+   "icon": "hair-long",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-41",
+   "group": "롱",
+   "length": "중장발",
+   "title_ko": "사이드뱅 에어리 웨이브",
+   "title_en": "Airy curls with side-swept bangs",
+   "desc_ko": "옆으로 쓸어 넘긴 앞머리 + 공기감 있는 컬.",
+   "mood_ko": "로맨틱·여신.",
+   "prompt_ko": "사이드뱅 에어리 웨이브 — 옆으로 쓸어 넘긴 앞머리 + 공기감 있는 컬",
+   "prompt_en": "side-swept bangs with airy curls, soft romantic waves",
+   "icon": "hair-long",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-42",
+   "group": "묶음·업스타일",
+   "length": "묶은 머리",
+   "title_ko": "하이 번 (정수리 위로 묶어 올린 번)",
+   "title_en": "High bun",
+   "desc_ko": "정수리 위로 한 번에 묶어 올린 번. 잔머리를 자연스럽게 남겨 얼굴선을 부드럽게 살린다.",
+   "mood_ko": "단정하고 발랄한 무드. 오피스·데일리·운동룩 모두 무난.",
+   "prompt_ko": "하이 번 — 정수리 위로 한 번에 묶어 올린 번, 자연스럽게 남긴 잔머리와 부드러운 얼굴선",
+   "prompt_en": "high bun updo with all hair gathered on top of the head, soft face-framing baby hairs",
+   "icon": "hair-updo",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-43",
+   "group": "묶음·업스타일",
+   "length": "묶은 머리",
+   "title_ko": "로우 번 (목덜미 낮게 묶은 번)",
+   "title_en": "Low bun",
+   "desc_ko": "목덜미 낮게 묶어 내린 우아한 로우 번. 옆머리와 잔머리로 느슨하게 마무리한다.",
+   "mood_ko": "우아·단아한 무드. 오피스·하객·드레스 코디에 잘 어울림.",
+   "prompt_ko": "로우 번 — 목덜미에 낮게 묶은 우아한 번, 느슨하게 흐르는 옆머리와 잔머리",
+   "prompt_en": "elegant low bun updo at the nape with loose face-framing strands",
+   "icon": "hair-updo",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-44",
+   "group": "묶음·업스타일",
+   "length": "묶은 머리",
+   "title_ko": "하프업 (윗머리만 뒤로 반묶음)",
+   "title_en": "Half-up",
+   "desc_ko": "윗머리 절반만 뒤로 넘겨 고정하고 아래는 길게 푼 반묶음 스타일. 얼굴이 또렷해 보인다.",
+   "mood_ko": "로맨틱·청순한 무드. 데이트·파티·화보 모두 잘 맞음.",
+   "prompt_ko": "하프업 — 윗머리 절반만 뒤로 넘겨 고정한 반묶음, 아래는 자연스럽게 풀어 둔 스타일",
+   "prompt_en": "half-up half-down hairstyle with the top section pinned back and the rest flowing loose",
+   "icon": "hair-updo",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-45",
+   "group": "묶음·업스타일",
+   "length": "묶은 머리",
+   "title_ko": "하이 포니테일 (정수리 높게 묶은 꼬리)",
+   "title_en": "High ponytail",
+   "desc_ko": "정수리 높게 묶어 탄력 있게 흐르는 하이 포니테일. 목선과 옆얼굴(Y2K·쿨톤)이 살아난다.",
+   "mood_ko": "쿨·활기한 무드. 스트릿·무대·운동 코디에 잘 어울림.",
+   "prompt_ko": "하이 포니테일 — 정수리 높게 묶어 탄력 있게 흐르는 꼬리, 목선과 옆얼굴이 드러나는 라인",
+   "prompt_en": "sleek high ponytail tied at the crown, bouncy long tail, clean neck line",
+   "icon": "hair-updo",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-46",
+   "group": "묶음·업스타일",
+   "length": "묶은 머리",
+   "title_ko": "트윈 테일 (양 갈래로 낮게 묶은 머리)",
+   "title_en": "Low twin tails",
+   "desc_ko": "양 갈래로 낮게 묶어 어깨 앞으로 내린 트윈 테일. 잔머리와 시스루뱅을 더하면 사랑스럽다.",
+   "mood_ko": "러블리·Y2K 무드. 발랄한 스트릿·데일리 코디에 잘 맞음.",
+   "prompt_ko": "트윈 테일 — 양 갈래로 낮게 묶어 어깨 앞으로 내린 두 꼬리, 자연스러운 잔머리",
+   "prompt_en": "low twin tails tied into two pigtails draping over the shoulders, soft wispy strands",
+   "icon": "hair-updo",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-47",
+   "group": "특수·트렌드",
+   "length": "짧은 머리",
+   "title_ko": "짧은 울프컷(미니 울프)",
+   "title_en": "Short wolf cut (mini wolf cut)",
+   "desc_ko": "정수리는 짧고 층을 넓게, 옆·뒤는 가볍게 치는 미니 늑대머리.",
+   "mood_ko": "힙·개성, 스트릿·Y2K 코디에 잘 맞음.",
+   "prompt_ko": "짧은 울프컷(미니 울프) — 정수리는 짧고 층을 넓게, 옆·뒤는 가볍게 치는 미니 늑대머리",
+   "prompt_en": "short wolf cut, mini wolf cut with short crown and feathered layers",
+   "icon": "hair-trend",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-48",
+   "group": "특수·트렌드",
+   "length": "중간 머리",
+   "title_ko": "버터플라이 레이어드컷(헤이즐넛색)",
+   "title_en": "Butterfly cut layered hair (hazelnut)",
+   "desc_ko": "나비 날개처럼 앞뒤로 층을 넓게 낸 버터플라이 컷, 헤이즐넛 컬러.",
+   "mood_ko": "볼륨·여신, 화보용.",
+   "prompt_ko": "버터플라이 레이어드컷(헤이즐넛색) — 나비 날개처럼 앞뒤로 층을 넓게 낸 버터플라이 컷, 헤이즐넛 컬러",
+   "prompt_en": "butterfly cut layered hair with wide face-framing tiers, hazelnut color",
+   "icon": "hair-trend",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-49",
+   "group": "특수·트렌드",
+   "length": "중장발",
+   "title_ko": "중장 울프컷 (체리 레드)",
+   "title_en": "Medium-long wolf cut (cherry red)",
+   "desc_ko": "체리 레드 컬러의 중장 늑대머리.",
+   "mood_ko": "개성·로큰롤, 강한 포인트.",
+   "prompt_ko": "중장 울프컷 (체리 레드) — 체리 레드 컬러의 중장 늑대머리",
+   "prompt_en": "medium-long wolf cut in cherry red, shaggy layered ends",
+   "icon": "hair-trend",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-50",
+   "group": "특수·트렌드",
+   "length": "중장발",
+   "title_ko": "버터플라이 레이어드컷(민트 베이지·시스루뱅)",
+   "title_en": "Butterfly cut layered hair (mint beige, air bangs)",
+   "desc_ko": "버터플라이 컷 + 민트 베이지 + 시스루뱅.",
+   "mood_ko": "러블리·트렌디.",
+   "prompt_ko": "버터플라이 레이어드컷(민트 베이지·시스루뱅) — 버터플라이 컷 + 민트 베이지 + 시스루뱅",
+   "prompt_en": "butterfly cut layered hair in mint beige with air bangs",
+   "icon": "hair-trend",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "HAIR-51",
+   "group": "특수·트렌드",
+   "length": "중장발",
+   "title_ko": "긴 울프컷(해파리 컷)",
+   "title_en": "Long wolf cut (jellyfish cut)",
+   "desc_ko": "긴 울프컷(해파리 컷) — 위는 둥글고 아래는 얇게 길게.",
+   "mood_ko": "파격·개성, 강렬한 실루엣.",
+   "prompt_ko": "긴 울프컷(해파리 컷) — 긴 울프컷(해파리 컷) — 위는 둥글고 아래는 얇게 길게",
+   "prompt_en": "long wolf cut, jellyfish cut with rounded crown and long thin lower layers",
+   "icon": "hair-trend",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  }
+ ],
+ "hair_colors": [
+  {
+   "id": "HC-01",
+   "group": "기본",
+   "name_ko": "내추럴 블랙",
+   "name_en": "Natural Black",
+   "hex": "#1B1A19",
+   "prompt_ko": "내추럴 블랙 — 염색 없는 자연스러운 깊은 흑발",
+   "prompt_en": "natural black hair, un-dyed deep black tone",
+   "scope": "public"
+  },
+  {
+   "id": "HC-02",
+   "group": "기본",
+   "name_ko": "다크 브라운",
+   "name_en": "Dark Brown",
+   "hex": "#3A2A20",
+   "prompt_ko": "다크 브라운 — 깊고 차분한 다크 브라운",
+   "prompt_en": "deep dark brown hair",
+   "scope": "public"
+  },
+  {
+   "id": "HC-03",
+   "group": "기본",
+   "name_ko": "초코 브라운",
+   "name_en": "Chocolate Brown",
+   "hex": "#5A3A26",
+   "prompt_ko": "초코 브라운 — 따뜻한 초콜릿 브라운",
+   "prompt_en": "warm chocolate brown hair",
+   "scope": "public"
+  },
+  {
+   "id": "HC-04",
+   "group": "기본",
+   "name_ko": "애쉬 브라운",
+   "name_en": "Ash Brown",
+   "hex": "#6E5C4B",
+   "prompt_ko": "애쉬 브라운 — 회색빛이 도는 차분한 갈색",
+   "prompt_en": "muted ash brown hair",
+   "scope": "public"
+  },
+  {
+   "id": "HC-05",
+   "group": "밝은 톤",
+   "name_ko": "밀크티 브라운",
+   "name_en": "Milk Tea Brown",
+   "hex": "#A58261",
+   "prompt_ko": "밀크티 브라운 — 우유를 섞은 듯 부드러운 밝은 갈색",
+   "prompt_en": "soft milk-tea brown hair",
+   "scope": "public"
+  },
+  {
+   "id": "HC-06",
+   "group": "밝은 톤",
+   "name_ko": "허니 블론드",
+   "name_en": "Honey Blonde",
+   "hex": "#C99858",
+   "prompt_ko": "허니 블론드 — 꿀빛이 도는 따뜻한 금발",
+   "prompt_en": "warm honey blonde hair",
+   "scope": "public"
+  },
+  {
+   "id": "HC-07",
+   "group": "밝은 톤",
+   "name_ko": "애쉬 블론드",
+   "name_en": "Ash Blonde",
+   "hex": "#BFAF95",
+   "prompt_ko": "애쉬 블론드 — 회색빛이 섞인 차가운 금발",
+   "prompt_en": "cool ash blonde hair",
+   "scope": "public"
+  },
+  {
+   "id": "HC-08",
+   "group": "밝은 톤",
+   "name_ko": "플래티넘 블론드",
+   "name_en": "Platinum Blonde",
+   "hex": "#E8DFC8",
+   "prompt_ko": "플래티넘 블론드 — 거의 흰빛에 가까운 밝은 금발",
+   "prompt_en": "platinum blonde hair",
+   "scope": "public"
+  },
+  {
+   "id": "HC-09",
+   "group": "포인트",
+   "name_ko": "애쉬 그레이",
+   "name_en": "Ash Gray",
+   "hex": "#8A8A8C",
+   "prompt_ko": "애쉬 그레이 — 탈색한 듯한 회색빛 그레이",
+   "prompt_en": "ash gray hair",
+   "scope": "public"
+  },
+  {
+   "id": "HC-10",
+   "group": "포인트",
+   "name_ko": "버건디",
+   "name_en": "Burgundy",
+   "hex": "#6E1F2B",
+   "prompt_ko": "버건디 — 깊은 와인빛 붉은 갈색",
+   "prompt_en": "deep burgundy wine-red hair",
+   "scope": "public"
+  },
+  {
+   "id": "HC-11",
+   "group": "포인트",
+   "name_ko": "로즈 핑크",
+   "name_en": "Rose Pink",
+   "hex": "#D78A99",
+   "prompt_ko": "로즈 핑크 — 은은한 장밋빛 핑크",
+   "prompt_en": "soft rose pink hair",
+   "scope": "public"
+  },
+  {
+   "id": "HC-12",
+   "group": "포인트",
+   "name_ko": "애쉬 바이올렛",
+   "name_en": "Ash Violet",
+   "hex": "#7A6A94",
+   "prompt_ko": "애쉬 바이올렛 — 회색빛이 섞인 보랏빛",
+   "prompt_en": "muted ash violet hair",
+   "scope": "public"
+  },
+  {
+   "id": "HC-13",
+   "group": "포인트",
+   "name_ko": "딥 블루",
+   "name_en": "Deep Blue",
+   "hex": "#2B3F6B",
+   "prompt_ko": "딥 블루 — 깊고 짙은 남청색",
+   "prompt_en": "deep navy blue hair",
+   "scope": "public"
+  },
+  {
+   "id": "HC-14",
+   "group": "믹스/투톤",
+   "name_ko": "발레아쥬",
+   "name_en": "Balayage",
+   "hex": "#A98462",
+   "prompt_ko": "발레아쥬 — 뿌리는 어둡고 끝으로 갈수록 밝아지는 자연 그라데이션",
+   "prompt_en": "balayage hair, darker roots melting into lighter ends",
+   "scope": "public",
+   "hex2": "#C9A97E"
+  },
+  {
+   "id": "HC-15",
+   "group": "믹스/투톤",
+   "name_ko": "옴브레",
+   "name_en": "Ombre",
+   "hex": "#8E7257",
+   "prompt_ko": "옴브레 — 위는 어둡고 아래는 확실히 밝은 투톤 그라데이션",
+   "prompt_en": "ombre hair, dark top fading into much lighter ends",
+   "scope": "public",
+   "hex2": "#D2B48C"
+  },
+  {
+   "id": "HC-16",
+   "group": "믹스/투톤",
+   "name_ko": "이너 컬러",
+   "name_en": "Inner Color",
+   "hex": "#7E4F63",
+   "prompt_ko": "이너 컬러 — 겉면은 어두운 기본색이고 안쪽 숨은 머리카락에 포인트 컬러",
+   "prompt_en": "inner color hair, dark outer layer with a hidden pop of color underneath",
+   "scope": "public",
+   "hex2": "#C86B8A"
   }
  ],
  "palettes": [
@@ -1538,7 +4875,6 @@
    "hue_ko": "퍼플·라일락 + 화이트·아이보리 + 그레이 + 핑크·로즈",
    "mood_ko": "부드럽고 화사한 스위트 데일리",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -1578,7 +4914,6 @@
    "hue_ko": "그린·카키 + 화이트·아이보리 + 옐로·골드",
    "mood_ko": "싱그럽고 편안한 자연광 데일리",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -1618,7 +4953,6 @@
    "hue_ko": "핑크·로즈 + 블루·네이비 + 화이트·아이보리 + 브라운·카멜",
    "mood_ko": "사랑스럽고 맑은 봄 햇살 무드",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -1658,7 +4992,6 @@
    "hue_ko": "블루·네이비 + 화이트·아이보리 + 블랙",
    "mood_ko": "단정하고 신뢰감 있는 도시 오피스",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -1698,7 +5031,6 @@
    "hue_ko": "블랙 + 그레이 + 레드·버건디",
    "mood_ko": "무게감 있고 시크한 저녁 도시 무드",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -1738,7 +5070,6 @@
    "hue_ko": "브라운·카멜 + 화이트·아이보리",
    "mood_ko": "따뜻하고 클래식한 겨울 산책",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -1778,7 +5109,6 @@
    "hue_ko": "레드·버건디 + 화이트·아이보리 + 그레이 + 옐로·골드",
    "mood_ko": "빈티지한 포인트의 레트로 무드",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -1818,7 +5148,6 @@
    "hue_ko": "블랙 + 그레이 + 옐로·골드 + 화이트·아이보리 + 블루·네이비",
    "mood_ko": "고고하고 화려한 이브닝 파티",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -1858,7 +5187,6 @@
    "hue_ko": "블루·네이비 + 그레이 + 화이트·아이보리",
    "mood_ko": "서늘하고 맑은 겨울 파티 무드",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -1898,7 +5226,6 @@
    "hue_ko": "블루·네이비 + 화이트·아이보리 + 레드·버건디 + 블랙 + 그레이",
    "mood_ko": "깔끔하고 단정한 캠퍼스 클래식",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -1938,7 +5265,6 @@
    "hue_ko": "핑크·로즈 + 그린·카키 + 화이트·아이보리",
    "mood_ko": "차분하고 우아한 동양풍 봄빛",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -1978,7 +5304,6 @@
    "hue_ko": "핑크·로즈 + 퍼플·라일락 + 옐로·골드 + 화이트·아이보리",
    "mood_ko": "은은하고 고급스러운 동양풍 파스텔",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -2018,7 +5343,6 @@
    "hue_ko": "레드·버건디 + 블랙 + 그레이",
    "mood_ko": "강렬하고 힙한 스트리트 무드",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -2058,7 +5382,6 @@
    "hue_ko": "블루·네이비 + 화이트·아이보리 + 레드·버건디",
    "mood_ko": "활기차고 레트로한 아메리칸 캐주얼",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -2098,7 +5421,6 @@
    "hue_ko": "화이트·아이보리 + 그레이",
    "mood_ko": "깨끗하고 경쾌한 화이트 스포티",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -2138,7 +5460,6 @@
    "hue_ko": "레드·버건디 + 블랙 + 퍼플·라일락 + 옐로·골드 + 화이트·아이보리",
    "mood_ko": "어둡고 신비로운 스위트 고딕",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -2178,7 +5499,6 @@
    "hue_ko": "화이트·아이보리 + 블루·네이비 + 그레이",
    "mood_ko": "몽환적인 별빛 판타지",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -2218,7 +5538,6 @@
    "hue_ko": "블루·네이비 + 브라운·카멜 + 화이트·아이보리",
    "mood_ko": "상큼하고 달콤한 여름 소녀",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   }
@@ -2235,7 +5554,6 @@
    "hair_hint_ko": "다크 브라운 롱 웨이브 + 시스루뱅",
    "palette_hint": "PAL-03",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -2250,7 +5568,6 @@
    "hair_hint_ko": "앞머리 없는 스트레이트 중장발",
    "palette_hint": "PAL-04",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -2265,7 +5582,6 @@
    "hair_hint_ko": "밝은 밀크티 브라운 단발 + 시스루뱅",
    "palette_hint": "PAL-18",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   },
@@ -2280,7 +5596,6 @@
    "hair_hint_ko": "S라인 중장발 · 어두운 브라운",
    "palette_hint": "PAL-06",
    "scope": "public",
-   "access": "free",
    "thumb": "",
    "thumb_source": ""
   }
@@ -2314,8 +5629,8 @@
     "en": "front view"
    },
    {
-    "id": "diag",
-    "ko": "비스듬한 측면(3/4)",
+    "id": "quarter",
+    "ko": "반측면(3/4)",
     "en": "three-quarter view"
    },
    {
@@ -2324,14 +5639,14 @@
     "en": "side view"
    },
    {
-    "id": "high",
-    "ko": "하이 앵글(위에서)",
-    "en": "high-angle shot looking down"
+    "id": "back",
+    "ko": "후면(뒷모습)",
+    "en": "back view, seen from behind"
    },
    {
-    "id": "low",
-    "ko": "로우 앵글(아래에서)",
-    "en": "low-angle shot looking up"
+    "id": "high",
+    "ko": "부감(위에서)",
+    "en": "high-angle shot looking down"
    }
   ],
   "lightings": [
@@ -2391,7 +5706,7 @@
     "id": "free",
     "label_ko": "자유 조합",
     "label_en": "Free Mix",
-    "desc_ko": "헤어 + 의상 + 포즈 + 5색 색카",
+    "desc_ko": "포즈 + 헤어(스타일·컬러) + 의상 + 5색 색카",
     "slots": [
      "pose",
      "outfit",
@@ -2426,22 +5741,22 @@
       "key": "outfit",
       "label_ko": "의상",
       "label_en": "OUTFIT",
-      "text_ko": "{outfit_ko} ({outfit_en})",
+      "text_ko": "{outfit_ko}",
       "text_en": "{outfit_en}"
      },
      {
       "key": "hair",
-      "label_ko": "헤어",
-      "label_en": "HAIR",
-      "text_ko": "{hair_ko} ({hair_en})",
+      "label_ko": "헤어 · 스타일 + 컬러",
+      "label_en": "HAIR · STYLE + COLOR",
+      "text_ko": "{hair_ko}",
       "text_en": "{hair_en}"
      },
      {
       "key": "pose",
       "label_ko": "포즈 · 각도",
       "label_en": "POSE · ANGLE",
-      "text_ko": "{pose_ko} — {pose_en}, {angle_en} ({angle_ko})",
-      "text_en": "{pose_en}, {angle_en}"
+      "text_ko": "{pose_ko}",
+      "text_en": "{pose_en}"
      },
      {
       "key": "palette",
@@ -2521,15 +5836,15 @@
       "key": "outfit",
       "label_ko": "환복",
       "label_en": "OUTFIT SWAP",
-      "text_ko": "{outfit_ko} ({outfit_en})",
+      "text_ko": "{outfit_ko}",
       "text_en": "{outfit_en}"
      },
      {
       "key": "pose",
       "label_ko": "포즈 · 각도",
       "label_en": "POSE · ANGLE",
-      "text_ko": "{pose_ko} — {pose_en}, {angle_en} ({angle_ko})",
-      "text_en": "{pose_en}, {angle_en}"
+      "text_ko": "{pose_ko}",
+      "text_en": "{pose_en}"
      },
      {
       "key": "palette",
@@ -2573,14 +5888,12 @@
    }
   }
  },
- "membership": {
-  "enabled": false,
-  "tiers": [
-   "free",
-   "monthly_3000",
-   "onetime_30000"
-  ],
-  "checkoutUrl": "",
-  "note": "유료화 자리 — 결제창 없음, 비활성 스위치만 둡니다. enabled 를 true 로 켜고 항목 access 를 \"member\" 로 바꾸면 해당 항목이 유료 대상이 됩니다. 지금은 전 항목 access \"free\"."
+ "outfit_analyzer": {
+  "provider": "browser-canvas",
+  "endpoint": "/api/analyze-outfit",
+  "max_colors": 5,
+  "min_colors": 3,
+  "question_template_ko": "아래에 첨부한 의상 사진을 패션 스타일리스트처럼 정밀 분석해 주세요.\n사진 속 인물의 옷차림 전체를 보고, 실제 이미지 생성 프롬프트에 바로 쓸 수 있게 묘사해 주세요.\n\n{color_hints}꼭 확인할 항목: 아우터 / 상의 / 하의 / 소재(원단·질감) / 핏(실루엣) / 디테일(단추·지퍼·프릴·패턴·로고 유무) / 신발·가방·액세서리 / 전체 무드.\n읽히는 브랜드 로고나 글자는 추측하지 말고 \"no logos\"로 적어 주세요.\n\n출력은 아래 형식 그대로, 설명이나 인사말 없이 두 블록만 주세요.\n\n[KO]\n아우터: \n상의: \n하의: \n소재: \n핏: \n디테일: \n신발·가방: \n전체 무드: \n\n[EN]\nouterwear: \ntop: \nbottom: \nfabric: \nfit: \ndetails: \nshoes & bag: \noverall mood: ",
+  "question_template_en": "Analyze the attached outfit photo like a fashion stylist. Describe it so it can be used directly in an image-generation prompt.\nCover: outerwear / top / bottom / fabric / fit / details / shoes & bag / accessories / overall mood. Do not guess brand logos or text; write \"no logos\".\n\n{color_hints}Return only these two blocks, exactly in this format:\n\n[KO]\n아우터: \n상의: \n하의: \n소재: \n핏: \n디테일: \n신발·가방: \n전체 무드: \n\n[EN]\nouterwear: \ntop: \nbottom: \nfabric: \nfit: \ndetails: \nshoes & bag: \noverall mood: "
  }
 }

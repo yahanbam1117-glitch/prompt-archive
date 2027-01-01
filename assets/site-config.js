@@ -44,7 +44,7 @@
       enabled: false,
       checkoutUrl: '',
       freePreviewCount: 20,
-      badgeLabel: '무료 공개 · 콘텐츠 확장 중',
+      badgeLabel: '무료 실전 도구 · 모든 기능 무료',
       planName: 'Library Pro',
       /* 항목 데이터의 tier 값 규칙: "free" = 무료 공개, "pro" = 유료화 시 잠금 대상.
          enabled: false 인 동안에는 tier 와 관계없이 전 항목이 무료로 열립니다. */

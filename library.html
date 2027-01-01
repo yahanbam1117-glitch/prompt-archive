@@ -355,8 +355,8 @@
       <h1>실사 모델 생성부터 숏폼 영상까지,<span class="h1-sub">한 번에 끝내는 올인원 커리큘럼</span></h1>
       <p class="lede">순서대로 따라하는 <b>본편 6파트</b>로 첫 실사 모델 한 장을 확정하고, 같은 인물을 컨셉·구도로 확장한 뒤 <b>10~15초 숏폼 영상</b>까지 이어 갑니다. 본편을 마치면 아래 <b>스튜디오 · 모션 랩</b>의 프롬프트 팩에서 검증된 원문을 꺼내 바로 복사해 쓰세요. 모든 강의와 프롬프트는 현재 무료로 공개되며 확장 중입니다.</p>
       <p class="badge-line">
-        <span class="tier-badge" id="libBadge">무료 공개 · 콘텐츠 확장 중</span>
-        <span class="badge-link" id="memberNote">현재는 결제·가입 절차가 없습니다</span>
+        <span class="tier-badge" id="libBadge">무료 실전 도구 · 모든 기능 무료</span>
+        <span class="badge-link" id="memberNote">로그인·결제 없이 누구나 무료로 사용할 수 있습니다</span>
       </p>
     </div>
     <div class="stats">
@@ -563,9 +563,9 @@
 
     <a class="studio-entry" href="./library-studio.html">
       <span class="studio-entry-main">
-        <span class="studio-entry-eyebrow">Interactive Studio · 실사 조합 스튜디오 · 1단계</span>
+        <span class="studio-entry-eyebrow">Interactive Studio · 실사 조합 스튜디오 · 무료 실전 도구</span>
         <strong>실사 조합 스튜디오 — 포즈·의상·헤어·5색 색카를 골라 프롬프트를 실시간 조립 →</strong>
-        <span class="studio-entry-meta">포즈 23 · 의상 30 · 헤어 25 · 색카 18 · 가상 캐릭터 시드 4종 — 외부 이미지 0장 · AI 사용량 0%</span>
+        <span class="studio-entry-meta">포즈 87×5각도 · 의상 30 · 헤어 51 + 컬러 16 · 색카 18 · 가상 캐릭터 시드 4종 — 의상 사진 첨부 · 로그인·결제 없음 · AI 사용량 0%</span>
       </span>
       <span class="studio-entry-go" aria-hidden="true">열기 →</span>
     </a>
@@ -602,7 +602,7 @@
 
   <section class="sitenote">
     <h2>이 라이브러리에 대하여</h2>
-    <p><b>무료 공개 단계입니다.</b> 라이브러리의 모든 강의와 프롬프트는 지금 무료로 열려 있으며, 목표 수량과 품질을 채운 뒤 부담 없는 구독·소장형 라이브러리로 확장될 예정입니다. 현재 화면에는 결제창이나 가격표가 없습니다.</p>
+    <p><b>누구나 무료로 쓰는 실전 라이브러리입니다.</b> 라이브러리의 모든 강의와 프롬프트는 로그인·결제·가입 절차 없이 바로 열려 있으며, 실사 조합 스튜디오와 모션 랩도 모든 기능을 무료로 쓸 수 있습니다.</p>
     <p><b>본편 6파트 + 스튜디오 · 모션 랩.</b> 본편은 실사 모델 생성에서 숏폼 영상 확장까지 순서대로 따라하는 커리큘럼이고, 스튜디오(실사 조합 스튜디오 · 실사 모델 레퍼런스)와 모션 랩(영상 통합 워크벤치 · Trendy Shorts)은 강의를 마친 뒤 꺼내 쓰는 프롬프트 팩입니다. 각 트랙은 <b>강의 파트</b>(원리·워크플로우·점검표)와 <b>프롬프트 라이브러리</b>(검색·필터·원클릭 복사)로 구성되며, 수록 수량은 데이터에서 실시간으로 계산되어 <span id="noteCount">48 / 130</span>처럼 표시됩니다.</p>
     <p>새 항목은 <a href="./sitemap.html">사이트맵</a>과 <a href="./index.html">프롬프트 컬렉션</a>, <a href="./models.html">모델 아카이브</a>, <a href="./trendy-shorts.html">Trendy Shorts</a>, <a href="./guides.html">가이드북</a>에서 이어집니다. 모든 이미지는 AI 생성 이미지이며 실존 인물이 아닙니다.</p>
   </section>
@@ -647,10 +647,6 @@
   function applyConfig() {
     var mem = (window.RELOOK_CONFIG && window.RELOOK_CONFIG.membership) || {};
     if (mem.badgeLabel) { $('libBadge').textContent = mem.badgeLabel; }
-    if (mem.enabled && mem.checkoutUrl) {
-      var mn = $('memberNote');
-      if (mn) mn.outerHTML = '<a class="badge-link" href="' + esc(mem.checkoutUrl) + '" target="_blank" rel="noopener">' + esc(mem.planName || '멤버십') + ' 안내 보기 →</a>';
-    }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', applyConfig); else applyConfig();
 
