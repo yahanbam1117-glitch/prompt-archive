@@ -1,12 +1,12 @@
 {
  "schema": "relook-studio/v2",
  "meta": {
-  "version": "v2.1",
-  "stage": "2단계 · 샘플 썸네일 1차 매칭",
+  "version": "v2.2",
+  "stage": "2단계 · 샘플 썸네일 매칭 (41컷)",
   "title": "실사 모델 조합 스튜디오",
   "subtitle": "포즈·헤어·의상·5색 색카를 골라 실사 프롬프트를 실시간으로 조립하는 무료 실전 도구",
   "updated_at": "2027-01-02",
-  "badge": "무료 실전 도구 · 포즈 87 · 헤어 51+컬러 16 · 샘플 30컷",
+  "badge": "무료 실전 도구 · 포즈 87 · 헤어 51+컬러 16 · 샘플 41컷",
   "counts": {
    "poses": 87,
    "costumes": 30,
@@ -17,28 +17,28 @@
   },
   "total_items": 206,
   "thumb_stats": {
-   "updated_at": "2027-01-01",
+   "updated_at": "2027-01-02",
    "assets_dir": "assets/studio-thumbs",
-   "asset_count": 30,
+   "asset_count": 41,
    "poses": {
     "total": 87,
-    "matched": 10,
-    "missing": 77,
+    "matched": 17,
+    "missing": 70,
     "by_category": {
      "스탠딩": {
       "total": 13,
-      "matched": 4,
-      "missing": 9
+      "matched": 6,
+      "missing": 7
      },
      "앉기": {
       "total": 20,
-      "matched": 3,
-      "missing": 17
+      "matched": 4,
+      "missing": 16
      },
      "쪼그려 앉기": {
       "total": 4,
-      "matched": 0,
-      "missing": 4
+      "matched": 1,
+      "missing": 3
      },
      "무릎·바닥": {
       "total": 8,
@@ -57,15 +57,15 @@
      },
      "상반신·손동작": {
       "total": 25,
-      "matched": 1,
-      "missing": 24
+      "matched": 4,
+      "missing": 21
      }
     }
    },
    "hairstyles": {
     "total": 51,
-    "matched": 20,
-    "missing": 31,
+    "matched": 24,
+    "missing": 27,
     "by_group": {
      "숏·단발": {
       "total": 16,
@@ -74,13 +74,13 @@
      },
      "중단발": {
       "total": 13,
-      "matched": 1,
-      "missing": 12
+      "matched": 3,
+      "missing": 10
      },
      "롱": {
       "total": 12,
-      "matched": 8,
-      "missing": 4
+      "matched": 9,
+      "missing": 3
      },
      "묶음·업스타일": {
       "total": 5,
@@ -89,15 +89,15 @@
      },
      "특수·트렌드": {
       "total": 5,
-      "matched": 3,
-      "missing": 2
+      "matched": 4,
+      "missing": 1
      }
     }
    }
   },
   "progress": {
    "percent": 100,
-   "line": "2단계 완료 · 샘플 썸네일 30컷 연결 (포즈 10/87 · 헤어 20/51)",
+   "line": "2단계 진행 · 샘플 썸네일 41컷 연결 (포즈 17/87 · 헤어 24/51)",
    "next": "빈 슬롯 샘플 추가 생성 → 영상 직결"
   },
   "license_note": "외부 이미지 0장 · 자체 보유 클린 메타데이터만 수록(공개 안전 항목만) · AI 사용량 0% · 로그인·결제 없음",
@@ -143,8 +143,8 @@
    {
     "step": "03",
     "label": "2단계 · 샘플 썸네일 1차 매칭",
-    "title": "자체 모델 아카이브 30컷 연결 · 크게 보기",
-    "desc": "자체 보유 모델 아카이브 컷에서 포즈 10·헤어 20에 맞는 대표 샘플을 골라 가벼운 WebP 썸네일로 연결했습니다. 샘플 있는 카드만 모아 보기와 크게 보기(라이트박스)를 지원합니다.",
+    "title": "자체 모델 아카이브 41컷 연결 · 크게 보기",
+    "desc": "자체 보유 모델 아카이브 컷에서 포즈 17·헤어 24에 맞는 대표 샘플 41컷을 골라 가벼운 WebP 썸네일로 연결했습니다. 샘플 있는 카드만 모아 보기와 크게 보기(라이트박스)를 지원합니다.",
     "state": "done"
    },
    {
@@ -191,8 +191,8 @@
    "frame": "전신",
    "icon": "standing",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-01.webp",
+   "thumb_source": "model-archive:CP-20270102-B003-04"
   },
   {
    "id": "POSE-02",
@@ -265,8 +265,8 @@
    "frame": "전신",
    "icon": "standing",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-03.webp",
+   "thumb_source": "model-archive:CP-20270102-B001-03"
   },
   {
    "id": "POSE-04",
@@ -672,8 +672,8 @@
    "frame": "전신",
    "icon": "sitting",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-14.webp",
+   "thumb_source": "model-archive:CP-20270102-B002-01"
   },
   {
    "id": "POSE-15",
@@ -1412,8 +1412,8 @@
    "frame": "전신",
    "icon": "squat",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-34.webp",
+   "thumb_source": "model-archive:CP-20270102-B002-02"
   },
   {
    "id": "POSE-35",
@@ -2485,8 +2485,8 @@
    "frame": "상반신",
    "icon": "hands",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-63.webp",
+   "thumb_source": "model-archive:CP-20270102-B002-03"
   },
   {
    "id": "POSE-64",
@@ -2559,8 +2559,8 @@
    "frame": "상반신",
    "icon": "hands",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-65.webp",
+   "thumb_source": "model-archive:CP-20270102-B001-02"
   },
   {
    "id": "POSE-66",
@@ -2596,8 +2596,8 @@
    "frame": "상반신",
    "icon": "hands",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-66.webp",
+   "thumb_source": "model-archive:CP-20270102-B003-01"
   },
   {
    "id": "POSE-67",
@@ -4245,8 +4245,8 @@
    "prompt_en": "two-way bangs, single-curl medium bob, medium length between chin and shoulder",
    "icon": "hair-medium",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-17.webp",
+   "thumb_source": "model-archive:CP-20270102-B002-01"
   },
   {
    "id": "HAIR-18",
@@ -4275,8 +4275,8 @@
    "prompt_en": "straight medium hair with blunt bangs, smooth fall",
    "icon": "hair-medium",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-19.webp",
+   "thumb_source": "model-archive:CP-20270102-B002-02"
   },
   {
    "id": "HAIR-20",
@@ -4500,8 +4500,8 @@
    "prompt_en": "Korean spiral perm semi-long hair, tight twisted curls",
    "icon": "hair-long",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-34.webp",
+   "thumb_source": "model-archive:CP-20270102-B003-03"
   },
   {
    "id": "HAIR-35",
@@ -4755,8 +4755,8 @@
    "prompt_en": "long wolf cut, jellyfish cut with rounded crown and long thin lower layers",
    "icon": "hair-trend",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-51.webp",
+   "thumb_source": "model-archive:CP-20270102-B005-02"
   }
  ],
  "hair_colors": [
