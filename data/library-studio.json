@@ -5,7 +5,7 @@
   "stage": "2단계 · 샘플 썸네일 1차 매칭",
   "title": "실사 모델 조합 스튜디오",
   "subtitle": "포즈·헤어·의상·5색 색카를 골라 실사 프롬프트를 실시간으로 조립하는 무료 실전 도구",
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "badge": "무료 실전 도구 · 포즈 87 · 헤어 51+컬러 16 · 샘플 30컷",
   "counts": {
    "poses": 87,
@@ -137,7 +137,7 @@
     "step": "02",
     "label": "1단계 개편 · 포즈·헤어 확장",
     "title": "포즈 87 · 헤어 51 + 컬러 16 · 의상 사진 첨부",
-    "desc": "유형별 포즈와 각도 스위치, 헤어 스타일+컬러 칩, 의상 사진 첨부(브라우저 내부 처리)로 한/영/한+영 프롬프트를 직접 수정해 복사합니다.",
+    "desc": "유형별 포즈와 각도 스위치, 헤어 스타일+컬러 칩, 의상 사진 첨부(AI 자동 분석 · 연결 전에는 대표 색상 폴백)로 한/영/한+영 프롬프트를 직접 수정해 복사합니다.",
     "state": "done"
    },
    {
@@ -5975,8 +5975,14 @@
   }
  },
  "outfit_analyzer": {
-  "provider": "browser-canvas",
+  "provider": "auto-api-with-fallback",
   "endpoint": "/api/analyze-outfit",
+  "status": "endpoint-ready",
+  "model_default": "gemini-2.5-flash",
+  "image_max_side": 768,
+  "image_quality": 0.8,
+  "max_image_bytes": 4194304,
+  "notes_ko": "사진을 768px 이하로 축소해 /api/analyze-outfit(Gemini Vision)으로 일회성 전송하며 저장하지 않습니다. GEMINI_API_KEY가 설정되지 않았거나 호출이 실패하면 503 missing_api_key를 돌려주고, 화면은 대표 색상 반영 + 정밀 분석 질문 복사(B안)로 폴백합니다.",
   "max_colors": 5,
   "min_colors": 3,
   "question_template_ko": "아래에 첨부한 의상 사진을 패션 스타일리스트처럼 정밀 분석해 주세요.\n사진 속 인물의 옷차림 전체를 보고, 실제 이미지 생성 프롬프트에 바로 쓸 수 있게 묘사해 주세요.\n\n{color_hints}꼭 확인할 항목: 아우터 / 상의 / 하의 / 소재(원단·질감) / 핏(실루엣) / 디테일(단추·지퍼·프릴·패턴·로고 유무) / 신발·가방·액세서리 / 전체 무드.\n읽히는 브랜드 로고나 글자는 추측하지 말고 \"no logos\"로 적어 주세요.\n\n출력은 아래 형식 그대로, 설명이나 인사말 없이 두 블록만 주세요.\n\n[KO]\n아우터: \n상의: \n하의: \n소재: \n핏: \n디테일: \n신발·가방: \n전체 무드: \n\n[EN]\nouterwear: \ntop: \nbottom: \nfabric: \nfit: \ndetails: \nshoes & bag: \noverall mood: ",
