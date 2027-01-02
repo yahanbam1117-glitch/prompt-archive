@@ -249,6 +249,7 @@
   .vcard2.is-selected{border-color:var(--accent); box-shadow:inset 0 4px 0 var(--accent); background:linear-gradient(180deg, #eaf3f0 0, var(--card) 50%)}
   .vcard2-media{aspect-ratio:16/9; background:#1c1d1f; overflow:hidden}
   .vcard2-media img{width:100%; height:100%; object-fit:cover; object-position:50% 22%}
+  .vcard2-media img[src*="motion-lab/ts-020-poster"]{object-position:50% 10%}
   .vcard2-body{padding:9px 11px 10px; display:flex; flex-direction:column; flex:1 1 auto; min-width:0}
   .vcard2-title{margin:0; font-size:13.4px; line-height:1.4; letter-spacing:-.02em; font-weight:700}
   .vcard2-sum{margin:3px 0 0; font-size:11.8px; line-height:1.55; color:var(--ink-soft)}
@@ -551,10 +552,10 @@
     <div class="ws-hero-side">
       <p class="badge-line">
         <span class="tier-badge" id="libBadge">무료 실전 도구 · 모든 기능 무료</span>
-        <span class="part-pill">모션 랩 · <span id="badgeCount">18</span> / 30종</span>
+        <span class="part-pill">모션 랩 · <span id="badgeCount">22</span> / 30종</span>
       </p>
       <div class="stats">
-        <div class="stat"><b><span id="statHave">18</span><span class="stat-of"> / 30</span></b><span>Now / Goal</span></div>
+        <div class="stat"><b><span id="statHave">22</span><span class="stat-of"> / 30</span></b><span>Now / Goal</span></div>
         <div class="stat"><b id="statCats">6</b><span>Types</span></div>
         <div class="stat"><b id="statSrc">3</b><span>Sources</span></div>
         <div class="stat"><b>100%</b><span>Free</span></div>
@@ -636,7 +637,7 @@
           <div>
             <p class="eyebrow" style="margin-bottom:3px">Motion Lab · Prompt Library</p>
             <h2>모션 랩 · 영상 핵심 공통 프롬프트 30선</h2>
-            <p class="sub">현재 <b id="countNow">18</b>종 / 목표 30종 — <b>15초 스마트폰 영상 팩 P1~P14</b> + <b>공통 영상 모듈 2종</b>(10초 원테이크 · 15초 랜덤 점프샷) + <b>Trendy Shorts 2편</b>. 행을 고르면 조립기에 바로 올라갑니다.</p>
+            <p class="sub">현재 <b id="countNow">22</b>종 / 목표 30종 — <b>15초 스마트폰 영상 팩 P1~P14</b> + <b>공통 영상 모듈 2종</b>(10초 원테이크 · 15초 랜덤 점프샷) + <b>Trendy Shorts 6편</b>. 행을 고르면 조립기에 바로 올라갑니다.</p>
           </div>
           <p class="list-status" id="listStatus" aria-live="polite"></p>
         </div>
@@ -802,7 +803,7 @@
   <section class="sitenote">
     <h2>이 페이지에 대하여</h2>
     <p><b>누구나 무료로 쓰는 실전 도구입니다.</b> 모든 강의와 프롬프트는 로그인·결제·가입 절차 없이 바로 열려 있으며, 이 페이지의 모든 기능을 무료로 쓸 수 있습니다.</p>
-    <p><b>항목 구성.</b> <b>P1~P14</b>는 15초·9:16·30fps 국문 원문, <b>공통 모듈 2종</b>은 모든 프롬프트 페이지에서 재사용하는 영문 마스터 템플릿(10초 원테이크 · 15초 랜덤 점프샷 8컷), <b>Trendy Shorts 2편</b>은 실제 게시된 10초 무대사·15초 한글 대사 원문입니다. 원문은 한 글자도 바꾸지 않고 그대로 실었습니다.</p>
+    <p><b>항목 구성.</b> <b>P1~P14</b>는 15초·9:16·30fps 국문 원문, <b>공통 모듈 2종</b>은 모든 프롬프트 페이지에서 재사용하는 영문 마스터 템플릿(10초 원테이크 · 15초 랜덤 점프샷 8컷), <b>Trendy Shorts 6편</b>은 실제 게시된 10초·15초 대표 영상(8컷 하드 점프샷·셀카 POV·댄스 리듬·시네마틱 룩백 포함) 원문입니다. 원문은 한 글자도 바꾸지 않고 그대로 실었습니다.</p>
     <p>더 깊은 원리는 <a href="./guides.html">가이드북</a>의 GUIDE 17(10초 영상 설계) · GUIDE 20(15초 영상 19종 + 점프컷) · GUIDE 24(공통 4층 프레임워크)에서, 실제 영상은 <a href="./trendy-shorts.html">Trendy Shorts</a>, 앞선 단계는 <a href="./library.html#curriculum">본편 6파트 커리큘럼</a>과 <a href="./library-real-person.html#appendix">실사 모델 레퍼런스 · 프리셋 100선</a>에서 이어집니다.</p>
   </section>
 
@@ -952,7 +953,7 @@
   function shortName(it) { return it.short_name || it.source_ref || it.id; }
   function catShort(it) { return CAT_SHORT[it.category] || it.category || ''; }
   function dlgLabel(it) { return it.dialogue === '한글 대사' ? '한글 대사' : '무대사'; }
-  function itHasVideo(it) { return !!(it.media && it.media.type === 'video'); }
+  function itHasVideo(it) { return !!itemMedia(it); }
   function itemMedia(it) {
     if (it.media && it.media.type === 'video') return it.media;
     if (it.preset_id) {
@@ -1051,7 +1052,9 @@
   function cardHTML(it) {
     var sel = state.selectedItemId === it.id;
     var open = !!state.openOrig[it.id];
-    var media = it.thumb ? '<div class="vcard2-media"><img src="./' + esc(it.thumb) + '" loading="lazy" decoding="async" alt="' + esc(it.title) + '"></div>' : '';
+    var m = itemMedia(it);
+    var thumbPath = it.thumb || (m && m.poster) || '';
+    var media = thumbPath ? '<div class="vcard2-media"><img src="./' + esc(thumbPath) + '" loading="lazy" decoding="async" alt="' + esc(it.title) + '"></div>' : '';
     return '<article class="vcard2' + (sel ? ' is-selected' : '') + '" data-id="' + esc(it.id) + '">' +
       media +
       '<div class="vcard2-body">' +
