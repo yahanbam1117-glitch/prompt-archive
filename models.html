@@ -2612,11 +2612,18 @@
     .masthead .mast-links .mast-nav{gap:2px}
     .masthead .mast-links .mast-nav a{padding:4px 8px; font-size:11.5px; letter-spacing:.02em}
   }
-  .subnav{display:flex; flex-wrap:wrap; align-items:center; gap:2px 8px; margin:-6px 0 clamp(16px,2.4vw,24px); font-size:12px; letter-spacing:.01em; color:var(--ink-faint); line-height:1.6}
-  .subnav a{color:var(--ink-soft); text-decoration:none; padding:2px 0; border-bottom:1px solid transparent}
-  .subnav a:hover{color:var(--accent); border-color:var(--accent)}
-  .subnav a.is-here{color:var(--ink); font-weight:700; border-color:var(--ink)}
-  .subnav .dot{color:var(--line-strong)}
+  /* 상단 서브 탭 — 전 섹터 공통 큰 세그먼트 버튼(2~3칸 균등) */
+  .subnav{display:grid; grid-template-columns:repeat(auto-fit, minmax(104px, 1fr)); gap:8px; max-width:640px; margin:0 0 clamp(18px,2.4vw,26px); font-size:clamp(13.5px,3.7vw,15px); font-weight:700; letter-spacing:-.01em; line-height:1.2}
+  .subnav .dot{display:none}
+  .subnav a{display:flex; align-items:center; justify-content:center; min-height:46px; padding:8px 10px; border:1.5px solid var(--line-strong); border-radius:12px; background:var(--card); color:#3a3d43; font-weight:700; text-decoration:none; text-align:center; white-space:nowrap; transition:background .16s, color .16s, border-color .16s, box-shadow .16s}
+  .subnav a:hover{border-color:var(--accent); color:var(--accent); background:var(--accent-soft)}
+  .subnav a:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+  .subnav a.is-here, .subnav a[aria-current="page"]{background:var(--accent); border-color:var(--accent); color:#fff; box-shadow:0 2px 8px rgba(25,26,28,.16)}
+  .subnav a.is-here:hover, .subnav a[aria-current="page"]:hover{background:var(--accent); color:#fff}
+  @media (max-width:520px){
+    .subnav{gap:6px; margin-bottom:18px}
+    .subnav a{min-height:48px; padding:8px 6px; border-radius:11px}
+  }
 </style>
 </head>
 <body>
@@ -2635,9 +2642,8 @@
     </div>
   </header>
   <nav class="subnav" aria-label="아카이브 하위 메뉴">
-    <a href="./index.html">룩북 프롬프트</a>
-    <span class="dot" aria-hidden="true">·</span>
     <a class="is-here" href="./models.html" aria-current="page">모델 아카이브</a>
+    <a href="./index.html">룩북 프롬프트</a>
   </nav>
 
   <!-- ═══════════ 목록 뷰 ═══════════ -->
