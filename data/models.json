@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "updated_at": "2027-01-02T10:19:58+09:00",
+ "updated_at": "2027-01-02T11:00:21+09:00",
  "categories": [
   "오피스룩",
   "일상·카페",
@@ -13558,6 +13558,170 @@
      }
     }
    ]
+  },
+  {
+   "batch_id": "CP-20270102-B039",
+   "created_at": "2027-01-02T10:45:00+09:00",
+   "source": "seolsia",
+   "items": [
+    {
+     "id": "CP-20270102-B039-01",
+     "file": "images/CP-20270102-B039-01.webp",
+     "sha256": "c13f5e1dbc99eed88eb3c53fe88d9640887571da35b8c0893cc3ed60ab355fdc",
+     "title": "거실 러그 양 팔꿈치 짚고 엎드리기",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "일상·카페",
+     "outfit_code": "DY",
+     "impression": "상큼 과즙상",
+     "hair": "다크브라운 롱 웨이브 사이드 파트",
+     "background": "밝은 거실 소파 앞 두꺼운 크림 러그",
+     "action": "양 팔꿈치 짚고 비스듬히 엎드리기",
+     "framing": "전신",
+     "lighting": "창가 자연광",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 full-body photograph, entire reclining figure from crown to both feet fully inside the frame with margin above her head and below her feet, shot from a natural distance at low floor level straight-on, of a completely new individual Korean woman aged 20 to 21, a K-pop idol style adult model with a small head and 8.5-head proportions, balanced head-to-body proportion, face not oversized and under one fifth of frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist, curved hips and long legs, never childlike, never a straight or masculine torso. Fresh juicy face type: soft oval gentle V-line face, delicate jawline, bright almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights, tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with fine lip lines and light clear gloss, clean minimal makeup with peach blush, real skin with visible pores, mostly matte skin with faint sheen only on nose tip, natural soft shadow under brows and beside nose wings, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is long dark-brown hair in soft loose waves falling over both shoulders with a side part, ends fully visible, a few fine stray hairs at the hairline left as they fall, hair never piercing skin or eyes. Required pose, exactly as specified: reclining on both elbows. She lies face-down on a thick cream rug in a bright living room, propped up on BOTH elbows like reading on the floor: both elbows are bent and planted on the rug directly under her shoulders, both forearms lie completely flat on the rug pointing forward toward the camera, palms down, upper arms vertical, her head, shoulders and upper chest raised while her waist and hips rest low on the rug, legs stretched out behind her with knees bent and feet kicked up lightly in white socks. The two bent elbows and two flat forearms on the rug must be unmistakable. Chin up, steady gaze into the lens, faintest closed-lip smile. Outfit: oversized ivory sweatshirt in soft brushed cotton fleece with sleeves pushed up to the elbows so both bare forearms are clearly visible, worn with relaxed light-grey jogger pants with elastic ankle cuffs, plain white ankle socks, no prints, no logos or lettering anywhere. Setting: bright living room, low beige fabric sofa behind her, thick cream rug under her, a plain cushion and a small side table with a plain mug as quiet props, sofa base and rug edge as perspective baselines, background gently blurred, no text or signage. One main light source only: soft daylight from a tall window at camera-left with gentle reflected fill from the pale rug, nose-tip highlight, light through hair strands, catchlights in both eyes. Five-color palette of ivory, light grey, cream, beige and dark brown. Shot on one 35mm-equivalent phone lens, ordinary phone photo texture with slight grain and shadow noise, shallow depth, slightly off-center composition. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed or extra fingers, extra limbs, sitting upright, straight arms propping her up on her hands, only one elbow down, clipping, text, watermark, logo, childlike appearance, oversized head.",
+     "summary_ko": "아이보리 맨투맨과 그레이 조거 팬츠 차림으로 거실 러그에 엎드려 양 팔꿈치와 전완으로 상체를 받친 컷.",
+     "breakdown_ko": {
+      "face": "상큼 과즙상, V라인 동안, 옅은 닫힌 입 미소",
+      "hair": "다크브라운 롱 웨이브, 사이드 파트, 잔머리",
+      "outfit": "오버핏 아이보리 브러시드 코튼 맨투맨(소매 팔꿈치까지 걷음)+라이트그레이 조거 팬츠+화이트 앵클 양말",
+      "background": "밝은 거실, 베이지 소파·크림 러그·사이드 테이블 머그",
+      "pose": "전신, 러그에 엎드려 양 팔꿈치·전완을 바닥에 대고 상체 들어올리기, 무릎 굽혀 발 들어올림"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": false,
+     "batch_id": "CP-20270102-B039",
+     "pub_file": "images/models/CP-20270102-B039-01-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 410314,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 73500,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1aM2X0dPrSIzWKgS93_xj10znaLQD-S_-",
+     "original_view_url": "https://drive.google.com/file/d/1aM2X0dPrSIzWKgS93_xj10znaLQD-S_-/view",
+     "original_drive_file_id": "1aM2X0dPrSIzWKgS93_xj10znaLQD-S_-",
+     "studio_tags": {
+      "pose_id": "POSE-20",
+      "outfit_id": "OUT-106",
+      "hair_id": "HAIR-35",
+      "palette_id": "PAL-106",
+      "character_id": "NEW"
+     }
+    },
+    {
+     "id": "CP-20270102-B039-02",
+     "file": "images/CP-20270102-B039-02.webp",
+     "sha256": "61f44992ea1f4612f520322382295fafd1ecbbfeab55cde768e880a3f933dc3e",
+     "title": "겨울 공원 앞으로 숙여 정강이 손대기",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "일상·카페",
+     "outfit_code": "KN",
+     "impression": "상큼 과즙상",
+     "hair": "다크브라운 하이 포니테일",
+     "background": "맑은 겨울 낮 공원 산책로",
+     "action": "앞으로 기울임 · 정강이 중간에 손 대기",
+     "framing": "전신",
+     "lighting": "겨울 낮 자연광",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 full-body photograph, wide full-length framing with generous empty margin above her head and below her shoes so nothing is cropped, of a completely new individual, a 20-year-old Korean adult female model with a fresh, bright, youthful face type, small head and balanced 8.5-head glamorous slim proportions, face occupying no more than one fifth of the frame height, shot from a natural distance. Soft oval face with a gentle V-line and delicate jawline, almond eyes with natural symmetrical aegyosal and fine lower lashes, bright catchlights, slender nose with a defined bridge and softly rounded tip, naturally rosy softly plump lips with a subtle cupid's bow, fine lip lines and a light clear-gloss finish. Clean idol-style minimal makeup, natural skin texture with visible pores, matte skin with only a faint sheen on the nose tip, no airbrushing, no plastic smoothing, no facial mole. Dark brown hair in a neat high ponytail with a few loose wispy strands framing the face, hair kept clear of her hands and legs. Slender idol proportions with a feminine hourglass silhouette, defined bust and hips with a slim waist and long legs, never a straight or masculine torso. POSE, the single clear moment, seen from a three-quarter side angle: leaning forward, touching shin. She stands on a park path in a deep forward fold, hinging strongly from the hips so her torso leans far forward and down, back fairly straight, head raised and turned toward camera. Both legs straight with knees locked and clearly visible, feet side by side. Her nearer arm reaches a long way down, far past her nearer knee: her wrist sits well below her kneecap with a clear stretch of tights-covered shin visible between kneecap and wrist, and her entire palm and all five fingers lie flat against the front of that shin with the center of the palm at the exact midpoint of the shin, halfway between kneecap and ankle, fingers pointing straight down into the lower third of the shin, still well above the ankle. The whole hand is unmistakably on the middle of the shin, never touching or overlapping the knee. Her other arm hangs relaxed. Eyes steady into the lens, faintest closed-lip smile, tack-sharp focus on the eyes and eyelashes. Outfit, fully worn winter casual: ivory cream chunky cable-knit sweater with a longer body that overlaps the skirt waistband, soft wool texture with visible knit ribs and ribbed cuffs, plain with no logo and no text; navy charcoal pleated miniskirt with crisp pleats; matte charcoal opaque tights covering both legs fully; clean white low-top sneakers with plain soles, exactly two shoes, both soles flat and firmly planted on the pavement with soft shadows under them, both shoes fully inside the frame. Setting: a clear bright winter midday in a quiet city park, paved walking path under her feet, bare dry winter trees with leafless branches behind her, pale dormant winter grass and scattered dry brown fallen leaves, a plain wooden park bench and a low stone curb as background props, a distant path edge line for perspective. Absolutely no green summer grass, no lush foliage, no flowers. One single main light source, low clear winter sunlight from the upper left, with soft reflected fill from the pale pavement, nose-tip highlight, light through the loose hair strands, lash shadows, shallow depth of field with the background softly blurred. Ordinary phone photo quality with slight grain, mild shadow noise, auto white balance, off-center composition, colors natural and not poster-graded. Shot on a full-frame camera with an 85mm lens. Avoid: cropped shoes, feet at the frame edge, hand on knee, palm on kneecap, wrist at knee height, hand in the upper shin just below the knee, fingers gripping the knee, bent knees, squatting, crouching, sitting, exposed midriff, plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, extra limbs, extra shoes, floating shoes, green summer lawn, lush green trees, logo, text, watermark, illustration, CGI.",
+     "summary_ko": "아이보리 케이블 니트와 네이비 플리츠 미니스커트 차림으로 겨울 공원 산책로에서 상체를 숙여 손바닥 전체를 정강이 중간에 댄 전신 컷.",
+     "breakdown_ko": {
+      "face": "상큼 과즙상, V라인 동안, 옅은 닫힌 입 미소",
+      "hair": "다크브라운 하이 포니테일, 얼굴 옆 잔머리",
+      "outfit": "아이보리 케이블 니트 스웨터+네이비 플리츠 미니스커트+차콜 불투명 타이즈+화이트 로우탑 스니커즈",
+      "background": "겨울 공원 산책로, 마른 겨울나무·벤치·낙엽, 푸른 잔디 없음",
+      "pose": "전신, 서서 상체를 앞으로 깊이 숙이고 한 손 손바닥 전체를 무릎 아래 정강이 중간에 대기"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": false,
+     "batch_id": "CP-20270102-B039",
+     "pub_file": "images/models/CP-20270102-B039-02-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 842710,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 184952,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1qoA6lxxo9DKjuz7i2ByF37GOHgmtKKP2",
+     "original_view_url": "https://drive.google.com/file/d/1qoA6lxxo9DKjuz7i2ByF37GOHgmtKKP2/view",
+     "original_drive_file_id": "1qoA6lxxo9DKjuz7i2ByF37GOHgmtKKP2",
+     "studio_tags": {
+      "pose_id": "POSE-52",
+      "outfit_id": "OUT-107",
+      "hair_id": "HAIR-24",
+      "palette_id": "PAL-107",
+      "character_id": "NEW"
+     }
+    },
+    {
+     "id": "CP-20270102-B039-03",
+     "file": "images/CP-20270102-B039-03.webp",
+     "sha256": "43eec14b0d619ec30a959553bfedefeb2e6d0ce45fca88f41e5542bf04825ef2",
+     "title": "필라테스 매트 무릎 서기 양손 머리 뒤",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "스포츠",
+     "outfit_code": "SP",
+     "impression": "쿨톤 도도상",
+     "hair": "애쉬브라운 하이 포니테일",
+     "background": "밝은 우드 필라테스 스튜디오 매트",
+     "action": "무릎 서기 · 양손 머리 뒤로",
+     "framing": "전신",
+     "lighting": "창가 자연광",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 full-body photograph, entire kneeling figure from crown to both feet fully inside the frame with margin above her head and below her knees and feet, shot from a natural distance, of a completely new individual Korean woman aged 20 to 21, a K-pop idol style adult model with a small head and 8.5-head proportions, balanced head-to-body proportion, face not oversized and under one fifth of frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist, curved hips and long legs, never childlike, never a straight or masculine torso. Cool chic face type: soft oval gentle V-line face, delicate jawline, slightly upturned almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights, tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with fine lip lines and light clear gloss, clean minimal makeup with muted mauve blush, real skin with visible pores, mostly matte skin with faint sheen only on nose tip, natural soft shadow under brows and under chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is ash-brown hair in a high ponytail with soft volume at the crown, ponytail falling behind one shoulder with its end fully visible, a few fine stray hairs at the hairline left as they fall, hair never piercing skin or eyes. Required pose, exactly as specified: kneeling with both hands behind head. She kneels upright on both knees on a Pilates mat, torso tall and facing the camera, hips above her heels, and BOTH hands are raised clearly behind her head, fingers lightly interlaced or resting at the back of her head, both elbows bent and opened wide to the sides at about shoulder height, both upper arms clearly visible, hands nowhere near her thighs or hips. This two-hands-behind-head position must be unmistakable. Steady gaze into the lens, faintest closed-lip smile. Outfit: sage-green athleisure crop top with a scoop neckline and wide straps in smooth matte stretch fabric, worn with high-waisted ivory full-length leggings in matte stretch fabric ending at the ankles, plain white grip socks, no prints, no logos or lettering anywhere. Setting: bright wood-toned Pilates and yoga studio, light wooden floor, a plain sage exercise mat under her knees, a reformer machine softly blurred far behind and a plain water bottle without lettering at the mat edge as quiet props, floor planks and window frame as perspective baselines, background gently blurred, no text or signage. One main light source only: soft daylight from tall windows at camera-left with gentle reflected fill from the wooden floor, nose-tip highlight, light through hair strands, catchlights in both eyes. Five-color palette of sage green, ivory, warm wood, ash brown and white. Shot on one 35mm-equivalent phone lens, ordinary phone photo texture with slight grain and shadow noise, shallow depth, slightly off-center composition. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed or extra fingers, extra limbs, hands on thighs, clipping, text, watermark, logo, childlike appearance, oversized head.",
+     "summary_ko": "세이지 애슬레저 크롭탑과 아이보리 레깅스 차림으로 필라테스 매트에 무릎 서서 양손을 머리 뒤로 올린 컷.",
+     "breakdown_ko": {
+      "face": "쿨톤 도도상, V라인 동안, 옅은 닫힌 입 미소",
+      "hair": "애쉬브라운 하이 포니테일, 잔머리",
+      "outfit": "세이지 그린 애슬레저 크롭탑+하이웨이스트 아이보리 풀렝스 레깅스+화이트 그립 양말",
+      "background": "우드톤 필라테스 스튜디오, 세이지 매트·리포머·물병",
+      "pose": "전신, 매트 위 양 무릎 서기, 양손 머리 뒤로 올리고 팔꿈치 양옆으로 열기"
+     },
+     "is_best": true,
+     "best_reason": "양손 머리 뒤 자세가 가장 또렷하고 얼굴·전신 비율이 선명해 베스트컷",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": false,
+     "batch_id": "CP-20270102-B039",
+     "pub_file": "images/models/CP-20270102-B039-03-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 293372,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 49386,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1X5CTZMVGztp9V8kmlLJPBENTzw1yqB-D",
+     "original_view_url": "https://drive.google.com/file/d/1X5CTZMVGztp9V8kmlLJPBENTzw1yqB-D/view",
+     "original_drive_file_id": "1X5CTZMVGztp9V8kmlLJPBENTzw1yqB-D",
+     "studio_tags": {
+      "pose_id": "POSE-39",
+      "outfit_id": "OUT-108",
+      "hair_id": "HAIR-16",
+      "palette_id": "PAL-108",
+      "character_id": "NEW"
+     },
+     "motion_draft": {
+      "outfit": "세이지 크롭탑+아이보리 레깅스",
+      "location": "필라테스 스튜디오 매트",
+      "lighting": "창가 자연광",
+      "action": "무릎 서서 양손 머리 뒤로 올리기",
+      "dialogue_ko": "운동 시작할까요?"
+     }
+    }
+   ]
   }
  ],
  "compression": {
@@ -17381,6 +17545,48 @@
     "w": 720,
     "h": 1280,
     "bytes": 34038
+   }
+  },
+  "CP-20270102-B039-01": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 410314,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2439340,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 73500
+   }
+  },
+  "CP-20270102-B039-02": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 842710,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 3792920,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 184952
+   }
+  },
+  "CP-20270102-B039-03": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 293372,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 1889843,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 49386
    }
   }
  }
