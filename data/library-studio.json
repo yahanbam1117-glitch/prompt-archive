@@ -1,12 +1,12 @@
 {
  "schema": "relook-studio/v2",
  "meta": {
-  "version": "v2.4",
-  "stage": "2단계 · 샘플 썸네일 매칭 (112컷)",
+  "version": "v2.5",
+  "stage": "2단계 · 샘플 썸네일 매칭 (136컷)",
   "title": "실사 모델 조합 스튜디오",
   "subtitle": "포즈·헤어·의상·5색 색카를 골라 실사 프롬프트를 실시간으로 조립하는 무료 실전 도구",
   "updated_at": "2027-01-02",
-  "badge": "무료 실전 도구 · 포즈 87 · 헤어 51+컬러 16 · 샘플 112컷",
+  "badge": "무료 실전 도구 · 포즈 87 · 헤어 51+컬러 16 · 샘플 136컷",
   "counts": {
    "poses": 87,
    "costumes": 30,
@@ -19,11 +19,11 @@
   "thumb_stats": {
    "updated_at": "2027-01-02",
    "assets_dir": "assets/studio-thumbs",
-   "asset_count": 112,
+   "asset_count": 136,
    "poses": {
     "total": 87,
-    "matched": 62,
-    "missing": 25,
+    "matched": 85,
+    "missing": 2,
     "by_category": {
      "스탠딩": {
       "total": 13,
@@ -32,8 +32,8 @@
      },
      "앉기": {
       "total": 20,
-      "matched": 11,
-      "missing": 9
+      "matched": 19,
+      "missing": 1
      },
      "쪼그려 앉기": {
       "total": 4,
@@ -42,30 +42,30 @@
      },
      "무릎·바닥": {
       "total": 8,
-      "matched": 7,
-      "missing": 1
+      "matched": 8,
+      "missing": 0
      },
      "눕기·기울임": {
       "total": 12,
-      "matched": 6,
-      "missing": 6
+      "matched": 11,
+      "missing": 1
      },
      "뒤돌아보기·비틀기": {
       "total": 5,
-      "matched": 3,
-      "missing": 2
+      "matched": 5,
+      "missing": 0
      },
      "상반신·손동작": {
       "total": 25,
-      "matched": 18,
-      "missing": 7
+      "matched": 25,
+      "missing": 0
      }
     }
    },
    "hairstyles": {
     "total": 51,
-    "matched": 50,
-    "missing": 1,
+    "matched": 51,
+    "missing": 0,
     "by_group": {
      "숏·단발": {
       "total": 16,
@@ -74,8 +74,8 @@
      },
      "중단발": {
       "total": 13,
-      "matched": 12,
-      "missing": 1
+      "matched": 13,
+      "missing": 0
      },
      "롱": {
       "total": 12,
@@ -97,7 +97,7 @@
   },
   "progress": {
    "percent": 100,
-   "line": "2단계 진행 · 샘플 썸네일 112컷 연결 (포즈 62/87 · 헤어 50/51)",
+   "line": "2단계 진행 · 샘플 썸네일 136컷 연결 (포즈 85/87 · 헤어 51/51)",
    "next": "빈 슬롯 샘플 추가 생성 → 영상 직결"
   },
   "license_note": "외부 이미지 0장 · 자체 보유 클린 메타데이터만 수록(공개 안전 항목만) · AI 사용량 0% · 로그인·결제 없음",
@@ -143,8 +143,8 @@
    {
     "step": "03",
     "label": "2단계 · 샘플 썸네일 1차 매칭",
-    "title": "자체 모델 아카이브 112컷 연결 · 크게 보기",
-    "desc": "자체 보유 모델 아카이브 컷에서 포즈 62·헤어 50에 맞는 대표 샘플 112컷을 골라 가벼운 WebP 썸네일로 연결했습니다. 샘플 있는 카드만 모아 보기와 크게 보기(라이트박스)를 지원합니다.",
+    "title": "자체 모델 아카이브 136컷 연결 · 크게 보기",
+    "desc": "자체 보유 모델 아카이브 컷에서 포즈 85·헤어 51에 맞는 대표 샘플 136컷을 골라 가벼운 WebP 썸네일로 연결했습니다. 샘플 있는 카드만 모아 보기와 크게 보기(라이트박스)를 지원합니다.",
     "state": "done"
    },
    {
@@ -857,8 +857,8 @@
    "frame": "전신",
    "icon": "sitting",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-19.webp",
+   "thumb_source": "model-archive:CP-20270102-B025-01"
   },
   {
    "id": "POSE-20",
@@ -968,8 +968,8 @@
    "frame": "전신",
    "icon": "sitting",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-22.webp",
+   "thumb_source": "model-archive:CP-20270102-B025-03"
   },
   {
    "id": "POSE-23",
@@ -1042,8 +1042,8 @@
    "frame": "전신",
    "icon": "sitting",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-24.webp",
+   "thumb_source": "model-archive:CP-20270102-B025-04"
   },
   {
    "id": "POSE-25",
@@ -1116,8 +1116,8 @@
    "frame": "전신",
    "icon": "sitting",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-26.webp",
+   "thumb_source": "model-archive:CP-20270102-B026-01"
   },
   {
    "id": "POSE-27",
@@ -1190,8 +1190,8 @@
    "frame": "전신",
    "icon": "sitting",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-28.webp",
+   "thumb_source": "model-archive:CP-20270102-B026-02"
   },
   {
    "id": "POSE-29",
@@ -1227,8 +1227,8 @@
    "frame": "전신",
    "icon": "sitting",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-29.webp",
+   "thumb_source": "model-archive:CP-20270102-B026-03"
   },
   {
    "id": "POSE-30",
@@ -1301,8 +1301,8 @@
    "frame": "전신",
    "icon": "sitting",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-31.webp",
+   "thumb_source": "model-archive:CP-20270102-B026-04"
   },
   {
    "id": "POSE-32",
@@ -1375,8 +1375,8 @@
    "frame": "전신",
    "icon": "sitting",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-33.webp",
+   "thumb_source": "model-archive:CP-20270102-B027-01"
   },
   {
    "id": "POSE-34",
@@ -1745,8 +1745,8 @@
    "frame": "전신",
    "icon": "kneel",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-43.webp",
+   "thumb_source": "model-archive:CP-20270102-B027-02"
   },
   {
    "id": "POSE-44",
@@ -2115,8 +2115,8 @@
    "frame": "전신",
    "icon": "recline",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-53.webp",
+   "thumb_source": "model-archive:CP-20270102-B027-04"
   },
   {
    "id": "POSE-54",
@@ -2152,8 +2152,8 @@
    "frame": "전신",
    "icon": "recline",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-54.webp",
+   "thumb_source": "model-archive:CP-20270102-B028-01"
   },
   {
    "id": "POSE-55",
@@ -2189,8 +2189,8 @@
    "frame": "전신",
    "icon": "recline",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-55.webp",
+   "thumb_source": "model-archive:CP-20270102-B028-02"
   },
   {
    "id": "POSE-56",
@@ -2226,8 +2226,8 @@
    "frame": "전신",
    "icon": "recline",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-56.webp",
+   "thumb_source": "model-archive:CP-20270102-B028-03"
   },
   {
    "id": "POSE-57",
@@ -2263,8 +2263,8 @@
    "frame": "전신",
    "icon": "recline",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-57.webp",
+   "thumb_source": "model-archive:CP-20270102-B028-04"
   },
   {
    "id": "POSE-58",
@@ -2337,8 +2337,8 @@
    "frame": "전신",
    "icon": "lookback",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-59.webp",
+   "thumb_source": "model-archive:CP-20270102-B024-01"
   },
   {
    "id": "POSE-60",
@@ -2411,8 +2411,8 @@
    "frame": "전신",
    "icon": "lookback",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-61.webp",
+   "thumb_source": "model-archive:CP-20270102-B029-01"
   },
   {
    "id": "POSE-62",
@@ -2781,8 +2781,8 @@
    "frame": "상반신",
    "icon": "hands",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-71.webp",
+   "thumb_source": "model-archive:CP-20270102-B029-02"
   },
   {
    "id": "POSE-72",
@@ -2855,8 +2855,8 @@
    "frame": "상반신",
    "icon": "hands",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-73.webp",
+   "thumb_source": "model-archive:CP-20270102-B029-03"
   },
   {
    "id": "POSE-74",
@@ -3188,8 +3188,8 @@
    "frame": "상반신",
    "icon": "hands",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-82.webp",
+   "thumb_source": "model-archive:CP-20270102-B029-04"
   },
   {
    "id": "POSE-83",
@@ -3262,8 +3262,8 @@
    "frame": "상반신",
    "icon": "hands",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-84.webp",
+   "thumb_source": "model-archive:CP-20270102-B030-01"
   },
   {
    "id": "POSE-85",
@@ -3299,8 +3299,8 @@
    "frame": "상반신",
    "icon": "hands",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-85.webp",
+   "thumb_source": "model-archive:CP-20270102-B030-02"
   },
   {
    "id": "POSE-86",
@@ -3336,8 +3336,8 @@
    "frame": "상반신",
    "icon": "hands",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-86.webp",
+   "thumb_source": "model-archive:CP-20270102-B030-03"
   },
   {
    "id": "POSE-87",
@@ -3373,8 +3373,8 @@
    "frame": "상반신",
    "icon": "hands",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-87.webp",
+   "thumb_source": "model-archive:CP-20270102-B030-04"
   }
  ],
  "costumes": [
@@ -4335,8 +4335,8 @@
    "prompt_en": "inward-curl layered medium hair, soft beige, one-curl ends",
    "icon": "hair-medium",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/HAIR-23.webp",
+   "thumb_source": "model-archive:CP-20270102-B024-01"
   },
   {
    "id": "HAIR-24",
