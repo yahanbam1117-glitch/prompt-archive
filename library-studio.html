@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>실사 모델 조합 스튜디오 — 무료 실전 도구 · RE:LOOK</title>
-<meta name="description" content="re:look 실사 모델 조합 스튜디오 — 누구나 무료로 쓰는 실전 프롬프트 도구. 포즈 86종×5각도, 헤어 51종+컬러 16종, 의상 사진 첨부(AI 자동 분석), 5색 색카 18세트를 골라 Gold Seed v1.3 가드와 함께 한글·영문·한+영 실사 프롬프트를 실시간으로 조립·수정·복사합니다. 로그인·결제 없음, AI 사용량 0%.">
+<meta name="description" content="re:look 실사 모델 조합 스튜디오 — 누구나 무료로 쓰는 실전 프롬프트 도구. 포즈 86종×5각도, 헤어 51종+컬러 16종, 의상 사진 첨부(AI 자동 분석), 5색 컬러 팔레트 18세트를 골라 Gold Seed v1.3 가드와 함께 한글·영문·한+영 실사 프롬프트를 실시간으로 조립·수정·복사합니다. 로그인·결제 없음, AI 사용량 0%.">
 <link rel="canonical" href="https://yahanbam1117-glitch.github.io/prompt-archive/library-studio.html">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="author" content="Prompt Archive">
@@ -12,11 +12,11 @@
 <meta property="og:site_name" content="Prompt Archive">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="실사 모델 조합 스튜디오 — 무료 실전 도구 · RE:LOOK">
-<meta property="og:description" content="포즈 86종×5각도 · 헤어 51종+컬러 16종 · 의상 사진 첨부 · 5색 색카 18세트. 한글/영문/한+영 실사 프롬프트를 실시간 조립하고 직접 수정해 복사하는 무료 실전 도구.">
+<meta property="og:description" content="포즈 86종×5각도 · 헤어 51종+컬러 16종 · 의상 사진 첨부 · 5색 컬러 팔레트 18세트. 한글/영문/한+영 실사 프롬프트를 실시간 조립하고 직접 수정해 복사하는 무료 실전 도구.">
 <meta property="og:url" content="https://yahanbam1117-glitch.github.io/prompt-archive/library-studio.html">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="실사 모델 조합 스튜디오 — 무료 실전 도구 · RE:LOOK">
-<meta name="twitter:description" content="무료 실사 조합 워크벤치 — 포즈 86 · 헤어 51+컬러 16 · 의상 30 · 색카 18 · 캐릭터 시드 4종. 로그인·결제 없음, AI 사용량 0%.">
+<meta name="twitter:description" content="무료 실사 조합 워크벤치 — 포즈 86 · 헤어 51+컬러 16 · 의상 30 · 컬러 팔레트 18 · 캐릭터 시드 4종. 로그인·결제 없음, AI 사용량 0%.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f7f5f1'/%3E%3Ctext x='50' y='68' font-size='54' font-family='Helvetica,Arial' font-weight='bold' text-anchor='middle' fill='%23a4551f'%3EP%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="./assets/relook-v2.css">
 <script defer src="./assets/site-config.js"></script>
@@ -43,7 +43,7 @@
       "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/library-studio.html#webpage",
       "url": "https://yahanbam1117-glitch.github.io/prompt-archive/library-studio.html",
       "name": "실사 모델 조합 스튜디오",
-      "description": "포즈·헤어·의상·5색 색카를 골라 Gold Seed v1.3 가드와 함께 실사 이미지 프롬프트를 실시간으로 조립·수정·복사하는 무료 실전 도구. 로그인·결제 없음.",
+      "description": "포즈·헤어·의상·5색 컬러 팔레트를 골라 Gold Seed v1.3 가드와 함께 실사 이미지 프롬프트를 실시간으로 조립·수정·복사하는 무료 실전 도구. 로그인·결제 없음.",
       "inLanguage": "ko-KR",
       "isPartOf": { "@id": "https://yahanbam1117-glitch.github.io/prompt-archive/#website" },
       "breadcrumb": {
@@ -154,12 +154,7 @@
   .libhead .sub b{color:var(--ink)}
   .list-status{margin:0; font-size:11.4px; color:var(--ink-faint); letter-spacing:.02em; white-space:nowrap}
 
-  /* 섹션 탭 */
-  .sec-tabs{display:flex; gap:5px; flex-wrap:wrap; margin:0 0 8px}
-  .sectab{appearance:none; border:1px solid var(--line-strong); background:var(--card); color:var(--ink-soft); font:inherit; font-size:12px; font-weight:700; padding:5px 13px; border-radius:999px; cursor:pointer; transition:.15s; line-height:1.5; white-space:nowrap}
-  .sectab:hover{border-color:var(--ink-soft); color:var(--ink)}
-  .sectab.is-on{background:var(--accent); border-color:var(--accent); color:#fff}
-  .sectab .sectab-n{font-size:10px; font-weight:600; opacity:.7; margin-left:3px}
+  /* 섹션 탭 → v2.9 스텝 탭(주 메뉴)으로 전면 개편 (스타일시트 하단 참고) */
 
   .libctl{display:flex; gap:8px 10px; align-items:center; flex-wrap:wrap; padding:8px 0 6px; border-top:1px solid var(--line)}
   .search{position:relative; flex:1 1 220px; max-width:420px}
@@ -218,7 +213,7 @@
   .pc-angles{font-size:10px; color:var(--ink-faint); letter-spacing:.01em; line-height:1.5}
   .pc-idchip{font-size:9.8px; font-weight:700; color:var(--ink-faint); letter-spacing:.02em}
 
-  /* 5색 색카 스와치 바 */
+  /* 5색 컬러 팔레트 스와치 바 */
   .swatch-bar{display:flex; height:46px; border-radius:6px; overflow:hidden; border:1px solid rgba(25,26,28,.1); margin:3px 0 2px}
   .sw{flex:1 1 0; min-width:0; display:flex; align-items:flex-end; justify-content:center; padding-bottom:3px}
   .sw-hex{font-size:8.4px; font-family:var(--mono); letter-spacing:.01em; opacity:.92; line-height:1.2}
@@ -422,8 +417,7 @@
   .foot-nav a:hover{color:var(--accent)}
   .foot-nav a.is-here{color:var(--ink); font-weight:600}
 
-  /* ── 모바일 미니 바 · 바텀 시트 ──────────────────── */
-  .minibar{display:none}
+  /* ── 모바일 바텀 시트 (하단 고정 플로우 바는 v2.9 블록) ── */
   .sheet-backdrop{display:none}
 
   @media (max-width:1023px){
@@ -442,16 +436,7 @@
     .sheet-close{display:inline-flex}
     .sheet-backdrop{display:block; position:fixed; inset:0; z-index:55; background:rgba(18,18,20,.46)}
     body.sheet-open{overflow:hidden}
-    body.sheet-open .minibar{display:none}
-    .minibar{
-      display:flex; position:fixed; left:0; right:0; bottom:0; z-index:50; align-items:center; justify-content:space-between; gap:10px;
-      padding:9px 13px calc(9px + env(safe-area-inset-bottom)); background:var(--ink); color:#fff; border:0; font:inherit; font-size:12.6px;
-      text-align:left; cursor:pointer; box-shadow:0 -6px 20px rgba(0,0,0,.16); line-height:1.4; width:100%;
-    }
-    .minibar-text{min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color:#d7d6d2}
-    .minibar-text b{color:#fff; font-weight:700}
-    .minibar-btn{flex:none; background:var(--accent); color:#fff; font-weight:700; font-size:12px; padding:6px 12px; border-radius:999px; white-space:nowrap}
-    .page{padding-bottom:104px}
+    .page{padding-bottom:132px}
     .modetab-hint{display:none}
     .ws-hero-side{align-items:flex-start}
     .badge-line{justify-content:flex-start}
@@ -491,7 +476,7 @@
   }
   @media print{
     body{background:#fff}
-    .btn, .modetabs, .sec-tabs, .libctl, .filterbar, .minibar, .sheet-backdrop, .viewtoggle, .reset-btn{display:none !important}
+    .btn, .modetabs, .libctl, .filterbar, .steptabs, .stepnav, .gridnext, .flowbar, .sheet-backdrop, .viewtoggle, .reset-btn{display:none !important}
     .studio{display:block}
     .panel{position:static; max-height:none; overflow:visible}
   }
@@ -677,6 +662,145 @@
   @media print{
     .lb-backdrop{display:none !important}
   }
+
+  /* ═══════════════════════════════════════════════════════════
+     v2.9 UX 4종 개편 — 4칸 스텝 탭(주 메뉴) · 단계 미니 네비 ·
+     그리드 하단 다음 단계 버튼 · 하단 고정 플로우 바 · 프롬프트 강조
+     ═══════════════════════════════════════════════════════════ */
+  .modetab{min-height:40px; padding:8px 16px; font-size:13px}
+  .workbench{display:block}
+  .steptabs{
+    display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:6px;
+    padding:7px; margin:0 0 8px; background:var(--paper);
+    border:1px solid var(--line-strong); border-radius:14px;
+    box-shadow:0 2px 10px rgba(25,26,28,.05);
+  }
+  .steptab{
+    appearance:none; position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px;
+    min-height:54px; padding:6px 4px 9px; margin:0; border-radius:10px;
+    border:1px solid transparent; background:transparent; color:var(--ink-soft);
+    font:inherit; cursor:pointer; text-align:center; line-height:1.2;
+    transition:background .16s ease, color .16s ease, border-color .16s ease, box-shadow .16s ease;
+  }
+  .steptab:hover{background:#ece7dc; color:var(--ink)}
+  .steptab:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+  .steptab-top{display:inline-flex; align-items:center; justify-content:center; gap:5px; max-width:100%; min-width:0}
+  .steptab-num{flex:none; font-size:13px; font-weight:800; line-height:1; color:inherit; opacity:.85}
+  .steptab-label{font-size:15px; font-weight:800; letter-spacing:-.03em; line-height:1.25; white-space:nowrap}
+  .steptab-count{font-size:10.6px; font-weight:700; letter-spacing:.01em; color:var(--ink-faint); line-height:1.3}
+  .steptab.is-on{
+    background:linear-gradient(135deg,#2f6f63 0%,#174a41 100%); color:#fff; border-color:#123c34;
+    box-shadow:0 4px 12px rgba(23,74,65,.32), inset 0 1px 0 rgba(255,255,255,.16);
+  }
+  .steptab.is-on .steptab-count{color:rgba(255,255,255,.86)}
+  .steptab.is-on::after{content:""; position:absolute; left:16%; right:16%; bottom:3px; height:3px; border-radius:3px; background:#f4b860}
+  .steptab.is-prev .steptab-num{color:var(--accent); opacity:1}
+  .steptab.is-prev .steptab-count{color:var(--accent)}
+
+  .stepnav{display:flex; align-items:center; justify-content:space-between; gap:8px; margin:0 0 12px}
+  .stepnav-btn{
+    appearance:none; display:inline-flex; align-items:center; justify-content:center; gap:4px;
+    min-height:40px; padding:7px 13px; border-radius:999px; border:1px solid var(--line-strong);
+    background:var(--card); color:var(--ink); font:inherit; font-size:12.8px; font-weight:700; letter-spacing:-.01em;
+    cursor:pointer; white-space:nowrap; transition:.15s; flex:none;
+  }
+  .stepnav-btn:hover:not(:disabled){border-color:var(--accent); color:var(--accent); background:#fff}
+  .stepnav-btn:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+  .stepnav-btn:disabled{opacity:.36; cursor:default}
+  .stepnav-btn.is-next{border-color:var(--accent); color:var(--accent); background:var(--accent-soft)}
+  .stepnav-btn.is-next.is-final{border-color:#c98a43; color:#8a4d12; background:#f8ece2}
+  .stepnav-cur{flex:1 1 auto; min-width:0; text-align:center; font-size:13px; font-weight:800; letter-spacing:-.01em; color:var(--ink); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .stepnav-cur small{display:block; font-size:10.6px; font-weight:600; color:var(--ink-faint); letter-spacing:.01em; line-height:1.4}
+
+  .gridnext{margin:16px 0 4px}
+  .gridnext-btn{
+    appearance:none; display:flex; align-items:center; justify-content:center; gap:6px; width:100%; min-height:52px;
+    padding:12px 16px; border-radius:12px; border:1px solid #123c34;
+    background:linear-gradient(135deg,#2f6f63 0%,#174a41 100%); color:#fff;
+    font:inherit; font-size:15px; font-weight:800; letter-spacing:-.02em; cursor:pointer;
+    box-shadow:0 4px 14px rgba(23,74,65,.24); transition:.16s; text-align:center;
+  }
+  .gridnext-btn:hover{filter:brightness(1.07)}
+  .gridnext-btn:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+  .gridnext-btn.is-final{background:linear-gradient(135deg,#a4551f 0%,#7a3c12 100%); border-color:#66300c; box-shadow:0 4px 14px rgba(160,85,31,.26)}
+
+  /* 하단 고정 플로팅 플로우 바 (데스크톱: 하단 중앙 플로팅 / 모바일: 하단 고정 바) */
+  .flowbar{
+    position:fixed; left:50%; transform:translateX(-50%); bottom:14px; z-index:50;
+    width:min(1280px, calc(100% - 32px)); display:flex; align-items:center; justify-content:space-between; gap:12px;
+    padding:10px 12px 10px 18px; background:var(--card); border:1px solid var(--line-strong); border-radius:16px;
+    box-shadow:0 12px 32px rgba(25,26,28,.2);
+  }
+  .flowbar-info{display:flex; align-items:center; gap:6px 10px; min-width:0; flex:1 1 auto}
+  .flowbar-line{display:flex; align-items:center; gap:6px 10px; min-width:0; flex:0 1 auto}
+  .flowbar-step{flex:none; display:inline-flex; align-items:center; font-size:11.5px; font-weight:800; letter-spacing:.02em; color:#fff; background:var(--accent); border-radius:999px; padding:1px 9px; line-height:1.7; white-space:nowrap}
+  .flowbar-sum{min-width:0; font-size:13px; font-weight:700; color:var(--ink); letter-spacing:-.01em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .flowbar-open{display:none; appearance:none; border:0; background:none; padding:0; font:inherit; font-size:11.5px; font-weight:700; color:var(--accent); text-decoration:underline; text-underline-offset:3px; cursor:pointer; white-space:nowrap}
+  .flowbar-next{
+    appearance:none; flex:none; display:inline-flex; align-items:center; justify-content:center; gap:4px;
+    min-height:48px; padding:10px 18px; border-radius:12px; border:1px solid #123c34;
+    background:linear-gradient(135deg,#2f6f63 0%,#174a41 100%); color:#fff;
+    font:inherit; font-size:14px; font-weight:800; letter-spacing:-.02em; cursor:pointer; white-space:nowrap;
+    box-shadow:0 3px 10px rgba(23,74,65,.26); transition:filter .16s;
+  }
+  .flowbar-next:hover{filter:brightness(1.08)}
+  .flowbar-next:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+  .flowbar-next.is-final{background:linear-gradient(135deg,#a4551f 0%,#7a3c12 100%); border-color:#66300c; box-shadow:0 3px 10px rgba(160,85,31,.3)}
+  .flowbar-next.is-pulse{animation:flowpulse .55s ease-in-out 2}
+  @keyframes flowpulse{
+    0%,100%{box-shadow:0 3px 10px rgba(23,74,65,.26)}
+    50%{box-shadow:0 0 0 6px rgba(47,111,99,.30), 0 3px 14px rgba(23,74,65,.4)}
+  }
+  @media (prefers-reduced-motion:reduce){.flowbar-next.is-pulse{animation:none}}
+
+  /* 완성 프롬프트 강조 */
+  #promptArea{border-radius:10px}
+  #promptArea.is-flash{animation:promptflash 1.8s ease-out 1}
+  #promptArea.is-flash .finaltextarea{border-color:var(--accent); box-shadow:0 0 0 4px rgba(47,111,99,.30)}
+  @keyframes promptflash{
+    0%{background:rgba(47,111,99,.24); box-shadow:0 0 0 6px rgba(47,111,99,.32)}
+    55%{background:rgba(47,111,99,.12); box-shadow:0 0 0 3px rgba(47,111,99,.2)}
+    100%{background:transparent; box-shadow:0 0 0 0 rgba(47,111,99,0)}
+  }
+  @media (prefers-reduced-motion:reduce){#promptArea.is-flash{animation:none}}
+
+  @media (min-width:1024px){
+    .page{padding-bottom:110px}
+    .panel{max-height:calc(100vh - 118px)}
+  }
+  @media (max-width:1023px){
+    .steptabs{
+      position:sticky; top:0; z-index:45; margin:0 -2px 8px; padding:6px 6px 5px;
+      border-radius:0 0 14px 14px; border-top:0;
+      box-shadow:0 6px 16px rgba(25,26,28,.10);
+    }
+    .steptab{min-height:58px; padding:5px 2px 10px; gap:1px}
+    .steptab-top{flex-direction:column; gap:1px}
+    .steptab-num{font-size:12px}
+    .steptab-label{font-size:14px; letter-spacing:-.03em; white-space:normal; word-break:keep-all; line-height:1.22}
+    .steptab-count{font-size:10px}
+    .flowbar{
+      left:0; right:0; bottom:0; transform:none; width:auto; border-radius:16px 16px 0 0;
+      border-left:0; border-right:0; border-bottom:0; gap:10px; flex-wrap:nowrap; align-items:center;
+      padding:9px 12px calc(9px + env(safe-area-inset-bottom));
+      box-shadow:0 -8px 26px rgba(15,16,18,.2);
+    }
+    .flowbar-info{flex-direction:column; align-items:flex-start; gap:2px; flex:1 1 auto}
+    .flowbar-line{width:100%}
+    .flowbar-sum{font-size:12.8px}
+    .flowbar-open{display:inline-flex}
+    .flowbar-next{min-height:48px; padding:10px 13px; font-size:13.4px}
+    body.sheet-open .flowbar{display:none}
+    body.lb-open .flowbar{display:none}
+    .stepnav-btn{min-height:42px; padding:7px 12px; font-size:12.4px}
+  }
+  @media (max-width:374px){
+    .steptab-label{font-size:13.2px}
+    .flowbar-next{padding:10px 10px; font-size:12.6px}
+  }
+  @media print{
+    .steptabs, .stepnav, .gridnext, .flowbar{display:none !important}
+  }
 </style>
 </head>
 <body>
@@ -705,11 +829,11 @@
     <div class="ws-hero-main">
       <p class="eyebrow">무료 실전 도구 · 실사 조합 워크벤치 · 2단계 샘플 썸네일</p>
       <h1>실사 모델 조합 <span class="h1-amp">&amp;</span> 스튜디오</h1>
-      <p class="ws-sub"><b>Real-Person Combo Studio</b> — 포즈(유형 + 5각도)·헤어(스타일 + 컬러)·의상(사진 첨부)·5색 색카를 고르면 오른쪽에서 <b>Gold Seed v1.3</b> 가드와 함께 <b>한글 / 영문 / 한+영</b> 완성 프롬프트가 실시간으로 조립되고, 직접 수정해 복사할 수 있습니다. 로그인·결제 없음, 외부 이미지 0장 — 의상 사진은 분석할 때만 768px로 축소해 보안 API(/api/analyze-outfit)로 일회성 전송하며 저장하지 않습니다.</p>
+      <p class="ws-sub"><b>Real-Person Combo Studio</b> — 포즈(유형 + 5각도)·헤어(스타일 + 컬러)·의상(사진 첨부)·5색 컬러 팔레트를 고르면 <b>Gold Seed v1.3</b> 가드와 함께 <b>한글 / 영문 / 한+영</b> 완성 프롬프트가 실시간으로 조립되고, 직접 수정해 복사할 수 있습니다. 로그인·결제 없음, 외부 이미지 0장 — 의상 사진은 분석할 때만 768px로 축소해 보안 API(/api/analyze-outfit)로 일회성 전송하며 저장하지 않습니다.</p>
     </div>
     <div class="ws-hero-side">
       <p class="badge-line">
-        <span class="tier-badge" id="stageBadge">무료 실전 도구 · 포즈 86 · 헤어 51+컬러 16 · 샘플 137컷</span>
+        <span class="tier-badge" id="stageBadge">무료 실전 도구 · 포즈 86 · 헤어 51+컬러 16 · 캐릭터 4컷 · 샘플 137컷</span>
         <span class="part-pill">전체 <span id="badgeTotal">205</span>종</span>
       </p>
       <div class="stats">
@@ -731,8 +855,7 @@
       <span class="sl-arrow" aria-hidden="true">→</span>
       <span class="sl sl-pick"><b>3 헤어</b> + 컬러 16</span>
       <span class="sl-arrow" aria-hidden="true">→</span>
-      <span class="sl sl-pick"><b>4 5색 색카</b></span>
-      <span class="sl-arrow" aria-hidden="true">→</span>
+      <span class="sl sl-pick"><b>4 컬러 팔레트</b> 5색</span>
       <span class="sl-arrow" aria-hidden="true">→</span>
       <span class="sl sl-guard"><b>한글/영문/한+영</b> 조립·수정·복사</span>
     </div>
@@ -744,12 +867,21 @@
 
   <!-- ═══════════ 2모드 탭 ═══════════ -->
   <nav class="modetabs" aria-label="작업 모드" role="tablist">
-    <button type="button" class="modetab is-on" role="tab" aria-selected="true" data-mode="free" id="tabFree">자유 조합 <span class="modetab-sub">헤어+의상+포즈+색카</span></button>
-    <button type="button" class="modetab" role="tab" aria-selected="false" data-mode="character" id="tabCharacter">캐릭터 고정 <span class="modetab-sub">캐릭터+포즈+환복</span></button>
-    <span class="modetab-hint" id="modeHint">왼쪽에서 슬롯을 고르면 오른쪽 완성 프롬프트가 바로 바뀝니다</span>
+    <button type="button" class="modetab is-on" role="tab" aria-selected="true" data-mode="free" id="tabFree">자유 조합 <span class="modetab-sub">포즈·의상·헤어·컬러 팔레트</span></button>
+    <button type="button" class="modetab" role="tab" aria-selected="false" data-mode="character" id="tabCharacter">캐릭터 고정 <span class="modetab-sub">캐릭터·포즈·의상·컬러 팔레트</span></button>
+    <span class="modetab-hint" id="modeHint">단계 탭을 따라 ①→④ 순서로 고르면 완성 프롬프트가 자동으로 조립됩니다</span>
   </nav>
 
   <div class="ad-slot" data-slot="library-top"></div>
+
+  <!-- ═══════════ 작업 단계(주 메뉴) 스텝 탭 + 미니 네비 ═══════════ -->
+  <section class="workbench" id="workbench" aria-label="스튜디오 작업 단계">
+  <nav class="steptabs" id="secTabs" role="tablist" aria-label="작업 단계 주 메뉴"></nav>
+  <div class="stepnav" id="stepNav" aria-label="이전·다음 단계">
+    <button type="button" class="stepnav-btn" id="stepPrev" aria-label="이전 단계로">← 이전 단계</button>
+    <span class="stepnav-cur" id="stepCur" aria-live="polite"></span>
+    <button type="button" class="stepnav-btn is-next" id="stepNext" aria-label="다음 단계로">다음 단계 →</button>
+  </div>
 
   <!-- ═══════════ 2단 스플릿 워크벤치 ═══════════ -->
   <section class="studio" id="studio" data-mode="free">
@@ -764,8 +896,6 @@
         </div>
         <p class="list-status" id="listStatus" aria-live="polite"></p>
       </div>
-
-      <div class="sec-tabs" id="secTabs" role="tablist" aria-label="섹션 선택"></div>
 
       <!-- 헤어 컬러 스와치 16종 (헤어 섹션에서만 표시) -->
       <section class="subpanel hair-panel" id="hairStudio" hidden aria-label="헤어 컬러 스와치 16종">
@@ -842,7 +972,7 @@
         <p class="bfield-hint">여기에 적은 내용이 최종 프롬프트의 의상 블록에 즉시 합쳐집니다. 아래 기존 프리셋을 눌러 불러온 뒤 고쳐도 됩니다.</p>
       </section>
 
-      <!-- 일반 선택 도구 (포즈·헤어·색카·캐릭터) -->
+      <!-- 일반 선택 도구 (포즈·의상·헤어·컬러 팔레트·캐릭터) -->
       <div id="libTools">
       <div class="libctl">
         <div class="search">
@@ -894,6 +1024,11 @@
           <div class="listview grid--card" id="outfitGrid"></div>
         </details>
       </div>
+
+      <!-- 카드 그리드 하단 큰 다음 단계 버튼 -->
+      <div class="gridnext" id="gridNext">
+        <button type="button" class="gridnext-btn" id="gridNextBtn">다음: ② 의상 고르기 →</button>
+      </div>
     </div>
 
     <!-- ── 우측: 실시간 완성 프롬프트 조립기 (모바일에서는 바텀 시트) ── -->
@@ -934,7 +1069,7 @@
       <p class="bfield-hint guard-hint" id="guardHint">20대 초반 동안 V라인 · 8.5등신 비율 · 소프트매트 자연 피부결 · 눈동자 tack-sharp 초점 · 아이폰 실사감 · 과도한 보정/CG 배제</p>
 
       <!-- 실시간 최종 프롬프트(직접 수정 가능) + 액션 -->
-      <div class="pv">
+      <div class="pv" id="promptArea">
         <div class="bpreview-bar">
           <div class="langtoggle" role="group" aria-label="최종 프롬프트 언어">
             <button type="button" class="lt is-on" data-lang="ko" id="langKo" aria-pressed="true">한글</button>
@@ -962,6 +1097,7 @@
       <p class="load-error" id="err" hidden>스튜디오 데이터를 불러오지 못했습니다. 잠시 후 새로고침하거나 <a href="./library.html">라이브러리 허브</a>로 돌아가 주세요.</p>
     </aside>
   </section>
+  </section><!-- /workbench -->
 
   <div class="ad-slot" data-slot="library-bottom"></div>
 
@@ -980,9 +1116,9 @@
 
   <section class="sitenote">
     <h2>이 스튜디오에 대하여</h2>
-    <p><b>누구나 무료로 쓰는 실전 프롬프트 스튜디오입니다.</b> 실사 모델 조합 스튜디오는 포즈(유형 + 5각도)·헤어(스타일 + 컬러)·의상(사진 첨부 또는 직접 입력)·5색 색카를 골라 실사 이미지 프롬프트를 실시간으로 조립하는 무료 실전 도구입니다. 로그인·결제·가입 절차가 없으며, 모든 기능을 그대로 쓸 수 있습니다.</p>
-    <p><b>100% 클린 메타데이터 · 외부 이미지 0장.</b> 이 화면의 카드에는 외부 이미지가 한 장도 쓰이지 않았습니다. 공개 안전 항목만 골라 담았고, 포즈·헤어 카드는 자체 모델 아카이브 컷에서 고른 <b>샘플 썸네일</b>(샘플 배지가 붙은 카드)과 유형별 SVG 아이콘으로, 5색 색카는 다섯 칸 컬러 스와치 바로 정리했습니다. 샘플 카드의 사진을 누르면 카드 선택과 상관없이 <b>크게 보기</b>가 열리고, 필터 바의 <b>샘플 있음만</b>으로 샘플이 연결된 카드만 모아 볼 수 있습니다. 의상 사진은 올리면 브라우저에서 미리보기와 대표 색상을 뽑고, <b>의상 자동 분석 시에만 768px로 축소한 이미지를 보안 API(/api/analyze-outfit)로 일회성 전송하며 저장하지 않습니다.</b> 자동 분석이 연결되지 않았을 때는 대표 색상을 프롬프트에 먼저 반영하고 정밀 분석 질문 복사로 이어집니다. 조합·미리보기·복사는 모두 브라우저 안에서 처리됩니다.</p>
-    <p><b>쓰는 순서.</b> ① 왼쪽 섹션 탭(포즈 / 의상 / 헤어 / 색카)에서 항목을 고르거나, <b>캐릭터 고정</b> 모드로 대표 가상 캐릭터 시드를 고정하고 포즈·환복만 바꿉니다. ② 포즈는 카드 안이나 오른쪽에서 5각도(정면·반측면·측면·후면·부감)를 바꾸고, 헤어는 스타일과 컬러 칩을 함께 고릅니다. ③ 의상 탭에서는 사진을 올리면 AI가 의상을 자동 분석해 한글·영문 프롬프트를 채우고, 마음에 안 드는 부분은 입력창에서 직접 고칩니다. 자동 분석이 연결되지 않으면 대표 색상을 반영하고 <b>정밀 분석 질문 복사</b>로 받은 [KO]/[EN] 결과를 붙여 넣습니다. ④ 오른쪽에서 배경/조명·Gold Seed v1.3 가드·<b>한글/영문/한+영</b>을 고르고, 완성 창을 직접 수정한 뒤 <b>완성 프롬프트 복사</b>로 붙여 넣거나 <b>이 설정으로 영상 만들기</b>로 모션 랩 영상 조립기에 이어 갑니다. 더 깊은 원리는 <a href="./library.html#curriculum">본편 6파트 커리큘럼</a>과 <a href="./library-real-person.html">실사 모델 레퍼런스 · 프리셋 100선</a>, <a href="./library-video-core.html#builder">모션 랩 · 영상 프롬프트 조립기</a>에서 이어집니다.</p>
+    <p><b>누구나 무료로 쓰는 실전 프롬프트 스튜디오입니다.</b> 실사 모델 조합 스튜디오는 포즈(유형 + 5각도)·헤어(스타일 + 컬러)·의상(사진 첨부 또는 직접 입력)·5색 컬러 팔레트를 골라 실사 이미지 프롬프트를 실시간으로 조립하는 무료 실전 도구입니다. 로그인·결제·가입 절차가 없으며, 모든 기능을 그대로 쓸 수 있습니다.</p>
+    <p><b>100% 클린 메타데이터 · 외부 이미지 0장.</b> 이 화면의 카드에는 외부 이미지가 한 장도 쓰이지 않았습니다. 공개 안전 항목만 골라 담았고, 포즈·헤어·캐릭터 카드는 자체 모델 아카이브 컷에서 고른 <b>샘플 썸네일</b>(샘플 배지가 붙은 카드)과 유형별 SVG 아이콘으로, 5색 컬러 팔레트는 다섯 칸 컬러 스와치 바로 정리했습니다. 컬러 팔레트 18세트는 <b>데일리·오피스(5) · 빈티지·동양(4) · 스트릿·캐주얼(4) · 드레스·무드(5)</b> 4개 그룹으로 나뉘고, 예전 세부 분류(한일 데일리·프렌치 빈티지 등)는 카드 보조 라벨과 검색에 그대로 남아 있습니다. 샘플 카드의 사진을 누르면 카드 선택과 상관없이 <b>크게 보기</b>가 열리고, 필터 바의 <b>샘플 있음만</b>으로 샘플이 연결된 카드만 모아 볼 수 있습니다. 의상 사진은 올리면 브라우저에서 미리보기와 대표 색상을 뽑고, <b>의상 자동 분석 시에만 768px로 축소한 이미지를 보안 API(/api/analyze-outfit)로 일회성 전송하며 저장하지 않습니다.</b> 자동 분석이 연결되지 않았을 때는 대표 색상을 프롬프트에 먼저 반영하고 정밀 분석 질문 복사로 이어집니다. 조합·미리보기·복사는 모두 브라우저 안에서 처리됩니다.</p>
+    <p><b>쓰는 순서.</b> 위쪽 <b>4칸 스텝 탭(주 메뉴)</b>을 따라 ① 포즈 → ② 의상 → ③ 헤어 → ④ 컬러 팔레트 순서로 고릅니다. <b>캐릭터 고정</b> 모드에서는 ① 캐릭터 → ② 포즈 → ③ 의상 → ④ 컬러 팔레트 순서입니다. 항목을 고르면 화면 아래 고정 바에 현재 선택(예: 포즈: 서기 · 콘트라포스토)과 <b>다음 단계 원탭 버튼</b>이 함께 떠서, 카드를 고른 뒤 바로 다음 단계로 넘어갈 수 있습니다. ① 포즈는 카드 안이나 조립기에서 5각도(정면·반측면·측면·후면·부감)를 바꾸고, ③ 헤어는 스타일과 컬러 칩을 함께 고릅니다. ② 의상 탭에서는 사진을 올리면 AI가 의상을 자동 분석해 한글·영문 프롬프트를 채우고, 마음에 안 드는 부분은 입력창에서 직접 고칩니다. 자동 분석이 연결되지 않으면 대표 색상을 반영하고 <b>정밀 분석 질문 복사</b>로 받은 [KO]/[EN] 결과를 붙여 넣습니다. ④ 컬러 팔레트까지 고르면 <b>완성 프롬프트 보기</b> 버튼이 나타나 조립기(모바일에서는 아래에서 올라오는 시트)의 완성 창으로 안내합니다. 완성 창을 직접 수정한 뒤 <b>완성 프롬프트 복사</b>로 붙여 넣거나 <b>이 설정으로 영상 만들기</b>로 모션 랩 영상 조립기에 이어 갑니다. 더 깊은 원리는 <a href="./library.html#curriculum">본편 6파트 커리큘럼</a>과 <a href="./library-real-person.html">실사 모델 레퍼런스 · 프리셋 100선</a>, <a href="./library-video-core.html#builder">모션 랩 · 영상 프롬프트 조립기</a>에서 이어집니다.</p>
   </section>
 
   <footer class="foot">
@@ -1002,11 +1138,14 @@
 
 </div>
 
-<!-- 모바일 하단 고정 미니 바 + 시트 배경 -->
-<button type="button" class="minibar" id="minibar" aria-label="완성 프롬프트 조립기 열기">
-  <span class="minibar-text">선택 <b id="minibarCount">4/4</b> · <span id="minibarSum">—</span></span>
-  <span class="minibar-btn">프롬프트 보기 ↑</span>
-</button>
+<!-- 하단 고정 플로팅 플로우 바 (현재 선택 요약 + 다음 단계 원탭) + 시트 배경 -->
+<div class="flowbar" id="flowBar" role="region" aria-label="현재 선택 요약과 다음 단계">
+  <div class="flowbar-info">
+    <span class="flowbar-line"><span class="flowbar-step" id="flowStep">① 포즈</span><span class="flowbar-sum" id="flowSum">포즈: —</span></span>
+    <button type="button" class="flowbar-open" id="flowOpen">완성 프롬프트 보기 ↑</button>
+  </div>
+  <button type="button" class="flowbar-next" id="flowNext">다음: ② 의상 →</button>
+</div>
 <div class="sheet-backdrop" id="sheetBackdrop" hidden></div>
 
 <!-- 샘플 크게 보기 (라이트박스) -->
@@ -1244,9 +1383,10 @@
     character: ['character', 'pose', 'outfit', 'palette']
   };
   var SEC_LABEL = {
-    free: { pose: '포즈', outfit: '의상', hair: '헤어', palette: '색카' },
-    character: { character: '캐릭터', pose: '포즈', outfit: '환복', palette: '색카' }
+    free: { pose: '포즈', outfit: '의상', hair: '헤어', palette: '컬러 팔레트' },
+    character: { character: '캐릭터', pose: '포즈', outfit: '의상', palette: '컬러 팔레트' }
   };
+  var STEP_CN = ['', '①', '②', '③', '④'];
   var SEC_META = {
     pose: {
       title: '포즈 고르기',
@@ -1270,18 +1410,18 @@
       status: '51종 · 5분류 · 컬러 16'
     },
     palette: {
-      title: '5색 색카 고르기',
-      sub: '공개 안전 5색 색카 18세트 — 다섯 칸 컬러 바와 배색 분위기.',
-      filterLabel: '분류',
-      ph: '이름·분류·색명·배색 검색 (예: 세이지, 네이비, 핑크, #)',
-      status: '18세트 · 5색'
+      title: '컬러 팔레트 고르기',
+      sub: '공개 안전 5색 컬러 팔레트 18세트 — 데일리·오피스(5) / 빈티지·동양(4) / 스트릿·캐주얼(4) / 드레스·무드(5) 4개 그룹. 카드에는 다섯 칸 컬러 바·배색 분위기와 함께 예전 세부 분류(한일 데일리·프렌치 빈티지 등)가 보조 라벨로 남아 있습니다.',
+      filterLabel: '그룹',
+      ph: '이름·그룹·세부 분류·색명·배색 검색 (예: 세이지, 오피스, 빈티지, #)',
+      status: '18세트 · 4그룹 · 5색'
     },
     character: {
       title: '캐릭터 고르기',
-      sub: '자체 기획 가상 캐릭터 시드 4종 — Gold Seed v1.3 인물 아키타입(청순·쿨톤·과즙·여배우)을 시드로 고정하고 포즈·환복만 바꿉니다.',
+      sub: '자체 기획 가상 캐릭터 시드 4종 — Gold Seed v1.3 인물 아키타입(청순·쿨톤·과즙·여배우)을 시드로 고정하고 포즈·의상·컬러 팔레트만 바꿉니다. 카드 사진을 누르면 크게 보기로 대표 컷을 확인할 수 있습니다.',
       filterLabel: '',
       ph: '이름·아키타입·특징 검색 (예: 사슴상, 쿨톤, 아이돌, 여배우)',
-      status: '4종 · 가상 캐릭터'
+      status: '4종 · 가상 캐릭터 · 샘플 4컷'
     }
   };
   var DEFAULT_LIGHTING = 'bright-window';
@@ -1366,7 +1506,7 @@
     if (sec === 'pose') parts.push(it.category, it.frame || '', it.prompt_ko, it.prompt_en, it.desc_ko);
     else if (sec === 'outfit') parts.push(it.category, (it.tags_ko || []).join(' '), it.keywords_en);
     else if (sec === 'hair') parts.push(it.group, it.length, it.desc_ko, it.mood_ko, it.prompt_ko, it.prompt_en);
-    else if (sec === 'palette') parts.push(it.category, it.hue_ko, it.mood_ko, (it.colors || []).map(function (c) { return c.ko + ' ' + c.hex; }).join(' '), (it.hex_list || []).join(' '));
+    else if (sec === 'palette') parts.push(it.category, it.sub_category || '', it.hue_ko, it.mood_ko, (it.colors || []).map(function (c) { return c.ko + ' ' + c.hex; }).join(' '), (it.hex_list || []).join(' '));
     else if (sec === 'character') parts.push(it.archetype_ko, it.summary_ko, it.identity_ko, it.identity_en, it.hair_hint_ko);
     return parts.join(' ').toLowerCase();
   }
@@ -1397,7 +1537,7 @@
   function cardThumb(it, iconKind, tag, kind) {
     var src = thumbSrc(it && it.thumb);
     if (src) {
-      var k = kind === 'hair' ? 'hair' : 'pose';
+      var k = kind === 'hair' ? 'hair' : (kind === 'character' ? 'character' : 'pose');
       return '<div class="pc-thumb pc-thumb--photo is-' + k + ' is-zoomable" data-zoom="' + esc(it.id) + '">' +
         '<img src="' + esc(src) + '" loading="lazy" decoding="async" alt="' + esc((it.title_ko || it.name_ko || it.id || '') + ' 샘플 컷') + '">' +
         '<span class="pc-thumb-sample">샘플</span>' +
@@ -1408,16 +1548,130 @@
     return '';
   }
 
-  /* ── 섹션 탭 렌더 ──────────────────────────────────── */
+  /* ── 작업 단계 스텝 탭(주 메뉴) · 미니 네비 · 플로우 바 ── */
+  function stepIdx() {
+    var i = SECTIONS[state.mode].indexOf(state.sec);
+    return i < 0 ? 0 : i;
+  }
+  function stepCount(s) { return s === 'palette' ? '세트' : '종'; }
+
   function renderTabs() {
     var secs = SECTIONS[state.mode];
     var labels = SEC_LABEL[state.mode];
-    $('secTabs').innerHTML = secs.map(function (s) {
+    var cur = stepIdx();
+    $('secTabs').innerHTML = secs.map(function (s, i) {
       var on = s === state.sec;
+      var prev = i < cur;
       var n = itemsOf(s).length;
-      return '<button type="button" class="sectab' + (on ? ' is-on' : '') + '" role="tab" aria-selected="' + (on ? 'true' : 'false') + '" data-sec="' + s + '" id="secTab-' + s + '">' +
-        esc(labels[s]) + '<span class="sectab-n">' + n + '</span></button>';
+      return '<button type="button" class="steptab' + (on ? ' is-on' : '') + (prev ? ' is-prev' : '') + '" role="tab" aria-selected="' + (on ? 'true' : 'false') + '" data-sec="' + s + '" id="secTab-' + s + '">' +
+        '<span class="steptab-top"><span class="steptab-num" aria-hidden="true">' + STEP_CN[i + 1] + '</span><span class="steptab-label">' + esc(labels[s]) + '</span></span>' +
+        '<span class="steptab-count">' + n + stepCount(s) + '</span></button>';
     }).join('');
+    renderStepNav();
+  }
+
+  function renderStepNav() {
+    var secs = SECTIONS[state.mode];
+    var labels = SEC_LABEL[state.mode];
+    var i = stepIdx();
+    var prev = secs[i - 1] || '';
+    var next = secs[i + 1] || '';
+    var prevBtn = $('stepPrev'), nextBtn = $('stepNext'), curEl = $('stepCur');
+    if (!prevBtn || !nextBtn || !curEl) return;
+    prevBtn.disabled = !prev;
+    prevBtn.setAttribute('data-go', prev);
+    curEl.innerHTML = '현재 단계 · ' + STEP_CN[i + 1] + ' ' + esc(labels[state.sec]) + '<small>' + (i + 1) + ' / ' + secs.length + '단계</small>';
+    nextBtn.textContent = '다음 단계 →';
+    nextBtn.disabled = !next;
+    nextBtn.setAttribute('data-go', next || '');
+    nextBtn.classList.remove('is-final');
+    var gb = $('gridNextBtn');
+    if (gb) {
+      if (next) {
+        gb.textContent = '다음: ' + STEP_CN[i + 2] + ' ' + labels[next] + ' 고르기 →';
+        gb.classList.remove('is-final');
+      } else {
+        gb.textContent = '완성 프롬프트 보기 ↓';
+        gb.classList.add('is-final');
+      }
+    }
+    updateFlowBar();
+  }
+
+  function updateFlowBar() {
+    if (!DATA) return;
+    var sec = state.sec;
+    var i = stepIdx();
+    var labels = SEC_LABEL[state.mode];
+    var secs = SECTIONS[state.mode];
+    var s = summaryValue(sec);
+    if ($('flowStep')) $('flowStep').textContent = STEP_CN[i + 1] + ' ' + labels[sec];
+    if ($('flowSum')) $('flowSum').textContent = s.k + ': ' + (s.v || '선택 안 됨');
+    var fn = $('flowNext');
+    if (fn) {
+      var next = secs[i + 1];
+      if (next) {
+        fn.textContent = '다음: ' + STEP_CN[i + 2] + ' ' + labels[next] + ' →';
+        fn.classList.remove('is-final');
+      } else {
+        fn.textContent = '완성 프롬프트 보기 ↓';
+        fn.classList.add('is-final');
+      }
+    }
+  }
+
+  function scrollToWorkbench() {
+    var wb = $('workbench');
+    if (!wb) return;
+    var top = wb.getBoundingClientRect().top + (window.pageYOffset || document.documentElement.scrollTop || 0);
+    top = Math.max(0, top - (isMobile() ? 0 : 8));
+    try { window.scrollTo({ top: top, behavior: 'smooth' }); } catch (e) { window.scrollTo(0, top); }
+  }
+
+  function gotoStep(sec) {
+    if (SECTIONS[state.mode].indexOf(sec) === -1) return;
+    if (state.sec !== sec) setSec(sec);
+    scrollToWorkbench();
+  }
+
+  var flowPulseTimer = null;
+  function pulseFlowNext() {
+    var b = $('flowNext');
+    if (!b) return;
+    b.classList.remove('is-pulse');
+    void b.offsetWidth;
+    b.classList.add('is-pulse');
+    clearTimeout(flowPulseTimer);
+    flowPulseTimer = setTimeout(function () { b.classList.remove('is-pulse'); }, 1300);
+  }
+
+  var promptFlashTimer = null;
+  function flashPrompt() {
+    var area = $('promptArea');
+    if (!area) return;
+    area.classList.remove('is-flash');
+    void area.offsetWidth;
+    area.classList.add('is-flash');
+    clearTimeout(promptFlashTimer);
+    promptFlashTimer = setTimeout(function () { area.classList.remove('is-flash'); }, 2000);
+  }
+
+  function showPrompt() {
+    var area = $('promptArea');
+    if (isMobile()) {
+      openSheet();
+      var panel = $('panel');
+      if (panel && area) {
+        var top = Math.max(0, area.offsetTop - 56);
+        try { panel.scrollTo({ top: top, behavior: 'smooth' }); } catch (e) { panel.scrollTop = top; }
+      }
+      flashPrompt();
+    } else {
+      if (area && area.scrollIntoView) {
+        try { area.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) { area.scrollIntoView(); }
+      }
+      flashPrompt();
+    }
   }
 
   /* ── 필터 칩 렌더 ──────────────────────────────────── */
@@ -1452,8 +1706,8 @@
     var label = SEC_LABEL[state.mode][sec];
     $('libEyebrow').textContent = 'Slot · ' + label;
     if (sec === 'outfit' && state.mode === 'character') {
-      $('libTitle').textContent = '환복(의상) — 사진 첨부 → 프롬프트';
-      $('libSub').textContent = '캐릭터는 그대로 두고 의상만 바꿉니다. 사진을 올리면 AI가 의상을 자동 분석해 프롬프트를 채우고(연결 전에는 대표 색상 반영 + 정밀 분석 질문 복사), 기존 프리셋 30종은 보조 참고용으로 접어 두었습니다.';
+      $('libTitle').textContent = '의상 — 사진 첨부 → 프롬프트';
+      $('libSub').textContent = '캐릭터는 그대로 두고 의상만 바꿉니다. 사진을 올리면 AI가 의상을 자동 분석해 프롬프트를 채우고(연결 전에는 대표 색상 반영 + 정밀 분석 질문 복사), 기존 프리셋 30종은 보조 참고용으로 접어 두었습니다. 고르고 나면 아래 고정 바의 다음 단계 버튼으로 ④ 컬러 팔레트로 이어집니다.';
     } else {
       $('libTitle').textContent = meta.title;
       $('libSub').textContent = meta.sub;
@@ -1547,7 +1801,7 @@
     var names = (it.colors || []).map(function (c) { return c.ko; }).join(' · ');
     return '<article class="pick-card' + (seld ? ' is-selected' : '') + '" role="button" tabindex="0" aria-pressed="' + seld + '" data-pick="' + esc(it.id) + '">' +
       cardThumb(it) +
-      '<div class="pc-top"><span class="pc-id">' + esc(it.id) + '</span><span class="b-cat">' + esc(it.category) + '</span><span class="pc-pick">' + pickLabel(seld) + '</span></div>' +
+      '<div class="pc-top"><span class="pc-id">' + esc(it.id) + '</span><span class="b-cat">' + esc(it.category) + '</span>' + (it.sub_category ? '<span class="b-sys">' + esc(it.sub_category) + '</span>' : '') + '<span class="pc-pick">' + pickLabel(seld) + '</span></div>' +
       swatchBar(it.colors) +
       '<h3 class="pc-title">' + esc(it.name_ko) + '</h3>' +
       '<p class="pc-mood">' + esc(it.mood_ko) + '</p>' +
@@ -1559,13 +1813,13 @@
     var sw = '<span class="pr-sw" aria-hidden="true">' + (it.colors || []).map(function (c) { return '<i style="background:' + esc(c.hex) + '"></i>'; }).join('') + '</span>';
     return '<article class="pick-row' + (seld ? ' is-selected' : '') + '" role="button" tabindex="0" aria-pressed="' + seld + '" data-pick="' + esc(it.id) + '">' +
       '<span class="pc-id">' + esc(it.id) + '</span>' +
-      '<div class="pr-main"><p class="pr-title">' + esc(it.name_ko) + ' <span style="font-weight:500;color:var(--ink-faint)">· ' + esc(it.category) + '</span></p><p class="pr-meta">' + esc(it.mood_ko + ' · ' + it.hue_ko) + '</p></div>' +
+      '<div class="pr-main"><p class="pr-title">' + esc(it.name_ko) + ' <span style="font-weight:500;color:var(--ink-faint)">· ' + esc(it.category + (it.sub_category ? ' · ' + it.sub_category : '')) + '</span></p><p class="pr-meta">' + esc(it.mood_ko + ' · ' + it.hue_ko) + '</p></div>' +
       sw + '<span class="pr-pick">' + pickLabel(seld) + '</span>' +
     '</article>';
   }
   function charCard(it, seld) {
     return '<article class="pick-card' + (seld ? ' is-selected' : '') + '" role="button" tabindex="0" aria-pressed="' + seld + '" data-pick="' + esc(it.id) + '">' +
-      cardThumb(it) +
+      cardThumb(it, null, null, 'character') +
       '<div class="pc-top"><span class="pc-id">' + esc(it.id) + '</span><span class="b-cat">' + esc(it.archetype_ko) + '</span><span class="pc-pick">' + pickLabel(seld) + '</span></div>' +
       '<h3 class="pc-title">' + esc(it.name_ko) + ' <span style="font-weight:500;color:var(--ink-faint)">· ' + esc(it.name_en) + '</span></h3>' +
       '<p class="pc-mood">' + esc(it.summary_ko) + '</p>' +
@@ -1646,6 +1900,7 @@
     sel[state.mode][sec] = id;
     renderGrid();
     updatePanel();
+    pulseFlowNext();
   }
   function selectOutfitPreset(id) {
     var o = outfitFromPreset(id);
@@ -1654,6 +1909,7 @@
     syncOutfitInputs();
     renderGrid();
     updatePanel();
+    pulseFlowNext();
   }
   function setAngle(id) {
     sel[state.mode].angle = id;
@@ -1665,6 +1921,7 @@
     sel.free.hairColor = id;
     renderHairColors();
     updatePanel();
+    pulseFlowNext();
   }
 
   /* ── 헤어 컬러 스와치 ─────────────────────────────── */
@@ -2043,8 +2300,8 @@
     }
     if (sec === 'palette') {
       var pal = idx.palette[sel[mode].palette];
-      if (!pal) return { k: '색카', v: '선택 안 됨', m: '' };
-      return { k: '색카', v: pal.name_ko, m: pal.id + ' · ' + pal.category };
+      if (!pal) return { k: '컬러 팔레트', v: '선택 안 됨', m: '' };
+      return { k: '컬러 팔레트', v: pal.name_ko, m: pal.id + ' · ' + pal.category + (pal.sub_category ? ' · ' + pal.sub_category : '') };
     }
     if (sec === 'character') {
       var ch = idx.character[sel[mode].character];
@@ -2211,7 +2468,7 @@
     }
     $('guardHint').textContent = state.guard
       ? DATA.templates.guard.note_ko
-      : '가드 꺼짐 — 선택한 포즈·의상·헤어·색카 블록과 최소 가드 문장만 조립합니다.';
+      : '가드 꺼짐 — 선택한 포즈·의상·헤어·컬러 팔레트 블록과 최소 가드 문장만 조립합니다.';
 
     Array.prototype.forEach.call(document.querySelectorAll('.lt'), function (b) {
       var on = b.getAttribute('data-lang') === state.lang;
@@ -2227,13 +2484,7 @@
     $('videoLink').setAttribute('href', videoHref());
     $('videoLink').setAttribute('title', '의상 · 조명 · 무드 요약을 주소에 담아 모션 랩 영상 조립기로 이동');
 
-    var order = slotOrder();
-    $('minibarCount').textContent = order.length + '/' + order.length;
-    var pal = idx.palette[sel[state.mode].palette];
-    var head = state.mode === 'free'
-      ? (idx.hair[sel.free.hair] ? idx.hair[sel.free.hair].title_ko + (idx.hairColor[sel.free.hairColor] ? ' · ' + idx.hairColor[sel.free.hairColor].name_ko : '') : '')
-      : (idx.character[sel.character.character] ? idx.character[sel.character.character].name_ko : '');
-    $('minibarSum').textContent = head + (pal ? ' · ' + pal.name_ko : '');
+    updateFlowBar();
   }
 
   /* ── 모드 · 섹션 전환 ──────────────────────────────── */
@@ -2247,8 +2498,8 @@
       t.setAttribute('aria-selected', on ? 'true' : 'false');
     });
     $('modeHint').textContent = mode === 'free'
-      ? '왼쪽에서 슬롯을 고르면 오른쪽 완성 프롬프트가 바로 바뀝니다'
-      : '캐릭터를 시드로 고정하고 포즈·환복·색카만 바꿉니다';
+      ? '① 포즈 → ② 의상 → ③ 헤어 → ④ 컬러 팔레트 순서로 고르면 완성 프롬프트가 바로 바뀝니다'
+      : '① 캐릭터 → ② 포즈 → ③ 의상 → ④ 컬러 팔레트 순서로 고르면 됩니다';
     var allowed = SECTIONS[mode];
     if (mode === 'character') state.sec = 'character';
     else if (allowed.indexOf(state.sec) === -1) state.sec = allowed[0];
@@ -2339,19 +2590,30 @@
     img.onerror = function () { img.onerror = null; if (img.getAttribute('src') !== thumb) img.src = thumb; };
     img.src = hi || thumb;
     img.alt = (it.title_ko || it.name_ko || it.id) + ' 샘플 컷 크게 보기';
-    $('lbEyebrow').textContent = (sec === 'hair' ? 'Hair Style Sample' : 'Pose Sample') + ' · ' + it.id;
-    $('lbTitle').textContent = it.title_ko || it.name_ko || it.id;
+    var eyebrow = sec === 'hair' ? 'Hair Style Sample' : (sec === 'character' ? 'Character Seed Sample' : 'Pose Sample');
+    $('lbEyebrow').textContent = eyebrow + ' · ' + it.id;
+    $('lbTitle').textContent = sec === 'character'
+      ? (it.name_ko + ' · ' + it.name_en)
+      : (it.title_ko || it.name_ko || it.id);
     var meta = '<span class="pc-id">' + esc(it.id) + '</span>' +
-      '<span class="b-cat">' + esc(sec === 'hair' ? it.group : it.category) + '</span>';
+      '<span class="b-cat">' + esc(sec === 'hair' ? it.group : (sec === 'character' ? it.archetype_ko : it.category)) + '</span>';
     if (sec === 'pose' && it.frame) meta += '<span class="b-sys">' + esc(it.frame) + '</span>';
+    if (sec === 'character') meta += '<span class="b-sys">추천 헤어 · ' + esc(it.hair_hint_ko) + '</span>';
     $('lbMeta').innerHTML = meta;
-    $('lbDesc').textContent = sec === 'hair'
-      ? (it.desc_ko + (it.mood_ko ? ' · ' + it.mood_ko : ''))
-      : (it.desc_ko || '');
-    $('lbPrompt').textContent = it.prompt_en || it.prompt_ko || '';
+    if (sec === 'character') {
+      $('lbDesc').textContent = it.summary_ko + ' — ' + it.identity_ko;
+      $('lbPrompt').textContent = it.identity_en || '';
+    } else {
+      $('lbDesc').textContent = sec === 'hair'
+        ? (it.desc_ko + (it.mood_ko ? ' · ' + it.mood_ko : ''))
+        : (it.desc_ko || '');
+      $('lbPrompt').textContent = it.prompt_en || it.prompt_ko || '';
+    }
     var srcId = String(it.thumb_source || '').replace('model-archive:', '');
-    $('lbNote').textContent = '자체 모델 아카이브 컷 ' + srcId + '에서 고른 샘플입니다. 카드를 누르면 이 옵션이 선택됩니다.';
-    $('lbPick').textContent = sec === 'hair' ? '이 헤어 선택' : '이 포즈 선택';
+    $('lbNote').textContent = sec === 'character'
+      ? ('자체 기획 가상 캐릭터 시드 ' + it.id + '의 대표 샘플 컷(' + srcId + ')입니다. 카드를 누르면 이 캐릭터로 고정됩니다.')
+      : ('자체 모델 아카이브 컷 ' + srcId + '에서 고른 샘플입니다. 카드를 누르면 이 옵션이 선택됩니다.');
+    $('lbPick').textContent = sec === 'hair' ? '이 헤어 선택' : (sec === 'character' ? '이 캐릭터로 고정' : '이 포즈 선택');
     lb.hidden = false;
     lb.classList.add('is-open');
     document.body.classList.add('lb-open');
@@ -2382,10 +2644,30 @@
 
   /* ── 이벤트 바인딩 ─────────────────────────────────── */
   $('secTabs').addEventListener('click', function (e) {
-    var b = e.target.closest ? e.target.closest('.sectab') : null;
+    var b = e.target.closest ? e.target.closest('.steptab') : null;
     if (!b) return;
-    setSec(b.getAttribute('data-sec'));
+    gotoStep(b.getAttribute('data-sec'));
   });
+
+  /* 스텝 미니 네비 · 그리드 하단 버튼 · 하단 플로우 바 */
+  function handleStepGo(target) {
+    if (!target) return;
+    if (target === '__prompt') { showPrompt(); return; }
+    gotoStep(target);
+  }
+  $('stepPrev').addEventListener('click', function () { handleStepGo(this.getAttribute('data-go')); });
+  $('stepNext').addEventListener('click', function () { handleStepGo(this.getAttribute('data-go')); });
+  $('gridNextBtn').addEventListener('click', function () {
+    var secs = SECTIONS[state.mode];
+    var next = secs[stepIdx() + 1] || '';
+    handleStepGo(next || '__prompt');
+  });
+  $('flowNext').addEventListener('click', function () {
+    var secs = SECTIONS[state.mode];
+    var next = secs[stepIdx() + 1] || '';
+    handleStepGo(next || '__prompt');
+  });
+  $('flowOpen').addEventListener('click', function () { showPrompt(); });
 
   Array.prototype.forEach.call(document.querySelectorAll('.modetab'), function (t) {
     t.addEventListener('click', function () { setMode(t.getAttribute('data-mode')); });
@@ -2645,7 +2927,6 @@
 
   $('sheetClose').addEventListener('click', function () { closeSheet(false); });
   $('sheetBackdrop').addEventListener('click', function () { closeSheet(false); });
-  $('minibar').addEventListener('click', function () { openSheet(); });
   $('lbClose').addEventListener('click', closeLightbox);
   $('lbCloseBtn').addEventListener('click', closeLightbox);
   $('lbPick').addEventListener('click', pickFromLightbox);
@@ -2680,9 +2961,9 @@
       prompt: 'outfit: navy cardigan, denim jeans, black loafers, leather bag, silver necklace — clean daily styling, natural fabric folds, no logos.'
     },
     {
-      tag: '기본 추천 03 · 색카',
+      tag: '기본 추천 03 · 컬러 팔레트',
       title: '세이지 가든',
-      meta: 'PAL-02 · 싱그럽고 편안한 자연광 데일리',
+      meta: 'PAL-02 · 데일리·오피스 · 한일 데일리',
       desc: '세이지 그린 중심의 차분한 5색 배색. 창가 자연광과 잘 맞습니다.',
       prompt: 'color palette: sage garden — sage green #378149, cream white #F5F5F4, light linen #F6F5F3, soft yellow #EBE2AD, light green #9FCE7E; natural window light.'
     }
@@ -2833,7 +3114,6 @@
     renderOutfitAnalyzeUI();
     syncOutfitInputs();
     setMode('free');
-    $('minibar').hidden = false;
     syncAds();
   }
 

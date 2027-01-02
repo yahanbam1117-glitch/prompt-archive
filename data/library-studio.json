@@ -1,12 +1,12 @@
 {
  "schema": "relook-studio/v2",
  "meta": {
-  "version": "v2.8",
+  "version": "v2.9",
   "stage": "2단계 완주 · 샘플 썸네일 매칭 137컷 (100%)",
   "title": "실사 모델 조합 스튜디오",
-  "subtitle": "포즈·헤어·의상·5색 색카를 골라 실사 프롬프트를 실시간으로 조립하는 무료 실전 도구",
+  "subtitle": "포즈·헤어·의상·5색 컬러 팔레트를 골라 실사 프롬프트를 실시간으로 조립하는 무료 실전 도구",
   "updated_at": "2027-01-02",
-  "badge": "무료 실전 도구 · 포즈 86 · 헤어 51+컬러 16 · 샘플 137컷",
+  "badge": "무료 실전 도구 · 포즈 86 · 헤어 51+컬러 16 · 캐릭터 4컷 · 샘플 137컷",
   "counts": {
    "poses": 86,
    "costumes": 30,
@@ -19,7 +19,14 @@
   "thumb_stats": {
    "updated_at": "2027-01-02",
    "assets_dir": "assets/studio-thumbs",
-   "asset_count": 137,
+   "asset_count": 141,
+   "characters": {
+    "total": 4,
+    "matched": 4,
+    "missing": 0,
+    "updated_at": "2027-01-02",
+    "note": "캐릭터 프리셋 4종(CH-01~04)에 자체 모델 아카이브 컷 4컷 연결 — assets/studio-thumbs/CH-01~04.webp (400×500)"
+   },
    "poses": {
     "total": 86,
     "matched": 86,
@@ -130,7 +137,7 @@
     "step": "01",
     "label": "1단계 · 틀 구축 완료",
     "title": "2모드 워크벤치 · 클린 메타데이터",
-    "desc": "포즈·헤어·컬러·의상·색카·캐릭터 시드를 공개 안전 항목만으로 탑재. 외부 이미지 0장, AI 사용량 0%.",
+    "desc": "포즈·헤어·컬러·의상·컬러 팔레트·캐릭터 시드를 공개 안전 항목만으로 탑재. 외부 이미지 0장, AI 사용량 0%.",
     "state": "done"
    },
    {
@@ -151,7 +158,7 @@
     "step": "04",
     "label": "다음 단계 · 영상 직결",
     "title": "모션 랩 영상 프롬프트 직결",
-    "desc": "포즈 86·헤어 51·의상·색카 샘플이 137/137(100% 완주)로 모두 연결됐습니다. 이제 모션 랩 영상 프롬프트 조립기로 이어 갑니다.",
+    "desc": "포즈 86·헤어 51·의상·컬러 팔레트 샘플이 137/137(100% 완주)로 모두 연결됐습니다. 이제 모션 랩 영상 프롬프트 조립기로 이어 갑니다.",
     "state": "next"
    }
   ]
@@ -4891,7 +4898,8 @@
   {
    "id": "PAL-01",
    "name_ko": "모란디 라일락",
-   "category": "한일 데일리",
+   "category": "데일리·오피스",
+   "sub_category": "한일 데일리",
    "colors": [
     {
      "ko": "그레이 퍼플",
@@ -4930,7 +4938,8 @@
   {
    "id": "PAL-02",
    "name_ko": "세이지 가든",
-   "category": "한일 데일리",
+   "category": "데일리·오피스",
+   "sub_category": "한일 데일리",
    "colors": [
     {
      "ko": "세이지 그린",
@@ -4969,7 +4978,8 @@
   {
    "id": "PAL-03",
    "name_ko": "벚꽃 블루",
-   "category": "한일 데일리",
+   "category": "데일리·오피스",
+   "sub_category": "한일 데일리",
    "colors": [
     {
      "ko": "벚꽃 핑크",
@@ -5008,7 +5018,8 @@
   {
    "id": "PAL-04",
    "name_ko": "네이비 오피스",
-   "category": "도시 오피스",
+   "category": "데일리·오피스",
+   "sub_category": "도시 오피스",
    "colors": [
     {
      "ko": "네이비",
@@ -5047,7 +5058,8 @@
   {
    "id": "PAL-05",
    "name_ko": "버건디 나이트",
-   "category": "도시 오피스",
+   "category": "데일리·오피스",
+   "sub_category": "도시 오피스",
    "colors": [
     {
      "ko": "다크 버건디",
@@ -5086,7 +5098,8 @@
   {
    "id": "PAL-06",
    "name_ko": "카멜 빈티지",
-   "category": "프렌치 빈티지",
+   "category": "빈티지·동양",
+   "sub_category": "프렌치 빈티지",
    "colors": [
     {
      "ko": "진한 갈색",
@@ -5125,7 +5138,8 @@
   {
    "id": "PAL-07",
    "name_ko": "레트로 레드 앤 크림",
-   "category": "프렌치 빈티지",
+   "category": "빈티지·동양",
+   "sub_category": "프렌치 빈티지",
    "colors": [
     {
      "ko": "빈티지 레드",
@@ -5162,126 +5176,10 @@
    "thumb_source": ""
   },
   {
-   "id": "PAL-08",
-   "name_ko": "잉크 블랙 앤 골드",
-   "category": "드레스·파티",
-   "colors": [
-    {
-     "ko": "잉크 블랙",
-     "hex": "#1D1E20"
-    },
-    {
-     "ko": "딥 쿨 그레이",
-     "hex": "#6A6D71"
-    },
-    {
-     "ko": "크롬 골드",
-     "hex": "#CEA93B"
-    },
-    {
-     "ko": "퓨어 화이트",
-     "hex": "#F5F5F4"
-    },
-    {
-     "ko": "스모키 블루",
-     "hex": "#396BAC"
-    }
-   ],
-   "hex_list": [
-    "#1D1E20",
-    "#6A6D71",
-    "#CEA93B",
-    "#F5F5F4",
-    "#396BAC"
-   ],
-   "hue_ko": "블랙 + 그레이 + 옐로·골드 + 화이트·아이보리 + 블루·네이비",
-   "mood_ko": "고고하고 화려한 이브닝 파티",
-   "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
-  },
-  {
-   "id": "PAL-09",
-   "name_ko": "아이스 블루",
-   "category": "드레스·파티",
-   "colors": [
-    {
-     "ko": "아이스 블루",
-     "hex": "#E1EBEE"
-    },
-    {
-     "ko": "실버 그레이",
-     "hex": "#424242"
-    },
-    {
-     "ko": "폴라 화이트",
-     "hex": "#F5F5F4"
-    },
-    {
-     "ko": "딥 스페이스 블루",
-     "hex": "#264E82"
-    },
-    {
-     "ko": "비치는 화이트",
-     "hex": "#F5F5F4"
-    }
-   ],
-   "hex_list": [
-    "#E1EBEE",
-    "#424242",
-    "#F5F5F4",
-    "#264E82",
-    "#F5F5F4"
-   ],
-   "hue_ko": "블루·네이비 + 그레이 + 화이트·아이보리",
-   "mood_ko": "서늘하고 맑은 겨울 파티 무드",
-   "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
-  },
-  {
-   "id": "PAL-10",
-   "name_ko": "클래식 세일러 네이비",
-   "category": "학교 교복",
-   "colors": [
-    {
-     "ko": "네이비",
-     "hex": "#18284E"
-    },
-    {
-     "ko": "퓨어 화이트",
-     "hex": "#F5F5F4"
-    },
-    {
-     "ko": "정통 레드",
-     "hex": "#B12531"
-    },
-    {
-     "ko": "차콜 블랙",
-     "hex": "#0D0D0D"
-    },
-    {
-     "ko": "다크 그레이",
-     "hex": "#121212"
-    }
-   ],
-   "hex_list": [
-    "#18284E",
-    "#F5F5F4",
-    "#B12531",
-    "#0D0D0D",
-    "#121212"
-   ],
-   "hue_ko": "블루·네이비 + 화이트·아이보리 + 레드·버건디 + 블랙 + 그레이",
-   "mood_ko": "깔끔하고 단정한 캠퍼스 클래식",
-   "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
-  },
-  {
    "id": "PAL-11",
    "name_ko": "연꽃 연두",
-   "category": "동양풍 우아함",
+   "category": "빈티지·동양",
+   "sub_category": "동양풍 우아함",
    "colors": [
     {
      "ko": "연근 핑크색",
@@ -5320,7 +5218,8 @@
   {
    "id": "PAL-12",
    "name_ko": "연보라 골드",
-   "category": "동양풍 우아함",
+   "category": "빈티지·동양",
+   "sub_category": "동양풍 우아함",
    "colors": [
     {
      "ko": "연보랏빛 핑크",
@@ -5357,9 +5256,50 @@
    "thumb_source": ""
   },
   {
+   "id": "PAL-10",
+   "name_ko": "클래식 세일러 네이비",
+   "category": "스트릿·캐주얼",
+   "sub_category": "학교 교복",
+   "colors": [
+    {
+     "ko": "네이비",
+     "hex": "#18284E"
+    },
+    {
+     "ko": "퓨어 화이트",
+     "hex": "#F5F5F4"
+    },
+    {
+     "ko": "정통 레드",
+     "hex": "#B12531"
+    },
+    {
+     "ko": "차콜 블랙",
+     "hex": "#0D0D0D"
+    },
+    {
+     "ko": "다크 그레이",
+     "hex": "#121212"
+    }
+   ],
+   "hex_list": [
+    "#18284E",
+    "#F5F5F4",
+    "#B12531",
+    "#0D0D0D",
+    "#121212"
+   ],
+   "hue_ko": "블루·네이비 + 화이트·아이보리 + 레드·버건디 + 블랙 + 그레이",
+   "mood_ko": "깔끔하고 단정한 캠퍼스 클래식",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
    "id": "PAL-13",
    "name_ko": "버건디 스트리트",
-   "category": "힙한 스트리트",
+   "category": "스트릿·캐주얼",
+   "sub_category": "힙한 스트리트",
    "colors": [
     {
      "ko": "버건디",
@@ -5398,7 +5338,8 @@
   {
    "id": "PAL-14",
    "name_ko": "바시티 네이비",
-   "category": "힙한 스트리트",
+   "category": "스트릿·캐주얼",
+   "sub_category": "힙한 스트리트",
    "colors": [
     {
      "ko": "네이비",
@@ -5437,7 +5378,8 @@
   {
    "id": "PAL-15",
    "name_ko": "퓨어 화이트",
-   "category": "스포츠 캐주얼",
+   "category": "스트릿·캐주얼",
+   "sub_category": "스포츠 캐주얼",
    "colors": [
     {
      "ko": "퓨어 화이트",
@@ -5474,9 +5416,90 @@
    "thumb_source": ""
   },
   {
+   "id": "PAL-08",
+   "name_ko": "잉크 블랙 앤 골드",
+   "category": "드레스·무드",
+   "sub_category": "드레스·파티",
+   "colors": [
+    {
+     "ko": "잉크 블랙",
+     "hex": "#1D1E20"
+    },
+    {
+     "ko": "딥 쿨 그레이",
+     "hex": "#6A6D71"
+    },
+    {
+     "ko": "크롬 골드",
+     "hex": "#CEA93B"
+    },
+    {
+     "ko": "퓨어 화이트",
+     "hex": "#F5F5F4"
+    },
+    {
+     "ko": "스모키 블루",
+     "hex": "#396BAC"
+    }
+   ],
+   "hex_list": [
+    "#1D1E20",
+    "#6A6D71",
+    "#CEA93B",
+    "#F5F5F4",
+    "#396BAC"
+   ],
+   "hue_ko": "블랙 + 그레이 + 옐로·골드 + 화이트·아이보리 + 블루·네이비",
+   "mood_ko": "고고하고 화려한 이브닝 파티",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
+   "id": "PAL-09",
+   "name_ko": "아이스 블루",
+   "category": "드레스·무드",
+   "sub_category": "드레스·파티",
+   "colors": [
+    {
+     "ko": "아이스 블루",
+     "hex": "#E1EBEE"
+    },
+    {
+     "ko": "실버 그레이",
+     "hex": "#424242"
+    },
+    {
+     "ko": "폴라 화이트",
+     "hex": "#F5F5F4"
+    },
+    {
+     "ko": "딥 스페이스 블루",
+     "hex": "#264E82"
+    },
+    {
+     "ko": "비치는 화이트",
+     "hex": "#F5F5F4"
+    }
+   ],
+   "hex_list": [
+    "#E1EBEE",
+    "#424242",
+    "#F5F5F4",
+    "#264E82",
+    "#F5F5F4"
+   ],
+   "hue_ko": "블루·네이비 + 그레이 + 화이트·아이보리",
+   "mood_ko": "서늘하고 맑은 겨울 파티 무드",
+   "scope": "public",
+   "thumb": "",
+   "thumb_source": ""
+  },
+  {
    "id": "PAL-16",
    "name_ko": "바이올렛 고딕",
-   "category": "스위트 고딕",
+   "category": "드레스·무드",
+   "sub_category": "스위트 고딕",
    "colors": [
     {
      "ko": "버건디",
@@ -5515,7 +5538,8 @@
   {
    "id": "PAL-17",
    "name_ko": "별밤 블루",
-   "category": "판타지 캐릭터 일러스트",
+   "category": "드레스·무드",
+   "sub_category": "판타지 캐릭터 일러스트",
    "colors": [
     {
      "ko": "퓨어 화이트",
@@ -5554,7 +5578,8 @@
   {
    "id": "PAL-18",
    "name_ko": "스카이 캐러멜",
-   "category": "달콤한 소녀",
+   "category": "드레스·무드",
+   "sub_category": "달콤한 소녀",
    "colors": [
     {
      "ko": "스카이 블루",
@@ -5603,8 +5628,8 @@
    "hair_hint_ko": "다크 브라운 롱 웨이브 + 시스루뱅",
    "palette_hint": "PAL-03",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/CH-01.webp",
+   "thumb_source": "model-archive:CP-20270102-B031-03"
   },
   {
    "id": "CH-02",
@@ -5617,8 +5642,8 @@
    "hair_hint_ko": "앞머리 없는 스트레이트 중장발",
    "palette_hint": "PAL-04",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/CH-02.webp",
+   "thumb_source": "model-archive:CP-20261230-B002-03"
   },
   {
    "id": "CH-03",
@@ -5631,8 +5656,8 @@
    "hair_hint_ko": "밝은 밀크티 브라운 단발 + 시스루뱅",
    "palette_hint": "PAL-18",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/CH-03.webp",
+   "thumb_source": "model-archive:CP-20270102-B015-03"
   },
   {
    "id": "CH-04",
@@ -5645,8 +5670,8 @@
    "hair_hint_ko": "S라인 중장발 · 어두운 브라운",
    "palette_hint": "PAL-06",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/CH-04.webp",
+   "thumb_source": "model-archive:CP-20270102-B001-03"
   }
  ],
  "templates": {
@@ -5755,7 +5780,7 @@
     "id": "free",
     "label_ko": "자유 조합",
     "label_en": "Free Mix",
-    "desc_ko": "포즈 + 헤어(스타일·컬러) + 의상 + 5색 색카",
+    "desc_ko": "포즈 + 헤어(스타일·컬러) + 의상 + 5색 컬러 팔레트",
     "slots": [
      "pose",
      "outfit",
@@ -5851,7 +5876,7 @@
     "id": "character",
     "label_ko": "캐릭터 고정",
     "label_en": "Character Lock",
-    "desc_ko": "캐릭터 + 포즈 + 환복",
+    "desc_ko": "캐릭터 + 포즈 + 의상 + 컬러 팔레트",
     "slots": [
      "character",
      "pose",
@@ -5883,8 +5908,8 @@
      },
      {
       "key": "outfit",
-      "label_ko": "환복",
-      "label_en": "OUTFIT SWAP",
+      "label_ko": "의상",
+      "label_en": "OUTFIT",
       "text_ko": "{outfit_ko}",
       "text_en": "{outfit_en}"
      },
