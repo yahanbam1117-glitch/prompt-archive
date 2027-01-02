@@ -3,7 +3,7 @@
  "title": "영상 핵심 공통 프롬프트 & 30선",
  "target_count": 30,
  "current_count": 18,
- "updated_at": "2026-12-30",
+ "updated_at": "2027-01-02",
  "tier": "free",
  "note": "모든 항목은 현재 무료로 공개됩니다. 15초 팩 P1~P14는 국문 원문, 공통 모듈 2종과 Trendy Shorts 사례 2편은 영문 원문을 그대로 실었습니다.",
  "framework": {
@@ -1265,9 +1265,10 @@
     "short": "15초 · 1인칭 핸드헬드 · 무컷",
     "desc": "한 손으로 폰을 든 1인칭 셀카 구도. 얼굴 일부에서 시작해 허리선 → 측면 → 얼굴로 돌아오는 손목 회전과 팔 원근만으로 15초를 잇는 브이로그.",
     "media": {
-     "type": "slot",
-     "label": "대표 영상 제작 예정 · 슬롯",
-     "note": "아직 등록된 대표 영상이 없습니다"
+     "type": "video",
+     "src": "videos/TS-021.mp4",
+     "poster": "images/motion-lab/ts-021-poster.webp",
+     "label": "대표 영상 · TS-021 (셀카 POV 브이로그 10초)"
     },
     "baseDur": 15,
     "defaults": {
@@ -1326,9 +1327,10 @@
     "short": "15초 · 리듬 원테이크",
     "desc": "박자에 맞춰 어깨·골반 흔들기, 손하트, 반 바퀴 턴, 스텝을 3~4가지씩 조합하는 리듬 댄스 숏폼.",
     "media": {
-     "type": "slot",
-     "label": "대표 영상 제작 예정 · 슬롯",
-     "note": "아직 등록된 대표 영상이 없습니다"
+     "type": "video",
+     "src": "videos/TS-022.mp4",
+     "poster": "images/motion-lab/ts-022-poster.webp",
+     "label": "대표 영상 · TS-022 (손동작 댄스/리듬 10초)"
     },
     "baseDur": 15,
     "defaults": {
@@ -1393,9 +1395,10 @@
     "short": "10초 · 슬로우 팔로우 · 시네마틱",
     "desc": "등 뒤에서 걸어오는 실루엣을 따라가다 어깨 너머로 천천히 뒤돌아보는 순간을 담는 시네마틱 팔로우.",
     "media": {
-     "type": "slot",
-     "label": "대표 영상 제작 예정 · 슬롯",
-     "note": "아직 등록된 대표 영상이 없습니다"
+     "type": "video",
+     "src": "videos/TS-023.mp4",
+     "poster": "images/motion-lab/ts-023-poster.webp",
+     "label": "대표 영상 · TS-023 (시네마틱 뒤돌아보기 10초)"
     },
     "baseDur": 10,
     "defaults": {
