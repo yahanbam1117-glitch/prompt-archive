@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "updated_at": "2027-01-02T11:46:18+09:00",
+ "updated_at": "2027-01-02T12:37:00+09:00",
  "categories": [
   "오피스룩",
   "일상·카페",
@@ -10626,56 +10626,6 @@
      }
     },
     {
-     "id": "CP-20270102-B025-02",
-     "file": "images/CP-20270102-B025-02.webp",
-     "sha256": "c4aa1612aa2704e71fc14fa21a09e40fe5bdefcce6ee2f2b7814cd39b98aed05",
-     "title": "러그에 양 팔꿈치 짚고 비스듬히 앉기",
-     "mode": "조합형",
-     "character_id": "NEW",
-     "age_group": "20대 성인",
-     "category": "일상·카페",
-     "outfit_code": "SW",
-     "impression": "청순 사슴상·잔잔한 미소",
-     "hair": "둥근 쇼트 보브 시스루뱅",
-     "background": "밝은 거실 소파 앞 러그",
-     "action": "양 팔꿈치 짚고 비스듬히 앉기",
-     "framing": "전신",
-     "lighting": "창가 부드러운 낮빛",
-     "aspect_ratio": "9:16",
-     "created_date": "2027-01-02",
-     "prompt_en": "Photorealistic vertical 9:16 full-body photograph, entire reclining seated figure from crown to both feet fully inside the frame with margin above her head and below her feet, camera at a 45-degree three-quarter side angle so her reclined profile, both bent elbows and both flat forearms are clearly visible in profile, body diagonal across the frame, of a completely new individual Korean woman aged 20 to 21, a K-pop idol style adult model with a small head and 8.5-head proportions, glamorous slim feminine hourglass silhouette. Innocent deer-like face type: soft oval gentle V-line face, delicate jawline, large clear almond eyes with natural symmetrical aegyosal, slender nose with defined bridge and softly rounded tip, clean idol-style minimal makeup. Hair is a round short bob ending at the chin with soft see-through bangs across the forehead, natural dark brown color, smooth rounded silhouette curving gently inward at the ends. Face under one fifth of frame height, glamorous slim hourglass, defined bust, narrow waist, curved hips, long legs. Visible pores, matte skin, fine lip lines, tack-sharp eyes, no moles, no freckles, no airbrushing. Stray hairs natural, hair ends visible. Required pose, exactly as specified: reclining on both elbows. She sits on a soft rug in front of a low sofa, hips on the rug, torso reclined backward at about 45 degrees in a relaxed lean-back with no back support, her weight resting on both elbows: both elbow points are planted on the rug behind her hips at her sides, both upper arms slope from her shoulders down and back to those planted elbows, both forearms lie completely flat on the rug extending forward from the elbows toward her hips, both hands flat on the rug beside her hips with fingers pointing forward toward her feet, forming a clear bent-elbow L shape on each side, elbows bent and never straight, chest lifted and open, head upright turned toward the lens, both legs extended forward together along the rug with knees softly bent, ankles relaxed, both feet in plain socks visible at the end of the leg line, faintest gentle smile, lips closed. Outfit is a cozy lounge look: an oversized ivory sweatshirt with a relaxed dropped-shoulder silhouette, soft brushed fleece texture, plain round neckline and sleeves pushed up above both elbows so both bare elbows and forearms stay fully visible, worn with soft heather-grey jogger pants with an elastic waistband, tapered legs and ribbed ankle cuffs ending above the ankles, and plain cream ankle socks, exactly one pair of socks on two feet, no prints, no graphics and no logos anywhere. Setting is a bright living room, a low beige fabric sofa and a textured cream rug as perspective lines, a folded knit throw on the sofa arm, a plain ceramic mug and a small potted plant on a low side table as quiet props, a tall window with sheer curtain behind, background gently blurred with no text or posters. One main light source only: soft daylight through the window from camera-right with gentle reflected fill. Five-color palette of ivory, heather grey, beige, cream and soft green. Shot on one 35mm-equivalent phone lens, phone photo grain, one main light with reflected fill, catchlights, shallow depth. Avoid plastic skin, deformed or extra fingers, extra limbs or shoes, text, watermark, logo, childlike or oversized head.",
-     "summary_ko": "둥근 쇼트 보브 시스루뱅에 오버핏 아이보리 맨투맨과 조거 팬츠를 입고 밝은 거실 러그에 양 팔꿈치를 짚고 몸을 뒤로 비스듬히 기대 앉은 전신 컷.",
-     "breakdown_ko": {
-      "face": "청순 사슴상, V라인 동안, 잔잔한 닫힌 입 미소",
-      "hair": "둥근 쇼트 보브, 시스루뱅, 턱선 기장, 안쪽으로 말리는 끝",
-      "outfit": "오버핏 아이보리 맨투맨, 소매를 팔꿈치 위로 걷음+헤더그레이 조거 팬츠+크림 양말 한 켤레, 로고·프린트 없음",
-      "background": "밝은 거실, 베이지 소파와 크림 러그, 니트 블랭킷과 머그·화분, 텍스트 없음",
-      "pose": "전신, 러그에 앉아 양 팔꿈치 짚고 몸을 뒤로 비스듬히 기대기, 양다리 앞으로 뻗기"
-     },
-     "is_best": false,
-     "best_reason": "",
-     "status": "검수 통과",
-     "trendy_shorts_candidate": false,
-     "batch_id": "CP-20270102-B025",
-     "pub_file": "images/models/CP-20270102-B025-02-720.webp",
-     "orig_w": 1152,
-     "orig_h": 2048,
-     "orig_bytes": 506050,
-     "pub_w": 720,
-     "pub_h": 1280,
-     "pub_bytes": 101744,
-     "original_download_url": "https://drive.google.com/uc?export=download&id=1ZVz3YEmKue9-WsTVtLG3xHGjoiAmcMpK",
-     "original_view_url": "https://drive.google.com/file/d/1ZVz3YEmKue9-WsTVtLG3xHGjoiAmcMpK/view",
-     "original_drive_file_id": "1ZVz3YEmKue9-WsTVtLG3xHGjoiAmcMpK",
-     "studio_tags": {
-      "pose_id": "POSE-20",
-      "outfit_id": "OUT-67",
-      "hair_id": "HAIR-10",
-      "palette_id": "PAL-67",
-      "character_id": "NEW"
-     }
-    },
-    {
      "id": "CP-20270102-B025-03",
      "file": "images/CP-20270102-B025-03.webp",
      "sha256": "96bcf048ca0927df62ca77091c08cb4a2baebde0a579349a3f961b7b0396407c",
@@ -11907,56 +11857,6 @@
       "lighting": "겨울 낮 부드러운 자연광",
       "location": "청담동 석재 외벽 거리",
       "outfit": "아이보리 롱코트+카멜 부츠컷 팬츠"
-     }
-    },
-    {
-     "id": "CP-20270102-B031-02",
-     "file": "images/CP-20270102-B031-02.webp",
-     "sha256": "88533ab89889024440712bab5592f6726964d6f7739efcd4c74ca2f5eec98a76",
-     "title": "카멜 더블코트 블랙 단발 칼라 터치",
-     "mode": "조합형",
-     "character_id": "NEW",
-     "age_group": "20대 성인",
-     "category": "스트릿",
-     "outfit_code": "CT",
-     "impression": "쿨톤 도도상",
-     "hair": "제트블랙 블런트 숏 보브 센터 가르마",
-     "background": "청담동 라임스톤 외벽 거리 겨울 낮",
-     "action": "코트 칼라 가볍게 잡기",
-     "framing": "상반신",
-     "lighting": "겨울 낮 부드러운 자연광",
-     "aspect_ratio": "9:16",
-     "created_date": "2027-01-02",
-     "prompt_en": "Photorealistic vertical 9:16 medium upper-body photograph, framed from mid-thigh up at a three-quarter angle, shot from a natural distance with space above her head, of a completely new individual Korean woman aged 20 to 21, a cool-toned K-pop idol style adult model with a small head and 8.5-head proportions, balanced head-to-body proportion, face occupying less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, never a straight or masculine torso. Cool chic face type: soft oval gentle V-line face, delicate jawline, sharp elegant almond eyes with natural aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with fine lip lines and light clear-gloss finish, clean minimal makeup in cool pink tones, real skin texture with visible pores, mostly matte skin with a faint sheen only on the nose tip, soft shadow under brows, beside nose wings and under chin, no moles, no freckles, no blemishes, no airbrushing. Hair is a sleek blunt short bob at the jawline, jet black, center parted, tucked behind one ear, natural stray hairs at the hairline, never piercing skin or eyes, hair ends fully visible. She stands beside a stone wall, shoulders turned three-quarters to camera, right hand lightly lifting the coat collar near her chin with five natural fingers, left hand holding a small ivory mini bag at her hip with five natural fingers, chin slightly raised, gaze into the lens, calm confident closed-lip expression. Outfit by seven parts: item, camel double-breasted long wool coat worn open over black turtleneck knit and ivory straight midi skirt; fit, coat past the knee, defined shoulders, nipped waist, fitted turtleneck, skirt skimming hips; material, dense brushed wool fibers, fine-gauge knit, matte skirt weave; colors, camel, black, ivory, gold accent; details, wide peak lapels, plain dark horn-look buttons, slim gold pendant on the turtleneck, gold hoop earrings, gold clasp on the plain mini bag, no logo; view and light, three-quarter medium view in soft winter daylight; style, polished city chic. Setting is a winter daytime street in Cheongdam-dong, pale limestone wall panels as perspective lines, bare dry winter branches, pale winter sky, plain stone ledge and dark bronze planter as props, blank walls with no signs, no lettering, no posters, no green grass or shrubs, background gently blurred. One main light source only: soft winter daylight from camera-right with reflected fill from pale stone, nose-tip highlight, light along the bob edge, catchlights, lash shadows, shallow depth of field, shot on a 50mm lens. Ordinary phone photo texture, slight grain and shadow noise, face and eyes sharpest. Five-color palette of camel, black, ivory, stone grey and gold, slightly off-center, colors not poster-graded. Avoid plastic skin, over-smoothed or waxy skin, heavy beauty filter, abnormal pupils, deformed or extra or fused fingers, hand fused to collar, text, watermark, logo, signage, green foliage, childlike appearance, oversized head.",
-     "summary_ko": "블랙 단발에 카멜 더블 롱코트와 블랙 터틀넥을 입고 청담 라임스톤 벽 앞에서 코트 칼라를 가볍게 잡은 미디엄 상반신 컷.",
-     "breakdown_ko": {
-      "face": "쿨톤 도도상, V라인 동안, 차분하고 자신감 있는 표정",
-      "hair": "제트블랙 턱선 블런트 숏 보브, 센터 가르마, 한쪽 귀 뒤로 넘김",
-      "outfit": "카멜 더블브레스티드 롱 울 코트(피크 라펠·다크 혼 단추, 오픈 착용)+블랙 터틀넥 니트+아이보리 스트레이트 미디 스커트+골드 펜던트·후프 이어링+골드 잠금장식 아이보리 미니백",
-      "background": "청담동 라임스톤 외벽, 마른 겨울나무·브론즈 화분, 간판 텍스트 없음",
-      "pose": "미디엄 상반신 3/4 각도, 한 손 코트 칼라 잡고 다른 손 미니백 들기"
-     },
-     "is_best": false,
-     "best_reason": "",
-     "status": "검수 통과",
-     "trendy_shorts_candidate": true,
-     "batch_id": "CP-20270102-B031",
-     "pub_file": "images/models/CP-20270102-B031-02-720.webp",
-     "orig_w": 1152,
-     "orig_h": 2048,
-     "orig_bytes": 471972,
-     "pub_w": 720,
-     "pub_h": 1280,
-     "pub_bytes": 78894,
-     "original_download_url": "https://drive.google.com/uc?export=download&id=1OOG25EFoy0o9JCYOBiEkHdE7vgN4xjyB",
-     "original_view_url": "https://drive.google.com/file/d/1OOG25EFoy0o9JCYOBiEkHdE7vgN4xjyB/view",
-     "original_drive_file_id": "1OOG25EFoy0o9JCYOBiEkHdE7vgN4xjyB",
-     "studio_tags": {
-      "character_id": "NEW",
-      "hair_id": "HAIR-12",
-      "outfit_id": "OUT-22",
-      "palette_id": "PAL-22",
-      "pose_id": "POSE-22"
      }
     },
     {
@@ -13719,70 +13619,6 @@
       "lighting": "창가 자연광",
       "action": "무릎 서서 양손 머리 뒤로 올리기",
       "dialogue_ko": "운동 시작할까요?"
-     }
-    }
-   ]
-  },
-  {
-   "batch_id": "CP-20270102-B040",
-   "created_at": "2027-01-02T11:33:00+09:00",
-   "source": "seolsia",
-   "items": [
-    {
-     "id": "CP-20270102-B040-01",
-     "file": "images/CP-20270102-B040-01.webp",
-     "sha256": "0acd9a7543a917b586a3da9f8d0ac78ccdfc538fdd8628c3f17359bd4b0ee6ca",
-     "title": "거실 러그 양 팔꿈치 등 뒤 짚고 비스듬히 앉기",
-     "mode": "조합형",
-     "character_id": "NEW",
-     "age_group": "20대 성인",
-     "category": "일상·카페",
-     "outfit_code": "DY",
-     "impression": "청순 사슴상",
-     "hair": "다크브라운 롱 웨이브 사이드 파트",
-     "background": "밝은 거실 두꺼운 아이보리 러그",
-     "action": "양 팔꿈치 등 뒤 바닥 짚고 비스듬히 앉기",
-     "framing": "전신",
-     "lighting": "창가 자연광",
-     "aspect_ratio": "9:16",
-     "created_date": "2027-01-02",
-     "prompt_en": "Photorealistic vertical 9:16 full-body photo, camera in front of her slightly above, a Korean woman in her mid-20s with long dark brown hair and natural makeup reclining on a thick ivory rug in a bright living room, like propping herself up on her elbows on a beach towel to face the camera. She sits on the rug facing the camera, legs extended forward toward the camera slightly bent at the knees, white-sock feet fully inside the frame, torso leaning back at about 45 degrees. CRITICAL POSE: both arms are bent at the elbows behind her hips; both bare elbows point outward to the sides and are planted flat down into the rug behind her hips, clearly visible on both sides of her waist; both bare forearms lie completely flat and horizontal on the rug surface, running forward alongside her hips with palms down and hands resting flat on the rug beside her hips. The full length of both forearms and both elbow points visibly touch the rug, rug fibers compressed under them, sleeves of her oversized ivory sweatshirt pushed up above both elbows so all elbow and forearm skin is visible. She also wears grey jogger pants and white socks. Soft daylight from a window, sofa and houseplant softly out of focus behind her. No facial moles, no freckles, no logos, no text, correct hands with five fingers each. Negative: straight arms, hand-only support, elbows in the air, vertical forearms, arms in front of thighs, lying on stomach, prone pose, cropped feet, extra fingers, deformed hands. Required pose: sitting on floor facing forward, legs extended forward slightly bent, torso leaning back, BOTH elbows and forearms planted on the rug BEHIND her hips supporting her upper body, NOT lying on stomach (NOT prone).",
-     "summary_ko": "오버핏 아이보리 맨투맨과 그레이 조거 팬츠 차림으로 거실 러그에 앉아 양 팔꿈치와 전완을 등 뒤 러그에 대고 비스듬히 기댄 컷.",
-     "breakdown_ko": {
-      "face": "청순 사슴상, V라인 동안, 옅은 닫힌 입 미소",
-      "hair": "다크브라운 롱 웨이브, 사이드 파트, 잔머리",
-      "outfit": "오버핏 아이보리 브러시드 코튼 맨투맨(소매 팔꿈치 위로 걷음)+라이트그레이 조거 팬츠+화이트 앵클 양말",
-      "background": "밝은 거실, 베이지 소파·아이보리 러그·몬스테라 화분·사이드 테이블 머그",
-      "pose": "전신, 러그에 앉아 다리 앞으로 뻗고 상체 뒤로 젖힌 채 양 팔꿈치·전완 전체를 등 뒤 러그에 대고 받치기"
-     },
-     "is_best": true,
-     "best_reason": "양 팔꿈치·전완이 등 뒤 러그에 닿은 자세가 가장 또렷하고 얼굴·전신 비율이 선명해 베스트컷",
-     "status": "검수 통과",
-     "trendy_shorts_candidate": false,
-     "batch_id": "CP-20270102-B040",
-     "pub_file": "images/models/CP-20270102-B040-01-720.webp",
-     "orig_w": 1152,
-     "orig_h": 2048,
-     "orig_bytes": 515218,
-     "pub_w": 720,
-     "pub_h": 1280,
-     "pub_bytes": 107676,
-     "original_download_url": "https://drive.google.com/uc?export=download&id=1R8bFLtfC7CKgCnaw315xOYqLFjWx3D84",
-     "original_view_url": "https://drive.google.com/file/d/1R8bFLtfC7CKgCnaw315xOYqLFjWx3D84/view",
-     "original_drive_file_id": "1R8bFLtfC7CKgCnaw315xOYqLFjWx3D84",
-     "studio_tags": {
-      "pose_id": "POSE-20",
-      "outfit_id": "OUT-106",
-      "hair_id": "HAIR-35",
-      "palette_id": "PAL-106",
-      "character_id": "NEW"
-     },
-     "motion_draft": {
-      "outfit": "아이보리 맨투맨+그레이 조거",
-      "location": "밝은 거실 러그",
-      "lighting": "창가 자연광",
-      "action": "양 팔꿈치로 받쳐 비스듬히 앉아 고개 기울이기",
-      "dialogue_ko": "여기 앉아서 쉬자"
      }
     }
    ]
@@ -16841,20 +16677,6 @@
     "bytes": 158330
    }
   },
-  "CP-20270102-B025-02": {
-   "orig": {
-    "w": 1152,
-    "h": 2048,
-    "bytes": 506050,
-    "format": "WEBP"
-   },
-   "png_equiv_bytes": 2796305,
-   "w720": {
-    "w": 720,
-    "h": 1280,
-    "bytes": 101744
-   }
-  },
   "CP-20270102-B025-03": {
    "orig": {
     "w": 1152,
@@ -17175,20 +16997,6 @@
     "w": 720,
     "h": 1280,
     "bytes": 82386
-   }
-  },
-  "CP-20270102-B031-02": {
-   "orig": {
-    "w": 1152,
-    "h": 2048,
-    "bytes": 471972,
-    "format": "WEBP"
-   },
-   "png_equiv_bytes": 2710096,
-   "w720": {
-    "w": 720,
-    "h": 1280,
-    "bytes": 78894
    }
   },
   "CP-20270102-B031-03": {
@@ -17651,20 +17459,6 @@
     "w": 720,
     "h": 1280,
     "bytes": 49386
-   }
-  },
-  "CP-20270102-B040-01": {
-   "orig": {
-    "w": 1152,
-    "h": 2048,
-    "bytes": 515218,
-    "format": "WEBP"
-   },
-   "png_equiv_bytes": 2877431,
-   "w720": {
-    "w": 720,
-    "h": 1280,
-    "bytes": 107676
    }
   }
  }

@@ -1,28 +1,28 @@
 {
  "schema": "relook-studio/v2",
  "meta": {
-  "version": "v2.7",
-  "stage": "2단계 완주 · 샘플 썸네일 매칭 138컷 (100%)",
+  "version": "v2.8",
+  "stage": "2단계 완주 · 샘플 썸네일 매칭 137컷 (100%)",
   "title": "실사 모델 조합 스튜디오",
   "subtitle": "포즈·헤어·의상·5색 색카를 골라 실사 프롬프트를 실시간으로 조립하는 무료 실전 도구",
   "updated_at": "2027-01-02",
-  "badge": "무료 실전 도구 · 포즈 87 · 헤어 51+컬러 16 · 샘플 138컷",
+  "badge": "무료 실전 도구 · 포즈 86 · 헤어 51+컬러 16 · 샘플 137컷",
   "counts": {
-   "poses": 87,
+   "poses": 86,
    "costumes": 30,
    "hairstyles": 51,
    "hair_colors": 16,
    "palettes": 18,
    "character_presets": 4
   },
-  "total_items": 206,
+  "total_items": 205,
   "thumb_stats": {
    "updated_at": "2027-01-02",
    "assets_dir": "assets/studio-thumbs",
-   "asset_count": 138,
+   "asset_count": 137,
    "poses": {
-    "total": 87,
-    "matched": 87,
+    "total": 86,
+    "matched": 86,
     "missing": 0,
     "by_category": {
      "스탠딩": {
@@ -31,8 +31,8 @@
       "missing": 0
      },
      "앉기": {
-      "total": 20,
-      "matched": 20,
+      "total": 19,
+      "matched": 19,
       "missing": 0
      },
      "쪼그려 앉기": {
@@ -97,7 +97,7 @@
   },
   "progress": {
    "percent": 100,
-   "line": "2단계 완주 · 샘플 썸네일 138컷 연결 (포즈 87/87 · 헤어 51/51 · 100% 완주)",
+   "line": "2단계 완주 · 샘플 썸네일 137컷 연결 (포즈 86/86 · 헤어 51/51 · 100% 완주)",
    "next": "영상 직결 — 모션 랩 영상 프롬프트 조립기로 이어 가기"
   },
   "license_note": "외부 이미지 0장 · 자체 보유 클린 메타데이터만 수록(공개 안전 항목만) · AI 사용량 0% · 로그인·결제 없음",
@@ -136,22 +136,22 @@
    {
     "step": "02",
     "label": "1단계 개편 · 포즈·헤어 확장",
-    "title": "포즈 87 · 헤어 51 + 컬러 16 · 의상 사진 첨부",
+    "title": "포즈 86 · 헤어 51 + 컬러 16 · 의상 사진 첨부",
     "desc": "유형별 포즈와 각도 스위치, 헤어 스타일+컬러 칩, 의상 사진 첨부(AI 자동 분석 · 연결 전에는 대표 색상 폴백)로 한/영/한+영 프롬프트를 직접 수정해 복사합니다.",
     "state": "done"
    },
    {
     "step": "03",
     "label": "2단계 · 샘플 썸네일 매칭 완주",
-    "title": "자체 모델 아카이브 138컷 연결 · 크게 보기",
-    "desc": "자체 보유 모델 아카이브 컷에서 포즈 87·헤어 51에 맞는 대표 샘플 138컷을 골라 가벼운 WebP 썸네일로 연결했습니다. 빈 슬롯 없이 138/138(100% 완주)로 모든 카드에 샘플이 연결되었고, 샘플 있는 카드만 모아 보기와 크게 보기(라이트박스)를 지원합니다.",
+    "title": "자체 모델 아카이브 137컷 연결 · 크게 보기",
+    "desc": "자체 보유 모델 아카이브 컷에서 포즈 86·헤어 51에 맞는 대표 샘플 137컷을 골라 가벼운 WebP 썸네일로 연결했습니다. 빈 슬롯 없이 137/137(100% 완주)로 모든 카드에 샘플이 연결되었고, 샘플 있는 카드만 모아 보기와 크게 보기(라이트박스)를 지원합니다.",
     "state": "done"
    },
    {
     "step": "04",
     "label": "다음 단계 · 영상 직결",
     "title": "모션 랩 영상 프롬프트 직결",
-    "desc": "포즈 87·헤어 51·의상·색카 샘플이 138/138(100% 완주)로 모두 연결됐습니다. 이제 모션 랩 영상 프롬프트 조립기로 이어 갑니다.",
+    "desc": "포즈 86·헤어 51·의상·색카 샘플이 137/137(100% 완주)로 모두 연결됐습니다. 이제 모션 랩 영상 프롬프트 조립기로 이어 갑니다.",
     "state": "next"
    }
   ]
@@ -859,43 +859,6 @@
    "scope": "public",
    "thumb": "assets/studio-thumbs/POSE-19.webp",
    "thumb_source": "model-archive:CP-20270102-B025-01"
-  },
-  {
-   "id": "POSE-20",
-   "category": "앉기",
-   "title_ko": "양 팔꿈치 짚고 비스듬히 앉기",
-   "title_en": "Reclining on both elbows",
-   "desc_ko": "바닥이나 의자에 앉아 취하는 포즈 — 양 팔꿈치 짚고 비스듬히 앉기.",
-   "prompt_ko": "양 팔꿈치 짚고 비스듬히 앉기",
-   "prompt_en": "reclining on both elbows",
-   "angles": {
-    "front": {
-     "ko": "양 팔꿈치 짚고 비스듬히 앉기 — 정면",
-     "en": "reclining on both elbows, front view"
-    },
-    "quarter": {
-     "ko": "양 팔꿈치 짚고 비스듬히 앉기 — 반측면(3/4)",
-     "en": "reclining on both elbows, three-quarter view"
-    },
-    "side": {
-     "ko": "양 팔꿈치 짚고 비스듬히 앉기 — 측면",
-     "en": "reclining on both elbows, side view"
-    },
-    "back": {
-     "ko": "양 팔꿈치 짚고 비스듬히 앉기 — 후면(뒷모습)",
-     "en": "reclining on both elbows, back view, seen from behind"
-    },
-    "high": {
-     "ko": "양 팔꿈치 짚고 비스듬히 앉기 — 부감(위에서)",
-     "en": "reclining on both elbows, high-angle shot looking down"
-    }
-   },
-   "default_angle": "front",
-   "frame": "전신",
-   "icon": "sitting",
-   "scope": "public",
-   "thumb": "assets/studio-thumbs/POSE-20.webp",
-   "thumb_source": "model-archive:CP-20270102-B040-01"
   },
   {
    "id": "POSE-21",
