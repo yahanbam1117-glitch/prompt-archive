@@ -1,0 +1,8 @@
+# Removed from public archive on 2027-01-02 (discarded / excluded cuts).
+# Cloudflare Pages asset-preservation cache can keep a previously requested removed
+# file for up to 7 days; _redirects is evaluated before that cache, so these paths
+# redirect instead of serving the old image.
+/assets/studio-thumbs/POSE-20.webp /library-studio 302
+/images/models/CP-20270102-B040-01-720.webp /models 302
+/images/models/CP-20270102-B031-02-720.webp /models 302
+/images/models/CP-20270102-B025-02-720.webp /models 302
