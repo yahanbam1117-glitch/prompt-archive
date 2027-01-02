@@ -1,12 +1,12 @@
 {
  "schema": "relook-studio/v2",
  "meta": {
-  "version": "v2.5",
-  "stage": "2단계 · 샘플 썸네일 매칭 (136컷)",
+  "version": "v2.6",
+  "stage": "2단계 · 샘플 썸네일 매칭 (137컷)",
   "title": "실사 모델 조합 스튜디오",
   "subtitle": "포즈·헤어·의상·5색 색카를 골라 실사 프롬프트를 실시간으로 조립하는 무료 실전 도구",
   "updated_at": "2027-01-02",
-  "badge": "무료 실전 도구 · 포즈 87 · 헤어 51+컬러 16 · 샘플 136컷",
+  "badge": "무료 실전 도구 · 포즈 87 · 헤어 51+컬러 16 · 샘플 137컷",
   "counts": {
    "poses": 87,
    "costumes": 30,
@@ -19,11 +19,11 @@
   "thumb_stats": {
    "updated_at": "2027-01-02",
    "assets_dir": "assets/studio-thumbs",
-   "asset_count": 136,
+   "asset_count": 137,
    "poses": {
     "total": 87,
-    "matched": 85,
-    "missing": 2,
+    "matched": 86,
+    "missing": 1,
     "by_category": {
      "스탠딩": {
       "total": 13,
@@ -47,8 +47,8 @@
      },
      "눕기·기울임": {
       "total": 12,
-      "matched": 11,
-      "missing": 1
+      "matched": 12,
+      "missing": 0
      },
      "뒤돌아보기·비틀기": {
       "total": 5,
@@ -96,9 +96,9 @@
    }
   },
   "progress": {
-   "percent": 100,
-   "line": "2단계 진행 · 샘플 썸네일 136컷 연결 (포즈 85/87 · 헤어 51/51)",
-   "next": "빈 슬롯 샘플 추가 생성 → 영상 직결"
+   "percent": 99,
+   "line": "2단계 진행 · 샘플 썸네일 137컷 연결 (포즈 86/87 · 헤어 51/51 · 99.3%)",
+   "next": "빈 슬롯 포즈 1종(POSE-20) 샘플 보강 → 영상 직결"
   },
   "license_note": "외부 이미지 0장 · 자체 보유 클린 메타데이터만 수록(공개 안전 항목만) · AI 사용량 0% · 로그인·결제 없음",
   "free_notice": "누구나 무료로 쓰는 실전 프롬프트 스튜디오입니다. 로그인·결제·가입 절차가 없습니다.",
@@ -143,15 +143,15 @@
    {
     "step": "03",
     "label": "2단계 · 샘플 썸네일 1차 매칭",
-    "title": "자체 모델 아카이브 136컷 연결 · 크게 보기",
-    "desc": "자체 보유 모델 아카이브 컷에서 포즈 85·헤어 51에 맞는 대표 샘플 136컷을 골라 가벼운 WebP 썸네일로 연결했습니다. 샘플 있는 카드만 모아 보기와 크게 보기(라이트박스)를 지원합니다.",
+    "title": "자체 모델 아카이브 137컷 연결 · 크게 보기",
+    "desc": "자체 보유 모델 아카이브 컷에서 포즈 86·헤어 51에 맞는 대표 샘플 137컷을 골라 가벼운 WebP 썸네일로 연결했습니다. 샘플 있는 카드만 모아 보기와 크게 보기(라이트박스)를 지원합니다.",
     "state": "done"
    },
    {
     "step": "04",
-    "label": "다음 단계 · 빈 슬롯 추가 생성",
-    "title": "미연결 슬롯 샘플 보강 · 영상 직결",
-    "desc": "아직 샘플이 없는 포즈·헤어 슬롯에 자체 대표 컷을 이어 붙이고, 모션 랩 영상 프롬프트 조립기로 이어 갑니다.",
+    "label": "다음 단계 · 마지막 빈 슬롯 1컷",
+    "title": "POSE-20 1컷 보강 · 영상 직결",
+    "desc": "마지막 빈 슬롯 POSE-20(양 팔꿈치 짚고 비스듬히 앉기)에 자체 대표 컷을 이어 붙여 138/138을 마무리하고, 모션 랩 영상 프롬프트 조립기로 이어 갑니다.",
     "state": "next"
    }
   ]
@@ -1598,7 +1598,7 @@
    "icon": "kneel",
    "scope": "public",
    "thumb": "assets/studio-thumbs/POSE-39.webp",
-   "thumb_source": "model-archive:CP-20270102-B006-02"
+   "thumb_source": "model-archive:CP-20270102-B039-03"
   },
   {
    "id": "POSE-40",
@@ -2078,8 +2078,8 @@
    "frame": "전신",
    "icon": "recline",
    "scope": "public",
-   "thumb": "",
-   "thumb_source": ""
+   "thumb": "assets/studio-thumbs/POSE-52.webp",
+   "thumb_source": "model-archive:CP-20270102-B039-02"
   },
   {
    "id": "POSE-53",
