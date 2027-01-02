@@ -1186,9 +1186,10 @@
     "short": "15초 · 8컷 정박 점프컷",
     "desc": "0.000~15.000초 8컷 타임코드를 고정하고 컷마다 앵글·동작만 바꾸는 점프샷. 박자마다 크리스프 하드컷, 컷 수 고정(COUNT LOCK).",
     "media": {
-     "type": "slot",
-     "label": "대표 영상 제작 예정 · 슬롯",
-     "note": "아직 등록된 대표 영상이 없습니다"
+     "type": "video",
+     "src": "videos/TS-020.mp4",
+     "poster": "images/motion-lab/ts-020-poster.webp",
+     "label": "대표 영상 · TS-020 (8컷 하드 점프샷 10초)"
     },
     "baseDur": 15,
     "defaults": {
