@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "updated_at": "2027-01-02T10:08:37+09:00",
+ "updated_at": "2027-01-02T10:19:58+09:00",
  "categories": [
   "오피스룩",
   "일상·카페",
@@ -11846,6 +11846,1718 @@
      }
     }
    ]
+  },
+  {
+   "batch_id": "CP-20270102-B031",
+   "created_at": "2027-01-02T10:10:00+09:00",
+   "source": "seolsia",
+   "items": [
+    {
+     "id": "CP-20270102-B031-01",
+     "file": "images/CP-20270102-B031-01.webp",
+     "sha256": "8babb26e17a1d453aaaa31a9b6589f04ab005d5d62f120a2de9cce27318eda91",
+     "title": "청담 아이보리 롱코트 전신 워킹",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "스트릿",
+     "outfit_code": "CT",
+     "impression": "고급 여배우상",
+     "hair": "체스트넛 롱 웨이브 사이드 가르마",
+     "background": "청담동 석재 외벽 거리 겨울 낮",
+     "action": "카메라 향해 걷기",
+     "framing": "전신",
+     "lighting": "겨울 낮 부드러운 자연광",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 full-body photograph, head to boots fully inside the frame, shot from a natural distance, of a completely new individual Korean woman aged 20 to 21, an elegant actress style adult model with a small head and 8.5-head proportions, balanced head-to-body proportion, face occupying less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, long legs, never a straight or masculine torso. Refined actress face type: soft oval gentle V-line face, delicate jawline, elegant almond eyes with natural aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with fine lip lines and light clear-gloss finish, clean idol-style minimal makeup with soft rose blush, real skin texture with visible pores, mostly matte skin with a faint sheen only on the nose tip, soft shadow under brows, beside nose wings and under chin, no moles, no freckles, no blemishes, no airbrushing. Hair is long loose waves below the chest, warm chestnut brown, side parted, falling over one shoulder, natural stray hairs lifted by cold winter air, never piercing skin or eyes. She walks slowly toward the camera on pale stone pavement, one foot landing flat and the other heel lifting, both boots one pair with soles on the ground, coat hem swinging slightly, left hand holding a small structured mini bag at her side with five natural fingers, right hand relaxed by the coat pocket with five natural fingers, gaze into the lens, faintest closed-lip smile. Outfit by seven parts: item, long ivory cashmere coat over ivory turtleneck knit, camel slim bootcut trousers, dark brown knee-high leather boots; fit, straight coat below the knee, softly tailored waist, fitted turtleneck, trousers flaring over the boot shaft; material, brushed cashmere-wool nap, fine-gauge knit ribs, matte trouser weave, polished leather; colors, ivory, camel, dark brown, gold accent; details, wide notched lapels, concealed closure, welt pockets, gold stud earrings, gold clasp on the plain mini bag, no logo; view and light, full-length front view in soft winter daylight; style, quiet luxury. Setting is a winter daytime street in Cheongdam-dong, pale stone-clad wall with horizontal joints as a perspective baseline, bare dry winter trees, pale winter sky, plain stone planter and dark bollard as props, blank walls with no signs, no lettering, no posters, no green grass or shrubs, background gently blurred. One main light source only: soft winter daylight from camera-left with reflected fill from the stone wall, nose-tip highlight, light through hair strands, catchlights, lash shadows, shallow depth of field, shot on a 50mm lens. Ordinary phone photo texture, slight grain and shadow noise, face and eyes sharpest. Five-color palette of ivory, camel, dark brown, stone grey and gold, slightly off-center, colors not poster-graded. Avoid plastic skin, over-smoothed or waxy skin, heavy beauty filter, abnormal pupils, deformed or extra or fused fingers, extra shoes, floating feet, text, watermark, logo, signage, green foliage, childlike appearance, oversized head.",
+     "summary_ko": "아이보리 롱 캐시미어 코트에 카멜 부츠컷 팬츠와 브라운 롱부츠를 신고 청담 석재 외벽 거리를 카메라 향해 걷는 전신 컷.",
+     "breakdown_ko": {
+      "face": "고급 여배우상, V라인 동안, 은은한 닫힌 입 미소",
+      "hair": "체스트넛 브라운 롱 웨이브, 사이드 가르마, 겨울 바람 잔머리",
+      "outfit": "아이보리 롱 캐시미어 코트(와이드 노치 라펠·웰트 포켓)+아이보리 터틀넥 니트+카멜 슬림 팬츠+다크브라운 니하이 레더 부츠+골드 잠금장식 다크브라운 미니백, 로고 없음",
+      "background": "청담동 석재 외벽 거리, 마른 겨울나무·석재 화분·볼라드, 간판 텍스트 없음",
+      "pose": "전신, 카메라 향해 워킹, 한 손 미니백 들고 다른 손 자연스럽게 내림"
+     },
+     "is_best": true,
+     "best_reason": "아이보리 롱코트 전신 비율과 청담 석재 배경이 또렷해 썸네일 가독성이 높고 워킹 동작이 영상화하기 좋음",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B031",
+     "pub_file": "images/models/CP-20270102-B031-01-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 465234,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 82386,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1XHpaA6cww5vEaL42QD9l2-_LHibQatO2",
+     "original_view_url": "https://drive.google.com/file/d/1XHpaA6cww5vEaL42QD9l2-_LHibQatO2/view",
+     "original_drive_file_id": "1XHpaA6cww5vEaL42QD9l2-_LHibQatO2",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-21",
+      "outfit_id": "OUT-11",
+      "palette_id": "PAL-11",
+      "pose_id": "POSE-11"
+     },
+     "motion_draft": {
+      "action": "카메라 향해 천천히 걷기",
+      "dialogue_ko": "겨울 청담, 오늘 룩 어때?",
+      "lighting": "겨울 낮 부드러운 자연광",
+      "location": "청담동 석재 외벽 거리",
+      "outfit": "아이보리 롱코트+카멜 부츠컷 팬츠"
+     }
+    },
+    {
+     "id": "CP-20270102-B031-02",
+     "file": "images/CP-20270102-B031-02.webp",
+     "sha256": "88533ab89889024440712bab5592f6726964d6f7739efcd4c74ca2f5eec98a76",
+     "title": "카멜 더블코트 블랙 단발 칼라 터치",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "스트릿",
+     "outfit_code": "CT",
+     "impression": "쿨톤 도도상",
+     "hair": "제트블랙 블런트 숏 보브 센터 가르마",
+     "background": "청담동 라임스톤 외벽 거리 겨울 낮",
+     "action": "코트 칼라 가볍게 잡기",
+     "framing": "상반신",
+     "lighting": "겨울 낮 부드러운 자연광",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 medium upper-body photograph, framed from mid-thigh up at a three-quarter angle, shot from a natural distance with space above her head, of a completely new individual Korean woman aged 20 to 21, a cool-toned K-pop idol style adult model with a small head and 8.5-head proportions, balanced head-to-body proportion, face occupying less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, never a straight or masculine torso. Cool chic face type: soft oval gentle V-line face, delicate jawline, sharp elegant almond eyes with natural aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with fine lip lines and light clear-gloss finish, clean minimal makeup in cool pink tones, real skin texture with visible pores, mostly matte skin with a faint sheen only on the nose tip, soft shadow under brows, beside nose wings and under chin, no moles, no freckles, no blemishes, no airbrushing. Hair is a sleek blunt short bob at the jawline, jet black, center parted, tucked behind one ear, natural stray hairs at the hairline, never piercing skin or eyes, hair ends fully visible. She stands beside a stone wall, shoulders turned three-quarters to camera, right hand lightly lifting the coat collar near her chin with five natural fingers, left hand holding a small ivory mini bag at her hip with five natural fingers, chin slightly raised, gaze into the lens, calm confident closed-lip expression. Outfit by seven parts: item, camel double-breasted long wool coat worn open over black turtleneck knit and ivory straight midi skirt; fit, coat past the knee, defined shoulders, nipped waist, fitted turtleneck, skirt skimming hips; material, dense brushed wool fibers, fine-gauge knit, matte skirt weave; colors, camel, black, ivory, gold accent; details, wide peak lapels, plain dark horn-look buttons, slim gold pendant on the turtleneck, gold hoop earrings, gold clasp on the plain mini bag, no logo; view and light, three-quarter medium view in soft winter daylight; style, polished city chic. Setting is a winter daytime street in Cheongdam-dong, pale limestone wall panels as perspective lines, bare dry winter branches, pale winter sky, plain stone ledge and dark bronze planter as props, blank walls with no signs, no lettering, no posters, no green grass or shrubs, background gently blurred. One main light source only: soft winter daylight from camera-right with reflected fill from pale stone, nose-tip highlight, light along the bob edge, catchlights, lash shadows, shallow depth of field, shot on a 50mm lens. Ordinary phone photo texture, slight grain and shadow noise, face and eyes sharpest. Five-color palette of camel, black, ivory, stone grey and gold, slightly off-center, colors not poster-graded. Avoid plastic skin, over-smoothed or waxy skin, heavy beauty filter, abnormal pupils, deformed or extra or fused fingers, hand fused to collar, text, watermark, logo, signage, green foliage, childlike appearance, oversized head.",
+     "summary_ko": "블랙 단발에 카멜 더블 롱코트와 블랙 터틀넥을 입고 청담 라임스톤 벽 앞에서 코트 칼라를 가볍게 잡은 미디엄 상반신 컷.",
+     "breakdown_ko": {
+      "face": "쿨톤 도도상, V라인 동안, 차분하고 자신감 있는 표정",
+      "hair": "제트블랙 턱선 블런트 숏 보브, 센터 가르마, 한쪽 귀 뒤로 넘김",
+      "outfit": "카멜 더블브레스티드 롱 울 코트(피크 라펠·다크 혼 단추, 오픈 착용)+블랙 터틀넥 니트+아이보리 스트레이트 미디 스커트+골드 펜던트·후프 이어링+골드 잠금장식 아이보리 미니백",
+      "background": "청담동 라임스톤 외벽, 마른 겨울나무·브론즈 화분, 간판 텍스트 없음",
+      "pose": "미디엄 상반신 3/4 각도, 한 손 코트 칼라 잡고 다른 손 미니백 들기"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B031",
+     "pub_file": "images/models/CP-20270102-B031-02-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 471972,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 78894,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1OOG25EFoy0o9JCYOBiEkHdE7vgN4xjyB",
+     "original_view_url": "https://drive.google.com/file/d/1OOG25EFoy0o9JCYOBiEkHdE7vgN4xjyB/view",
+     "original_drive_file_id": "1OOG25EFoy0o9JCYOBiEkHdE7vgN4xjyB",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-12",
+      "outfit_id": "OUT-22",
+      "palette_id": "PAL-22",
+      "pose_id": "POSE-22"
+     }
+    },
+    {
+     "id": "CP-20270102-B031-03",
+     "file": "images/CP-20270102-B031-03.webp",
+     "sha256": "0e4ef8770b8ff5f7af4c431acd13933b1c584f435c38501b6b557841f3971888",
+     "title": "아이보리 코트 칼라 타이트 클로즈업",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "스트릿",
+     "outfit_code": "CT",
+     "impression": "청순 사슴상",
+     "hair": "다크브라운 롱 스트레이트 시스루뱅",
+     "background": "압구정 석재 외벽 겨울 낮",
+     "action": "머리카락 귀 뒤로 넘기기",
+     "framing": "클로즈업",
+     "lighting": "겨울 낮 부드러운 자연광",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 tight close-up photograph, head and shoulders framing with her eyes near the upper third of the frame and the crown close to the top edge, of a completely new individual Korean woman aged 20 to 21, a clearly adult K-pop idol style model with a small head and balanced proportions, glamorous slim feminine silhouette suggested by the coat shoulders and neckline, never a straight or masculine torso. Pure deer-like face type: soft oval gentle V-line face, delicate jawline, large clear almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow, fine lip lines and light clear-gloss finish, clean idol-style minimal makeup with pale peach blush, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, natural soft shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is very long straight hair falling past the shoulders on both sides, natural dark brown, wispy see-through bangs across the forehead, fine stray hairs resting on one cheek and near the lip corner, hair never piercing skin or eyes. She tilts her head very slightly and looks just past the lens then back, eyes soft after a blink, lips closed in the faintest smile that never fully forms, one hand rising to tuck hair behind her ear at the frame edge with five natural fingers and short natural nails, the other hand out of frame, a single quiet moment in cold air. Outfit by seven parts: item, an ivory long cashmere coat collar framing her face over a camel turtleneck knit; silhouette and fit, high coat collar turned up softly around the jaw, fitted turtleneck hugging the neck; material and texture, brushed cashmere-wool nap with individual fine fibers visible, fine-gauge knit ribs at the neck; colors, ivory, camel and warm gold; details, wide soft lapel fold, a single small gold-tone drop earring catching the light, plain coat edge stitching, no logo and no print; view and light, tight close-up in soft winter daylight; style, soft luxury portrait. Setting is a winter daytime street in Apgujeong, a pale stone-clad wall softly blurred directly behind her as a calm baseline, bare dry winter branches and pale winter sky as faint shapes in the far background, a plain dark metal railing edge low in the frame, completely blank surfaces with absolutely no signs, no lettering, no posters, no green grass and no green shrubs. One main light source only: soft winter daylight from camera-left with gentle reflected fill from the stone wall, nose-tip highlight, light through the fine hair strands, natural catchlight shape in both eyes, lash shadows, shallow depth of field, shot on an 85mm lens with subtle film grain. Five-color palette of ivory, camel, dark brown, pale stone grey and gold, slightly off-center composition, colors not poster-graded, editorial finish. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, hair piercing the eye, text, watermark, logo, readable signage, green summer foliage, childlike appearance, oversized head, heavy makeup.",
+     "summary_ko": "롱 스트레이트 헤어에 아이보리 코트 칼라와 카멜 터틀넥이 얼굴을 감싸고 한 손으로 머리를 귀 뒤로 넘기는 타이트 클로즈업 컷.",
+     "breakdown_ko": {
+      "face": "청순 사슴상, V라인 동안, 옅은 피치 블러셔, 번지기 직전의 미소",
+      "hair": "다크브라운 롱 스트레이트, 시스루뱅, 볼 위 잔머리",
+      "outfit": "아이보리 롱 캐시미어 코트 하이 칼라(넓은 소프트 라펠·엣지 스티칭)+카멜 터틀넥 니트+골드 드롭 이어링, 로고·프린트 없음",
+      "background": "압구정 석재 외벽 블러 배경, 마른 겨울 가지·다크 메탈 난간, 간판 텍스트 없음",
+      "pose": "타이트 클로즈업, 고개 살짝 기울이고 한 손으로 머리 귀 뒤로 넘기기"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B031",
+     "pub_file": "images/models/CP-20270102-B031-03-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 521062,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 89650,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1ctDDBMTL8Mj-wp5mdoHjE3RZxdWt1LlQ",
+     "original_view_url": "https://drive.google.com/file/d/1ctDDBMTL8Mj-wp5mdoHjE3RZxdWt1LlQ/view",
+     "original_drive_file_id": "1ctDDBMTL8Mj-wp5mdoHjE3RZxdWt1LlQ",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-35",
+      "outfit_id": "OUT-33",
+      "palette_id": "PAL-33",
+      "pose_id": "POSE-33"
+     }
+    },
+    {
+     "id": "CP-20270102-B031-04",
+     "file": "images/CP-20270102-B031-04.webp",
+     "sha256": "9be41a4dd8d4212a0f1466864a435a29e37aae881f2ba18517506a51189e3d8b",
+     "title": "베이지 벨티드 코트 뒤돌아보기 전신",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "스트릿",
+     "outfit_code": "CT",
+     "impression": "상큼 과즙상",
+     "hair": "다크브라운 하이 포니테일",
+     "background": "청담동 석재 외벽 거리 겨울 낮",
+     "action": "걸어가며 뒤돌아보기",
+     "framing": "전신",
+     "lighting": "겨울 낮 부드러운 자연광",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 full-body photograph, head to boots fully inside the frame, shot from a natural distance, of a completely new individual Korean woman aged 20 to 21, a K-pop idol style adult model with a small head and 8.5-head proportions, balanced head-to-body proportion, face occupying less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, long legs, never a straight or masculine torso. Fresh fruity face type: soft oval gentle V-line face, delicate jawline, round bright almond eyes with natural aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with fine lip lines and light clear-gloss finish, clean minimal makeup with peach blush, real skin texture with visible pores, mostly matte skin with a faint sheen only on the nose tip, soft shadow under brows, beside nose wings and under chin, no moles, no freckles, no blemishes, no airbrushing. Hair is a high sleek ponytail, glossy dark brown, falling down her back, wispy baby hairs at the hairline, stray hairs lifted by cold winter air, never piercing skin or eyes. She walks away along stone pavement and looks back over her left shoulder into the lens, body in three-quarter back view, face turned to camera, one boot planted flat and the other stepping forward, both boots one pair with soles on the ground, right hand holding a small camel mini bag with five natural fingers, left hand touching the coat belt knot with five natural fingers, bright closed-lip smile, coat hem and ponytail swinging together. Outfit by seven parts: item, beige-camel belted long wool coat over ivory turtleneck knit, ivory knit midi skirt, cream knee-high boots; fit, coat cinched at the waist by its belt, hem below the knee, skirt skimming hips, boots fitted to calves; material, smooth dense wool, fine-gauge knit, ribbed knit skirt, matte cream leather; colors, beige-camel, ivory, cream, gold accent; details, self belt tied in a neat knot, wide notched lapels, gold stud earrings, gold clasp on the plain mini bag, no logo; view and light, three-quarter back full-length view in soft winter daylight; style, bright quiet luxury. Setting is a winter daytime street in Cheongdam-dong, pale stone-clad wall receding in perspective, bare dry winter trees, pale winter sky, plain stone planter and dark bollard as props, blank walls with no signs, no lettering, no posters, no green grass or shrubs, background gently blurred. One main light source only: soft winter daylight from camera-right with reflected fill from the pavement, nose-tip highlight, light through ponytail strands, catchlights, lash shadows, shallow depth of field, shot on a 50mm lens. Ordinary phone photo texture, slight grain and shadow noise, face and eyes sharpest. Five-color palette of beige-camel, ivory, cream, stone grey and gold, slightly off-center, colors not poster-graded. Avoid plastic skin, over-smoothed or waxy skin, heavy beauty filter, abnormal pupils, deformed or extra or fused fingers, extra shoes, floating feet, twisted neck, text, watermark, logo, signage, green foliage, childlike appearance, oversized head.",
+     "summary_ko": "하이 포니테일에 베이지 벨티드 롱코트와 아이보리 니트 스커트, 크림 롱부츠를 신고 청담 거리를 걸어가며 뒤돌아보는 전신 컷.",
+     "breakdown_ko": {
+      "face": "상큼 과즙상, V라인 동안, 밝은 닫힌 입 미소",
+      "hair": "다크브라운 하이 슬릭 포니테일, 잔머리, 바람에 흔들리는 포니테일",
+      "outfit": "베이지카멜 벨티드 롱 울 코트(뒷면 셀프 벨트 매듭·노치 라펠)+아이보리 터틀넥 니트+아이보리 리브 니트 미디 스커트+크림 니하이 레더 부츠+골드 잠금장식 베이지 미니백",
+      "background": "청담동 석재 외벽 거리, 마른 겨울나무·석재 화분·볼라드, 간판 텍스트 없음",
+      "pose": "전신 3/4 뒷모습, 걸어가며 어깨 너머로 뒤돌아보기, 한 손 허리 부근에 얹음"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B031",
+     "pub_file": "images/models/CP-20270102-B031-04-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 524986,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 105804,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1aeiIpAGTcGXqVa4VIA-O7VUUW1Q1KRj9",
+     "original_view_url": "https://drive.google.com/file/d/1aeiIpAGTcGXqVa4VIA-O7VUUW1Q1KRj9/view",
+     "original_drive_file_id": "1aeiIpAGTcGXqVa4VIA-O7VUUW1Q1KRj9",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-24",
+      "outfit_id": "OUT-44",
+      "palette_id": "PAL-44",
+      "pose_id": "POSE-44"
+     }
+    }
+   ]
+  },
+  {
+   "batch_id": "CP-20270102-B032",
+   "created_at": "2027-01-02T10:07:59+09:00",
+   "source": "seolsia",
+   "items": [
+    {
+     "id": "CP-20270102-B032-01",
+     "file": "images/CP-20270102-B032-01.webp",
+     "sha256": "8cab282ffd4c8e48e50f2ea95dd1643cc946c6d8f739f5b21bab881e8f4df9ba",
+     "title": "버건디 무스탕 성수 벽돌 골목 전신",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "스트릿",
+     "outfit_code": "DN",
+     "impression": "쿨톤 도도상",
+     "hair": "턱선 블런트 보브 센터 가르마",
+     "background": "겨울 흐린 낮 성수동 붉은 벽돌 골목·콘크리트 갤러리 앞",
+     "action": "주머니에 손 넣고 카메라 쪽으로 걷기",
+     "framing": "전신",
+     "lighting": "겨울 흐린 낮 확산광",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 full-body street photograph, head to shoes inside the frame with floor space below the sneakers, shot from a natural distance, of a completely new individual Korean woman aged 20 to 21, a cool-toned K-pop idol style adult model, small head, 8.5-head proportions, balanced head-to-body proportion, face far less than one fifth of frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, long legs, never a straight or masculine torso. Cool chic face: soft oval gentle V-line face, delicate jawline, sharp almond eyes with natural aegyosal, fine lower lashes, bright catchlights, tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, rosy softly plump lips with subtle cupid's bow and fine lip lines, clean minimal makeup in cool mauve tones, real skin texture with visible pores, mostly matte skin, faint sheen only on the nose tip, soft shadow under brows, beside nose wings and under chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair: blunt chin-length bob, center part, sleek ends curving inward, espresso brown, a few stray hairs lifted at the cheek by cold air, never piercing skin or eyes. She walks toward the camera mid-stride in a Seongsu-dong alley, Seoul, one foot flat forward, other heel lifting, chunky sneakers clearly one pair only with real contact shadows, both hands in jacket pockets, steady gaze into the lens, calm closed-lip expression, one quiet moment. Outfit in seven parts: cropped burgundy faux-shearling mustang jacket, boxy cropped silhouette above the waist, matte suede-like texture, cream shearling collar and cuffs, open over a plain charcoal ribbed fitted inner top with high neckline, washed grey-blue wide-leg cargo denim, high waist, visible weave, plain flap cargo pockets, stacked hems, chunky off-white and charcoal sneakers with thick soles; colors burgundy, charcoal, washed denim, cream; details shearling trim, matte zipper, stitched flaps; straight-on view in overcast light; hip-hop street mood; no graphics, prints or logos. Setting: winter daytime alley, weathered red brick wall and plain concrete gallery facade, bare branches overhead, plain shutter door and low curb as baselines, leafless potted shrub and dry leaves as props, blank walls, no signs, lettering or posters, no green grass or lush foliage, background gently blurred. One main light only: diffused overcast winter daylight from camera-left, gentle reflected fill from pale concrete, faint nose-tip highlight, light separating bob ends from brick, catchlights and soft lash shadows, shallow depth of field, 35mm lens. Ordinary phone photo texture, slight grain, mild shadow noise, auto white balance, face sharpest. Palette burgundy, charcoal, washed denim, red brick, cream, slightly off-center, not poster-graded. Avoid plastic or waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra limbs, third shoe, floating feet, text, watermark, logo, signage, childlike appearance, oversized head.",
+     "summary_ko": "턱선 블런트 보브에 버건디 크롭 무스탕과 와이드 카고 데님을 입고 겨울 성수동 벽돌 골목을 주머니에 손 넣고 걸어오는 전신 컷.",
+     "breakdown_ko": {
+      "face": "쿨톤 도도상, V라인 동안, 차분한 닫힌 입 표정",
+      "hair": "턱선 블런트 보브, 센터 가르마, 에스프레소 브라운, 볼가 잔머리",
+      "outfit": "버건디 크롭 무스탕(크림 시어링 칼라·커프)+차콜 리브 이너탑+그레이블루 워시드 와이드 카고 데님+오프화이트·차콜 청키 스니커즈, 로고·프린트 없음",
+      "background": "겨울 흐린 낮 성수동 붉은 벽돌 골목과 콘크리트 갤러리 외벽, 셔터문·앙상한 화분·마른 잎, 간판 텍스트 없음",
+      "pose": "전신, 양손 주머니에 넣고 카메라 쪽으로 한 걸음 내딛는 걷기"
+     },
+     "is_best": true,
+     "best_reason": "전신 비율과 버건디 무스탕·벽돌 골목 대비가 또렷해 썸네일 가독성이 높고 걷는 동작이라 영상화하기 좋음",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B032",
+     "pub_file": "images/models/CP-20270102-B032-01-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 617998,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 126942,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1WptbPotXhfUmZ4dujHmOVH1HCurlbEkF",
+     "original_view_url": "https://drive.google.com/file/d/1WptbPotXhfUmZ4dujHmOVH1HCurlbEkF/view",
+     "original_drive_file_id": "1WptbPotXhfUmZ4dujHmOVH1HCurlbEkF",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-09",
+      "outfit_id": "OUT-31",
+      "palette_id": "PAL-12",
+      "pose_id": "POSE-12"
+     },
+     "motion_draft": {
+      "action": "주머니에 손 넣고 카메라 쪽으로 걷기",
+      "dialogue_ko": "성수 팝업, 같이 갈래?",
+      "lighting": "겨울 흐린 낮 확산광",
+      "location": "겨울 성수동 벽돌 골목",
+      "outfit": "버건디 크롭 무스탕+와이드 카고 데님"
+     }
+    },
+    {
+     "id": "CP-20270102-B032-02",
+     "file": "images/CP-20270102-B032-02.webp",
+     "sha256": "998329fc6fe47e5a9d1f31a5e11ffb22e85dda9a866627cc8f34bed1ef130cf5",
+     "title": "차콜 레더 점퍼 버건디 볼캡 상반신",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "스트릿",
+     "outfit_code": "DN",
+     "impression": "청순 사슴상",
+     "hair": "가슴 아래 롱 루즈 웨이브 시스루뱅",
+     "background": "겨울 흐린 낮 성수동 콘크리트 갤러리 외벽 앞",
+     "action": "한 손에 볼캡 들고 돌아보기",
+     "framing": "상반신",
+     "lighting": "겨울 흐린 낮 확산광",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 medium upper-body street photograph, mid-thigh up from a natural distance, generous space above her head, of a completely new individual Korean woman aged 20 to 21, a pure deer-like K-pop idol style adult model, small head, 8.5-head proportions, balanced head-to-body proportion, face less than one fifth of frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, never a straight or masculine torso. Pure deer-like face: soft oval gentle V-line face, delicate jawline, large clear almond eyes with natural aegyosal, fine lower lashes, bright catchlights, tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, rosy softly plump lips with subtle cupid's bow and fine lip lines, clean minimal makeup with soft pink blush, real skin texture with visible pores, mostly matte skin, faint sheen only on the nose tip, soft shadow under brows, beside nose wings and under chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair: long loose waves past the chest, warm chestnut brown, airy volume, wispy see-through bangs, stray hairs on cheek and collar, never piercing skin or eyes, hair ends inside the frame. She stands three-quarter turned before a plain concrete gallery wall in Seongsu-dong, Seoul, holding a plain burgundy ball cap by its brim in her right hand at hip level, five natural fingers with correct joints and short nails, left hand lightly touching the jacket zipper pull at waist height with five relaxed fingers, head turned back to the lens, steady gaze, soft faint closed-lip smile, pausing mid-walk. Outfit in seven parts: cropped charcoal faux-leather biker jacket, slightly oversized cropped silhouette at the waist, matte pebbled leather grain, open over a plain burgundy ribbed fitted inner top with elegant scoop neckline, dark washed wide-leg cargo denim, high waist, visible weave, plain flap pockets, slim black belt with matte buckle; colors charcoal, burgundy, dark denim, black; details matte snap buttons, asymmetric zipper, stitched flaps; three-quarter view in overcast light; hip-hop street mood; no graphics, prints or logos, cap completely plain. Setting: winter overcast day, smooth grey concrete gallery facade and red brick side wall, bare twigs in a concrete planter, low concrete bench, dry leaves, horizontal concrete seams as baselines, blank walls, no signs, lettering or posters, no green grass or lush foliage, background gently blurred. One main light only: diffused overcast winter daylight from camera-right, gentle reflected fill from concrete, faint nose-tip highlight, light tracing wavy strands, catchlights and soft lash shadows, shallow depth of field, 50mm lens. Ordinary phone photo texture, slight grain, mild shadow noise, auto white balance, face sharpest. Palette charcoal, burgundy, dark denim, concrete grey, chestnut, slightly off-center, not poster-graded. Avoid plastic or waxy skin, heavy beauty filter, abnormal pupils, deformed, extra or fused fingers, cap fused to hand, text, watermark, logo, signage, childlike appearance, oversized head.",
+     "summary_ko": "롱 루즈 웨이브에 차콜 크롭 레더 점퍼와 버건디 이너를 입고 콘크리트 갤러리 외벽 앞에서 무지 버건디 볼캡을 든 채 돌아보는 상반신 컷.",
+     "breakdown_ko": {
+      "face": "청순 사슴상, V라인 동안, 옅은 닫힌 입 미소",
+      "hair": "가슴 아래 롱 루즈 웨이브, 웜 체스트넛 브라운, 시스루뱅, 볼가 잔머리",
+      "outfit": "차콜 크롭 레더 바이커 점퍼(매트 스냅·비대칭 지퍼)+버건디 리브 이너탑+다크 워시드 와이드 카고 데님+블랙 벨트+무지 버건디 볼캡",
+      "background": "겨울 흐린 낮 성수동 콘크리트 갤러리 외벽과 벽돌 측면, 콘크리트 화분·벤치·마른 잎, 간판 텍스트 없음",
+      "pose": "상반신, 몸은 3/4로 틀고 한 손에 볼캡을 든 채 고개 돌려 카메라 보기"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B032",
+     "pub_file": "images/models/CP-20270102-B032-02-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 448566,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 81658,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1hdq30ZlLYaYBtG3jOkFtKmN7j2d0InW3",
+     "original_view_url": "https://drive.google.com/file/d/1hdq30ZlLYaYBtG3jOkFtKmN7j2d0InW3/view",
+     "original_drive_file_id": "1hdq30ZlLYaYBtG3jOkFtKmN7j2d0InW3",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-22",
+      "outfit_id": "OUT-42",
+      "palette_id": "PAL-23",
+      "pose_id": "POSE-23"
+     }
+    },
+    {
+     "id": "CP-20270102-B032-03",
+     "file": "images/CP-20270102-B032-03.webp",
+     "sha256": "e2ca76ab82357081ab422aab26d4822456d65a7d20bcc596112b9c01647f9c68",
+     "title": "차콜 볼캡 데님 패널 재킷 클로즈업",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "스트릿",
+     "outfit_code": "DN",
+     "impression": "상큼 과즙상",
+     "hair": "어깨선 레이어드 울프컷",
+     "background": "겨울 흐린 낮 성수동 붉은 벽돌 벽 앞",
+     "action": "볼캡 챙에 손 얹고 카메라 보기",
+     "framing": "클로즈업",
+     "lighting": "겨울 흐린 낮 확산광",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 tight close-up street photograph, chest up, eyes near the upper third, cap crown close to the top edge, of a completely new individual Korean woman aged 20 to 21, a fresh fruity K-pop idol style adult model, small head, balanced proportions, glamorous slim feminine silhouette with defined bust and narrow waist suggested by the fitted inner top, never a straight or masculine torso. Fresh fruity face: soft oval gentle V-line face, delicate jawline, round bright almond eyes with natural aegyosal, fine lower lashes, bright catchlights, tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, rosy softly plump lips with subtle cupid's bow and fine lip lines, clean minimal makeup with peach blush, real skin texture with visible pores, mostly matte skin, faint sheen only on the nose tip, soft shadow under brows, beside nose wings and under chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair: shoulder-length layered wolf cut, feathered ends flicking outward, ash brown, wispy bangs under the cap brim, stray hairs across forehead and cheek, never piercing skin or eyes. She wears a plain charcoal ball cap with no emblem, brim shading her forehead slightly, right hand raised to touch the side of the brim with her fingertips, five natural fingers with correct joints and short nails, left shoulder angled to camera, head tilted slightly, eyes straight into the lens, bright playful closed-lip smile, one candid moment. Outfit in seven parts: cropped washed-denim and charcoal panelled racer jacket, fitted cropped silhouette, matte denim weave panels beside smooth charcoal faux-leather sleeves, open over a plain burgundy ribbed fitted inner top with elegant neckline, plain silver chain necklace at the collarbone; colors charcoal, burgundy, washed denim, silver; details matte zipper teeth, stitched panel seams, ribbed cuffs; close view in overcast light; hip-hop street mood; no graphics, prints or logos including the cap. Setting: winter overcast day in Seongsu-dong, Seoul, weathered red brick wall behind her, plain concrete pillar edge as vertical baseline, bare branches blurred at one side, dry leaves on a low ledge, blank brickwork, no signs, lettering or posters, no green grass or lush foliage, background strongly blurred. One main light only: diffused overcast winter daylight from camera-left, gentle reflected fill from brick, faint nose-tip highlight under brim shadow, light catching feathered hair ends, catchlights and soft lash shadows, shallow depth of field, 85mm lens. Ordinary phone photo texture, slight grain, mild shadow noise, auto white balance, eyes sharpest, hand slightly softer. Palette charcoal, burgundy, washed denim, red brick, ash brown, slightly off-center, not poster-graded. Avoid plastic or waxy skin, heavy beauty filter, abnormal pupils, deformed, extra or fused fingers, hand fused to cap, text, watermark, logo, signage, childlike appearance.",
+     "summary_ko": "어깨선 울프컷에 무지 차콜 볼캡과 데님 패널 레이서 재킷을 입고 벽돌 벽 앞에서 캡 챙에 손을 얹은 타이트 클로즈업 컷.",
+     "breakdown_ko": {
+      "face": "상큼 과즙상, V라인 동안, 밝은 닫힌 입 미소",
+      "hair": "어깨선 레이어드 울프컷, 애시 브라운, 캡 아래 시스루뱅과 잔머리",
+      "outfit": "워시드 데님·차콜 패널 크롭 레이서 재킷(레더 소매·리브 커프)+버건디 리브 이너탑+실버 체인 목걸이+무지 차콜 볼캡",
+      "background": "겨울 흐린 낮 성수동 붉은 벽돌 벽과 콘크리트 기둥 모서리, 앙상한 가지·마른 잎, 간판 텍스트 없음",
+      "pose": "클로즈업, 한 손 fingertips로 볼캡 챙 옆을 가볍게 만지며 카메라 보기"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B032",
+     "pub_file": "images/models/CP-20270102-B032-03-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 519220,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 108206,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1KNBpPAl4FKSzibjdm2aRUBnlQzgoyHkz",
+     "original_view_url": "https://drive.google.com/file/d/1KNBpPAl4FKSzibjdm2aRUBnlQzgoyHkz/view",
+     "original_drive_file_id": "1KNBpPAl4FKSzibjdm2aRUBnlQzgoyHkz",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-27",
+      "outfit_id": "OUT-53",
+      "palette_id": "PAL-34",
+      "pose_id": "POSE-41"
+     }
+    },
+    {
+     "id": "CP-20270102-B032-04",
+     "file": "images/CP-20270102-B032-04.webp",
+     "sha256": "6d1cdfd549aad98a43e0fd7af08ecb59ae8f9d30343c8cfebdbfe4c0f9f15b77",
+     "title": "하이 포니테일 갤러리 계단 앉기 전신",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "스트릿",
+     "outfit_code": "DN",
+     "impression": "고급 여배우상",
+     "hair": "슬릭 하이 포니테일",
+     "background": "겨울 흐린 낮 성수동 콘크리트 갤러리 계단",
+     "action": "계단에 앉아 어깨 너머 돌아보기",
+     "framing": "전신",
+     "lighting": "겨울 흐린 낮 확산광",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 full-body seated street photograph, whole seated figure head to sneakers inside the frame with headroom and floor space, from a natural distance, of a completely new individual Korean woman aged 20 to 21, an elegant actress style adult model, small head, 8.5-head proportions, balanced head-to-body proportion, face far less than one fifth of frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, long legs, never a straight or masculine torso. Refined actress face: soft oval gentle V-line face, delicate jawline, elegant almond eyes with natural aegyosal, fine lower lashes, bright catchlights, tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, rosy softly plump lips with subtle cupid's bow and fine lip lines, clean minimal makeup with soft rose blush, real skin texture with visible pores, mostly matte skin, faint sheen only on the nose tip, soft shadow under brows, beside nose wings and under chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair: sleek high ponytail, straight glossy lengths over one shoulder to the waist, jet black, no bangs, clean hairline, stray hairs at the temples, never piercing skin or eyes. She sits sideways on wide concrete gallery steps in Seongsu-dong, Seoul, knees bent, both chunky sneakers flat on the step below, clearly one pair only with real contact shadows, torso twisted to look back over her shoulder into the lens, right forearm across her knees with five relaxed fingers, left hand planted on the step beside her hip with five fingers spread softly, calm confident closed-lip expression, one quiet resting moment. Outfit in seven parts: cropped charcoal faux-shearling aviator jacket, boxy cropped silhouette above the waist, matte cracked-leather texture, burgundy shearling collar and cuffs, open over a plain cream ribbed fitted inner top with elegant neckline, washed mid-blue wide-leg cargo denim, high waist, visible weave, plain flap pockets, hems pooling over chunky burgundy and off-white sneakers with thick soles; colors charcoal, burgundy, washed denim, cream; details contrasting shearling trim, matte collar buckle straps, stitched flaps; slight side view in overcast light; hip-hop street mood; no graphics, prints or logos. Setting: winter overcast day, concrete steps of a plain grey gallery building, red brick wall behind, bare shrubs in concrete planters, dry leaves on steps, plain metal handrail edge, step edges as horizontal baselines, blank walls, no signs, lettering or posters, no green grass or lush foliage, background gently blurred. One main light only: diffused overcast winter daylight from camera-right, gentle reflected fill from pale concrete, faint nose-tip highlight, light tracing the ponytail, catchlights and soft lash shadows, shallow depth of field, 35mm lens. Ordinary phone photo texture, slight grain, mild shadow noise, auto white balance, face sharpest. Palette charcoal, burgundy, washed denim, concrete grey, cream, slightly off-center, not poster-graded. Avoid plastic or waxy skin, heavy beauty filter, abnormal pupils, deformed, extra or fused fingers, third shoe, floating feet, text, watermark, logo, signage, childlike appearance, oversized head.",
+     "summary_ko": "슬릭 하이 포니테일에 차콜 에비에이터 재킷과 와이드 카고 데님을 입고 콘크리트 갤러리 계단에 앉아 어깨 너머로 돌아보는 전신 컷.",
+     "breakdown_ko": {
+      "face": "고급 여배우상, V라인 동안, 차분하고 자신감 있는 닫힌 입 표정",
+      "hair": "슬릭 하이 포니테일, 제트 블랙, 앞머리 없이 정리된 헤어라인과 관자 잔머리",
+      "outfit": "차콜 크롭 에비에이터 재킷(버건디 시어링 칼라·커프)+크림 리브 이너탑+미드블루 워시드 와이드 카고 데님+버건디·오프화이트 청키 스니커즈",
+      "background": "겨울 흐린 낮 성수동 콘크리트 갤러리 계단과 붉은 벽돌 벽, 콘크리트 화분·금속 난간·마른 잎, 간판 텍스트 없음",
+      "pose": "전신, 계단에 옆으로 앉아 두 발을 아래 계단에 딛고 어깨 너머 돌아보기"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B032",
+     "pub_file": "images/models/CP-20270102-B032-04-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 578630,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 120540,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1H07r1oXZkpANL5v_xC5tpll_U3ZYuh0X",
+     "original_view_url": "https://drive.google.com/file/d/1H07r1oXZkpANL5v_xC5tpll_U3ZYuh0X/view",
+     "original_drive_file_id": "1H07r1oXZkpANL5v_xC5tpll_U3ZYuh0X",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-18",
+      "outfit_id": "OUT-64",
+      "palette_id": "PAL-45",
+      "pose_id": "POSE-14"
+     }
+    }
+   ]
+  },
+  {
+   "batch_id": "CP-20270102-B033",
+   "created_at": "2027-01-02T10:12:00+09:00",
+   "source": "seolsia",
+   "items": [
+    {
+     "id": "CP-20270102-B033-01",
+     "file": "images/CP-20270102-B033-01.webp",
+     "sha256": "bf198676d9b96a54cff4b54e741e6dfe675562d33e56beaaf742d6c93e24dee6",
+     "title": "버터옐로 헤어리 가디건 카페 입장 전신",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "일상·카페",
+     "outfit_code": "CD",
+     "impression": "청순 사슴상",
+     "hair": "허니브라운 롱 웨이브 시스루뱅",
+     "background": "한남동 윈터 브런치 카페 창가",
+     "action": "카페에 걸어 들어와 창가에서 멈추기",
+     "framing": "전신",
+     "lighting": "겨울 창가 자연광",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 full-body photograph, head to shoes fully inside the frame with margin above her head and below her loafers, shot from a natural distance at eye level, of a completely new individual Korean woman aged 20 to 21, a K-pop idol style adult model with a small head and 8.5-head proportions, balanced head-to-body proportion, face not oversized and occupying far less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, long legs, never a straight or masculine torso. Pure deer-like face type: soft oval gentle V-line face, delicate jawline, large clear almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow, fine lip lines and light clear-gloss finish, clean idol-style minimal makeup, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, natural soft shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is long loose waves in warm honey brown falling past the chest, wispy see-through bangs, a few natural stray hairs lifted as she steps indoors, hair ends fully visible, hair never piercing skin or eyes. One quiet moment only: she has just walked into a warm wood-toned brunch cafe in Hannam-dong and pauses mid-step near the tall window, body in gentle three-quarter view, one foot slightly forward with both loafers flat on the wooden floor, exactly two shoes, head turned toward the camera with a soft faintest closed-lip smile and steady gaze into the lens. Her right hand holds the slim strap of a small plain espresso-brown shoulder bag at her side, five natural fingers curled loosely around the strap; her left hand rests lightly against the open front edge of her cardigan at waist height, five natural fingers relaxed and separated, correct joints and short natural nails, no V sign, no heart. Outfit, seven-part detail: a fluffy hairy knit cardigan in butter yellow, relaxed cropped silhouette ending at the waist, visible long soft brushed yarn texture, round neckline and plain cream buttons worn open with the front edges hanging straight and properly aligned, long sleeves with ribbed cuffs; underneath an ivory cotton camisole inner top with a delicate lace-trimmed elegant neckline; a plain espresso-brown wool mini skirt with a clean A-line fit, visible fine wool weave and a neat waistband; sheer dark-brown tights and plain dark-brown loafers with flat soles, no prints, no graphics, no logos. Setting: warm wooden cafe interior beside a tall window, pale winter street and bare tree branches softly blurred outside the glass, wooden window frame and floorboards as perspective baselines, a plain wooden chair, a small round marble table and a potted plant as quiet props, completely blank walls and glass with absolutely no signs, no menu lettering and no posters. One main light source only: soft winter daylight through the tall window from camera-left with gentle reflected fill, nose-tip highlight, light through the wavy hair strands, natural catchlight in both eyes, lash shadows, shallow depth of field, shot on a 35mm lens. Ordinary phone photo texture with slight grain, mild shadow noise, auto white balance and gentle compression, face and eyes sharpest. Five-color palette of butter yellow, espresso brown, cream, warm wood and pale winter grey-blue, slightly off-center composition, colors not poster-graded. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, extra shoes, floating shoes, cardigan closure mismatch, cup fused to hand, text, watermark, logo, readable signage, childlike appearance, oversized head, low-angle seated framing.",
+     "summary_ko": "버터옐로 헤어리 가디건에 아이보리 레이스 이너와 에스프레소 울 미니 스커트를 입고 한남동 브런치 카페 창가로 걸어 들어와 멈춘 전신 컷.",
+     "breakdown_ko": {
+      "face": "청순 사슴상, V라인 동안, 옅은 닫힌 입 미소",
+      "hair": "허니브라운 롱 웨이브, 시스루뱅, 입장 순간의 잔머리",
+      "outfit": "버터옐로 헤어리 가디건(오픈)+아이보리 레이스 이너+에스프레소 울 미니 스커트+다크브라운 타이즈·로퍼",
+      "background": "우드톤 한남동 브런치 카페 창가, 창밖 겨울 거리·앙상한 나무, 간판·메뉴 텍스트 없음",
+      "pose": "전신, 걸어 들어와 창가에서 멈춤, 가방 스트랩 든 손과 가디건 앞자락에 얹은 손"
+     },
+     "is_best": true,
+     "best_reason": "버터옐로 가디건과 창가 겨울 거리의 색 대비가 또렷하고 전신 비율·얼굴 선명도가 좋아 썸네일과 영상 후보로 적합",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B033",
+     "pub_file": "images/models/CP-20270102-B033-01-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 378882,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 72514,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1jzD9fccUHpjGufUMdrMxIZCd85Ga-Bso",
+     "original_view_url": "https://drive.google.com/file/d/1jzD9fccUHpjGufUMdrMxIZCd85Ga-Bso/view",
+     "original_drive_file_id": "1jzD9fccUHpjGufUMdrMxIZCd85Ga-Bso",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-14",
+      "outfit_id": "OUT-101",
+      "palette_id": "PAL-101",
+      "pose_id": "POSE-101"
+     },
+     "motion_draft": {
+      "action": "걸어 들어와 창가에서 멈추기",
+      "dialogue_ko": "여기 자리 어때?",
+      "lighting": "겨울 창가 자연광",
+      "location": "한남동 브런치 카페 창가",
+      "outfit": "버터옐로 헤어리 가디건+울 미니 스커트"
+     }
+    },
+    {
+     "id": "CP-20270102-B033-02",
+     "file": "images/CP-20270102-B033-02.webp",
+     "sha256": "a79e7cd8ab32ea306ee5c48630c75a35ba4ab6689cf927f9ef30be24b201e873",
+     "title": "에스프레소 가디건 단발 카운터 주문",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "일상·카페",
+     "outfit_code": "CD",
+     "impression": "쿨톤 도도상",
+     "hair": "딥 에스프레소 블랙브라운 턱선 단발",
+     "background": "한남동 윈터 브런치 카페 카운터·창가",
+     "action": "서서 주문 후 어깨너머로 돌아보기",
+     "framing": "상반신",
+     "lighting": "겨울 창가 자연광",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 medium photograph, framed from mid-thigh up at eye level and shot from a natural distance with space above her head, of a completely new individual Korean woman aged 20 to 21, a cool-toned K-pop idol style adult model with a small head and 8.5-head proportions, balanced head-to-body proportion, face not oversized and occupying less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, never a straight or masculine torso. Cool chic face type: soft oval gentle V-line face, delicate jawline, sharp elegant almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow, fine lip lines and light clear-gloss finish, clean idol-style minimal makeup in cool pink tones, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, natural soft shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is a sleek chin-length straight bob in deep espresso black-brown, blunt ends curving slightly inward, a clean center part with face-framing front strands, a few natural stray hairs at the hairline, face and hair ends fully visible and not cropped, hair never piercing skin or eyes. One quiet moment only: she stands at the wooden order counter of a warm Hannam-dong brunch cafe in three-quarter side view, having just finished ordering, head turned back over her shoulder toward the camera with a calm cool expression and the faintest closed-lip smile, eyes steady into the lens. Her right hand rests flat on the counter edge beside a plain ceramic cup on a saucer, fingers together and relaxed, exactly five natural fingers clearly separated from the cup, no gripping and no fusion; her left hand holds a small plain cream clutch low against her hip, five natural fingers with correct joints and short natural nails, no V sign, no heart, no pointing. Outfit, seven-part detail: a fluffy hairy knit cardigan in deep espresso brown, fitted cropped silhouette with visible long brushed yarn texture, round neckline and plain dark buttons fully buttoned in a straight aligned row, long sleeves with ribbed cuffs; a narrow band of ivory cotton inner top with a lace-trimmed elegant neckline visible at the collar; a cream wool mini skirt with a clean straight fit, visible fine wool weave and neat waistband below the cardigan hem; sheer dark-brown tights, plain dark-brown loafers just visible at the bottom edge, no prints, no graphics, no logos. Setting: warm wood-toned cafe interior, wooden counter front and a tall window behind her showing a pale winter street and bare branches softly blurred outside, counter edge and window frame as perspective baselines, a plain ceramic cup and saucer, a small vase with dried stems and stacked plain plates as quiet props, completely blank wall and board with absolutely no menu lettering, no signs and no posters. One main light source only: soft winter window daylight from camera-right with gentle reflected fill, nose-tip highlight, light along the sleek bob edge, natural catchlight in both eyes, lash shadows, shallow depth of field, shot on a 35mm lens. Ordinary phone photo texture with slight grain, mild shadow noise, auto white balance and gentle compression, face and eyes sharpest. Five-color palette of espresso brown, cream, butter yellow accents in the dried stems, warm wood and pale winter grey, slightly off-center composition, colors not poster-graded. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, cup fused to hand, cardigan button mismatch, text, watermark, logo, readable menu, childlike appearance, oversized head, low-angle seated framing.",
+     "summary_ko": "에스프레소 헤어리 가디건에 크림 울 미니 스커트를 입고 카페 카운터에 서서 주문을 마치고 어깨너머로 돌아보는 미디엄 컷.",
+     "breakdown_ko": {
+      "face": "쿨톤 도도상, V라인 동안, 차분한 표정",
+      "hair": "딥 에스프레소 블랙브라운 턱선 단발, 센터 가르마",
+      "outfit": "에스프레소 헤어리 가디건+아이보리 레이스 이너+크림 울 미니 스커트+다크브라운 타이즈",
+      "background": "우드 카운터와 창밖 겨울 거리, 커피잔·드라이플라워·접시, 메뉴 텍스트 없음",
+      "pose": "미디엄, 카운터에 서서 한 손을 카운터에 얹고 돌아보기, 다른 손 크림 클러치"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B033",
+     "pub_file": "images/models/CP-20270102-B033-02-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 380106,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 71604,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=11eCd0442ithx4z6JiGX3DZOrf4vs42QQ",
+     "original_view_url": "https://drive.google.com/file/d/11eCd0442ithx4z6JiGX3DZOrf4vs42QQ/view",
+     "original_drive_file_id": "11eCd0442ithx4z6JiGX3DZOrf4vs42QQ",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-16",
+      "outfit_id": "OUT-102",
+      "palette_id": "PAL-102",
+      "pose_id": "POSE-102"
+     }
+    },
+    {
+     "id": "CP-20270102-B033-03",
+     "file": "images/CP-20270102-B033-03.webp",
+     "sha256": "3685262229ddd0e320d2b3229ebc5fd50af3b207eddbad8067d918180167075e",
+     "title": "크림 가디건 하이포니테일 창가 뒤돌아보기",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "일상·카페",
+     "outfit_code": "CD",
+     "impression": "상큼 과즙상",
+     "hair": "다크 초콜릿 하이 포니테일 시스루뱅",
+     "background": "한남동 윈터 브런치 카페 창가 커튼",
+     "action": "창가에서 커튼 잡고 뒤돌아보기",
+     "framing": "상반신",
+     "lighting": "겨울 창가 자연광",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 tight medium photograph, framed from the waist up at eye level and shot from a natural distance, of a completely new individual Korean woman aged 20 to 21, a fresh K-pop idol style adult model with a small head and 8.5-head proportions, balanced head-to-body proportion, face not oversized and occupying less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, never a straight or masculine torso. Fresh fruity face type: soft oval gentle V-line face, delicate jawline, round bright almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow, fine lip lines and light clear-gloss finish, clean idol-style minimal makeup with peach blush, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, natural soft shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is a high sleek ponytail in dark chocolate brown, hair gathered smoothly at the crown and falling in a straight glossy tail over one shoulder, wispy see-through bangs and two thin face-framing strands, a few natural stray hairs at the hairline, face fully visible, hair never piercing skin or eyes. One quiet moment only: she stands beside the tall cafe window with her back mostly to the camera in a gentle over-the-shoulder turn, chin turned back toward the lens with a bright soft closed-lip smile and playful steady gaze, shoulders angled away while her face is clear and readable. Her right hand is raised to lightly touch the edge of a plain cream curtain beside the window, fingertips resting on the fabric with exactly five natural fingers relaxed and separated; her left arm hangs relaxed at her side with five natural fingers, correct joints and short natural nails, no V sign, no heart, no waving. Outfit, seven-part detail: a fluffy hairy knit cardigan in soft cream, relaxed silhouette with visible long brushed yarn texture, round neckline and plain butter-yellow buttons worn open with front edges hanging straight and aligned, long sleeves with ribbed cuffs, the cardigan back smooth across her shoulders; underneath a butter-yellow cotton inner top with a delicate lace-trimmed elegant neckline visible from the side turn; a plain espresso-brown wool mini skirt with a clean A-line fit and visible fine wool weave, sheer dark-brown tights just visible at the bottom edge, no prints, no graphics, no logos. Setting: warm wood-toned Hannam-dong brunch cafe window corner, tall wooden-framed window filling one side with a pale winter street, bare branches and soft falling snow shapes blurred outside the glass, window frame and a wooden sill as perspective baselines, a plain cream curtain edge, a small potted plant on the sill and the corner of a wooden table with a plain cup as quiet props, absolutely no signs, no menu lettering and no posters on glass or walls. One main light source only: soft winter daylight through the window from camera-left with gentle reflected fill, nose-tip highlight, light through the ponytail strands, natural catchlight in both eyes, lash shadows, shallow depth of field, shot on a 35mm lens. Ordinary phone photo texture with slight grain, mild shadow noise, auto white balance and gentle compression, face and eyes sharpest, curtain hand slightly softer. Five-color palette of cream, butter yellow, espresso brown, warm wood and pale winter blue-grey, slightly off-center composition, colors not poster-graded. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, hand fused to curtain, cardigan closure mismatch, text, watermark, logo, readable signage, childlike appearance, oversized head, low-angle seated framing.",
+     "summary_ko": "크림 헤어리 가디건에 버터옐로 레이스 이너를 입고 눈 내리는 창가에서 커튼을 잡은 채 뒤돌아보는 타이트 컷.",
+     "breakdown_ko": {
+      "face": "상큼 과즙상, V라인 동안, 밝은 닫힌 입 미소",
+      "hair": "다크 초콜릿 하이 포니테일, 시스루뱅, 얼굴 옆 잔머리",
+      "outfit": "크림 헤어리 가디건(버터옐로 단추)+버터옐로 레이스 이너+에스프레소 울 미니 스커트",
+      "background": "우드 창틀·크림 커튼·창턱 화분, 창밖 눈 내리는 겨울 거리, 간판 텍스트 없음",
+      "pose": "타이트 미디엄, 등에 가까운 각도에서 커튼 잡고 뒤돌아보기"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B033",
+     "pub_file": "images/models/CP-20270102-B033-03-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 484700,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 87412,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1ZCi2CZo_PwLmglfxDf6mKEgCoaVhTVX1",
+     "original_view_url": "https://drive.google.com/file/d/1ZCi2CZo_PwLmglfxDf6mKEgCoaVhTVX1/view",
+     "original_drive_file_id": "1ZCi2CZo_PwLmglfxDf6mKEgCoaVhTVX1",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-22",
+      "outfit_id": "OUT-103",
+      "palette_id": "PAL-103",
+      "pose_id": "POSE-103"
+     }
+    },
+    {
+     "id": "CP-20270102-B033-04",
+     "file": "images/CP-20270102-B033-04.webp",
+     "sha256": "53a7f29a913ff1e4bf8d747ffeb0a0f1037784d2762ae6437686e3ddf85365e4",
+     "title": "크림 롱 가디건 창가 테이블 머그",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "일상·카페",
+     "outfit_code": "CD",
+     "impression": "고급 여배우상",
+     "hair": "애쉬 모카브라운 어깨 레이어드 펌",
+     "background": "한남동 윈터 브런치 카페 창가 테이블",
+     "action": "창가 테이블에 앉아 머그 들고 돌아보기",
+     "framing": "전신",
+     "lighting": "겨울 창가 자연광",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 full seated photograph at exact eye level, her whole seated figure from head to loafers inside the frame with margin above and below, shot from a natural distance, of a completely new individual Korean woman aged 20 to 21, an elegant actress style adult model with a small head and 8.5-head proportions, balanced head-to-body proportion, face not oversized and occupying far less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, long legs, never a straight or masculine torso. Refined actress face type: soft oval gentle V-line face, delicate jawline, elegant almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow, fine lip lines and light clear-gloss finish, clean idol-style minimal makeup with soft rose blush, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, natural soft shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is a shoulder-length layered perm in ash mocha brown, soft airy waves with textured ends resting on the shoulders, side-swept bangs, a few natural stray hairs across the cheek, face and hair ends fully visible, hair never piercing skin or eyes. One quiet moment only: she sits in relaxed side profile on a wooden chair at a small round window table in a warm Hannam-dong brunch cafe, legs crossed at the knee with both loafers visible, exactly two shoes, one flat on the wooden floor and the crossed foot hanging naturally, head turned from the window toward the camera with a gentle elegant closed-lip smile and soft steady gaze, camera at her eye height, never looking up at her. Her right hand holds a plain cream ceramic mug by its handle above the table, fingers wrapped through the handle with exactly five natural fingers clearly separated from the mug body; her left hand rests open on a closed plain book on the table, five natural fingers relaxed, correct joints and short natural nails, no V sign, no heart. Outfit, seven-part detail: a fluffy hairy knit cardigan in warm cream, longer relaxed silhouette reaching the hips with visible long brushed yarn texture, round neckline and plain espresso-brown buttons worn open with front edges hanging straight and aligned, long sleeves with ribbed cuffs; underneath an ivory lace-trimmed cotton inner top with an elegant neckline; a plain espresso-brown wool mini skirt with a clean A-line fit, visible fine wool weave and neat waistband; sheer dark-brown tights and plain dark-brown loafers with flat soles, no prints, no graphics, no logos. Setting: warm wood-toned cafe interior beside a tall window, pale winter street and bare tree branches softly blurred outside the glass, window frame and wooden floorboards as perspective baselines, the round marble table with a plain croissant on a small plate, the closed plain book and a potted plant as quiet props, completely blank walls and glass with absolutely no signs, no menu lettering and no posters. One main light source only: soft winter window daylight from camera-right with gentle reflected fill, nose-tip highlight, light through the layered perm strands, natural catchlight in both eyes, lash shadows, shallow depth of field, shot on a 35mm lens. Ordinary phone photo texture with slight grain, mild shadow noise, auto white balance and gentle compression, face and eyes sharpest. Five-color palette of cream, espresso brown, butter yellow in the croissant, warm wood and pale winter grey-blue, slightly off-center composition, colors not poster-graded. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, mug fused to hand, extra shoes, floating shoes, cardigan closure mismatch, text, watermark, logo, readable signage or book title, childlike appearance, oversized head, low-angle framing.",
+     "summary_ko": "크림 롱 헤어리 가디건에 아이보리 레이스 이너와 에스프레소 울 미니 스커트를 입고 창가 테이블에 앉아 머그를 들고 돌아보는 눈높이 전신 컷.",
+     "breakdown_ko": {
+      "face": "고급 여배우상, V라인 동안, 우아한 닫힌 입 미소",
+      "hair": "애쉬 모카브라운 어깨 레이어드 펌, 사이드뱅, 볼 위 잔머리",
+      "outfit": "크림 롱 헤어리 가디건(에스프레소 단추)+아이보리 레이스 이너+에스프레소 울 미니 스커트+다크브라운 타이즈·로퍼",
+      "background": "창가 원형 마블 테이블·크루아상·무지 책·화분, 창밖 겨울 거리, 텍스트 없음",
+      "pose": "눈높이 착석 전신, 다리 꼬고 머그 손잡이 잡기, 다른 손 책 위"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B033",
+     "pub_file": "images/models/CP-20270102-B033-04-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 372470,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 68194,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1YWpiKQxs-7QoOLzySwHZuNyLBrKyC5_w",
+     "original_view_url": "https://drive.google.com/file/d/1YWpiKQxs-7QoOLzySwHZuNyLBrKyC5_w/view",
+     "original_drive_file_id": "1YWpiKQxs-7QoOLzySwHZuNyLBrKyC5_w",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-24",
+      "outfit_id": "OUT-104",
+      "palette_id": "PAL-104",
+      "pose_id": "POSE-104"
+     }
+    }
+   ]
+  },
+  {
+   "batch_id": "CP-20270102-B034",
+   "created_at": "2027-01-02T10:10:00+09:00",
+   "source": "seolsia",
+   "items": [
+    {
+     "id": "CP-20270102-B034-01",
+     "file": "images/CP-20270102-B034-01.webp",
+     "sha256": "e23e840ad40f5c978fe71940cc578e397b7a1296f1541ca5c96642fac5645dfd",
+     "title": "올리브 트위드 카운터 앞 전신",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "일상·카페",
+     "outfit_code": "VT",
+     "impression": "청순 사슴상",
+     "hair": "체스트넛 긴 루즈 웨이브 센터 가르마",
+     "background": "을지로 빈티지 카페 우드 카운터·타일벽 저녁 초입",
+     "action": "카운터에 한 손 얹고 서기",
+     "framing": "전신",
+     "lighting": "따뜻한 앰버 펜던트 조명",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 full-body photograph from crown to shoes, shot from a natural distance with headroom above and floor visible below, of a completely new individual Korean woman aged 20 to 21, a K-pop idol style adult model with a small head and 8.5-head proportions, balanced head-to-body proportion, face not oversized and occupying less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, never a straight or masculine torso. Pure deer-like face type: soft oval gentle V-line face, delicate jawline, large clear almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow, fine lip lines and light clear-gloss finish, clean idol-style minimal makeup in soft rose tones, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, natural soft shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is long loose waves falling past the chest, warm chestnut brown, center part with wispy strands framing both cheeks, a few natural stray hairs resting on the cheek and shoulder, hair never piercing skin or eyes, face and hair ends fully visible. Pose: standing in three-quarter view beside a dark wooden cafe counter, weight shifted onto one leg in a relaxed contrapposto, her right hand resting lightly on the counter edge with five natural fingers, her left hand holding the strap of her shoulder bag at her hip with five natural fingers, head turned toward the lens with a faint closed-lip smile that never fully forms, eyes steady into the lens. Outfit is a vintage cafe look: an olive tweed cropped jacket with visible woven boucle micro texture, round collarless neckline, plain dark buttons worn open and fully fastened nowhere loose, long sleeves with plain cuffs, over a thin mustard fine-knit top with visible rib texture and an elegant neckline, high-waisted indigo flare jeans with visible denim weave and plain stitching hugging the waist and flaring below the knee, a plain brown suede shoulder bag with a slim strap on her left shoulder, dark brown plain loafers, both shoes flat on the floor with exactly two shoes visible, no prints, no graphics and no logos anywhere. Setting is a retro vintage cafe interior in Euljiro, Seoul at early evening: dark wood paneling and cream-and-olive square wall tiles as perspective baselines, a worn wooden counter, a plain ceramic mug and a small plain glass vase on the counter, a rattan chair edge and a hanging amber pendant lamp as quiet props, completely blank walls with absolutely no signs, no menu boards, no lettering and no posters, background gently blurred. One main light source only: warm amber pendant light from above camera-left with gentle reflected fill, nose-tip highlight, light through the wavy hair strands, natural catchlight in both eyes, lash shadows, shallow depth of field, shot on a 35mm lens. Ordinary phone photo texture with retro film mood, slight grain, mild shadow noise, auto white balance and gentle compression, face and eyes sharpest. Five-color palette of olive, mustard, indigo, dark wood brown and cream, slightly off-center composition, colors not poster-graded. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, hand fused to counter or bag strap, extra shoes, floating shoes, clipping, text, watermark, logo, readable signage, menu text, childlike appearance, oversized head.",
+     "summary_ko": "긴 루즈 웨이브에 올리브 트위드 재킷과 머스터드 니트, 인디고 플레어 진을 입고 을지로 빈티지 카페 우드 카운터에 한 손을 얹고 선 전신 컷.",
+     "breakdown_ko": {
+      "face": "청순 사슴상, V라인 동안, 옅은 닫힌 입 미소",
+      "hair": "체스트넛 긴 루즈 웨이브, 센터 가르마, 볼가 잔머리",
+      "outfit": "올리브 트위드 크롭 재킷+머스터드 얇은 니트탑+인디고 플레어 진+브라운 스웨이드 숄더백+다크브라운 로퍼",
+      "background": "을지로 빈티지 카페, 우드 카운터·크림올리브 타일·펜던트 조명, 간판·메뉴 텍스트 없음",
+      "pose": "전신, 카운터 옆 3/4 서기, 한 손 카운터·다른 손 가방끈"
+     },
+     "is_best": true,
+     "best_reason": "정면 가독성과 빈티지 팔레트, 카운터 소품 구도가 또렷해 썸네일·영상 후보로 적합",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B034",
+     "pub_file": "images/models/CP-20270102-B034-01-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 448988,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 83564,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1bwk4koB4Ml_hy0MhDvPW5mY1Tfgs6kVp",
+     "original_view_url": "https://drive.google.com/file/d/1bwk4koB4Ml_hy0MhDvPW5mY1Tfgs6kVp/view",
+     "original_drive_file_id": "1bwk4koB4Ml_hy0MhDvPW5mY1Tfgs6kVp",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-34",
+      "outfit_id": "OUT-102",
+      "palette_id": "PAL-102",
+      "pose_id": "POSE-100"
+     },
+     "motion_draft": {
+      "action": "카운터에 손 얹고 카메라 보기",
+      "dialogue_ko": "여기 분위기, 딱 내 취향이야.",
+      "lighting": "따뜻한 앰버 펜던트 조명",
+      "location": "을지로 빈티지 카페 카운터 앞",
+      "outfit": "올리브 트위드 재킷+머스터드 니트+플레어 진"
+     }
+    },
+    {
+     "id": "CP-20270102-B034-02",
+     "file": "images/CP-20270102-B034-02.webp",
+     "sha256": "b481cb12f21203f23d2c699dfb82910db44e8841d7d35435155635650b022c1d",
+     "title": "머스터드 스웨이드 아치 창가 옆모습",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "일상·카페",
+     "outfit_code": "VT",
+     "impression": "쿨톤 도도상",
+     "hair": "니어블랙 슬릭 턱선 보브 딥 사이드 가르마",
+     "background": "을지로 빈티지 카페 아치 창가 저녁 초입",
+     "action": "창틀에 손 대고 밖 보기",
+     "framing": "전신",
+     "lighting": "따뜻한 실내 조명과 푸른 황혼 창빛",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 full-body photograph from crown to shoes, shot from a natural distance with headroom above and floor visible below, of a completely new individual Korean woman aged 20 to 21, a cool-toned K-pop idol style adult model with a small head and 8.5-head proportions, balanced head-to-body proportion, face not oversized and occupying less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, never a straight or masculine torso. Cool chic face type: soft oval gentle V-line face, delicate jawline, sharp elegant almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow, fine lip lines and light clear-gloss finish, clean idol-style minimal makeup in cool pink tones, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, natural soft shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is a sleek chin-length bob with a blunt straight cut and a deep side part, glossy near-black brown, one side tucked behind the ear, a few natural stray hairs at the hairline, hair never piercing skin or eyes, face and hair ends fully visible and not cropped. Pose: standing in full side profile beside a tall arched cafe window, body facing camera-left, chin slightly lifted as she gazes out through the glass with eyes lowered in a calm unfocused look, her right hand raised lightly touching the dark wooden window frame at shoulder height with five natural fingers, her left arm hanging relaxed holding a plain ceramic saucer-free mug down by her side with five natural fingers, both feet together on the floor. Outfit is a vintage cafe look: a mustard suede cropped jacket with soft matte suede texture, plain collar, plain snap buttons worn open, long sleeves with plain cuffs, over a thin olive fine-knit mock-neck top with visible rib texture, high-waisted deep indigo flare jeans with visible denim weave and plain stitching, a plain dark brown leather shoulder bag hanging on her left shoulder, black plain ankle boots with low heels, both boots flat on the floor with exactly two shoes visible, no prints, no graphics and no logos anywhere. Setting is a retro vintage cafe interior in Euljiro, Seoul at early evening: a tall arched window with dark wood mullions as vertical perspective lines, deep blue dusk visible through plain glass, cream square wall tiles and dark wood wainscoting as baselines, a small round marble-topped table with a plain glass of water and a bentwood chair as quiet props, completely blank walls with absolutely no signs, no menu boards, no lettering and no posters, background gently blurred. One main light source only: warm amber interior light from camera-right against the blue dusk window with gentle reflected fill, nose-tip highlight, light along the bob hair edge, soft catchlight in the visible eye, lash shadows, shallow depth of field, shot on a 35mm lens. Ordinary phone photo texture with retro film mood, slight grain, mild shadow noise, auto white balance and gentle compression, face and eyes sharpest. Five-color palette of mustard, olive, indigo, dusk blue and cream, slightly off-center composition, colors not poster-graded. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, hand fused to window frame or mug, extra shoes, floating shoes, clipping, text, watermark, logo, readable signage, menu text, childlike appearance, oversized head.",
+     "summary_ko": "슬릭 턱선 보브에 머스터드 스웨이드 재킷과 올리브 니트, 인디고 플레어 진을 입고 아치 창가에 서서 황혼 밖을 보는 옆모습 전신 컷.",
+     "breakdown_ko": {
+      "face": "쿨톤 도도상, V라인 동안, 차분한 옆모습 시선",
+      "hair": "니어블랙 슬릭 턱선 보브, 딥 사이드 가르마, 귀 뒤로 넘김",
+      "outfit": "머스터드 스웨이드 크롭 재킷+올리브 얇은 목폴라 니트+딥인디고 플레어 진+다크브라운 숄더백+블랙 앵클부츠",
+      "background": "을지로 빈티지 카페 아치 창·푸른 황혼·크림 타일·마블 테이블, 간판·메뉴 텍스트 없음",
+      "pose": "전신 옆모습, 창틀에 한 손·다른 손 머그 들고 밖 보기"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B034",
+     "pub_file": "images/models/CP-20270102-B034-02-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 386824,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 76456,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1Tjm-gUwTpATwivPaR_rVajudO2PUIs8_",
+     "original_view_url": "https://drive.google.com/file/d/1Tjm-gUwTpATwivPaR_rVajudO2PUIs8_/view",
+     "original_drive_file_id": "1Tjm-gUwTpATwivPaR_rVajudO2PUIs8_",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-05",
+      "outfit_id": "OUT-103",
+      "palette_id": "PAL-103",
+      "pose_id": "POSE-101"
+     }
+    },
+    {
+     "id": "CP-20270102-B034-03",
+     "file": "images/CP-20270102-B034-03.webp",
+     "sha256": "4ef96b2ddbda1bdc2513aed18b4e4074f66eb191aaa3c1fc05f4141ef5f5cf3c",
+     "title": "올리브 스웨이드 머플러 걸어 들어오기",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "일상·카페",
+     "outfit_code": "VT",
+     "impression": "상큼 과즙상",
+     "hair": "애쉬브라운 어깨 레이어드 펌 하프업 포니테일",
+     "background": "을지로 빈티지 카페 헤링본 우드 바닥 저녁 초입",
+     "action": "머리 넘기며 걸어 들어오기",
+     "framing": "전신",
+     "lighting": "따뜻한 앰버 펜던트 조명",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 full-body photograph from crown to shoes, shot from a natural distance with headroom above and floor visible below, of a completely new individual Korean woman aged 20 to 21, a K-pop idol style adult model with a small head and 8.5-head proportions, balanced head-to-body proportion, face not oversized and occupying less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, never a straight or masculine torso. Fresh fruity face type: soft oval gentle V-line face, delicate jawline, round bright almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow, fine lip lines and light clear-gloss finish, clean idol-style minimal makeup with peach blush, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, natural soft shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is a shoulder-length layered perm with soft bouncy curls, the top half tied up in a small half-up ponytail with a plain dark hair tie, warm ash brown color, wispy bangs, a few natural stray hairs lifted as she walks, hair never piercing skin or eyes, face and hair ends fully visible. Pose: walking into the cafe mid-step toward the camera at a slight angle, one foot forward with the heel just lifting and the other foot flat behind, her right hand raised tucking a strand of hair behind her ear with five natural fingers, her left hand holding a plain lidded paper coffee cup at waist height with five natural fingers, shoulders relaxed, looking into the lens with a bright playful closed-lip smile, a single natural walking moment. Outfit is a vintage cafe look: an olive suede cropped jacket with soft matte suede texture and plain collar worn open over a thin cream fine-knit top with visible rib texture and an elegant neckline, a plain mustard knit scarf draped loosely around her neck, high-waisted indigo flare jeans with visible denim weave and plain stitching flaring below the knee, a plain tan suede shoulder bag on her left shoulder, cream plain low sneakers, both shoes clearly visible with exactly two shoes, no prints, no graphics and no logos anywhere, the paper cup completely blank. Setting is a retro vintage cafe interior in Euljiro, Seoul at early evening: worn herringbone wood floor and cream-and-olive square wall tiles as perspective baselines, dark wooden tables and rattan chairs softly blurred behind her, a plain potted plant and a hanging amber pendant lamp as quiet props, completely blank walls with absolutely no signs, no menu boards, no lettering and no posters, background gently blurred. One main light source only: warm amber pendant light from above camera-right with gentle reflected fill, nose-tip highlight, light through the curly hair strands, natural catchlight in both eyes, lash shadows, shallow depth of field, shot on a 35mm lens. Ordinary phone photo texture with retro film mood, slight grain, mild shadow noise, auto white balance and gentle compression, face and eyes sharpest. Five-color palette of olive, mustard, indigo, cream and warm wood brown, slightly off-center composition, colors not poster-graded. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, hand fused to hair or cup, extra shoes, floating shoes, clipping, text, watermark, logo, readable signage, menu text, childlike appearance, oversized head.",
+     "summary_ko": "하프업 레이어드 펌에 올리브 스웨이드 재킷과 머스터드 머플러, 인디고 플레어 진을 입고 무지 테이크아웃 컵을 들고 카페로 걸어 들어오는 전신 컷.",
+     "breakdown_ko": {
+      "face": "상큼 과즙상, V라인 동안, 밝은 닫힌 입 미소",
+      "hair": "애쉬브라운 어깨 레이어드 펌, 하프업 포니테일, 시스루뱅",
+      "outfit": "올리브 스웨이드 크롭 재킷+크림 얇은 니트탑+머스터드 니트 머플러+인디고 플레어 진+탄 스웨이드 숄더백+크림 스니커즈",
+      "background": "을지로 빈티지 카페, 헤링본 우드 바닥·타일벽·라탄 의자·펜던트 조명, 간판·메뉴 텍스트 없음",
+      "pose": "전신, 걸어 들어오며 한 손 머리 넘기기·다른 손 무지 컵 들기"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B034",
+     "pub_file": "images/models/CP-20270102-B034-03-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 439002,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 80958,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1-TUDvhBemhqF0oYesvJR6385wHrSUA6d",
+     "original_view_url": "https://drive.google.com/file/d/1-TUDvhBemhqF0oYesvJR6385wHrSUA6d/view",
+     "original_drive_file_id": "1-TUDvhBemhqF0oYesvJR6385wHrSUA6d",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-17",
+      "outfit_id": "OUT-104",
+      "palette_id": "PAL-104",
+      "pose_id": "POSE-102"
+     }
+    },
+    {
+     "id": "CP-20270102-B034-04",
+     "file": "images/CP-20270102-B034-04.webp",
+     "sha256": "3e20a098dcdd59f6ae4f7d06d2bbccb103a1b815ece05194170dd123a395e3b6",
+     "title": "머스터드 트위드 타일벽 기대기",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "일상·카페",
+     "outfit_code": "VT",
+     "impression": "고급 여배우상",
+     "hair": "다크브라운 슬릭 긴 머리 로우 포니테일",
+     "background": "을지로 빈티지 카페 크림올리브 타일벽 저녁 초입",
+     "action": "타일벽에 기대어 뒤돌아보기",
+     "framing": "전신",
+     "lighting": "따뜻한 앰버 벽등 조명",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 full-body photograph from crown to shoes, shot from a natural distance and slightly above eye level with headroom above and floor visible below, of a completely new individual Korean woman aged 20 to 21, an elegant actress style adult model with a small head and 8.5-head proportions, balanced head-to-body proportion, face not oversized and occupying less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, never a straight or masculine torso. Refined actress face type: soft oval gentle V-line face, delicate jawline, elegant almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow, fine lip lines and light clear-gloss finish, clean idol-style minimal makeup with soft rose blush, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, natural soft shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is sleek straight long hair gathered into a low ponytail at the nape with a plain dark band, glossy dark brown, side-swept front strands framing one cheek, a few natural stray hairs at the hairline, hair never piercing skin or eyes, face fully visible and the ponytail falling over one shoulder. Pose: leaning her left shoulder and hip lightly against a tiled cafe wall, ankles crossed with one foot in front of the other, body angled away while she turns her head back over her shoulder to look into the lens with a calm soft expression and lips gently closed, her right hand adjusting the strap of her shoulder bag at her collarbone with five natural fingers, her left arm folded loosely across her waist with five natural fingers resting on her right elbow. Outfit is a vintage cafe look: a mustard tweed longline jacket with visible woven boucle micro texture in mustard and olive threads, plain notched collar, plain dark buttons worn open, long sleeves with plain cuffs, over a thin indigo fine-knit top with visible rib texture and an elegant neckline, high-waisted dark indigo flare jeans with visible denim weave and plain stitching, a plain olive suede shoulder bag on her right shoulder, dark brown plain heeled loafers, both shoes flat on the floor with exactly two shoes visible, no prints, no graphics and no logos anywhere. Setting is a retro vintage cafe interior in Euljiro, Seoul at early evening: cream-and-olive square wall tiles with dark grout lines as a grid baseline behind her, dark wood trim and a worn wooden bench edge, a plain ceramic teapot and a small plain vase with dried flowers on a side shelf as quiet props, completely blank walls with absolutely no signs, no menu boards, no lettering and no posters, background gently blurred. One main light source only: warm amber wall-sconce light from camera-left with gentle reflected fill, nose-tip highlight, light along the sleek ponytail strands, natural catchlight in both eyes, lash shadows, shallow depth of field, shot on a 35mm lens. Ordinary phone photo texture with retro film mood, slight grain, mild shadow noise, auto white balance and gentle compression, face and eyes sharpest. Five-color palette of mustard, olive, indigo, cream tile and dark wood brown, slightly off-center composition, colors not poster-graded. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, hand fused to bag strap, extra shoes, floating shoes, clipping, text, watermark, logo, readable signage, menu text, childlike appearance, oversized head.",
+     "summary_ko": "로우 포니테일에 머스터드 트위드 롱라인 재킷과 인디고 니트, 다크 인디고 플레어 진을 입고 크림·올리브 타일벽에 기대어 뒤돌아보는 전신 컷.",
+     "breakdown_ko": {
+      "face": "고급 여배우상, V라인 동안, 차분한 뒤돌아보기",
+      "hair": "다크브라운 슬릭 긴 머리 로우 포니테일, 사이드 앞머리",
+      "outfit": "머스터드·올리브 트위드 롱라인 재킷+인디고 얇은 니트탑+다크인디고 플레어 진+올리브 스웨이드 숄더백+다크브라운 힐 로퍼",
+      "background": "을지로 빈티지 카페, 크림·올리브 타일벽·우드 벤치·티팟·드라이플라워, 간판·메뉴 텍스트 없음",
+      "pose": "전신, 타일벽에 어깨 기대고 발목 교차, 가방끈 잡으며 뒤돌아보기"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B034",
+     "pub_file": "images/models/CP-20270102-B034-04-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 495628,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 102362,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1yag8_WshzndRJ2rgJlEs-IO70fdTVyCC",
+     "original_view_url": "https://drive.google.com/file/d/1yag8_WshzndRJ2rgJlEs-IO70fdTVyCC/view",
+     "original_drive_file_id": "1yag8_WshzndRJ2rgJlEs-IO70fdTVyCC",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-35",
+      "outfit_id": "OUT-105",
+      "palette_id": "PAL-105",
+      "pose_id": "POSE-103"
+     }
+    }
+   ]
+  },
+  {
+   "batch_id": "CP-20270102-B035",
+   "created_at": "2027-01-02T10:20:00+09:00",
+   "source": "seolsia",
+   "items": [
+    {
+     "id": "CP-20270102-B035-01",
+     "file": "images/CP-20270102-B035-01.webp",
+     "sha256": "58c75b10bef98013b89a10979b97ac9a39702dc32299febcee529eb7a649c68d",
+     "title": "여의도 로비 네이비 더블 블레이저 전신",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "오피스룩",
+     "outfit_code": "OF",
+     "impression": "청순 사슴상",
+     "hair": "로우 포니테일 다크브라운 센터 가르마",
+     "background": "여의도 유리 빌딩 로비 겨울 오후",
+     "action": "콘트라포스토 허리 손 전신 서기",
+     "framing": "전신",
+     "lighting": "겨울 오후 유리창 햇살",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 full-body photograph, head to shoes fully inside the frame with breathing room above the crown and below the heels, shot from a natural distance, of a completely new individual Korean woman aged 20 to 21, an adult office-model with a small head and 8.5-head proportions, balanced head-to-body proportion, face not oversized and occupying less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, never a straight or masculine torso. Pure deer-like face type: soft oval gentle V-line face, delicate jawline, large clear almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow, fine lip lines and a light clear-gloss finish, clean minimal makeup with a whisper of rose blush, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, soft natural shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is sleek straight dark brown hair gathered into a low polished ponytail falling to mid-back, center part, a few fine stray hairs escaping at the hairline and beside one cheek, hair never piercing skin or eyes, face and hair end fully visible. Pose: standing contrapposto in a lobby, weight on her left leg, right knee softly bent, left hand resting lightly on her waist with five natural fingers, right arm relaxed holding a small plain cool-grey shoulder bag by its strap, shoulders level, chin level, steady gaze into the lens with the faintest closed-lip smile that never fully forms, one quiet moment only. Outfit, winter office tailoring: a deep navy tailored double-breasted blazer with defined shoulders, nipped waist and long line, fine wool twill micro texture, plain dark buttons fully buttoned and correctly closed, worn over a white silk blouse with an elegant neckline that tastefully shows natural cleavage and a soft sheen at the collar, high-waist cool-grey wide-leg slacks with a sharp pressed crease falling straight to the ankle, plain deep navy pointed stilettos, both shoes flat on the polished floor, exactly two shoes, no prints, no logos, no lettering anywhere. Setting: the glass lobby of a Yeouido finance tower in midwinter, tall plain glass curtain wall and slim dark mullions as vertical perspective lines behind her, pale stone floor with a soft reflection, a plain stone planter with a bare winter branch and a low plain bench as quiet props, blurred cool city shapes beyond the glass, absolutely no signs, no posters, no readable text. One main light source only: low winter afternoon sun entering through the glass from camera-left with gentle reflected fill from the stone floor, nose-tip highlight, light threading through the ponytail edge, natural catchlight in both eyes, lash shadows, shallow depth of field, shot on an 85mm lens with subtle film grain. Five-color palette of deep navy, cool grey, white, dark brown and pale stone, slightly off-center composition, colors not poster-graded. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, extra shoes, floating shoes, unbuttoned or misaligned blazer closure, clipping, text, watermark, logo, readable signage, childlike appearance, oversized head, chubby proportions.",
+     "summary_ko": "로우 포니테일에 딥 네이비 더블 블레이저와 화이트 실크 블라우스, 쿨 그레이 와이드 슬랙스를 입고 여의도 유리 빌딩 로비에서 허리에 손을 얹은 전신 컷.",
+     "breakdown_ko": {
+      "face": "청순 사슴상, V라인 동안, 옅은 닫힌 입 미소",
+      "hair": "다크브라운 로우 포니테일, 센터 가르마, 잔머리",
+      "outfit": "딥 네이비 테일러드 더블 블레이저(오픈 착용)+화이트 실크 블라우스+쿨 그레이 하이웨이스트 와이드 슬랙스+네이비 스틸레토+그레이 숄더백, 로고·텍스트 없음",
+      "background": "여의도 유리 빌딩 로비, 유리 커튼월·겨울 가지 화분·석재 벤치, 간판 텍스트 없음",
+      "pose": "전신, 콘트라포스토로 서서 한 손 허리, 다른 손 가방 스트랩"
+     },
+     "is_best": true,
+     "best_reason": "전신 비율과 오피스룩 실루엣이 또렷하고 로비 배경 썸네일 가독성이 높아 재사용·영상 후보로 적합",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B035",
+     "pub_file": "images/models/CP-20270102-B035-01-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 396724,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 62306,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1zAW3Oms65FReMD6xGYkTpRZE0HI5bWij",
+     "original_view_url": "https://drive.google.com/file/d/1zAW3Oms65FReMD6xGYkTpRZE0HI5bWij/view",
+     "original_drive_file_id": "1zAW3Oms65FReMD6xGYkTpRZE0HI5bWij",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-24",
+      "outfit_id": "OUT-90",
+      "palette_id": "PAL-90",
+      "pose_id": "POSE-01"
+     },
+     "motion_draft": {
+      "action": "허리에 손 얹고 카메라 응시",
+      "dialogue_ko": "회의 시작할까요?",
+      "lighting": "겨울 오후 유리창 햇살",
+      "location": "여의도 유리 빌딩 로비",
+      "outfit": "네이비 더블 블레이저+그레이 슬랙스"
+     }
+    },
+    {
+     "id": "CP-20270102-B035-02",
+     "file": "images/CP-20270102-B035-02.webp",
+     "sha256": "c6b5e199a756dd37bbbc855e0ee7598abafe9fbd4dd64148ff16c7b26568f25a",
+     "title": "광화문 로비 그레이 하프코트 단발",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "오피스룩",
+     "outfit_code": "OF",
+     "impression": "쿨톤 도도상",
+     "hair": "블루블랙 슬릭 단발 사이드 가르마",
+     "background": "광화문 오피스 로비 겨울 황혼 유리창",
+     "action": "무지 폴더 들고 창가에서 돌아보기",
+     "framing": "상반신",
+     "lighting": "겨울 황혼 석양빛",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 medium photograph, framed from mid-thigh up with generous space above her head, shot from a natural distance, of a completely new individual Korean woman aged 20 to 21, an adult office-model with a small head and 8.5-head proportions, balanced head-to-body proportion, face not oversized and occupying less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, never a straight or masculine torso. Cool chic face type: refined oval V-line face with a slightly sharper jawline, sleek straight brows, elongated almond eyes with natural symmetrical aegyosal, fine lower lashes, crisp catchlights and tack-sharp focus on eyes and lashes, straight slender nose with a defined bridge and neat tip, muted rose lips with a defined cupid's bow, fine lip lines and a satin finish, clean cool-toned minimal makeup, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, soft natural shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is a sleek chin-to-shoulder bob in blue-black, side parted with one side tucked behind the ear, blunt clean ends curving slightly inward, a few fine stray hairs at the hairline, hair never piercing skin or eyes, face and bob ends fully visible and not cropped. Pose: standing three-quarter turned beside a lobby window, body angled to camera-left, head turned back toward the lens with a calm confident gaze and relaxed closed lips, both arms holding a plain unmarked slim document folder flat against her waist, fingers natural and separated, exactly five fingers on each hand, elbows tucked softly, one still moment only. Outfit, winter office tailoring: a cool-grey tailored half coat with structured shoulders and a clean straight fall to mid-thigh, brushed wool micro texture, plain hidden closure worn open with the front edges hanging straight and symmetrical, over a deep navy satin blouse with an elegant neckline that tastefully shows natural cleavage and liquid sheen folds, winter-white high-waist straight slacks with a pressed crease just visible below the coat hem, plain cool-grey pointed ankle boots partly visible at the bottom edge, exactly two boots planted on the floor, no prints, no logos, no lettering anywhere. Setting: inside a Gwanghwamun office tower lobby at winter dusk, floor-to-ceiling plain glass behind her showing a blurred indigo city street and bare winter trees, a slim dark window frame as a vertical baseline, a plain pale stone column edge and a low plain console with a bare branch vase as quiet props, absolutely no signs, no posters, no readable text. One main light source only: warm low sunset light raking through the glass from camera-right against the cool dusk, gentle reflected fill, nose-tip highlight, rim light along the bob edge, natural catchlight in both eyes, lash shadows, shallow depth of field, shot on a 50mm lens with subtle film grain. Five-color palette of cool grey, deep navy, winter white, blue-black and warm amber dusk, slightly off-center composition, colors not poster-graded. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, folder fused to hands or coat, extra shoes, floating shoes, asymmetric coat closure, clipping, text, watermark, logo, readable signage, childlike appearance, oversized head, chubby proportions.",
+     "summary_ko": "블루블랙 슬릭 단발에 쿨 그레이 하프코트와 네이비 새틴 블라우스, 윈터 화이트 슬랙스를 입고 황혼 유리창 앞에서 무지 폴더를 든 미디엄 컷.",
+     "breakdown_ko": {
+      "face": "쿨톤 도도상, V라인 동안, 차분한 응시",
+      "hair": "블루블랙 슬릭 단발, 사이드 가르마, 한쪽 귀 뒤로 넘김",
+      "outfit": "쿨 그레이 테일러드 하프코트(오픈)+딥 네이비 새틴 블라우스+윈터 화이트 하이웨이스트 슬랙스+그레이 앵클부츠 상단, 로고·텍스트 없음",
+      "background": "광화문 오피스 로비 황혼 유리창, 앙상한 겨울나무·흐린 거리, 간판 텍스트 없음",
+      "pose": "상반신 미디엄, 몸을 틀고 고개 돌려 응시, 양손으로 무지 폴더"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B035",
+     "pub_file": "images/models/CP-20270102-B035-02-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 390726,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 60160,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1pT7g5qm5fnnsFCozUAD3c1Oe9AdwpM8m",
+     "original_view_url": "https://drive.google.com/file/d/1pT7g5qm5fnnsFCozUAD3c1Oe9AdwpM8m/view",
+     "original_drive_file_id": "1pT7g5qm5fnnsFCozUAD3c1Oe9AdwpM8m",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-16",
+      "outfit_id": "OUT-91",
+      "palette_id": "PAL-91",
+      "pose_id": "POSE-88"
+     }
+    },
+    {
+     "id": "CP-20270102-B035-03",
+     "file": "images/CP-20270102-B035-03.webp",
+     "sha256": "93ee3423c76b122e6a7013960004c79064a6ca144be91b6883ef8206010e8e22",
+     "title": "석양 로비 화이트 블레이저 웨이브",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "오피스룩",
+     "outfit_code": "OF",
+     "impression": "상큼 과즙상",
+     "hair": "체스트넛 롱 소프트 웨이브 시스루뱅",
+     "background": "여의도 유리 로비 겨울 석양",
+     "action": "블레이저 단추에 손 얹고 미소",
+     "framing": "상반신",
+     "lighting": "겨울 석양 골든아워",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 tight upper-body photograph, framed from the waist up yet shot from a natural distance so the face stays small in frame, generous space above her head, of a completely new individual Korean woman aged 20 to 21, an adult office-model with a small head and 8.5-head proportions, balanced head-to-body proportion, face not oversized and occupying less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, never a straight or masculine torso. Fresh fruity face type: soft rounded oval V-line face, delicate jawline, round bright almond eyes with natural symmetrical aegyosal, fine lower lashes, sparkling catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, coral-rose softly plump lips with subtle cupid's bow, fine lip lines and a light clear-gloss finish, clean minimal makeup with peach blush high on the cheeks, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, soft natural shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is long soft chestnut-brown waves falling over one shoulder to the waist, loose airy curls with visible individual strands, wispy see-through bangs, a few fine stray hairs across one cheek left untouched, hair never piercing skin or eyes, face and hair ends fully visible. Pose: standing in three-quarter view, torso turned slightly to camera-right, head tilted a degree toward the lens with bright eyes just lifting to meet the camera and a gentle closed-lip smile, her right hand raised to chest height lightly touching the top button of her blazer with relaxed separated fingers, exactly five natural fingers, left arm relaxed down out of the lower frame edge, one quiet moment only. Outfit, winter office tailoring: a winter-white tailored double-breasted blazer with defined shoulders and a nipped waist, fine wool crepe micro texture, plain white buttons correctly closed except the top one her fingers touch, worn over a deep navy silk blouse with an elegant neckline that tastefully shows natural cleavage and a soft sheen, the high waistband of cool-grey slacks just visible at the bottom edge, a slim plain silver-tone watch with a blank unmarked dial on her left wrist, no prints, no logos, no lettering anywhere. Setting: a Yeouido glass tower lobby in late winter afternoon, tall plain glass panes and slim dark mullions as vertical perspective lines, a pale stone wall edge and a plain planter with a bare winter branch softly blurred behind her, cool blurred towers beyond the glass, absolutely no signs, no posters, no readable text. One main light source only: golden winter sunset light streaming through the glass from camera-left with gentle reflected fill, nose-tip highlight, sunlight threading through the wavy hair strands, natural catchlight in both eyes, lash shadows, shallow depth of field, shot on an 85mm lens with subtle film grain. Five-color palette of winter white, deep navy, cool grey, chestnut brown and warm gold, slightly off-center composition, colors not poster-graded. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, hand fused to blazer button, misaligned blazer closure, readable watch dial, clipping, text, watermark, logo, readable signage, childlike appearance, oversized head, chubby proportions.",
+     "summary_ko": "체스트넛 롱 웨이브에 윈터 화이트 더블 블레이저와 네이비 실크 블라우스를 입고 석양 유리 로비에서 단추에 손을 얹은 타이트 상반신 컷.",
+     "breakdown_ko": {
+      "face": "상큼 과즙상, V라인 동안, 피치 블러시, 닫힌 입 미소",
+      "hair": "체스트넛 롱 소프트 웨이브, 시스루뱅, 잔머리",
+      "outfit": "윈터 화이트 테일러드 더블 블레이저+딥 네이비 실크 블라우스+쿨 그레이 슬랙스 허리밴드+무지 다이얼 시계, 로고·텍스트 없음",
+      "background": "여의도 유리 로비 석양, 유리창·겨울 가지 화분, 간판 텍스트 없음",
+      "pose": "상반신 타이트, 한 손 블레이저 단추에 얹고 고개 살짝 기울임"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B035",
+     "pub_file": "images/models/CP-20270102-B035-03-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 516290,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 66026,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=18A9UqCTEEJ3fonHVgdJby49XxMrqjwb9",
+     "original_view_url": "https://drive.google.com/file/d/18A9UqCTEEJ3fonHVgdJby49XxMrqjwb9/view",
+     "original_drive_file_id": "18A9UqCTEEJ3fonHVgdJby49XxMrqjwb9",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-14",
+      "outfit_id": "OUT-92",
+      "palette_id": "PAL-92",
+      "pose_id": "POSE-89"
+     }
+    },
+    {
+     "id": "CP-20270102-B035-04",
+     "file": "images/CP-20270102-B035-04.webp",
+     "sha256": "9b9c83d7f2d735849116438caca5a891b3b13f677de0ee9424f217e346efa186",
+     "title": "광화문 석양 거리 네이비 하프코트 뒤돌아보기",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "오피스룩",
+     "outfit_code": "OF",
+     "impression": "고급 여배우상",
+     "hair": "다크브라운 중단발 레이어드 하프업 트위스트",
+     "background": "광화문 대로 겨울 석양 거리",
+     "action": "걸으며 어깨 너머 뒤돌아보기",
+     "framing": "전신",
+     "lighting": "겨울 석양 앰버빛",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 full-body photograph, head to shoes fully inside the frame with breathing room above the crown and below the boots, shot from a natural distance, of a completely new individual Korean woman aged 20 to 21, an adult office-model with a small head and 8.5-head proportions, balanced head-to-body proportion, face not oversized and occupying less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, never a straight or masculine torso. Refined actress face type: elegant oval V-line face, delicate jawline, graceful almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow, fine lip lines and a light clear-gloss finish, clean minimal makeup with soft rose blush, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, soft natural shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is medium-length layered dark brown hair in a soft half-up twist, the top section loosely pinned back while the lower layers fall past the shoulders with airy ends, face-framing strands left loose, a few fine stray hairs lifted by the cold evening breeze, hair never piercing skin or eyes, face and hair ends fully visible. Pose: walking away down a winter city sidewalk and looking back over her right shoulder at the camera, mid-stride with one leg forward and the other trailing, coat hem swinging slightly with the step, her right hand holding the strap of a plain deep navy shoulder bag, left arm swinging naturally, fingers relaxed and separated, exactly five fingers on each hand, gaze steady into the lens with a soft closed-lip smile, one walking moment only. Outfit, winter office tailoring: a deep navy belted tailored half coat with structured shoulders and a defined waist, fine wool twill micro texture, plain dark buttons correctly closed and a plain self belt tied neatly at the waist, a white fine-knit scarf looped once around her neck with both ends hanging straight, a glimpse of cool-grey satin blouse at the neckline, deep navy high-waist tapered slacks with a pressed crease ending at the ankle, plain cool-grey pointed ankle boots, both boots in contact with the pavement, exactly two boots, no prints, no logos, no lettering anywhere. Setting: a wide Gwanghwamun avenue sidewalk at winter sunset, blurred glass office towers and bare winter trees lining the street, a plain stone curb and a slim dark lamppost as perspective baselines, faint breath-cold blue dusk in the shadows, absolutely no signs, no shop lettering, no posters, no readable text. One main light source only: low amber winter sunset light from behind camera-left with gentle reflected fill off the pale pavement, nose-tip highlight, rim light through the loose hair strands, natural catchlight in both eyes, lash shadows, shallow depth of field, shot on a 50mm lens with subtle film grain. Five-color palette of deep navy, white, cool grey, dark brown and amber dusk, slightly off-center composition, colors not poster-graded. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, extra shoes, floating boots, twisted or misaligned coat belt, scarf fused to coat, clipping, text, watermark, logo, readable signage, childlike appearance, oversized head, chubby proportions.",
+     "summary_ko": "하프업 트위스트 헤어에 네이비 벨티드 하프코트와 화이트 머플러, 네이비 슬랙스를 입고 광화문 석양 거리를 걸으며 뒤돌아보는 전신 컷.",
+     "breakdown_ko": {
+      "face": "고급 여배우상, V라인 동안, 부드러운 닫힌 입 미소",
+      "hair": "다크브라운 중단발 레이어드 하프업 트위스트, 얼굴 옆 잔머리",
+      "outfit": "딥 네이비 벨티드 테일러드 하프코트+화이트 니트 머플러+네이비 하이웨이스트 테이퍼드 슬랙스+쿨 그레이 앵클부츠+네이비 숄더백, 로고·텍스트 없음",
+      "background": "광화문 대로 겨울 석양, 유리 빌딩·앙상한 나무·가로등, 간판 텍스트 없음",
+      "pose": "전신, 걸으며 어깨 너머 뒤돌아보기, 한 손 가방 스트랩"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B035",
+     "pub_file": "images/models/CP-20270102-B035-04-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 534392,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 104404,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1ZzCubO-KI6iRO--iGF4zV5gboyDsZLD1",
+     "original_view_url": "https://drive.google.com/file/d/1ZzCubO-KI6iRO--iGF4zV5gboyDsZLD1/view",
+     "original_drive_file_id": "1ZzCubO-KI6iRO--iGF4zV5gboyDsZLD1",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-22",
+      "outfit_id": "OUT-93",
+      "palette_id": "PAL-93",
+      "pose_id": "POSE-90"
+     }
+    }
+   ]
+  },
+  {
+   "batch_id": "CP-20270102-B036",
+   "created_at": "2027-01-02T10:15:00+09:00",
+   "source": "seolsia",
+   "items": [
+    {
+     "id": "CP-20270102-B036-01",
+     "file": "images/CP-20270102-B036-01.webp",
+     "sha256": "6a00e36b2e59a6957af65190e658fd3e8fd60edf302de87688308a5de6b51ea3",
+     "title": "실버 유광 패딩 비니 전신",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "스트릿",
+     "outfit_code": "ST",
+     "impression": "청순 사슴상",
+     "hair": "긴 생머리 블랙 니트 비니 시스루뱅",
+     "background": "겨울 오후 연남동 카페 골목",
+     "action": "콘트라포스토 한손 허리",
+     "framing": "전신",
+     "lighting": "겨울 맑은 오후 역광",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 full-body photograph, head to shoes fully inside the frame with space above the beanie and below the boots, shot from a natural distance, of a completely new individual Korean woman aged 20 to 21, a K-pop idol style adult model with a small head and 8.5-head proportions, balanced head-to-body proportion, face occupying less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips clearly kept even under a cropped puffer, never a straight or masculine torso, never childlike. Pure deer-like face type: soft oval gentle V-line face, delicate jawline, large clear almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow and fine lip lines, clean idol-style minimal makeup, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, soft natural shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is long straight dark brown hair falling past the chest on both sides under a plain black ribbed knit beanie with no logo, wispy see-through bangs visible below the beanie edge, hair ends fully visible and not cropped, a few natural stray hairs lifted by cold winter air, hair never piercing skin or eyes. Pose is a relaxed contrapposto standing front to camera in a cafe alley: weight on her left leg, right knee softly bent, left hand resting on her waist with five natural fingers, right arm hanging relaxed holding nothing, chin level, steady gaze into the lens with the faintest closed-lip smile that never fully forms, shoulders relaxed. Outfit is Y2K winter athleisure: a cropped glossy silver short puffer jacket with visible quilted channels, high collar open at the front and elastic hem ending at the waist, worn over a fitted plain white slim zip-up top zipped to mid-chest with fine ribbed knit texture, high-waisted plain black wide training pants with a clean drawstring waistband and wide legs pooling slightly over chunky plain beige suede winter boots, every closure correctly fastened, exactly two boots both flat on the pavement, no logos, no prints, no lettering anywhere. Setting is a quiet cafe alley in Yeonnam-dong, Seoul, on a clear winter afternoon: pale plaster cafe walls and a plain canvas awning edge as perspective lines, leafless dry winter tree branches overhead, a plain wooden bench and a matte black bicycle rack as quiet props, completely blank shopfronts with absolutely no signs, no lettering and no posters, no green grass, muted city rooftops far behind, background gently blurred. One main light source only: low winter afternoon sunlight backlighting her from behind camera-right with gentle reflected fill from the pale wall, rim light along the beanie and hair strands, nose-tip highlight, natural catchlight in both eyes, lash shadows, shallow depth of field, shot on a 35mm lens. Ordinary phone photo texture with slight grain, mild shadow noise, auto white balance and gentle compression, face and eyes sharpest. Five-color palette of silver, white, black, beige and pale winter blue-grey, slightly off-center composition, colors not poster-graded. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, extra shoes, floating feet, bag strap clipping into the puffer, text, watermark, logo, readable signage, green lawn, childlike appearance, oversized head.",
+     "summary_ko": "블랙 비니와 긴 생머리에 실버 유광 크롭 패딩·화이트 집업·블랙 와이드 트레이닝·베이지 어그를 입고 겨울 오후 연남동 카페 골목에서 콘트라포스토로 선 전신 컷.",
+     "breakdown_ko": {
+      "face": "청순 사슴상, V라인 동안, 옅은 닫힌 입 미소",
+      "hair": "긴 생머리, 블랙 니트 비니, 시스루뱅, 잔머리",
+      "outfit": "실버 유광 크롭 숏패딩+화이트 슬림 집업+블랙 와이드 트레이닝 팬츠+베이지 어그, 로고 없음",
+      "background": "겨울 오후 연남동 카페 골목, 마른 겨울나무·벤치·자전거 거치대, 간판 텍스트 없음",
+      "pose": "전신, 콘트라포스토, 한 손 허리, 다른 팔 자연스럽게 내림"
+     },
+     "is_best": true,
+     "best_reason": "실버 패딩 전신 비율과 비니·긴 생머리 조합이 또렷해 썸네일과 영상 후보로 적합",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B036",
+     "pub_file": "images/models/CP-20270102-B036-01-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 505618,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 99006,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1pR8uvf03-pcEigxBUw2GWCCsRbBa33WH",
+     "original_view_url": "https://drive.google.com/file/d/1pR8uvf03-pcEigxBUw2GWCCsRbBa33WH/view",
+     "original_drive_file_id": "1pR8uvf03-pcEigxBUw2GWCCsRbBa33WH",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-35",
+      "outfit_id": "OUT-90",
+      "palette_id": "PAL-90",
+      "pose_id": "POSE-01"
+     },
+     "motion_draft": {
+      "action": "콘트라포스토로 서서 카메라 보기",
+      "dialogue_ko": "오늘 룩 어때?",
+      "lighting": "맑은 겨울 오후 역광",
+      "location": "겨울 오후 연남동 카페 골목",
+      "outfit": "실버 유광 패딩+블랙 와이드 팬츠"
+     }
+    },
+    {
+     "id": "CP-20270102-B036-02",
+     "file": "images/CP-20270102-B036-02.webp",
+     "sha256": "80de5efa07dfaab13a2c7de4fd07ac0c74c331ad4d1b5ac5798ec7769bfd478e",
+     "title": "블랙 매트 패딩 단발 뒤돌아보기",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "스트릿",
+     "outfit_code": "ST",
+     "impression": "쿨톤 도도상",
+     "hair": "센터 가르마 블랙 단발 보브",
+     "background": "겨울 오후 연남동 벽돌 카페 골목",
+     "action": "걷다 멈춰 뒤돌아보기",
+     "framing": "상반신",
+     "lighting": "겨울 맑은 오후 역광",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 upper-body photograph, waist-up framing shot from a natural distance with generous space above her head, of a completely new individual Korean woman aged 20 to 21, a cool-toned K-pop idol style adult model with a small head and 8.5-head proportions, balanced head-to-body proportion, face occupying less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips clearly kept even under a cropped puffer, never a straight or masculine torso, never childlike. Cool chic face type: soft oval gentle V-line face, delicate jawline, sharp elegant almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow, fine lip lines and light clear-gloss finish, clean idol-style minimal makeup in cool pink tones, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, soft natural shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is a sleek chin-length black bob with a center part and blunt ends curving slightly inward, glossy straight strands framing both cheeks, a few natural stray hairs across the forehead from cold air, hair ends fully visible and not cropped, hair never piercing skin or eyes. Pose is a three-quarter turn glancing back over her shoulder while pausing mid-walk in a cafe alley: torso angled away from camera, face turned back toward the lens, eyes steady into the lens with a calm confident almost-smile, one hand slipped into the puffer pocket, the other arm relaxed at her side with five natural fingers, shoulders slightly rotated, a caught paparazzi moment. Outfit is Y2K winter athleisure: a cropped matte black short puffer jacket with visible quilted channels, high stand collar and a plain silver zipper half-open at the front, worn over a fitted metallic silver slim zip-up top with fine ribbed texture zipped to the collarbone, the high waistband of plain black leggings just visible at the bottom edge, every closure correctly fastened, no logos, no prints, no lettering anywhere. Setting is a quiet cafe alley in Yeonnam-dong, Seoul, on a clear winter afternoon: warm grey brick cafe wall and a plain dark window frame as perspective lines, leafless dry winter tree branches above, a plain stacked cafe chair and a matte planter with dry winter twigs as quiet props, completely blank shopfronts with absolutely no signs, no lettering and no posters, no green grass, soft city shapes far behind, background gently blurred. One main light source only: low winter afternoon sunlight from behind camera-left rimming the bob hair edge with gentle reflected fill from the brick wall, nose-tip highlight, sunlight through the hair ends, natural catchlight in both eyes, lash shadows, shallow depth of field, shot on a 50mm lens. Ordinary phone photo texture with slight grain, mild shadow noise, auto white balance and gentle compression, face and eyes sharpest. Five-color palette of black, silver, warm grey, brick brown and pale winter blue-grey, slightly off-center composition, colors not poster-graded. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, hand fused into the pocket, text, watermark, logo, readable signage, green lawn, childlike appearance, oversized head.",
+     "summary_ko": "블랙 단발 보브에 블랙 매트 크롭 패딩과 실버 슬림 집업을 입고 겨울 오후 벽돌 카페 골목에서 걷다 멈춰 뒤돌아보는 상반신 컷.",
+     "breakdown_ko": {
+      "face": "쿨톤 도도상, V라인 동안, 차분한 거의 미소",
+      "hair": "센터 가르마 블랙 단발 보브, 잔머리",
+      "outfit": "블랙 매트 크롭 숏패딩+메탈릭 실버 슬림 집업+블랙 레깅스 허리밴드, 로고 없음",
+      "background": "겨울 오후 연남동 벽돌 카페 골목, 마른 겨울나무·쌓인 의자·화분, 간판 텍스트 없음",
+      "pose": "상반신, 3/4 턴으로 뒤돌아보기, 한 손 패딩 주머니"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B036",
+     "pub_file": "images/models/CP-20270102-B036-02-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 491668,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 101146,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=11Nyzhjnovl7SK4tgHHvwOGBntQF41QKy",
+     "original_view_url": "https://drive.google.com/file/d/11Nyzhjnovl7SK4tgHHvwOGBntQF41QKy/view",
+     "original_drive_file_id": "11Nyzhjnovl7SK4tgHHvwOGBntQF41QKy",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-16",
+      "outfit_id": "OUT-91",
+      "palette_id": "PAL-91",
+      "pose_id": "POSE-89"
+     }
+    },
+    {
+     "id": "CP-20270102-B036-03",
+     "file": "images/CP-20270102-B036-03.webp",
+     "sha256": "d7f513beb7545537910528de1c784a083b4e43559030d212cbea12a287972ea3",
+     "title": "화이트 매트 패딩 벽 기대기 전신",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "스트릿",
+     "outfit_code": "ST",
+     "impression": "상큼 과즙상",
+     "hair": "애쉬브라운 중단발 웨이브 펌",
+     "background": "겨울 오후 연남동 카페 골목 벽 앞",
+     "action": "벽에 기대 다리 교차",
+     "framing": "전신",
+     "lighting": "겨울 맑은 오후 역광",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 full-body photograph, head to sneakers fully inside the frame with space above her head and below her shoes, shot from a natural distance at a slight low angle, of a completely new individual Korean woman aged 20 to 21, a K-pop idol style adult model with a small head and 8.5-head proportions, balanced head-to-body proportion, face occupying less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips clearly kept even under a cropped puffer, never a straight or masculine torso, never childlike. Fresh fruity face type: soft oval gentle V-line face, delicate jawline, round bright almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow, fine lip lines and light clear-gloss finish, clean idol-style minimal makeup with peach blush, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, soft natural shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is a medium-length soft wavy perm in warm ash brown ending at the collarbones, airy loose waves with wispy bangs, a few natural stray hairs lifted by cold winter air, hair ends fully visible and not cropped, hair never piercing skin or eyes. Pose is leaning one shoulder against a cafe alley wall: back lightly against the wall, one leg crossed in front of the other with both sneakers flat on the pavement, both hands tucked into the puffer pockets, head tilted very slightly, gaze just lifting unfocused toward the lens with a bright soft closed-lip smile, relaxed shoulders, one quiet waiting moment. Outfit is Y2K winter athleisure: a cropped matte white short puffer jacket with visible quilted channels, high collar and a plain black zipper open at the front, worn over a fitted plain black slim zip-up top with fine ribbed knit texture zipped to mid-chest, high-waisted plain silver-grey wide training pants with an elastic waistband and wide legs ending above chunky plain white sneakers, every closure correctly fastened, exactly two sneakers both flat on the ground, no logos, no prints, no lettering anywhere. Setting is a quiet cafe alley in Yeonnam-dong, Seoul, on a clear winter afternoon: pale cream plaster cafe wall she leans on and a plain stone step edge as perspective lines, leafless dry winter tree branches overhead, a plain wooden crate and a matte black outdoor heater silhouette as quiet props, completely blank shopfronts with absolutely no signs, no lettering and no posters, no green grass, muted rooftops far behind, background gently blurred. One main light source only: low winter afternoon sunlight backlighting from behind camera-right with gentle reflected fill from the cream wall, rim light through the wavy hair strands, nose-tip highlight, natural catchlight in both eyes, lash shadows, shallow depth of field, shot on a 35mm lens. Ordinary phone photo texture with slight grain, mild shadow noise, auto white balance and gentle compression, face and eyes sharpest. Five-color palette of white, black, silver-grey, cream and pale winter blue-grey, slightly off-center composition, colors not poster-graded. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, extra shoes, floating feet, legs merging into the wall, text, watermark, logo, readable signage, green lawn, childlike appearance, oversized head.",
+     "summary_ko": "애쉬브라운 중단발 웨이브 펌에 화이트 매트 크롭 패딩·블랙 집업·실버그레이 와이드 팬츠·화이트 스니커즈를 입고 겨울 오후 카페 골목 벽에 기대 선 전신 컷.",
+     "breakdown_ko": {
+      "face": "상큼 과즙상, V라인 동안, 밝은 닫힌 입 미소",
+      "hair": "애쉬브라운 중단발 웨이브 펌, 시스루뱅, 잔머리",
+      "outfit": "화이트 매트 크롭 숏패딩+블랙 슬림 집업+실버그레이 와이드 트레이닝 팬츠+화이트 스니커즈, 로고 없음",
+      "background": "겨울 오후 연남동 카페 골목, 크림 벽·마른 겨울나무·나무 상자·히터, 간판 텍스트 없음",
+      "pose": "전신, 벽에 기대기, 다리 교차, 양손 주머니"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B036",
+     "pub_file": "images/models/CP-20270102-B036-03-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 573666,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 113078,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1Oz8aNr3DCqxmqKCcRszvGFdwtRzEQj8Q",
+     "original_view_url": "https://drive.google.com/file/d/1Oz8aNr3DCqxmqKCcRszvGFdwtRzEQj8Q/view",
+     "original_drive_file_id": "1Oz8aNr3DCqxmqKCcRszvGFdwtRzEQj8Q",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-34",
+      "outfit_id": "OUT-92",
+      "palette_id": "PAL-92",
+      "pose_id": "POSE-90"
+     }
+    },
+    {
+     "id": "CP-20270102-B036-04",
+     "file": "images/CP-20270102-B036-04.webp",
+     "sha256": "b09d8004d95eb3355008f517ccedf07c714a5c65a0622271abbc2f778c76e984",
+     "title": "화이트 유광 패딩 하이포니테일 커피컵",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "스트릿",
+     "outfit_code": "ST",
+     "impression": "고급 여배우상",
+     "hair": "다크 에스프레소 하이 포니테일",
+     "background": "겨울 오후 연남동 아치창 카페 골목",
+     "action": "양손으로 무지 커피컵 감싸기",
+     "framing": "상반신",
+     "lighting": "겨울 맑은 오후 역광",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 upper-body photograph, waist-up framing from a slightly high camera angle shot from a natural distance with generous space above her head, of a completely new individual Korean woman aged 20 to 21, an elegant actress style adult model with a small head and 8.5-head proportions, balanced head-to-body proportion, face occupying less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips clearly kept even under a cropped puffer, never a straight or masculine torso, never childlike. Refined actress face type: soft oval gentle V-line face, delicate jawline, elegant almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow, fine lip lines and light clear-gloss finish, clean idol-style minimal makeup with soft rose blush, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, soft natural shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is a sleek high ponytail in dark espresso brown pulled up from the crown with the ponytail falling behind one shoulder to chest length, smooth hairline with a few natural baby hairs, ponytail end fully visible and not cropped, hair never piercing skin or eyes. Pose is holding a plain takeaway coffee cup with both hands at chest height while standing in a cafe alley: both hands wrapped around the blank white cup with exactly five natural fingers on each hand, correct joints and short natural nails, elbows bent down at her sides, chin slightly lowered, eyes lifted steady into the lens with a warm gentle closed-lip smile, shoulders relaxed and square to camera, one quiet warming-hands moment. Outfit is Y2K winter athleisure: a cropped glossy white short puffer jacket with visible quilted channels, high collar open at the front and elastic hem ending at the waist, worn over a fitted plain black slim zip-up top with fine ribbed knit texture zipped to the collarbone, the waistband of plain black wide training pants just visible at the bottom edge, every closure correctly fastened, no logos, no prints, no lettering anywhere, the coffee cup completely blank with no sleeve text. Setting is a quiet cafe alley in Yeonnam-dong, Seoul, on a clear winter afternoon: pale plaster cafe walls and a plain arched window frame as perspective lines, leafless dry winter tree branches overhead, a plain round cafe table edge and a matte planter with dry winter twigs as quiet props, completely blank shopfronts with absolutely no signs, no lettering and no posters, no green grass, soft city shapes far behind, background gently blurred. One main light source only: low winter afternoon sunlight backlighting from behind camera-left with gentle reflected fill from the pale wall, rim light along the ponytail, nose-tip highlight, natural catchlight in both eyes, lash shadows, shallow depth of field, shot on a 50mm lens. Ordinary phone photo texture with slight grain, mild shadow noise, auto white balance and gentle compression, face and eyes sharpest, the cup slightly softer because it is nearer the lens. Five-color palette of white, black, espresso brown, cream and pale winter blue-grey, slightly off-center composition, colors not poster-graded. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, fingers merging into the cup, text, watermark, logo, readable signage, green lawn, childlike appearance, oversized head.",
+     "summary_ko": "하이 포니테일에 화이트 유광 크롭 패딩과 블랙 슬림 집업을 입고 겨울 오후 아치창 카페 골목에서 양손으로 무지 커피컵을 감싸 든 상반신 컷.",
+     "breakdown_ko": {
+      "face": "고급 여배우상, V라인 동안, 따뜻한 닫힌 입 미소",
+      "hair": "다크 에스프레소 하이 포니테일, 잔머리, 머리끝 보임",
+      "outfit": "화이트 유광 크롭 숏패딩+블랙 슬림 집업+블랙 와이드 팬츠 허리밴드, 로고 없음, 무지 커피컵",
+      "background": "겨울 오후 연남동 카페 골목, 아치창·마른 겨울나무·테이블·화분, 간판 텍스트 없음",
+      "pose": "상반신, 양손으로 커피컵 감싸기, 살짝 하이앵글"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B036",
+     "pub_file": "images/models/CP-20270102-B036-04-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 522316,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 105924,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1LPJowmVNUd0CwU0QbkeiUuPrp0iSTz3A",
+     "original_view_url": "https://drive.google.com/file/d/1LPJowmVNUd0CwU0QbkeiUuPrp0iSTz3A/view",
+     "original_drive_file_id": "1LPJowmVNUd0CwU0QbkeiUuPrp0iSTz3A",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-22",
+      "outfit_id": "OUT-93",
+      "palette_id": "PAL-93",
+      "pose_id": "POSE-91"
+     }
+    }
+   ]
+  },
+  {
+   "batch_id": "CP-20270102-B037",
+   "created_at": "2027-01-02T10:08:44+09:00",
+   "source": "seolsia",
+   "items": [
+    {
+     "id": "CP-20270102-B037-01",
+     "file": "images/CP-20270102-B037-01.webp",
+     "sha256": "f2ab02a13586da9e93b4bf9f18ef1327f0986435924027b404b960eda479d2d1",
+     "title": "북촌 돌담길 핑크 부클 전신 산책",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "스트릿",
+     "outfit_code": "KN",
+     "impression": "청순 사슴상",
+     "hair": "긴 내추럴 웨이브 다크브라운",
+     "background": "북촌 한옥 돌담길·겨울 감나무",
+     "action": "돌담길 걸어오며 스카프 끝 잡기",
+     "framing": "전신",
+     "lighting": "겨울 오후 햇살",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 full-body photograph, head-to-boots framing shot from a natural distance with clear space above her head and both boots fully inside the frame, of a completely new individual Korean woman aged 20 to 21, a K-pop idol style adult model with a small head and 8.5-head proportions, balanced head-to-body proportion, face not oversized and occupying less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, long legs, never a straight or masculine torso. Pure deer-like face type: soft oval gentle V-line face, delicate jawline, large clear almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow, fine lip lines and light clear-gloss finish, clean idol-style minimal makeup with a soft pink blush, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, natural soft shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is long natural loose waves falling past the chest, warm dark brown, soft side part with wispy strands framing the face, a few stray hairs lifted by a cold breeze and resting against her cheek, hair never piercing skin or eyes, face and hair ends fully visible. She walks slowly toward the camera along a narrow stone-walled lane, one foot just stepping forward, both mid-calf boots clearly visible with both soles flat and grounded on the stone pavement, exactly one pair of boots, arms relaxed at her sides, one hand lightly holding the end of her scarf with five natural fingers, the other hand open and relaxed with five natural fingers, short natural nails. She looks gently into the lens with a faint closed-lip smile that has not fully formed, head upright, calm and elegant winter mood. Outfit is an elegant winter feminine look: a cropped soft-pink boucle short jacket with visible boucle loop texture and cream faux-fur trimming along the collar and cuffs, plain round buttons fully fastened, worn over an oatmeal ribbed knit midi dress with fine vertical ribbing that follows her waist and falls below the knees, a beige wool scarf wrapped once around her neck with the ends falling over her chest, plain beige suede mid-calf boots with low block heels, no prints, no graphics and no logos anywhere, all fastenings closed and neat. Setting is a quiet Bukchon hanok lane in Seoul in winter: a traditional Korean stone wall running diagonally behind her as a perspective line, dark tiled hanok roof eaves above the wall, one bare winter persimmon tree with dry branches and a few orange persimmons, pale calm winter sky, dry stone pavement, a plain wooden gate and a plain ceramic jar as quiet props, no green grass, no green bushes, absolutely no signs, no lettering and no posters, background gently blurred. One main light source only: soft pale winter afternoon sunlight from camera-left with gentle reflected fill from the stone wall, nose-tip highlight, light through the wavy hair strands, natural catchlight in both eyes, lash shadows, shallow depth of field, shot on a 50mm lens. Ordinary phone photo texture with slight grain, mild shadow noise, auto white balance and gentle compression, face and eyes sharpest. Five-color palette of soft pink, oatmeal, beige, warm stone grey and pale winter blue, slightly off-center composition, colors not poster-graded. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, extra shoes, floating feet, green lawn, lush greenery, clipping, text, watermark, logo, readable signage, childlike appearance, oversized head.",
+     "summary_ko": "소프트 핑크 퍼 트리밍 부클 숏재킷과 오트밀 골지 니트 원피스에 베이지 스카프·미들부츠를 매치하고 북촌 돌담길을 걸어오는 전신 컷.",
+     "breakdown_ko": {
+      "face": "청순 사슴상, V라인 동안, 옅은 닫힌 입 미소",
+      "hair": "긴 내추럴 웨이브, 다크브라운, 바람 잔머리",
+      "outfit": "소프트 핑크 퍼 트리밍 부클 숏재킷+오트밀 골지 니트 미디 원피스+베이지 울 스카프+베이지 스웨이드 미들부츠, 로고 없음",
+      "background": "북촌 한옥 돌담길, 기와지붕·마른 겨울 감나무·장독·나무 대문, 간판 텍스트·녹지 없음",
+      "pose": "전신, 카메라 쪽으로 걸어오며 한 손으로 스카프 끝 잡기, 부츠 2짝 바닥 밀착"
+     },
+     "is_best": true,
+     "best_reason": "전신 비율과 핑크·오트밀 코디, 감나무 돌담길 배경이 또렷해 썸네일·영상 후보로 적합",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B037",
+     "pub_file": "images/models/CP-20270102-B037-01-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 615226,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 141694,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1_FAfEncoZ66JR4HvJiCrvCrOKCnOSrjy",
+     "original_view_url": "https://drive.google.com/file/d/1_FAfEncoZ66JR4HvJiCrvCrOKCnOSrjy/view",
+     "original_drive_file_id": "1_FAfEncoZ66JR4HvJiCrvCrOKCnOSrjy",
+     "studio_tags": {
+      "pose_id": "POSE-88",
+      "outfit_id": "OUT-90",
+      "hair_id": "HAIR-24",
+      "palette_id": "PAL-90",
+      "character_id": "NEW"
+     },
+     "motion_draft": {
+      "outfit": "핑크 부클 재킷+오트밀 니트 원피스",
+      "location": "북촌 한옥 돌담길",
+      "lighting": "겨울 오후 햇살",
+      "action": "돌담길 걸어오며 스카프 끝 잡기",
+      "dialogue_ko": "북촌 겨울 산책, 같이 걸을래?"
+     }
+    },
+    {
+     "id": "CP-20270102-B037-02",
+     "file": "images/CP-20270102-B037-02.webp",
+     "sha256": "e384a5f27fbbd25f4a066171b402683763a6db511b7644d048294e9a699596b2",
+     "title": "삼청동 돌담 앞 단발 스카프 잡기",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "스트릿",
+     "outfit_code": "KN",
+     "impression": "쿨톤 도도상",
+     "hair": "스트레이트 단발 보브 애쉬브라운",
+     "background": "삼청동 한옥 돌담·감나무 가지",
+     "action": "스카프 끝 잡고 옆 시선",
+     "framing": "상반신",
+     "lighting": "겨울 낮 햇살",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 medium photograph, knees-up framing shot from a natural distance with generous space above her head, of a completely new individual Korean woman aged 20 to 21, a cool-toned K-pop idol style adult model with a small head and 8.5-head proportions, balanced head-to-body proportion, face not oversized and occupying less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, never a straight or masculine torso. Cool chic face type: soft oval gentle V-line face, delicate jawline, sharp elegant almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow, fine lip lines and light clear-gloss finish, clean idol-style minimal makeup in cool pink tones, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, natural soft shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is a sleek straight chin-length bob with blunt ends, cool ash brown, center part with a few wispy strands framing the face, one side tucked behind her ear, a few stray hairs resting against her cheek in the cold air, hair never piercing skin or eyes, face and hair ends fully visible and not cropped. She stands in three-quarter view beside a hanok stone wall, one shoulder lightly leaning near the wall without touching it, holding the hanging end of her scarf up near her collarbone with her right hand, five natural fingers gently curled around the wool with correct joints and short natural nails, her left arm relaxed down along her body with five natural fingers, gaze directed slightly past the camera with a calm composed expression and a very faint closed-lip smile, chin level, elegant and reserved mood. Outfit is a refined winter feminine look: a cropped beige boucle short jacket with visible boucle loop texture and a soft cream faux-fur collar, plain covered buttons fully fastened, worn over a soft-pink ribbed knit midi dress with fine vertical ribbing defining her waist, an oatmeal wool scarf wrapped around her neck with one end held in her hand, the skirt of the dress and the tops of plain beige suede mid-calf boots just visible at the bottom edge, no prints, no graphics and no logos anywhere, all fastenings closed and neat. Setting is a Samcheong-dong hanok lane in Seoul in winter: a rough traditional stone wall filling the background as a textured baseline, dark tiled roof eaves at the top edge, bare dry branches of a winter persimmon tree with two orange persimmons in one upper corner, pale calm winter sky above the roofline, a plain wooden lattice window frame and a plain stone step as quiet props, no green grass, no green bushes, absolutely no signs, no lettering and no posters, background gently blurred. One main light source only: soft pale winter sunlight from camera-right with gentle reflected fill from the stone wall, nose-tip highlight, light along the straight bob hair edge, natural catchlight in both eyes, lash shadows, shallow depth of field, shot on a 50mm lens. Ordinary phone photo texture with slight grain, mild shadow noise, auto white balance and gentle compression, face and eyes sharpest. Five-color palette of beige, soft pink, oatmeal, ash brown and warm stone grey, slightly off-center composition, colors not poster-graded. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, hand fused to scarf, green lawn, lush greenery, clipping, text, watermark, logo, readable signage, childlike appearance, oversized head.",
+     "summary_ko": "베이지 퍼 칼라 부클 숏재킷과 소프트 핑크 골지 니트 원피스에 오트밀 스카프를 두르고 돌담 앞에서 스카프 끝을 잡은 미디엄 컷.",
+     "breakdown_ko": {
+      "face": "쿨톤 도도상, V라인 동안, 차분한 옆 시선",
+      "hair": "스트레이트 단발 보브, 애쉬브라운, 한쪽 귀 뒤로 넘김",
+      "outfit": "베이지 퍼 칼라 부클 숏재킷+소프트 핑크 골지 니트 미디 원피스+오트밀 울 스카프+베이지 미들부츠 상단, 로고 없음",
+      "background": "삼청동 한옥 돌담, 기와 처마·감 2개 달린 마른 가지·격자 창, 간판 텍스트·녹지 없음",
+      "pose": "미디엄(무릎 위), 3/4 각도로 서서 한 손으로 스카프 끝 잡기"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B037",
+     "pub_file": "images/models/CP-20270102-B037-02-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 615698,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 125522,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1VazVRdqE4ufRCCuort7crnf5E7TuQ8mI",
+     "original_view_url": "https://drive.google.com/file/d/1VazVRdqE4ufRCCuort7crnf5E7TuQ8mI/view",
+     "original_drive_file_id": "1VazVRdqE4ufRCCuort7crnf5E7TuQ8mI",
+     "studio_tags": {
+      "pose_id": "POSE-89",
+      "outfit_id": "OUT-91",
+      "hair_id": "HAIR-14",
+      "palette_id": "PAL-91",
+      "character_id": "NEW"
+     }
+    },
+    {
+     "id": "CP-20270102-B037-03",
+     "file": "images/CP-20270102-B037-03.webp",
+     "sha256": "48a0541fb5a2f9dad0efbe1b237e5438d729334b37f97c9168646c3502747715",
+     "title": "감나무 아래 핑크 스카프 양손 잡기",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "스트릿",
+     "outfit_code": "KN",
+     "impression": "상큼 과즙상",
+     "hair": "레이어드 중단발 C컬 밀크티브라운",
+     "background": "북촌 한옥 지붕·겨울 감나무",
+     "action": "양손으로 스카프 끝 잡기",
+     "framing": "클로즈업",
+     "lighting": "겨울 낮 햇살",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 tight photograph, chest-up framing still shot from a natural distance so her face occupies less than one fifth of the frame height with clear space above her head, of a completely new individual Korean woman aged 20 to 21, a K-pop idol style adult model with a small head and 8.5-head proportions, balanced head-to-body proportion, face not oversized, glamorous slim feminine hourglass silhouette with defined bust and narrow waist suggested by the fitted knit, never a straight or masculine torso. Fresh fruity face type: soft oval gentle V-line face, delicate jawline, round bright almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow, fine lip lines and light clear-gloss finish, clean idol-style minimal makeup with peach-pink blush, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, natural soft shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is a layered medium-length cut ending at the collarbones with soft C-curl ends turning inward, milk tea brown, wispy see-through bangs, a few natural stray hairs across her forehead and cheek, hair never piercing skin or eyes, face, bangs and hair ends fully visible and not cropped. She faces the camera with her head tilted very slightly, both hands raised to chest height gently holding the two ends of her scarf where they cross, exactly five natural fingers on each hand with correct joints and short natural nails, elbows bent down and tucked near her sides, shoulders relaxed, looking straight into the lens with a bright gentle closed-lip smile, warm and friendly winter mood, no V sign, no heart gesture. Outfit is a soft winter feminine look: an oatmeal boucle short jacket with visible boucle loop texture and cream faux-fur trimming on the collar, worn open over a beige ribbed knit dress with fine vertical ribbing and an elegant round neckline, a soft-pink wool scarf wrapped once around her neck with both ends falling over her chest and held lightly in her hands, plain covered buttons on the jacket, no prints, no graphics and no logos anywhere, all fastenings neat. Setting is a Bukchon hanok lane in Seoul in winter, softly out of focus behind her shoulders: a traditional stone wall as a horizontal baseline, dark tiled hanok roof eaves above, bare dry persimmon branches with a few orange persimmons blurred in one corner, pale calm winter sky, a plain wooden gate edge as a quiet prop, no green grass, no green bushes, absolutely no signs, no lettering and no posters, background strongly blurred with shallow depth of field. One main light source only: soft pale winter sunlight from camera-left with gentle reflected fill, nose-tip highlight, light through the layered hair ends, natural catchlight in both eyes, lash shadows, shot on an 85mm lens. Ordinary phone photo texture with slight grain, mild shadow noise, auto white balance and gentle compression, face and eyes sharpest, hands slightly softer. Five-color palette of oatmeal, beige, soft pink, milk tea brown and pale winter blue, slightly off-center composition, colors not poster-graded. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, hands fused to scarf, green lawn, lush greenery, clipping, text, watermark, logo, readable signage, childlike appearance, oversized head.",
+     "summary_ko": "오트밀 퍼 트리밍 부클 재킷과 베이지 골지 니트 원피스에 소프트 핑크 스카프를 두르고 양손으로 스카프 끝을 잡은 타이트 컷.",
+     "breakdown_ko": {
+      "face": "상큼 과즙상, V라인 동안, 밝은 닫힌 입 미소",
+      "hair": "레이어드 중단발 C컬, 밀크티브라운, 시스루뱅",
+      "outfit": "오트밀 퍼 트리밍 부클 숏재킷+베이지 골지 니트 원피스+소프트 핑크 울 스카프, 로고 없음",
+      "background": "북촌 한옥 기와지붕·돌담·감 달린 마른 가지, 간판 텍스트·녹지 없음",
+      "pose": "타이트(가슴 위), 양손으로 가슴 앞 스카프 끝 잡기, 얼굴 화면 세로 1/5 이하"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B037",
+     "pub_file": "images/models/CP-20270102-B037-03-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 475094,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 94070,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1iwOw6hjXJZPASW487nszoxWUffyEtPQm",
+     "original_view_url": "https://drive.google.com/file/d/1iwOw6hjXJZPASW487nszoxWUffyEtPQm/view",
+     "original_drive_file_id": "1iwOw6hjXJZPASW487nszoxWUffyEtPQm",
+     "studio_tags": {
+      "pose_id": "POSE-90",
+      "outfit_id": "OUT-92",
+      "hair_id": "HAIR-15",
+      "palette_id": "PAL-92",
+      "character_id": "NEW"
+     }
+    },
+    {
+     "id": "CP-20270102-B037-04",
+     "file": "images/CP-20270102-B037-04.webp",
+     "sha256": "2ba469dec59604d4d2b0c0c567c29bf70ca42f45e071f7c19a1a7f9dae95b691",
+     "title": "북촌 골목 뒤돌아보기 로우 포니테일",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "스트릿",
+     "outfit_code": "KN",
+     "impression": "고급 여배우상",
+     "hair": "리본 로우 포니테일 다크브라운",
+     "background": "북촌 한옥 골목·돌담·감나무",
+     "action": "걸어가다 뒤돌아보기, 한 손 돌담 짚기",
+     "framing": "상반신",
+     "lighting": "겨울 늦은 오후 햇살",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 photograph, three-quarter back view from the knees up shot from a natural distance with generous space above her head, of a completely new individual Korean woman aged 20 to 21, an elegant actress style adult model with a small head and 8.5-head proportions, balanced head-to-body proportion, face not oversized and occupying less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, never a straight or masculine torso. Refined actress face type seen in three-quarter profile as she turns back: soft oval gentle V-line face, delicate jawline, elegant almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on the visible eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow, fine lip lines and light clear-gloss finish, clean idol-style minimal makeup with soft rose blush, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, natural soft shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is a low ponytail tied at the nape with a plain beige ribbon, long dark brown hair falling down her back in soft waves, wispy strands framing her turned face, a few stray hairs lifted by a cold breeze, hair never piercing skin or eyes, face and ponytail fully visible. She walks away down the lane and turns her head and shoulders back over her left shoulder to look at the camera, her back and the ponytail toward the viewer, one hand lightly touching the stone wall beside her with five natural fingers spread softly on the stones, the other arm relaxed at her side with five natural fingers, a calm gentle closed-lip smile, the turning moment caught mid-step with the skirt swaying slightly, elegant and wistful winter mood. Outfit is an elegant winter feminine look seen from behind: a cropped soft-pink boucle short jacket with visible boucle loop texture and cream faux-fur trimming along the back collar and cuffs, worn over an oatmeal ribbed knit midi dress with fine vertical ribbing following her waist and hips, a beige wool scarf wrapped around her neck with one end trailing down her back, the dress skirt and the tops of plain beige suede mid-calf boots visible at the bottom edge, no prints, no graphics and no logos anywhere, all fastenings closed and neat. Setting is a quiet Bukchon hanok lane in Seoul in winter receding behind her: traditional stone walls on both sides forming converging perspective lines, dark tiled hanok roof eaves, one bare winter persimmon tree with dry branches and a few orange persimmons, pale calm winter sky at the end of the lane, dry stone pavement, a plain wooden gate and a plain ceramic jar as quiet props, no green grass, no green bushes, absolutely no signs, no lettering and no posters, background gently blurred. One main light source only: soft pale winter late-afternoon sunlight from behind camera-left with gentle reflected fill from the stone walls, rim light along her ponytail and shoulder, nose-tip highlight on her turned face, natural catchlight in her eyes, lash shadows, shallow depth of field, shot on a 50mm lens. Ordinary phone photo texture with slight grain, mild shadow noise, auto white balance and gentle compression, face and eyes sharpest. Five-color palette of soft pink, oatmeal, beige, dark brown and warm stone grey, slightly off-center composition, colors not poster-graded. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, hand fused to wall, twisted neck, green lawn, lush greenery, clipping, text, watermark, logo, readable signage, childlike appearance, oversized head.",
+     "summary_ko": "소프트 핑크 퍼 트리밍 부클 숏재킷과 오트밀 골지 니트 원피스에 베이지 스카프를 두르고 북촌 골목을 걸어가다 뒤돌아보는 컷.",
+     "breakdown_ko": {
+      "face": "고급 여배우상, V라인 동안, 차분한 닫힌 입 미소",
+      "hair": "베이지 리본 로우 포니테일, 다크브라운 긴 웨이브",
+      "outfit": "소프트 핑크 퍼 트리밍 부클 숏재킷+오트밀 골지 니트 미디 원피스+베이지 울 스카프+베이지 미들부츠 상단, 로고 없음",
+      "background": "북촌 한옥 골목, 양쪽 돌담·기와지붕·겨울 감나무·장독, 간판 텍스트·녹지 없음",
+      "pose": "무릎 위 3/4 뒷모습, 걸어가다 어깨 너머 뒤돌아보기, 한 손 돌담 짚기"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B037",
+     "pub_file": "images/models/CP-20270102-B037-04-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 552412,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 123372,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=13FD0eCThaeYWRNXkh_lGnUmmGvk1J6vY",
+     "original_view_url": "https://drive.google.com/file/d/13FD0eCThaeYWRNXkh_lGnUmmGvk1J6vY/view",
+     "original_drive_file_id": "13FD0eCThaeYWRNXkh_lGnUmmGvk1J6vY",
+     "studio_tags": {
+      "pose_id": "POSE-91",
+      "outfit_id": "OUT-93",
+      "hair_id": "HAIR-22",
+      "palette_id": "PAL-93",
+      "character_id": "NEW"
+     }
+    }
+   ]
+  },
+  {
+   "batch_id": "CP-20270102-B038",
+   "created_at": "2027-01-02T10:08:00+09:00",
+   "source": "seolsia",
+   "items": [
+    {
+     "id": "CP-20270102-B038-01",
+     "file": "images/CP-20270102-B038-01.webp",
+     "sha256": "96d21d06f5d52ede0ce362f0a025ae712dfdd9279ccfd8c50ee357761c290155",
+     "title": "모노톤 스튜디오 오프숄더 레더 플리츠 전신",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "에디토리얼",
+     "outfit_code": "KN",
+     "impression": "청순 사슴상",
+     "hair": "센터 가르마 허리선 롱 스트레이트 블랙",
+     "background": "라이트그레이 심리스 스튜디오",
+     "action": "콘트라포스토 허리 손 전신 스탠딩",
+     "framing": "전신",
+     "lighting": "소프트박스 키라이트",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 full-body editorial photograph, head to shoes fully inside the frame with calm space above the crown and below both heels, shot from a natural distance, of a completely new individual Korean woman aged 20 to 21, an adult high-fashion model with a small head and 8.5-head proportions, balanced head-to-body proportion, face not oversized and occupying well under one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, long legs, never a straight or masculine torso and never childlike. Pure deer-like face type: soft oval gentle V-line face, delicate jawline, large clear almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow, fine lip lines and a light clear-gloss finish, clean minimal makeup with a whisper of rose blush, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, natural soft shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is very long straight jet-black hair parted in the middle, falling past the waist in one sleek sheet with a soft natural sheen, a few fine stray hairs at the hairline and across one cheek left exactly as they fall, hair never piercing skin or eyes, hair ends fully visible. She stands in a relaxed contrapposto three-quarter turn toward camera, weight on her left leg, right knee softly bent, left hand resting lightly on her waist with exactly five natural fingers and short natural nails, right arm hanging relaxed beside the skirt with five relaxed fingers, chin level, steady gaze into the lens, faintest closed-lip smile that never fully forms. Outfit is an all-black high-fashion look: a slim off-shoulder fine-rib knit top with an elegant neckline that tastefully shows natural cleavage and long fitted sleeves, tucked into a high-waisted black faux-leather pleated midi skirt whose sharp pleats catch a soft sheen and end below the knee, a thin plain black belt closing the waistband neatly, long cherry-red drop earrings as the single color point, plain black pointed stiletto heels, both shoes flat on the floor with full contact, no prints, no graphics and no logos anywhere. Setting is a light grey seamless studio backdrop curving into the floor, one soft vertical shadow gradient and the faint floor line as perspective baselines, a low matte grey studio block far to one side and a soft round shadow behind her as quiet props, background smooth and gently out of focus, absolutely no text and no signage. One main light source only: a large softbox key light from camera-left with gentle reflected fill from the pale floor, crisp nose-tip highlight, light tracing the long hair strands, natural catchlight in both eyes, fine lash shadows, shallow depth of field, shot on an 85mm lens with subtle film grain. Five-color palette of black, light grey, cherry red, warm skin tone and soft silver, slightly off-center composition, colors not poster-graded, monochrome studio high-fashion magazine finish. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, floating shoes, a third shoe, skirt clipping into legs, open or misaligned clothing closures, text, watermark, logo, childlike appearance, oversized head, exaggerated exposure.",
+     "summary_ko": "롱 스트레이트 블랙 헤어에 올블랙 오프숄더 니트와 레더 플리츠 미디 스커트, 체리 레드 이어링을 매치하고 라이트그레이 스튜디오에서 콘트라포스토로 선 전신 하이패션 컷.",
+     "breakdown_ko": {
+      "face": "청순 사슴상, V라인 동안, 옅은 닫힌 입 미소",
+      "hair": "센터 가르마 허리선 롱 스트레이트, 제트블랙, 볼 위 잔머리",
+      "outfit": "블랙 오프숄더 파인 리브 니트 톱+하이웨스트 블랙 페이크레더 플리츠 미디 스커트+블랙 벨트+체리 레드 드롭 이어링+블랙 스틸레토 힐",
+      "background": "라이트그레이 심리스 스튜디오, 그레이 스튜디오 블록·부드러운 그림자",
+      "pose": "전신, 콘트라포스토 3/4 턴, 한 손 허리·다른 팔 자연스럽게 내림"
+     },
+     "is_best": true,
+     "best_reason": "전신 비율과 올블랙 레더 플리츠 실루엣, 체리 레드 포인트가 또렷해 썸네일과 영상 후보로 가장 적합",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B038",
+     "pub_file": "images/models/CP-20270102-B038-01-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 283956,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 31832,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1yOHpJhTFp9p2NlmfthP7r9v5eogodwFb",
+     "original_view_url": "https://drive.google.com/file/d/1yOHpJhTFp9p2NlmfthP7r9v5eogodwFb/view",
+     "original_drive_file_id": "1yOHpJhTFp9p2NlmfthP7r9v5eogodwFb",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-35",
+      "outfit_id": "OUT-90",
+      "palette_id": "PAL-90",
+      "pose_id": "POSE-01"
+     },
+     "motion_draft": {
+      "action": "허리에 손 얹고 카메라 응시",
+      "dialogue_ko": "오늘 룩, 어때요?",
+      "lighting": "소프트박스 키라이트",
+      "location": "라이트그레이 스튜디오",
+      "outfit": "오프숄더 니트+레더 플리츠 스커트"
+     }
+    },
+    {
+     "id": "CP-20270102-B038-02",
+     "file": "images/CP-20270102-B038-02.webp",
+     "sha256": "5b4eae652d8c7836b0b6da74af4aa7e7ac5075898ec6354d6b307786d3d8910f",
+     "title": "다크그레이 스튜디오 드레이프 니트 미디엄",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "에디토리얼",
+     "outfit_code": "KN",
+     "impression": "쿨톤 도도상",
+     "hair": "센터 가르마 슬릭 로우 번",
+     "background": "다크 차콜그레이 심리스 스튜디오",
+     "action": "몸 돌려 이어링 터치하며 뒤돌아보기",
+     "framing": "상반신",
+     "lighting": "크리스프 소프트박스 키라이트",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 medium editorial photograph, framed from mid-thigh up at eye level from a natural distance with generous space above her head, of a completely new individual Korean woman aged 20 to 21, an adult high-fashion model with a small head and 8.5-head proportions, balanced head-to-body proportion, face not oversized and occupying less than one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, never a straight or masculine torso and never childlike. Cool chic face type: soft oval gentle V-line face with a slightly sharper jawline, elegant narrow almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with a defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow, fine lip lines and a light clear-gloss finish, clean minimal makeup in cool pink tones with a soft matte base, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, natural soft shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is a sleek low bun pulled back tightly with a clean center part, glossy dark brown, two fine face-framing strands left loose along the cheeks, a few natural stray hairs at the hairline, hair never piercing skin or eyes. She stands angled in profile-three-quarter, shoulders turned away while her face turns back to the lens, one hand raised to lightly touch the cherry-red earring with exactly five natural fingers and short natural nails, the other arm folded low across her waist with five relaxed fingers visible, chin slightly lowered, calm confident gaze into the lens, lips closed in a composed neutral expression. Outfit is an all-black high-fashion look: a slim draped cowl-neck knit top in matte black with an elegant neckline that tastefully shows natural cleavage, soft diagonal drape folds across the bodice and long fitted sleeves, tucked into a high-waisted black faux-leather pencil skirt with a clean closed waistband and subtle leather sheen, one long cherry-red sculptural drop earring as the single color point, no prints, no graphics and no logos anywhere. Setting is a dark charcoal-grey seamless studio backdrop with a soft diagonal shadow gradient as a baseline, the edge of a matte black studio block low in the frame and a faint reflected sheen on the floor as quiet props, background smooth and gently out of focus, absolutely no text and no signage. One main light source only: a crisp softbox key light from camera-right with gentle reflected fill, defined nose-tip highlight, a rim of light along the bun and shoulder line, natural catchlight in both eyes, fine lash shadows, shallow depth of field, shot on an 85mm lens with subtle film grain. Five-color palette of black, charcoal grey, cherry red, cool skin tone and soft silver, slightly off-center composition, colors not poster-graded, monochrome studio high-fashion magazine finish. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, hand fused to the earring, open or misaligned clothing closures, text, watermark, logo, childlike appearance, oversized head, exaggerated exposure.",
+     "summary_ko": "슬릭 로우 번에 블랙 드레이프 카울넥 니트와 레더 펜슬 스커트, 체리 레드 이어링을 매치하고 다크그레이 스튜디오에서 몸을 돌려 카메라를 돌아보는 미디엄 컷.",
+     "breakdown_ko": {
+      "face": "쿨톤 도도상, V라인 동안, 차분한 무표정 응시",
+      "hair": "센터 가르마 슬릭 로우 번, 다크브라운, 볼 옆 잔머리 두 가닥",
+      "outfit": "블랙 드레이프 카울넥 니트 톱+하이웨스트 블랙 페이크레더 펜슬 스커트+체리 레드 조형 드롭 이어링",
+      "background": "다크 차콜그레이 심리스 스튜디오, 블랙 스튜디오 블록 모서리",
+      "pose": "상반신 미디엄, 몸 3/4로 돌리고 얼굴만 돌아보기, 한 손 이어링 터치"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B038",
+     "pub_file": "images/models/CP-20270102-B038-02-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 246624,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 30372,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1Ph5xKI6sV2xBRq303LAXQxYn5bcOU2z7",
+     "original_view_url": "https://drive.google.com/file/d/1Ph5xKI6sV2xBRq303LAXQxYn5bcOU2z7/view",
+     "original_drive_file_id": "1Ph5xKI6sV2xBRq303LAXQxYn5bcOU2z7",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-22",
+      "outfit_id": "OUT-91",
+      "palette_id": "PAL-91",
+      "pose_id": "POSE-88"
+     }
+    },
+    {
+     "id": "CP-20270102-B038-03",
+     "file": "images/CP-20270102-B038-03.webp",
+     "sha256": "24614fc7ac9cd4a4113a83f8dcc5c69ac926737faecb10a8be60186eb81f5f1e",
+     "title": "웨이브 보브 오프숄더 타이트 클로즈업",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "에디토리얼",
+     "outfit_code": "KN",
+     "impression": "상큼 과즙상",
+     "hair": "시스루뱅 웨이브 보브 체스트넛 브라운",
+     "background": "미드그레이 심리스 스튜디오",
+     "action": "머리끝 가볍게 만지며 응시",
+     "framing": "클로즈업",
+     "lighting": "라지 소프트박스 키라이트",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 tight editorial photograph, head-and-shoulders framing with her eyes near the upper third of the frame and the crown close to the top edge yet fully inside it, of a completely new individual Korean woman aged 20 to 21, an adult high-fashion model with a small head and balanced head-to-body proportion, glamorous slim feminine silhouette with softly defined shoulders and collarbones, never childlike. Fresh fruity face type: soft oval gentle V-line face, delicate jawline, round bright almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with a defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow, fine lip lines and a light clear-gloss finish, clean minimal makeup with fresh peach blush high on the cheeks, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, natural soft shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is a chin-length wavy bob with soft airy waves and wispy see-through bangs, warm chestnut brown with a glossy sheen, the bob ends curling gently inward at the jaw, a few natural stray hairs across one cheek left exactly as they fall, hair never piercing skin or eyes, face and hair ends fully visible and not cropped. She tilts her head very slightly to one side, one hand raised beside her cheek with fingertips lightly grazing the bob ends, exactly five natural fingers with correct joints and short natural nails, the other shoulder dropped relaxed out of the lower frame, gaze steady into the lens, a bright but restrained closed-lip smile, no teeth showing. Outfit is an all-black high-fashion look cropped by the tight framing: a slim off-shoulder fine-rib knit top with an elegant neckline that tastefully shows natural cleavage, the ribbed knit texture clearly visible across the shoulders, a pair of cherry-red bead drop earrings as the single color point catching the light, no prints, no graphics and no logos anywhere. Setting is a mid-grey seamless studio backdrop with one soft vertical shadow gradient behind her shoulder as a baseline and a faint round shadow low in the frame as a quiet prop, background smooth and strongly out of focus, absolutely no text and no signage. One main light source only: a large softbox key light from camera-left with gentle reflected fill, crisp nose-tip highlight, light glowing through the wavy bob strands, natural catchlight in both eyes, fine lash shadows on the cheeks, shallow depth of field, shot on an 85mm lens with subtle film grain. Five-color palette of black, mid grey, cherry red, chestnut brown and peach, slightly off-center composition, colors not poster-graded, monochrome studio high-fashion magazine finish. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, fingers fused into hair, cropped crown, cropped chin, text, watermark, logo, childlike appearance, exaggerated exposure.",
+     "summary_ko": "체스트넛 웨이브 보브에 블랙 오프숄더 리브 니트와 체리 레드 비즈 이어링을 매치하고 미드그레이 스튜디오에서 머리끝을 만지며 응시하는 타이트 클로즈업 컷.",
+     "breakdown_ko": {
+      "face": "상큼 과즙상, V라인 동안, 절제된 닫힌 입 미소",
+      "hair": "턱선 웨이브 보브, 시스루뱅, 웜 체스트넛 브라운, 볼 위 잔머리",
+      "outfit": "블랙 오프숄더 파인 리브 니트 톱+체리 레드 비즈 드롭 이어링",
+      "background": "미드그레이 심리스 스튜디오, 부드러운 세로 그림자 그라데이션",
+      "pose": "클로즈업, 고개 살짝 기울이고 한 손으로 보브 머리끝 가볍게 터치"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B038",
+     "pub_file": "images/models/CP-20270102-B038-03-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 594280,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 80776,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=1CE_ZmkWhAsZXogwwg7Q99OsjlStEX_gk",
+     "original_view_url": "https://drive.google.com/file/d/1CE_ZmkWhAsZXogwwg7Q99OsjlStEX_gk/view",
+     "original_drive_file_id": "1CE_ZmkWhAsZXogwwg7Q99OsjlStEX_gk",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-07",
+      "outfit_id": "OUT-92",
+      "palette_id": "PAL-92",
+      "pose_id": "POSE-89"
+     }
+    },
+    {
+     "id": "CP-20270102-B038-04",
+     "file": "images/CP-20270102-B038-04.webp",
+     "sha256": "5c81c9001cd199d9a7412289ae64f79a82b3c5fe6701a4aabf293053b8b8d1a4",
+     "title": "하이 포니테일 큐브 앉아 뒤돌아보기",
+     "mode": "조합형",
+     "character_id": "NEW",
+     "age_group": "20대 성인",
+     "category": "에디토리얼",
+     "outfit_code": "KN",
+     "impression": "고급 여배우상",
+     "hair": "하이 슬릭 포니테일 웨이브 테일",
+     "background": "라이트·미드그레이 심리스 스튜디오 큐브",
+     "action": "큐브에 옆으로 앉아 어깨 너머 뒤돌아보기",
+     "framing": "전신",
+     "lighting": "라지 소프트박스 키라이트",
+     "aspect_ratio": "9:16",
+     "created_date": "2027-01-02",
+     "prompt_en": "Photorealistic vertical 9:16 full-body editorial photograph, head to shoes fully inside the frame with calm space above the crown and below both heels, shot from a natural distance, of a completely new individual Korean woman aged 20 to 21, an adult high-fashion model with a small head and 8.5-head proportions, balanced head-to-body proportion, face not oversized and occupying well under one fifth of the frame height, glamorous slim feminine hourglass silhouette with defined bust, narrow waist and curved hips, long legs, never a straight or masculine torso and never childlike. Refined actress face type: soft oval gentle V-line face, delicate jawline, elegant almond eyes with natural symmetrical aegyosal, fine lower lashes, bright catchlights and tack-sharp focus on eyes and lashes, slender nose with a defined bridge and softly rounded tip, naturally rosy softly plump lips with subtle cupid's bow, fine lip lines and a light clear-gloss finish, clean minimal makeup with soft rose blush, real skin texture with visible pores, mostly matte skin with only a faint sheen on the nose tip, natural soft shadow under the brows, beside the nose wings and under the chin, no moles, no freckles, no blemishes, no airbrushing, no plastic smoothing. Hair is a high sleek ponytail of long dark brown hair with soft waves through the tail, the tail falling over one shoulder down to the waist, a few natural stray hairs at the hairline and nape left exactly as they fall, hair never piercing skin or eyes, hair ends fully visible. She sits sideways on a matte grey studio cube with her body in profile, legs crossed elegantly at the ankles and extended to one side, both stiletto heels resting with full contact on the floor, torso twisted to look back over her shoulder into the lens, one hand braced flat on the cube edge beside her hip with exactly five natural fingers and short natural nails, the other hand resting lightly on her crossed knee with five relaxed fingers, chin turned over the shoulder, calm elegant gaze into the lens, faintest closed-lip smile. Outfit is an all-black high-fashion look: a slim asymmetric one-shoulder draped knit top in matte black with an elegant neckline that tastefully shows natural cleavage and soft drape folds gathered at one shoulder, tucked into a high-waisted black pleated satin skirt with sharp pleats and a soft sheen ending below the knee, a thin plain black belt closing the waistband neatly, long cherry-red drop earrings as the single color point, plain black pointed stiletto heels, no prints, no graphics and no logos anywhere. Setting is a light-to-mid grey seamless studio backdrop curving into the floor, the cube edge and the faint floor line as perspective baselines, a soft round shadow behind the cube and a second low grey block far behind as quiet props, background smooth and gently out of focus, absolutely no text and no signage. One main light source only: a large softbox key light from camera-right with gentle reflected fill from the pale floor, crisp nose-tip highlight, light tracing the ponytail waves, natural catchlight in both eyes, fine lash shadows, shallow depth of field, shot on an 85mm lens with subtle film grain. Five-color palette of black, grey, cherry red, dark brown and soft silver, slightly off-center composition, colors not poster-graded, monochrome studio high-fashion magazine finish. Avoid plastic skin, over-smoothed skin, waxy skin, heavy beauty filter, abnormal pupils, deformed fingers, extra fingers, fused fingers, floating shoes, a third shoe, skirt clipping into legs or the cube, open or misaligned clothing closures, text, watermark, logo, childlike appearance, oversized head, exaggerated exposure.",
+     "summary_ko": "하이 포니테일에 블랙 원숄더 드레이프 니트와 새틴 플리츠 스커트, 체리 레드 이어링을 매치하고 그레이 큐브에 옆으로 앉아 어깨 너머로 돌아보는 전신 컷.",
+     "breakdown_ko": {
+      "face": "고급 여배우상, V라인 동안, 옅은 닫힌 입 미소",
+      "hair": "하이 슬릭 포니테일, 다크브라운 웨이브 테일이 한쪽 어깨로 흘러내림",
+      "outfit": "블랙 비대칭 원숄더 드레이프 니트 톱+하이웨스트 블랙 새틴 플리츠 스커트+블랙 벨트+체리 레드 드롭 이어링+블랙 스틸레토 힐",
+      "background": "라이트·미드그레이 심리스 스튜디오, 그레이 큐브와 뒤쪽 낮은 블록",
+      "pose": "전신, 큐브에 옆으로 앉아 다리 꼬고 어깨 너머 뒤돌아보기"
+     },
+     "is_best": false,
+     "best_reason": "",
+     "status": "검수 통과",
+     "trendy_shorts_candidate": true,
+     "batch_id": "CP-20270102-B038",
+     "pub_file": "images/models/CP-20270102-B038-04-720.webp",
+     "orig_w": 1152,
+     "orig_h": 2048,
+     "orig_bytes": 433238,
+     "pub_w": 720,
+     "pub_h": 1280,
+     "pub_bytes": 34038,
+     "original_download_url": "https://drive.google.com/uc?export=download&id=103wiYEsTDqL4bg6N4JbBPJnQMByKgk4T",
+     "original_view_url": "https://drive.google.com/file/d/103wiYEsTDqL4bg6N4JbBPJnQMByKgk4T/view",
+     "original_drive_file_id": "103wiYEsTDqL4bg6N4JbBPJnQMByKgk4T",
+     "studio_tags": {
+      "character_id": "NEW",
+      "hair_id": "HAIR-24",
+      "outfit_id": "OUT-93",
+      "palette_id": "PAL-93",
+      "pose_id": "POSE-90"
+     }
+    }
+   ]
   }
  ],
  "compression": {
@@ -15221,6 +16933,454 @@
     "w": 720,
     "h": 1280,
     "bytes": 87092
+   }
+  },
+  "CP-20270102-B031-01": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 465234,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2632601,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 82386
+   }
+  },
+  "CP-20270102-B031-02": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 471972,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2710096,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 78894
+   }
+  },
+  "CP-20270102-B031-03": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 521062,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2945388,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 89650
+   }
+  },
+  "CP-20270102-B031-04": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 524986,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2962608,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 105804
+   }
+  },
+  "CP-20270102-B032-01": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 617998,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 3172111,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 126942
+   }
+  },
+  "CP-20270102-B032-02": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 448566,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2529705,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 81658
+   }
+  },
+  "CP-20270102-B032-03": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 519220,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2975411,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 108206
+   }
+  },
+  "CP-20270102-B032-04": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 578630,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 3045693,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 120540
+   }
+  },
+  "CP-20270102-B033-01": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 378882,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2386677,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 72514
+   }
+  },
+  "CP-20270102-B033-02": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 380106,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2330646,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 71604
+   }
+  },
+  "CP-20270102-B033-03": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 484700,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2893608,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 87412
+   }
+  },
+  "CP-20270102-B033-04": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 372470,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2412049,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 68194
+   }
+  },
+  "CP-20270102-B034-01": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 448988,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2473812,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 83564
+   }
+  },
+  "CP-20270102-B034-02": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 386824,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2316040,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 76456
+   }
+  },
+  "CP-20270102-B034-03": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 439002,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2512576,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 80958
+   }
+  },
+  "CP-20270102-B034-04": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 495628,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2838315,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 102362
+   }
+  },
+  "CP-20270102-B035-01": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 396724,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2474563,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 62306
+   }
+  },
+  "CP-20270102-B035-02": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 390726,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2398971,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 60160
+   }
+  },
+  "CP-20270102-B035-03": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 516290,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2862008,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 66026
+   }
+  },
+  "CP-20270102-B035-04": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 534392,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2927712,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 104404
+   }
+  },
+  "CP-20270102-B036-01": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 505618,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2691210,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 99006
+   }
+  },
+  "CP-20270102-B036-02": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 491668,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2776746,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 101146
+   }
+  },
+  "CP-20270102-B036-03": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 573666,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 3009632,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 113078
+   }
+  },
+  "CP-20270102-B036-04": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 522316,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2841029,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 105924
+   }
+  },
+  "CP-20270102-B037-01": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 615226,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 3205699,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 141694
+   }
+  },
+  "CP-20270102-B037-02": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 615698,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 3237144,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 125522
+   }
+  },
+  "CP-20270102-B037-03": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 475094,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2597660,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 94070
+   }
+  },
+  "CP-20270102-B037-04": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 552412,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 3052141,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 123372
+   }
+  },
+  "CP-20270102-B038-01": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 283956,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 1908867,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 31832
+   }
+  },
+  "CP-20270102-B038-02": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 246624,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 1526808,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 30372
+   }
+  },
+  "CP-20270102-B038-03": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 594280,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 3250067,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 80776
+   }
+  },
+  "CP-20270102-B038-04": {
+   "orig": {
+    "w": 1152,
+    "h": 2048,
+    "bytes": 433238,
+    "format": "WEBP"
+   },
+   "png_equiv_bytes": 2411190,
+   "w720": {
+    "w": 720,
+    "h": 1280,
+    "bytes": 34038
    }
   }
  }
